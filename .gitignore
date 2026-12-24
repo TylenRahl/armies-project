@@ -1,0 +1,15 @@
+node_modules
+dist/
+*.mp4
+*.log
+.DS_Store
+
+
+# The drawing scripts' working sheets (tools/art/token-*): large, and the scripts make them again
+tools/art/token-*/
+tools/art/.chromium-svg-profile/
+
+# The Warhammer Armies Project's PDFs are theirs to distribute (https://9th.whfb.app); the text in sources/text is
+# what the game and its tests read
+sources/pdfs/
+dist-nettest/

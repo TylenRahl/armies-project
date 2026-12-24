@@ -1,0 +1,3974 @@
+{
+  "army": "estalia",
+  "title": "estalia",
+  "source": "sources/text/estalia.txt",
+  "armyRules": [
+    {
+      "name": "COUNTERMARCH FIRE",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Models with this rule in the front rank of a unit ignore the Ponderous special rule when moving (or treat Move or Fire as Ponderous instead) if they have another friendly model with the same special rule in base contact behind them."
+    },
+    {
+      "name": "IMPALE",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "A Bovine with this rule gains the Mighty Blow (1) special rule in any turn that it charges."
+    },
+    {
+      "name": "TACTICAL SUPREMACY",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "All models with this rule have the Disciplined special rule.\nIf the unit is charged during the Movement phase and chooses Hold as a charge reaction, it can attempt to change formation immediately before your opponent has moved any of their charging units, as long as it is not already engaged in close combat. To do so, the unit must pass a Leadership test – if successful, the unit can immediately make a turn as described in the Warhammer Rulebook."
+    },
+    {
+      "name": "TERCIO FORMATION",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "A Tercio Formation consists of a mix of models armed with pikes/polearms, handguns/crossbows and bucklers. All models are treated as having the same equipment, though you should attempt to model the unit with appropriate equipment as much as possible.\nAll models in the front rank, both flanks and rear may fire in the Shooting phase. This means that models in the front arc can fire forward, models in the left flank fire to the left, models in the right flank fire to right and models in the rear rank fire to the rear. Each arc may choose to fire at different targets if they wish.\nAll models in the unit's front rank fight using hand weapons and bucklers. The remaining models fight using pikes/polearms. All attacks against the unit's front are resolved against the models armed with hand weapon and bucklers.\nIf the unit has not moved in the last turn it counts as having no flanks or rear for the purpose of Disruption and combat resolution. However, for every flank or rear arc they are engaged in, they suffer -1 to their rank bonus.\nSupport Fire Units of Crossbowmen, Arquebusiers and Musketeers within 3\" of a unit of Tercios may lend them support fire if the Tercio is charged by passing a Leadership test (which may be re-rolled with a Leader). This works out like a normal Stand and Shoot reaction, except that they do not suffer -1 To Hit for shooting at a charging enemy. In addition; if they choose to Flee as a charge reaction this does not cause Panic to friendly Tercios."
+    }
+  ],
+  "spells": [],
+  "magicItems": [
+    {
+      "name": "SPEAR OF RIGHTEOUSNESS",
+      "points": 55,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Priest of Myrmidia only. Light lance/spear. At the start\nof each round of close combat, roll a D3; the wielder\nadds this number to their Weapon Skill, Strength,\nAttacks and Initiative characteristics until the end of\nthe turn."
+    },
+    {
+      "name": "STAFF OF TOMAS THE PURE",
+      "points": 50,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Priest of Myrmidia only. The Staff of Tomas the Pure has the following profile:\nRange:       Strength:       Special Rules:\n24\"             5           Lightning Attacks, Multiple Shots (D3), Quick to Fire, Rapid Fire"
+    },
+    {
+      "name": "WOLFSLAYER",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "All attacks made with Wolfslayer have the Heroic Killing Blow special rule. In addition, enemy models who are Hit by this sword must pass a Leadership test or suffer an additional automatic Wound. However, if the wielder of this sword flees for any reason, they suffer one Wound themself instead, with no saves allowed."
+    },
+    {
+      "name": "BASILISK BLADE",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Hits from this weapon automatically Wound with the Armour Piercing (1) special rule. However, if the wielder rolls a natural 1 To Hit, they suffer a Wound with the Armour Piercing (1) special rule themselves."
+    },
+    {
+      "name": "FENCER'S BLADES",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Two hand weapons. The wielder has Weapon Skill 10."
+    },
+    {
+      "name": "LANCE OF RECTITUDE",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Heavy lance. The wielder of this weapon can re-roll all failed rolls To Hit in close combat.\nnd powerful magical artefacts used by the Estalians. Warhammer rulebook."
+    },
+    {
+      "name": "SWORD OF THE VENDETTA",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "After deployment, but before the game starts, the wielder of the Sword of the Vendetta may choose one enemy character on the table. The wielder must always\nissue and accept challenges against this character if\npossible. The wielder of the sword Hits and Wounds\nthe chosen enemy on a 2+ with the Ignores Armour\nsaves special rule. If the target is killed by this weapon,\nthe wielder suffers -D3 to their Strength and Toughness and the sword counts as a normal magical hand weapon\nfor the remainder of the game."
+    },
+    {
+      "name": "FIGUERA'S RAPIER",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Maestro only. All attacks made with this weapon gain\n+1 To Hit and the Armour Piercing (1) special rule. In addition, no Parry saves can be taken against it."
+    },
+    {
+      "name": "MACE OF SACRIFICE",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Priest of Myrmidia only. The wielder gains +2 Strength. At the end of each close combat phase of which the wielder takes part, roll a D6; on a 6 the wielder suffers a wound which cannot be saved by any means."
+    },
+    {
+      "name": "SWORD OF FORTITUDE",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The character, and any unit they are with, gains the Immunity (Psychology) special rule."
+    },
+    {
+      "name": "SWORD OF TALABARO",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder of this sword gains +1 to their Leadership and Attacks characteristics. However, if the wielder ever fails a Leadership test, these bonuses are lost."
+    },
+    {
+      "name": "PISTOLS OF THE DUEL",
+      "points": 15,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Brace of Pistols. These pistols use the following profile:\nRange:       Strength:       Special Rules: 6/12\"           5           Armour Piercing (1), Multiple Shots (4), Quick Shot"
+    },
+    {
+      "name": "RELIC SWORD",
+      "points": 10,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder will always wound on a 3+, unless they would normally need a lower result."
+    },
+    {
+      "name": "SHIELD OF HONOUR",
+      "points": 45,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Priest of Myrmidia only. Shield. The bearer of this\nshield gains the Parry (5+) special rule. In addition, all enemy units in base contact suffer -1 Weapon Skill."
+    },
+    {
+      "name": "CUIRASS OF THE BLAZING SUN",
+      "points": 40,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Heavy armour. All attacks targeting the wearer of this\narmour suffer -1 to Wound. In addition, the wearer\ngains the Immunity (Flaming Attacks) special rule."
+    },
+    {
+      "name": "SCINTILLATING SHIELD",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Shield. All attacks targeted at the bearer suffer -1 To\nHit. For every armour or Parry save that the bearer\nsaves in close combat, one enemy Character or Lone\nModel (chosen by the bearer) in base contact suffers -1 to their Weapon Skill until the end of the next combat phase. This effect is cumulative."
+    },
+    {
+      "name": "MORION OF THE EAGLE",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Grand Commander or Captain only. This helmet gives the wielder a 6+ armour. In addition, they gain the Always Strikes First and Devastating Charge special rules in any turn that they charge."
+    },
+    {
+      "name": "SACRED ARMOUR OF PURITY",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Medium armour. This armour cannot be reduced below a 5+ save."
+    },
+    {
+      "name": "SHIELD OF THE WOLF RAMPANT",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Shield. The wielder has the Fear special rule. In addition, if the wielder rolls a natural 6 when making a Parry save, they inflict an extra Hit using their Strength characteristic back onto the model or unit that struck the blow."
+    },
+    {
+      "name": "AMULET OF DAWN",
+      "points": 45,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The bearer gains a Magical Ward save equal to the\ngame turn +1. So, in the first turn of the game, they\nhave a Magical Ward (2+), in the second turn a Magical Ward (3+) and so on. On turn 6, the item has no effect."
+    },
+    {
+      "name": "CUSTODIA OF SANCTUARY",
+      "points": 35,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "Priest of Myrmidia only. One use only. This item may be used at the start of your turn as long as no enemy units are within 1\". Until the start of your next turn, enemy units cannot move within 1\" of the bearer or their unit – they are treated as impassable terrain. If the bearer or their unit moves within 1\" of an enemy unit, the effect is lost."
+    },
+    {
+      "name": "AEGIS OF THE MAIDEN",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "One use only. Whenever the wielder of this item is removed as a casualty, they are immediately brought back to life in the same location with 1 Wound\nremaining."
+    },
+    {
+      "name": "CAPE OF VELACRUZ",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "War Beasts, Monstrous Infantry, Monstrous Beasts, Monstrous Creatures and Monsters must re-roll all\nsuccessful rolls To Hit against the wearer of this cape.\nIn addition, the wearer gains the Immunity (Impact\nHits, Stomp) special rule."
+    },
+    {
+      "name": "RAT CATCHER'S CHARM",
+      "points": 15,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The bearer has the Immunity (Poisoned Attacks) and\nRegeneration (6+) special rules. In addition, the wearer\ncauses Fear against Skaven."
+    },
+    {
+      "name": "LIVING DEADWOOD STAFF",
+      "points": 35,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Staff. Bound spell (Level 2, cast on 8+). This item contains a special type of aura spell with a range of 18\". Each wood within range may be moved up to 6\" in any direction, as long as they stop within 1\" of other terrain. In addition, any unit touched by a moving wood suffer D6 Strength 4 Hits."
+    },
+    {
+      "name": "STAFF OF ARCANE DRAINING",
+      "points": 30,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Staff. The bearer gains a +1 bonus when channelling Dispel Dice. Additionally, for each natural 6 rolled when channelling Dispel Dice with the bearer, you may remove one Power Dice from the enemy’s Power Pool."
+    },
+    {
+      "name": "TEMPERANCE CRYSTAL",
+      "points": 25,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The bearer of this item may re-roll one Power Dice when casting spells once per Magic phase. RING OF THE SANCTIONED"
+    },
+    {
+      "name": "THAUMATURGE",
+      "points": 10,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The Wizard may choose their spells from a\ncombination of Lores of Magic available to them, but\nmay only choose Level 1 spells."
+    },
+    {
+      "name": "THE GEM OF TARANTO",
+      "points": 10,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Charm. One use only. The Gem of Taranto can be used whenever you successfully dispel an enemy spell (except Summoning Spells). The bearer of the Gem will be able to cast the spell themselves (limited by their Wizard level as normal) for the remainder of the game, even if it is from a lore not normally available to them."
+    },
+    {
+      "name": "CORONET OF THE CONQUEROR",
+      "points": 50,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Grand Commander only. This item gives the wearer the\nInspiring Presence (6) special rule. In addition, all friendly units within 6\" of them gain +1 to their Combat Resolution."
+    },
+    {
+      "name": "TOME OF WISDOM",
+      "points": 35,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Priest of Myrmidia only. Bound Spell (Level 3, cast on 9+). This item contains a direct damage area spell that uses the small round template. Place it anywhere in base contact with the bearer, even with enemies engaged in combat. All models, covered by the template suffer a Strength 4 hit with the Magical Attacks special rule. Against models with the Daemonic, Undead and Vampiric special rules, as well as Wizards, the Strength is increased to 5."
+    },
+    {
+      "name": "MONSTRANCE OF DIVINE PRONOUNCEMENT",
+      "points": 35,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Priest of Myrmidia only. Bound Spell (Level 2, cast on 8+). This item contains a hex spell with a range of 24\". The target must immediately take a Panic test with a negative modifier equal to the difference of the Leadership between the caster and the target."
+    },
+    {
+      "name": "BLESSED GRENADE OF AQUILIA",
+      "points": 30,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. This item has the following profile:\nRange:       Strength:       Special Rules: 6/9\"            4           Armour Piercing (1), Magical Attacks\nPlace the small round template with its centre anywhere within range. If the attacks hits, resolve the damage as normal. If the attack misses, the template scatters D6\"."
+    },
+    {
+      "name": "SANCTIFIED RELIQUARY OF MYRMIDIA",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The bearer and any unit they are with gain +1 Weapon Skill."
+    },
+    {
+      "name": "SCRIPTURE OF TRUE INSIGHT",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "This item allows you to reroll the dice when\ndetermining which side to deploy on and who takes the first turn."
+    },
+    {
+      "name": "AMPULLA OF MYRMIDIA'S WRATH",
+      "points": 15,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Priest of Myrmidia only. This item may be used at the start of any close combat the bearer is involved in by passing a Leadership test. If successful, the bearer's Attacks are doubled until the start of the next close combat phase."
+    },
+    {
+      "name": "ROSARY OF THE MAIDEN",
+      "points": 15,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Priest of Myrmidia only. Every unsaved wound inflicted by the bearer's normal Attacks in Close Combat counts as two for the purposes of combat\nresolution."
+    },
+    {
+      "name": "MISSAL OF MYRMIDIA'S WORD",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Priest of Myrmidia only. All enemy units attempting to charge the bearer or their unit must pass a Psychology test. If they fail, they may not charge that turn."
+    },
+    {
+      "name": "STANDARD OF MYRMIDIA",
+      "points": 45,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "Each time the unit carrying this standard destroys or breaks an enemy unit, all models in it gain one of the following bonuses for as long as the banner remains in the unit. Each bonus is cumulative.\nUnits:   Result: 1      +1 Weapon Skill 2      +1 Strength 3      +1 Attack"
+    },
+    {
+      "name": "STANDARD OF SUPERIOR FORM",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard may make a Reform at the start of their Movement phase. The unit may then move as normal (including declaring charges). However, they have all their movement halved the rest of the Movement phase."
+    },
+    {
+      "name": "BANNER OF SANTIAGO",
+      "points": 20,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "One use only. The unit carrying this standard automatically passes its first Break Test."
+    },
+    {
+      "name": "BANNER OF THE BULL",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "All models in the unit carrying this standard gain the Impact Hits (1) special rule."
+    },
+    {
+      "name": "COLOURS OF CONQUEST",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard gains +1 Combat Resolution for each subsequent round of close combat they remain in after the first. This bonus resets once leaving combat."
+    },
+    {
+      "name": "STANDARD OF PROWESS",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard gains the Fight in Extra Ranks (1) special rule."
+    },
+    {
+      "name": "BANNER OF COURAGE",
+      "points": 10,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard may re-roll failed Break tests."
+    }
+  ],
+  "frontPreamble": [
+    "p3: This section of the book describes all the different units",
+    "p3: used in an Estalian army, along with any rules",
+    "p3: necessary to use them in your games of Warhammer.",
+    "p3: Where a model has a special rule that is explained in",
+    "p3: the Warhammer rulebook, only the name of that rule is",
+    "p3: given. If a model has a special rule that is unique to it,",
+    "p3: that rule is detailed alongside its description. However,",
+    "p3: there are a number of commonly recurring ‘army",
+    "p3: special rules’ that apply to several Estalian units, and",
+    "p3: these are detailed here.",
+    "p4: This section contains the rules for some of the most iconic a",
+    "p4: These may be used in addition to the magic items found in the"
+  ],
+  "frontUnparsed": [],
+  "units": [
+    {
+      "id": "commanders",
+      "name": "Commanders",
+      "category": "CHARACTERS",
+      "page": 7,
+      "profiles": [
+        {
+          "name": "Grand Commander",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 90
+        },
+        {
+          "name": "Captain",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 50
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Light lance",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Heavy lance",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Polearm",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 15,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Pistol",
+              "points": 4,
+              "perModel": false
+            },
+            {
+              "text": "Brace of pistols",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Crossbow",
+              "points": 7,
+              "perModel": false
+            },
+            {
+              "text": "Handgun",
+              "points": 7,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 9,
+              "perModel": false
+            },
+            {
+              "text": "Heavy armour",
+              "points": 18,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a shield",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Warhorse",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Pegasus",
+              "points": 25,
+              "perModel": false
+            },
+            {
+              "text": "Aurochs",
+              "points": 40,
+              "perModel": false
+            },
+            {
+              "text": "Griffon (Grand Commander)",
+              "points": 125,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "One Captain may carry the Battle Standard",
+          "points": 25,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Captain may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Grand Commander may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic Items they might have."
+      ],
+      "unparsed": [],
+      "raw": "COMMANDERS\nProfile                                         M     WS     BS     S     T     W      I     A     Ld     Points\nGrand Commander                                 4      6      5     4     4     3      6     4      9      90\nCaptain                                         4      5      5     4     4     2      5     3      8      50\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Tactical Supremacy\n\nOPTIONS:\n  • May choose one of the following:\n        - Additional hand weapon                                                                         +5 points\n        - Light lance                                                                                    +5 points\n        - Heavy lance                                                                                   +10 points\n        - Polearm                                                                                       +10 points\n        - Great weapon                                                                                  +15 points\n    •   May choose one of the following:\n        - Pistol                                                                                         +4 points\n        - Brace of pistols                                                                               +5 points\n        - Crossbow                                                                                       +7 points\n        - Handgun                                                                                        +7 points\n    •   May choose one of the following:\n        - Light armour                                                                                   +3 points\n        - Medium armour                                                                                  +9 points\n        - Heavy armour                                                                                  +18 points\n    •   May take a shield                                                                                +5 points\n    •   May be mounted on one of the following:\n        - Warhorse                                                                                    +15 points\n        - Pegasus                                                                                     +25 points\n        - Aurochs                                                                                     +40 points\n        - Griffon (Grand Commander)                                                                  +125 points\n    •   One Captain may carry the Battle Standard                                                     +25 points\n    •   A Captain may take Magic Items up to a total of                                                50 points\n    •   A Grand Commander may take Magic Items up to a total of                                       100 points\n\nNOTES:\n  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic\n        Items they might have."
+    },
+    {
+      "id": "magos",
+      "name": "Magos",
+      "category": "CHARACTERS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Grand Mago",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 3,
+          "A": 2,
+          "Ld": 8,
+          "points": 160
+        },
+        {
+          "name": "Mago",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 65
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Wizard Level",
+          "points": 35,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Warhorse",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Pegasus",
+              "points": 25,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Mago may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Grand Mago may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "A Mago is a Level 1 Wizard. A Grand Mago is a Level 3 Wizard. They use one of the following Lores of Magic: Beasts, Death, Heavens, Fire, Light, Life, Metal, Shadow",
+      "notes": [],
+      "unparsed": [],
+      "raw": "MAGOS\nProfile                                          M     WS     BS   S     T     W      I     A     Ld     Points\nGrand Mago                                       4      4      3   3     3     3      3     2      8      160\nMago                                             4      3      3   3     3     2      3     1      7       65\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC: A Mago is a Level 1 Wizard. A Grand Mago is a Level 3 Wizard. They use one of the following Lores of\nMagic:\n    •    Beasts\n    •    Death\n    •    Heavens\n    •    Fire\n    •    Light\n    •    Life\n    •    Metal\n    •    Shadow\n\nSPECIAL RULES: Tactical Supremacy\n\nOPTIONS:\n  • May take an additional Wizard Level                                                                +35 points\n  • May be mounted on one of the following:\n         - Warhorse                                                                                    +15 points\n         - Pegasus                                                                                     +25 points\n    •    A Mago may take Magic Items up to a total of                                                   50 points\n    •    A Grand Mago may take Magic Items up to a total of                                            100 points"
+    },
+    {
+      "id": "priests-of-myrmidia",
+      "name": "Priests of Myrmidia",
+      "category": "CHARACTERS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "High Priest of Myrmidia",
+          "M": 4,
+          "WS": 5,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 3,
+          "Ld": 9,
+          "points": 130
+        },
+        {
+          "name": "Priest of Myrmidia",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 90
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Magic Resistance (1)"
+        },
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Blessing of Myrmidia",
+          "text": "The model and any unit they are currently in have the Always Strikes First special rule."
+        },
+        {
+          "name": "Battle Prayers of Myrmidia",
+          "text": "A model with this special rule knows the three Battle Prayers listed below. Unless fleeing, they may attempt to use one at the start of each of your turns by taking a Leadership test on their own unmodified Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit can only be under the effect of one Battle Prayer at a time.\n- Skill of Combat: The model and any unit they are with gain +1 To Hit in close combat until the start of your next turn.\n- Shield of Myrmidia: The model and any unit they are with gain a 6+ armour save until the start of your next turn.\n- Spear of Myrmidia: The model and any unit they are with gain the Armour Piercing (1) and Magical Attacks special rules until the start of your next turn."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Spear",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Light lance",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 9,
+              "perModel": false
+            },
+            {
+              "text": "Heavy armour",
+              "points": 18,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a shield",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Warhorse",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Altar of Myrmidia (High Priest of Myrmidia only)",
+              "points": 100,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Priest of Myrmidia may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A High Priest of Myrmidia may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "PRIESTS OF MYRMIDIA\nProfile                                           M     WS      BS     S      T     W      I     A      Ld     Points\nHigh Priest of Myrmidia                           4      5       3     4      4     3      5     3       9      130\nPriest of Myrmidia                                4      4       3     4      4     2      4     2       8       90\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Magical Attacks, Magic Resistance (1), Tactical Supremacy\n   • Blessing of Myrmidia: The model and any unit they are currently in have the Always Strikes First special\n        rule.\n    •   Battle Prayers of Myrmidia: A model with this special rule knows the three Battle Prayers listed below.\n        Unless fleeing, they may attempt to use one at the start of each of your turns by taking a Leadership test on\n        their own unmodified Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit\n        can only be under the effect of one Battle Prayer at a time.\n        - Skill of Combat: The model and any unit they are with gain +1 To Hit in close combat until the start of\n             your next turn.\n        - Shield of Myrmidia: The model and any unit they are with gain a 6+ armour save until the start of your\n             next turn.\n        - Spear of Myrmidia: The model and any unit they are with gain the Armour Piercing (1) and Magical\n             Attacks special rules until the start of your next turn.\n\nOPTIONS:\n  • May choose one of the following:\n        - Spear                                                                                               +5 points\n        - Light lance                                                                                         +5 points\n    •   May choose one of the following:\n        - Light armour                                                                                        +3 points\n        - Medium armour                                                                                       +9 points\n        - Heavy armour                                                                                       +18 points\n    •   May take a shield                                                                                     +5 points\n    •   May be mounted on one of the following:\n        - Warhorse                                                                                         +15 points\n        - Altar of Myrmidia (High Priest of Myrmidia only)                                                +100 points\n    •   A Priest of Myrmidia may take Magic Items up to a total of                                          50 points\n    •   A High Priest of Myrmidia may take Magic Items up to a total of                                    100 points"
+    },
+    {
+      "id": "maestro",
+      "name": "Maestro",
+      "category": "CHARACTERS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Maestro",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 100
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Face Me, You Coward!",
+          "text": "A Maestro must always issue and accept Challenges. If your opponent refuses to answer the challenge, you may force the one enemy character in the unit to take a Psychology test. If failed, that model must accept the challenge. While in a challenge, the Maestro may re-roll failed rolls To Hit and To Wound."
+        },
+        {
+          "name": "Duelling Techniques",
+          "text": "At the start of each round of close combat, a Maestro may choose to utilize one of the following Duelling Techniques. He may not use the same technique two rounds in a row.\n- Quick Strikes: The Maestro gains +D3 Attacks.\n- Defence: The Maestro gains the Parry (5+) rule.\n- Perforation: The Maestro gains the Killing Blow special rule."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Buckler",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Pistol",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Brace of pistols",
+              "points": 6,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take throwing weapons",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take light armour",
+          "points": 3,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MAESTRO\nProfile                                              M     WS     BS      S      T     W      I      A     Ld    Points\nMaestro                                              4      6      5      4      4     2      6      3      8     100\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Tactical Supremacy\n   • Face Me, You Coward! A Maestro must always issue and accept Challenges. If your opponent refuses to\n          answer the challenge, you may force the one enemy character in the unit to take a Psychology test. If failed,\n          that model must accept the challenge. While in a challenge, the Maestro may re-roll failed rolls To Hit and To\n          Wound.\n     •    Duelling Techniques: At the start of each round of close combat, a Maestro may choose to utilize one of the\n          following Duelling Techniques. He may not use the same technique two rounds in a row.\n          - Quick Strikes: The Maestro gains +D3 Attacks.\n          - Defence: The Maestro gains the Parry (5+) rule.\n          - Perforation: The Maestro gains the Killing Blow special rule.\n\nOPTIONS:\n  • May choose one of the following:\n          - Buckler                                                                                             +5 points\n          - Additional hand weapon                                                                              +5 points\n     •    May choose one of the following:\n          - Pistol                                                                                              +5 points\n          - Brace of pistols                                                                                    +6 points\n     •    May take throwing weapons                                                                             +5 points\n     •    May take light armour                                                                                 +3 points\n     •    May take Magic Items up to a total of                                                                 50 points"
+    },
+    {
+      "id": "warhorse",
+      "name": "Warhorse",
+      "category": "CHARACTER MOUNTS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Equine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take barding",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WARHORSE\nProfile                                          M     WS     BS     S     T     W      I     A     Ld    Points\nWarhorse                                         8      3      0     3     3     1      3     1      5      -\n\nTROOP TYPE: War Beast (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nOPTIONS:\n  • May take barding                                                                                     +5 points"
+    },
+    {
+      "id": "pegasus",
+      "name": "Pegasus",
+      "category": "CHARACTER MOUNTS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Pegasus",
+          "M": 8,
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 6,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Equine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (9)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Iron-hard Hooves",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take Swift as the Wind",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Iron-hard Hooves",
+          "text": "A Pegasus with this upgrade re-roils failed To Wound rolls."
+        },
+        {
+          "name": "Swift as the Wind",
+          "text": "A Pegasus with this upgrade re-rolls any dice results of a 1 when determining its charge range."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "PEGASUS\nProfile                                          M     WS     BS     S     T     W      I     A     Ld    Points\nPegasus                                          8      4      0     4     4     2      4     2      6      -\n\nTROOP TYPE: War Beast (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nSPECIAL RULES: Fly (9)\n\nUPGRADES:\n  • Iron-hard Hooves: A Pegasus with this upgrade re-roils failed To Wound rolls.\n  • Swift as the Wind: A Pegasus with this upgrade re-rolls any dice results of a 1 when determining its charge\n          range.\n\nOPTIONS:\n  • May take Iron-hard Hooves                                                                            +5 points\n  • May take Swift as the Wind                                                                           +5 points"
+    },
+    {
+      "id": "aurochs",
+      "name": "Aurochs",
+      "category": "CHARACTER MOUNTS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Aurochs",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 3,
+          "A": 3,
+          "Ld": 6,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Beast",
+      "troopTags": [
+        "Bovine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 or 50x100",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Impale"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "AUROCHS\nProfile                                          M     WS     BS     S     T     W      I     A     Ld    Points\nAurochs                                          7      3      0     5     4     3      3     3      6      -\n\nTROOP TYPE: Monstrous Beast (Bovine)\n\nBASE SIZE: 50x75 or 50x100\n\nSPECIAL RULES: Impale"
+    },
+    {
+      "id": "griffon",
+      "name": "Griffon",
+      "category": "CHARACTER MOUNTS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Griffon",
+          "M": 6,
+          "WS": 5,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": 4,
+          "A": 4,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Creature",
+      "troopTags": [
+        "Chimeric"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (8)"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Shredding Talons",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take Swooping Strike",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Shredding Talons",
+          "text": "The model gains the Armour Piercing (1) special rule."
+        },
+        {
+          "name": "Swooping Strike",
+          "text": "The model gains the Devastating Charge special rule."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GRIFFON\nProfile                                              M     WS     BS      S     T     W       I     A     Ld       Points\nGriffon                                              6      5      0      5     5     4       4     4      7         -\n\nTROOP TYPE: Monstrous Creature (Chimeric)\n\nBASE SIZE: 50x50\n\nSPECIAL RULES: Fly (8), Natural Armour (6+)\n\nUPGRADES:\n  • Shredding Talons: The model gains the Armour Piercing (1) special rule.\n  • Swooping Strike: The model gains the Devastating Charge special rule.\nOPTIONS:\n  • May take Shredding Talons                                                                                     +5 points\n  • May take Swooping Strike                                                                                      +5 points"
+    },
+    {
+      "id": "war-altar-of-myrmidia",
+      "name": "War Altar of Myrmidia",
+      "category": "CHARACTER MOUNTS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "War Altar of Myrmidia",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": null
+        },
+        {
+          "name": "Bull",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": null,
+          "points": null
+        },
+        {
+          "name": "Aurochs",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 3,
+          "Ld": null,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Shrine",
+      "troopTags": [],
+      "armourSave": "6+",
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 60x100",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Magical Ward (4+)"
+        },
+        {
+          "name": "Holy Fervour",
+          "text": "All friendly Human units benefit from the rider's Blessing of Myrmidia special rule whilst within 6\" of a War Altar of Myrmidia."
+        },
+        {
+          "name": "The Power of Myrmidia",
+          "text": "Any Battle Prayers of Myrmidia cast by a model who is mounted on a War Altar of Myrmidia also target all friendly units within 6\"."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be drawn by one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Two Bulls",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Four Bulls",
+              "points": 20,
+              "perModel": false
+            },
+            {
+              "text": "Aurochs",
+              "points": 25,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A War Altar of Myrmidia has a Line of Sight value of 4.",
+        "A War Altar of Myrmidia drawn by an Aurochs (Bovine) or Bulls (Bovine) is a Chariot. The Aurochs has the Fear and Impale special rules. Each Bull increases the model's Unit Strength by 1, the Aurochs by 2."
+      ],
+      "unparsed": [],
+      "raw": "WAR ALTAR OF MYRMIDIA\nProfile                                              M     WS     BS      S     T     W       I     A     Ld       Points\nWar Altar of Myrmidia                                -      -      -      5     5     5       -     -      -         -\nBull                                                 6      3      0      4     -     -       3     1      -\nAurochs                                              6      3      0      4     -     -       3     3      -\n\nTROOP TYPE: Shrine (Armour save 6+)\n\nBASE SIZE: 50x100 or 60x100\n\nSPECIAL RULES: Magical Ward (4+)\n   • Holy Fervour: All friendly Human units benefit from the rider's Blessing of Myrmidia special rule whilst\n          within 6\" of a War Altar of Myrmidia.\n     •    The Power of Myrmidia: Any Battle Prayers of Myrmidia cast by a model who is mounted on a War Altar of\n          Myrmidia also target all friendly units within 6\".\n\nOPTIONS:\n  • May be drawn by one of the following:\n          -   Two Bulls                                                                                          +10 points\n          -   Four Bulls                                                                                         +20 points\n          -   Aurochs                                                                                            +25 points\n\nNOTES:\n  • A War Altar of Myrmidia has a Line of Sight value of 4.\n  • A War Altar of Myrmidia drawn by an Aurochs (Bovine) or Bulls (Bovine) is a Chariot. The Aurochs has the\n          Fear and Impale special rules. Each Bull increases the model's Unit Strength by 1, the Aurochs by 2."
+    },
+    {
+      "id": "pikemen",
+      "name": "Pikemen",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Pikeman",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 6
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Pike",
+        "light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace pikes with polearms                                                                  free",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May take bucklers",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take medium armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Pikeman to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Pikeman to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Pikeman to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Pikeman to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "PIKEMEN\nProfile                                           M       WS   BS   S   T   W   I   A      Ld    Points\nPikeman                                           4        3    3   3   3   1   3   1       7      6\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Pike, light armour\n\nSPECIAL RULES: Tactical Supremacy\n\nOPTIONS:\n  • May replace pikes with polearms                                                                  free\n  • May take bucklers                                                                   +0.5 point/model\n  • May take medium armour                                                               +1 point/model\n  • May upgrade one Pikeman to a Leader                                                         +5 points\n  • May upgrade one Pikeman to a Musician                                                       +5 points\n  • May upgrade one Pikeman to a Standard Bearer                                              +10 points\n          -   May take a Magic Standard worth up to                                             25 points"
+    },
+    {
+      "id": "rodeleros",
+      "name": "Rodeleros",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Rodelero",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "light armour",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace bucklers with one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapons",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Shields",
+              "points": 0.5,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take medium armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Rodelero to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Rodelero to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Rodelero to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Rodelero to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "RODELEROS\nProfile                                           M       WS   BS   S   T   W   I   A      Ld    Points\nRodelero                                          4        4    3   3   3   1   4   1       7      5\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, light armour, buckler\n\nSPECIAL RULES: Tactical Supremacy\n\nOPTIONS:\n  • May replace bucklers with one of the following:\n          - Additional hand weapons                                                     +0.5 point/model\n          - Shields                                                                     +0.5 point/model\n    •     May take medium armour                                                         +1 point/model\n    •     May upgrade one Rodelero to a Leader                                                  +5 points\n    •     May upgrade one Rodelero to a Musician                                                +5 points\n    •     May upgrade one Rodelero to a Standard Bearer                                       +10 points\n          - May take a Magic Standard worth up to                                               25 points"
+    },
+    {
+      "id": "arquebusiers",
+      "name": "Arquebusiers",
+      "category": "CORE UNITS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Arquebusier",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 8
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "handgun"
+      ],
+      "specialRules": [
+        {
+          "name": "Countermarch Fire"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Arquebusier to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Arquebusier to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Arquebusier to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Arquebusier to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ARQUEBUSIERS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nArquebusier                                       4    3    3   3   3   1   3   1       7      8\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, handgun\n\nSPECIAL RULES: Countermarch Fire, Tactical Supremacy\n\nOPTIONS:\n  • May take light armour                                                           +0.5 point/model\n  • May upgrade one Arquebusier to a Leader                                                 +5 points\n  • May upgrade one Arquebusier to a Musician                                               +5 points\n  • May upgrade one Arquebusier to a Standard Bearer                                      +10 points\n        -     May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "crossbowmen",
+      "name": "Crossbowmen",
+      "category": "CORE UNITS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Crossbowman",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 8
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "crossbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Countermarch Fire"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Crossbowman to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Crossbowman to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Crossbowman to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Crossbowman to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CROSSBOWMEN\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nCrossbowman                                       4    3    3   3   3   1   3   1       7      8\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, crossbow\n\nSPECIAL RULES: Countermarch Fire, Tactical Supremacy\n\nOPTIONS:\n  • May take light armour                                                           +0.5 point/model\n  • May upgrade one Crossbowman to a Leader                                                 +5 points\n  • May upgrade one Crossbowman to a Musician                                               +5 points\n  • May upgrade one Crossbowman to a Standard Bearer                                      +10 points\n        -     May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "tercios",
+      "name": "Tercios",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Tercio",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 9
+        }
+      ],
+      "unitSize": {
+        "min": 20,
+        "max": 60
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Pike",
+        "handgun",
+        "light armour",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Tercio Formation"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace pikes with polearms                                                               free",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May replace handguns with crossbows                                                           free",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Tercio to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Tercio to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Tercio to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Tercio to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "TERCIOS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld     Points\nTercio                                            4    4    3   3   3   1   4   1       7       9\n\nUNIT SIZE: 20-60\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Pike, handgun, light armour, buckler\n\nSPECIAL RULES: Tactical Supremacy, Tercio Formation\n\nOPTIONS:\n  • May replace pikes with polearms                                                               free\n  • May replace handguns with crossbows                                                           free\n  • May upgrade one Tercio to a Leader                                                       +5 points\n  • May upgrade one Tercio to a Musician                                                     +5 points\n  • May upgrade one Tercio to a Standard Bearer                                             +10 points\n          -   May take a Magic Standard worth up to                                          25 points"
+    },
+    {
+      "id": "diestros",
+      "name": "Diestros",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Diestro",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Bucklers",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Additional hand weapons",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Pistols",
+              "points": 3,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take throwing weapons",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Diestro to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "DIESTROS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld     Points\nDiestro                                           4    4    3   3   3   1   4   1       7       5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Tactical Supremacy, Skirmishers\n\nOPTIONS:\n  • May choose one of the following:\n          - Bucklers                                                                +0.5 point/model\n          - Additional hand weapons                                                  +1 point/model\n          - Pistols                                                                  +3 points/model\n    •     May take throwing weapons                                                  +1 point/model\n    •     May upgrade one Diestro to a Leader                                               +5 points"
+    },
+    {
+      "id": "hidalgos",
+      "name": "Hidalgos",
+      "category": "CORE UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Hidalgo",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 13
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warhorse (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light lances",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take pistols",
+          "points": 3,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Hidalgo to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Hidalgo to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Hidalgo to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Hidalgo to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "HIDALGOS\nProfile                                        M   WS   BS   S   T   W   I   A    Ld    Points\nHidalgo                                        4    3    3   3   3   1   3   1     7     13\nWarhorse                                       8    3    0   3   3   1   3   1     5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Warhorse (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, medium armour, shield\n\nSPECIAL RULES: Fast Cavalry, Tactical Supremacy\n\nOPTIONS:\n  • May take light lances                                                        +1 point/model\n  • May take pistols                                                             +3 points/model\n  • May upgrade one Hidalgo to a Leader                                                +5 points\n  • May upgrade one Hidalgo to a Musician                                              +5 points\n  • May upgrade one Hidalgo to a Standard Bearer                                      +10 points\n       -   May take a Magic Standard worth up to                                       25 points"
+    },
+    {
+      "id": "genitors",
+      "name": "Genitors",
+      "category": "CORE UNITS",
+      "page": 17,
+      "profiles": [
+        {
+          "name": "Genitor",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 12
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warhorse (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "light armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light lances",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take javelins",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Genitor to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Genitor to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Genitor to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Genitor to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GENITORS\nProfile                                        M   WS   BS   S   T   W   I   A    Ld    Points\nGenitor                                        4    3    3   3   3   1   3   1     7     12\nWarhorse                                       8    3    0   3   3   1   3   1     5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Warhorse (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, light armour, shield\n\nSPECIAL RULES: Fast Cavalry, Tactical Supremacy\n\nOPTIONS:\n  • May take light lances                                                        +1 point/model\n  • May take javelins                                                            +2 points/model\n  • May upgrade one Genitor to a Leader                                                +5 points\n  • May upgrade one Genitor to a Musician                                              +5 points\n  • May upgrade one Genitor to a Standard Bearer                                      +10 points\n       -   May take a Magic Standard worth up to                                       25 points"
+    },
+    {
+      "id": "almogavars",
+      "name": "Almogavars",
+      "category": "CORE UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Almogavar",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 4
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Close Formation",
+          "text": "Almogavars can choose to deploy in either a regular or skirmish formation. Whenever they make a Reform, they may choose to adopt either a regular or skirmish formation."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be upgraded to Ambushers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take spears",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take javelins",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Almogavar to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Almogavar to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Almogavar to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Almogavar to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ALMOGAVARS\nProfile                                           M     WS     BS     S      T     W      I   A      Ld    Points\nAlmogavar                                         4      3      3     3      3     1      3   1       7      4\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Skirmishers, Tactical Supremacy\n   • Close Formation: Almogavars can choose to deploy in either a regular or skirmish formation. Whenever they\n        make a Reform, they may choose to adopt either a regular or skirmish formation.\n\nOPTIONS:\n  • May be upgraded to Ambushers                                                                   +1 point/model\n  • May take spears                                                                               +0.5 point/model\n  • May take javelins                                                                              +2 points/model\n  • May take shields                                                                               +1 point/model\n  • May take light armour                                                                         +0.5 point/model\n  • May upgrade one Almogavar to a Leader                                                                 +5 points\n  • May upgrade one Almogavar to a Musician                                                               +5 points\n  • May upgrade one Almogavar to a Standard Bearer                                                      +10 points\n        -   May take a Magic Standard worth up to                                                         25 points"
+    },
+    {
+      "id": "war-dogs",
+      "name": "War Dogs",
+      "category": "CORE UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "War Dog",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": 5
+        },
+        {
+          "name": "Handler",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "War Beast",
+      "troopTags": [
+        "Canine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": "1 Handler (Human)",
+      "baseSize": "25x25, 20x40 or 25x50 (War Dog), 20x20 or 25x25 (Handler)",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Mixed Unit"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be upgraded to Skirmishers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Handler to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "One Handler must be included for every 10 War Dogs in the unit."
+      ],
+      "unparsed": [],
+      "raw": "WAR DOGS\nProfile                                        M    WS     BS     S    T   W   I   A      Ld    Points\nWar Dog                                        8     3      0     3    3   1   3   1       5      5\nHandler                                        4     3      3     3    3   1   3   1       7     10\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: War Beast (Canine)\n\nHANDLER: 1 Handler (Human)\n\nBASE SIZE: 25x25, 20x40 or 25x50 (War Dog), 20x20 or 25x25 (Handler)\n\nSPECIAL RULES: Mixed Unit, Tactical Supremacy\n\nOPTIONS:\n  • May be upgraded to Skirmishers                                                      +1 point/model\n  • May take light armour                                                              +0.5 point/model\n  • May upgrade one Handler to a Musician                                                      +5 points\n\nNOTES:\n  • One Handler must be included for every 10 War Dogs in the unit."
+    },
+    {
+      "id": "royal-guard",
+      "name": "Royal Guard",
+      "category": "SPECIAL UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Royal Guard",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Polearm",
+        "medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace polearms with great weapons",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take heavy armour",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Royal Guard to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Royal Guard to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Royal Guard to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Royal Guard to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ROYAL GUARD\nProfile                                           M   WS   BS   S   T   W   I   A      Ld     Points\nRoyal Guard                                       4    4    3   3   3   1   4   1       8      10\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Polearm, medium armour\n\nSPECIAL RULES: Stubborn, Tactical Supremacy\n\nOPTIONS:\n  • May replace polearms with great weapons                                           +1 point/model\n  • May take heavy armour                                                           +1.5 points/model\n  • May upgrade one Royal Guard to a Leader                                                 +5 points\n  • May upgrade one Royal Guard to a Musician                                               +5 points\n  • May upgrade one Royal Guard to a Standard Bearer                                       +10 points\n         -    May take a Magic Standard worth up to                                         50 points"
+    },
+    {
+      "id": "sisters-of-fury",
+      "name": "Sisters of Fury",
+      "category": "SPECIAL UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Sister of Fury",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 11
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Spear",
+        "heavy armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Hatred"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Sister of Fury to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Sister of Fury to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Sister of Fury to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Sister of Fury to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SISTERS OF FURY\nProfile                                           M   WS   BS   S   T   W   I   A      Ld     Points\nSister of Fury                                    4    4    3   3   3   1   4   1       8      11\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Spear, heavy armour, shield\n\nSPECIAL RULES: Hatred, Tactical Supremacy\n\nOPTIONS:\n  • May upgrade one Sister of Fury to a Leader                                               +5 points\n  • May upgrade one Sister of Fury to a Musician                                             +5 points\n  • May upgrade one Sister of Fury to a Standard Bearer                                     +10 points\n         -    May take a Magic Standard worth up to                                          50 points"
+    },
+    {
+      "id": "knights",
+      "name": "Knights",
+      "category": "SPECIAL UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "Knight",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": 15
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warhorse (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "heavy armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be upgraded to one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Knights of the Blazing Sun",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Knights of the Righteous Spear",
+              "points": 1,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Heavy lances",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take shields",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take barding",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Knight to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Knight to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Knight to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Knight to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Knights of the Blazing Sun",
+          "text": "The model must be armed with heavy lance, shield and barding. Whenever a unit where the majority of models have this special rule declares a charge, the target suffers -1 Weapon Skill and Ballistic Skill for the duration of the turn."
+        },
+        {
+          "name": "Knights of the Righteous Spear",
+          "text": "The model must be armed with heavy lance, shield and barding. All models with this special rule may re-roll failed To Wound rolls in turns that they successfully charge a unit."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "KNIGHTS\nProfile                                           M     WS      BS     S     T      W      I     A     Ld     Points\nKnight                                            4      4       3     3     3      1      3     1      8      15\nWarhorse                                          8      3       0     3     3      1      3     1      5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Warhorse (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, heavy armour\n\nSPECIAL RULES: Tactical Supremacy\n\nUPGRADES:\n  • Knights of the Blazing Sun: The model must be armed with heavy lance, shield and barding. Whenever a unit\n        where the majority of models have this special rule declares a charge, the target suffers -1 Weapon Skill and\n        Ballistic Skill for the duration of the turn.\n    •   Knights of the Righteous Spear: The model must be armed with heavy lance, shield and barding. All models\n        with this special rule may re-roll failed To Wound rolls in turns that they successfully charge a unit.\n\nOPTIONS:\n  • May be upgraded to one of the following:\n        - Knights of the Blazing Sun                                                                  +1 point/model\n        - Knights of the Righteous Spear                                                              +1 point/model\n    •   May choose one of the following:\n        - Light lances                                                                               +1 point/model\n        - Heavy lances                                                                               +2 points/model\n    •   May take shields                                                                             +2 points/model\n    •   May take barding                                                                             +1 point/model\n    •   May upgrade one Knight to a Leader                                                                 +5 points\n    •   May upgrade one Knight to a Musician                                                               +5 points\n    •   May upgrade one Knight to a Standard Bearer                                                       +10 points\n        - May take a Magic Standard worth up to                                                            50 points"
+    },
+    {
+      "id": "conquistadors",
+      "name": "Conquistadors",
+      "category": "SPECIAL UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Conquistador",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": 19
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warhorse (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "handgun",
+        "light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Caracole",
+          "text": "Models with this special rule ignore the Ponderous special rule when moving and may fire their missile weapons to their flanks (in up to two files to either side) as well as their front."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take medium armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Conquistador to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Conquistador to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Conquistador to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Conquistador to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CONQUISTADORS\nProfile                                               M     WS      BS      S      T      W       I   A    Ld    Points\nConquistador                                          4      4       4      3      3      1       3   1     8     19\nWarhorse                                              8      3       0      3      3      1       3   1     5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Warhorse (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, handgun, light armour\n\nSPECIAL RULES: Fast Cavalry, Tactical Supremacy\n   • Caracole: Models with this special rule ignore the Ponderous special rule when moving and may fire their\n        missile weapons to their flanks (in up to two files to either side) as well as their front.\n\nOPTIONS:\n  • May take medium armour                                                                                +1 point/model\n  • May upgrade one Conquistador to a Leader                                                                    +5 points\n  • May upgrade one Conquistador to a Musician                                                                  +5 points\n  • May upgrade one Conquistador to a Standard Bearer                                                         +10 points\n        -      May take a Magic Standard worth up to                                                            50 points"
+    },
+    {
+      "id": "musketeers",
+      "name": "Musketeers",
+      "category": "SPECIAL UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Musketeer",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "musket • Musket: Muskets have the following profile: Range:     Strength:      Special Rules: 15/30\"         5          Move or Fire",
+        "Ponderous"
+      ],
+      "specialRules": [
+        {
+          "name": "Countermarch Fire"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Musketeer to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Musketeer to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Musketeer to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Musketeer to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MUSKETEERS\nProfile                                          M    WS        BS   S   T   W   I   A      Ld    Points\nMusketeer                                        4     3         4   3   3   1   3   1       7     10\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, musket\n  • Musket: Muskets have the following profile:\n            Range:     Strength:      Special Rules:\n            15/30\"         5          Move or Fire, Ponderous\n\nSPECIAL RULES: Countermarch Fire, Tactical Supremacy\n\nOPTIONS:\n  • May take light armour                                                                +0.5 point/model\n  • May upgrade one Musketeer to a Leader                                                        +5 points\n  • May upgrade one Musketeer to a Musician                                                      +5 points\n  • May upgrade one Musketeer to a Standard Bearer                                             +10 points\n       -     May take a Magic Standard worth up to                                               25 points"
+    },
+    {
+      "id": "grenadiers",
+      "name": "Grenadiers",
+      "category": "SPECIAL UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Grenadier",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 12
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": null
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "grenades",
+        "light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Pistols",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Blunderbusses",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take medium armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Grenadier to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GRENADIERS\nProfile                                             M     WS      BS     S      T     W       I     A     Ld     Points\nGrenadier                                           4      3       3     3      3     1       3     1      7      12\n\nUNIT SIZE: 10+\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, grenades, light armour\n\nSPECIAL RULES: Skirmishers, Tactical Supremacy\n\nOPTIONS:\n  • May choose one of the following:\n         - Pistols                                                                                      +1 point/model\n         - Blunderbusses                                                                                +2 points/model\n     •   May take medium armour                                                                         +1 point/model\n     •   May upgrade one Grenadier to a Leader                                                                +5 points"
+    },
+    {
+      "id": "mountain-bandits",
+      "name": "Mountain Bandits",
+      "category": "SPECIAL UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Mountain Bandit",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 6,
+          "points": 8
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Expendable"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Guerrilla Fighters",
+          "text": "Unless it charged, marched or fled during the Movement phase of its turn, a unit with this special rule may move up to its Movement value directly backwards after resolving its missile attacks in its Shooting phase."
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Mountain Bandit to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Mountain Bandit to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MOUNTAIN BANDITS\nProfile                                             M     WS      BS     S      T     W       I     A     Ld     Points\nMountain Bandit                                     4      3       3     3      3     1       3     1      6       8\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Expendable, Scouts, Skirmishers\n   • Guerrilla Fighters: Unless it charged, marched or fled during the Movement phase of its turn, a unit with this\n         special rule may move up to its Movement value directly backwards after resolving its missile attacks in its\n         Shooting phase.\n\nOPTIONS:\n  • May upgrade one Mountain Bandit to a Leader                                                                +5 points\n  • May upgrade one Mountain Bandit to a Musician                                                              +5 points"
+    },
+    {
+      "id": "mercenary-ogres",
+      "name": "Mercenary Ogres",
+      "category": "SPECIAL UNITS",
+      "page": 25,
+      "profiles": [
+        {
+          "name": "Ogre",
+          "M": 6,
+          "WS": 3,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 2,
+          "A": 3,
+          "Ld": 7,
+          "points": 27
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Ogre"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [
+        "Hand weapons",
+        "light armour • Ogre Pistol: Ogre pistols use the following profile: Range:    Strength:     Special Rules: 12/24\"        5         Quick Shot •     Ogre Handgun: Ogre handguns use the following profile:\nRange:       Strength:       Special Rules: 18/36\"           6           Ponderous"
+      ],
+      "specialRules": [
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Ogre Charge",
+          "text": "Each model with this special rule that successfully charges an enemy has the Impact Hits (1) special rule. Models with this special rule that are part of a unit with ranks add their current Rank Bonus to the Strength of the Impact Hits they inflict. In addition, they count as having one more rank than their actual number for the purpose of determining Steadfast in any turn that they charge."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Bucklers",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Addditional hand weapons",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Polearms",
+              "points": 6,
+              "perModel": true
+            },
+            {
+              "text": "Ogre handguns",
+              "points": 6,
+              "perModel": true
+            },
+            {
+              "text": "Ogre pistols",
+              "points": 6,
+              "perModel": true
+            },
+            {
+              "text": "Great weapons",
+              "points": 9,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take medium armour",
+          "points": 6,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Ogre to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Ogre to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Ogre to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Ogre to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MERCENARY OGRES\nProfile                                               M     WS      BS      S      T     W       I     A      Ld    Points\nOgre                                                  6      3       3      4      4     3       2     3       7     27\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Ogre)\n\nBASE SIZE: 40x40\n\nEQUIPMENT: Hand weapons, light armour\n  • Ogre Pistol: Ogre pistols use the following profile:\n            Range:    Strength:     Special Rules:\n            12/24\"        5         Quick Shot\n    •     Ogre Handgun: Ogre handguns use the following profile:\n\n             Range:       Strength:       Special Rules:\n             18/36\"           6           Ponderous\n\nSPECIAL RULES: Independent, Natural Armour (6+)\n   • Ogre Charge: Each model with this special rule that successfully charges an enemy has the Impact Hits (1)\n          special rule. Models with this special rule that are part of a unit with ranks add their current Rank Bonus to the\n          Strength of the Impact Hits they inflict. In addition, they count as having one more rank than their actual\n          number for the purpose of determining Steadfast in any turn that they charge.\n\nOPTIONS:\n  • May choose one of the following:\n          - Bucklers                                                                                        +3 points/model\n          - Addditional hand weapons                                                                        +3 points/model\n          - Polearms                                                                                        +6 points/model\n          - Ogre handguns                                                                                   +6 points/model\n          - Ogre pistols                                                                                    +6 points/model\n          - Great weapons                                                                                   +9 points/model\n    •     May take medium armour                                                                            +6 points/model\n    •     May upgrade one Ogre to a Leader                                                                        +5 points\n    •     May upgrade one Ogre to a Musician                                                                      +5 points\n    •     May upgrade one Ogre to a Standard Bearer                                                              +10 points\n          - May take a Magic Standard worth up to                                                                 25 points"
+    },
+    {
+      "id": "falconet",
+      "name": "Falconet",
+      "category": "SPECIAL UNITS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Falconet",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 60
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "2 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x60 (Falconet), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "falconet • Falconet: A falconet is a cannon that uses the following profile: Range:       Strength:       Special Rules: 12-48\"           7           Multiple Wounds (D3)\nWhen firing grapeshot",
+        "hits are resolved at Strength 4 rather than Strength 5"
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take an additional crew",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "FALCONET\nProfile                                                M     WS     BS      S      T        W   I   A   Ld    Points\nFalconet                                               -      -      -      -      7        -   -   -    -     60\nCrew                                                   4      3      3      3      3        1   3   1    7\n\nTROOP TYPE: War Machine\n\nCREW: 2 Crew (Human)\n\nBASE SIZE: 40x60 (Falconet), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, falconet\n  • Falconet: A falconet is a cannon that uses the following profile:\n              Range:       Strength:       Special Rules:\n              12-48\"           7           Multiple Wounds (D3)\n\n           When firing grapeshot, hits are resolved at Strength 4 rather than Strength 5.\n\nOPTIONS:\n  • May take an additional crew                                                                              +5 points"
+    },
+    {
+      "id": "knights-of-the-raging-bull",
+      "name": "Knights of the Raging Bull",
+      "category": "RARE UNITS",
+      "page": 27,
+      "profiles": [
+        {
+          "name": "Knight",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": 55
+        },
+        {
+          "name": "Aurochs",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 3,
+          "A": 3,
+          "Ld": 6,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 6
+      },
+      "troopType": "Monstrous Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Aurochs (Bovine)",
+      "handler": null,
+      "baseSize": "50x75",
+      "equipment": [
+        "Heavy lance",
+        "heavy armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Impale"
+        },
+        {
+          "name": "Tactical Supremacy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take barding",
+          "points": 3,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Knight to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Knight to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Knight to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Knight to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "KNIGHTS OF THE RAGING BULL\nProfile                                           M   WS   BS   S   T   W   I   A    Ld    Points\nKnight                                            4    4    3   4   3   1   3   1     8     55\nAurochs                                           7    3    0   4   4   3   3   3     6\n\nUNIT SIZE: 3-6\n\nTROOP TYPE: Monstrous Cavalry (Human)\n\nMOUNT: Aurochs (Bovine)\n\nBASE SIZE: 50x75\n\nEQUIPMENT: Heavy lance, heavy armour, shield\n\nSPECIAL RULES: Impale, Tactical Supremacy\n\nOPTIONS:\n  • May take barding                                                                +3 points/model\n  • May upgrade one Knight to a Leader                                                    +5 points\n  • May upgrade one Knight to a Musician                                                  +5 points\n  • May upgrade one Knight to a Standard Bearer                                          +10 points\n          -   May take a Magic Standard worth up to                                       50 points"
+    },
+    {
+      "id": "fire-bulls",
+      "name": "Fire Bulls",
+      "category": "RARE UNITS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Fire Bull",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": 10
+        },
+        {
+          "name": "Picador",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 11
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "War Beast",
+      "troopTags": [
+        "Bovine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "1 Warhorse (Equine)",
+      "handler": "1 Picador (Human)",
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Light lance (Picador only)"
+      ],
+      "specialRules": [
+        {
+          "name": "Impale"
+        },
+        {
+          "name": "Mixed Unit"
+        },
+        {
+          "name": "Bull Run",
+          "text": "The Picadors may light up the horns of the Bulls at the start of any of your Movement phases. They then gain the Flaming Attacks, Immunity (Psychology) and Random Movement (3D6) special rule for the remainder of the game. The unit must always choose to pursue and overrun, and may never attempt any type of manoeuvre or combat reform.\nIf the Picador(s) are killed before they have lit the bulls, the bulls are removed as casualties. If the Picadors are slain after they have lit the bulls, the Fire Bulls will move in a random direction every turn."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "One Picador must be included for every 5 Fire Bulls in the unit."
+      ],
+      "unparsed": [],
+      "raw": "FIRE BULLS\nProfile                                              M      WS     BS      S      T      W       I      A     Ld     Points\nFire Bull                                            7       3      0      4      4      1       3      1      5      10\nPicador                                              4       3      3      3      3      1       3      1      7      11\nWarhorse                                             8       3      0      3      3      1       3      1      5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: War Beast (Bovine)\n\nHANDLER: 1 Picador (Human)\n\nMOUNT: 1 Warhorse (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Light lance (Picador only)\n\nSPECIAL RULES: Impale, Mixed Unit\n   • Bull Run: The Picadors may light up the horns of the Bulls at the start of any of your Movement phases. They\n        then gain the Flaming Attacks, Immunity (Psychology) and Random Movement (3D6) special rule for the\n        remainder of the game. The unit must always choose to pursue and overrun, and may never attempt any type of\n        manoeuvre or combat reform.\n\n        If the Picador(s) are killed before they have lit the bulls, the bulls are removed as casualties. If the Picadors are\n        slain after they have lit the bulls, the Fire Bulls will move in a random direction every turn.\n\nNOTES:\n  • One Picador must be included for every 5 Fire Bulls in the unit."
+    },
+    {
+      "id": "culverin",
+      "name": "Culverin",
+      "category": "RARE UNITS",
+      "page": 29,
+      "profiles": [
+        {
+          "name": "Culverin",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 85
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 (Culverin), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "cannon"
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take an additional crew",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CULVERIN\nProfile                                         M     WS     BS     S     T     W     I     A      Ld    Points\nCulverin                                        -      -      -     -     7     -     -     -       -     85\nCrew                                            4      3      3     3     3     1     3     1       7\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x75 (Culverin), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, cannon\n\nOPTIONS:\n  • May take an additional crew                                                                         +5 points"
+    },
+    {
+      "id": "lombard",
+      "name": "Lombard",
+      "category": "RARE UNITS",
+      "page": 29,
+      "profiles": [
+        {
+          "name": "Lombard",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 80
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 (Lombard), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "lombard • Lombard: A lombard is a mortar that uses the small round template and the following profile: Range:      Strength:     Special Rules: 12-48\"         4(8)       Multiple Wounds (D3)"
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take an additional crew",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "LOMBARD\nProfile                                         M     WS     BS     S     T     W     I     A      Ld    Points\nLombard                                         -      -      -     -     7     -     -     -       -     80\nCrew                                            4      3      3     3     3     1     3     1       7\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x50 (Lombard), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, lombard\n  • Lombard: A lombard is a mortar that uses the small round template and the following profile:\n           Range:      Strength:     Special Rules:\n           12-48\"         4(8)       Multiple Wounds (D3)\n\nOPTIONS:\n  • May take an additional crew                                                                         +5 points"
+    },
+    {
+      "id": "isabella-giovanna-luccelli",
+      "name": "Isabella Giovanna Luccelli",
+      "category": "SPECIAL CHARACTERS",
+      "page": 30,
+      "profiles": [
+        {
+          "name": "Isabella Giovanna Luccelli",
+          "M": 4,
+          "WS": 5,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 3,
+          "Ld": 9,
+          "points": 295
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Battle Prayers of Myrmidia (see High Priest of Myrmidia)"
+        },
+        {
+          "name": "Blessing of Myrmidia (see High Priest of Myrmidia)"
+        },
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Magic Resistance (1)"
+        },
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Living Saint",
+          "text": "Isabella and all friendly units within 12\" may re-roll failed Psychology tests. In addition, Isabella may re-roll failed Leadership tests when using her Battle Prayers. Any Battle Prayers can target any friendly unit within 12\" rather than just the unit she is with."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Sacred Sword of Vengeance",
+            "text": "Magic Weapon. Enemies in base contact with the wielder suffer -1 To Hit. In addition, attacks with this blade have the Ignores Armour Saves special rule."
+          },
+          {
+            "name": "Blessed Cuirass",
+            "text": "Magic Armour. Heavy armour. The wearer gains the Fly (10) special rule and a Magical Ward (4+), which may be re-rolled."
+          },
+          {
+            "name": "Light of Myrmidia",
+            "text": "Talisman. Enemies must re-roll successful To Hit rolls with missile weapons against Isabella."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "La Aguila Ultima, Head of the Order of the Eagle",
+      "raw": "ISABELLA GIOVANNA LUCCELLI\nLa Aguila Ultima, Head of the Order of the Eagle\nProfile                                              M     WS     BS      S      T     W       I     A     Ld     Points\nIsabella Giovanna Luccelli                           4      5      4      4      4     3       5     3      9      295\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Sacred Sword of Vengeance: Magic Weapon. Enemies in base contact with the wielder suffer -1 To Hit. In\n         addition, attacks with this blade have the Ignores Armour Saves special rule.\n     •   Blessed Cuirass: Magic Armour. Heavy armour. The wearer gains the Fly (10) special rule and a Magical\n         Ward (4+), which may be re-rolled.\n     •   Light of Myrmidia: Talisman. Enemies must re-roll successful To Hit rolls with missile weapons against\n         Isabella.\n\nSPECIAL RULES: Battle Prayers of Myrmidia (see High Priest of Myrmidia), Blessing of Myrmidia (see High\nPriest of Myrmidia), Magical Attacks, Magic Resistance (1), Tactical Supremacy\n     • Living Saint: Isabella and all friendly units within 12\" may re-roll failed Psychology tests. In addition,\n          Isabella may re-roll failed Leadership tests when using her Battle Prayers. Any Battle Prayers can target any\n          friendly unit within 12\" rather than just the unit she is with."
+    },
+    {
+      "id": "juan-federico",
+      "name": "Juan Federico",
+      "category": "SPECIAL CHARACTERS",
+      "page": 31,
+      "profiles": [
+        {
+          "name": "Juan Federico",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 205
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warhorse (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Shield",
+        "barding"
+      ],
+      "specialRules": [
+        {
+          "name": "Righteous Charge"
+        },
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Grand Master",
+          "text": "Juan Federico and any unit of Knights of the Righteous Spear that he joins gains the Immunity (Psychology) special rule for as long as he remains in the unit."
+        },
+        {
+          "name": "Knights of the Inner Circle",
+          "text": "If Juan Federico is in your army, you may upgrade one unit of Knights of the Righteous Spear to be Inner Circle for +2 points per model. These models gain +1 Strength and +1 Initiative."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Sword of Retribution",
+            "text": "Magic Weapon. All attacks made with this sword gain +1 Strength as well as the Flaming Attacks and the Multiple Wounds (D3) special rules."
+          },
+          {
+            "name": "Armour of Virtue",
+            "text": "Magic Armour. Heavy armour. The wearer and any unit they join have the Cold-Blooded special rule when taking Break tests."
+          },
+          {
+            "name": "Eagle of Myrmidia",
+            "text": "Talisman. The Eagle of Myrmidia gives the wearer the Immunity (Multiple Wounds, Killing Blow) special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "El Lider Glorioso, Grand Master of the Order of the Righteous Spear",
+      "raw": "JUAN FEDERICO\nEl Lider Glorioso, Grand Master of the Order of the Righteous Spear\nProfile                                           M     WS      BS     S      T     W      I      A     Ld    Points\nJuan Federico                                     4      6       5     4      4     3      6      4      9     205\nWarhorse                                          8      3       0     3      3     1      3      1      5\n\nTROOP TYPE: Cavalry (Special Character, Human).\n\nMOUNT: Warhorse (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Shield, barding\n\nMAGIC ITEMS:\n  • Sword of Retribution: Magic Weapon. All attacks made with this sword gain +1 Strength as well as the\n        Flaming Attacks and the Multiple Wounds (D3) special rules.\n    •   Armour of Virtue: Magic Armour. Heavy armour. The wearer and any unit they join have the Cold-Blooded\n        special rule when taking Break tests.\n    •   Eagle of Myrmidia: Talisman. The Eagle of Myrmidia gives the wearer the Immunity (Multiple Wounds,\n        Killing Blow) special rule.\n\nSPECIAL RULES: Righteous Charge, Tactical Supremacy\n   • Grand Master: Juan Federico and any unit of Knights of the Righteous Spear that he joins gains the Immunity\n        (Psychology) special rule for as long as he remains in the unit.\n    •   Knights of the Inner Circle: If Juan Federico is in your army, you may upgrade one unit of Knights of the\n        Righteous Spear to be Inner Circle for +2 points per model. These models gain +1 Strength and +1 Initiative."
+    },
+    {
+      "id": "santiago-de-vivar",
+      "name": "Santiago De Vivar",
+      "category": "SPECIAL CHARACTERS",
+      "page": 32,
+      "profiles": [
+        {
+          "name": "Santiago de Vivar",
+          "M": 4,
+          "WS": 7,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 5,
+          "Ld": 9,
+          "points": 275
+        },
+        {
+          "name": "Babieca (Warhorse)",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Babieca (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Barding"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Champion of Estalia",
+          "text": "Each Wound caused by Santiago in close combat counts as D3 Wounds for the purposes of combat resolution."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Tizona & Colada",
+            "text": "Magic Weapon. Two hand weapons. All attacks made with these swords may re-roll failed rolls To Hit and To Wound. In addition, the wielder gains the Fear special rule against enemy units with a lower Leadership value than them."
+          },
+          {
+            "name": "Armour of the Champion",
+            "text": "Magic Armour. Heavy Armour. All successful To Wound rolls against the wearer must be re-rolled."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Champion of Estalia, Scourge of Araby",
+      "raw": "SANTIAGO DE VIVAR\nChampion of Estalia, Scourge of Araby\nProfile                                           M     WS      BS     S     T     W      I      A     Ld    Points\nSantiago de Vivar                                 4      7       5     4     4     3      6      5      9     275\nBabieca (Warhorse)                                8      3       0     3     3     1      3      1      5\n\nTROOP TYPE: Cavalry (Special Character, Human)\n\nMOUNT: Babieca (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Barding\n\nMAGIC ITEMS:\n  • Tizona & Colada: Magic Weapon. Two hand weapons. All attacks made with these swords may re-roll failed\n         rolls To Hit and To Wound. In addition, the wielder gains the Fear special rule against enemy units with a\n         lower Leadership value than them.\n     •   Armour of the Champion: Magic Armour. Heavy Armour. All successful To Wound rolls against the wearer\n         must be re-rolled.\n\nSPECIAL RULES: Tactical Supremacy\n   • Champion of Estalia: Each Wound caused by Santiago in close combat counts as D3 Wounds for the purposes\n         of combat resolution."
+    },
+    {
+      "id": "francisco-cortez",
+      "name": "Francisco Cortez",
+      "category": "SPECIAL CHARACTERS",
+      "page": 33,
+      "profiles": [
+        {
+          "name": "Francisco Cortez",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 115
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Pistol",
+        "medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Conquistador Commander",
+          "text": "If Cortez is in your army, units of Conquistadors count as Core Units instead of Special Units."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on a Warhorse",
+          "points": 15,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Rapier of Quietude",
+            "text": "Magic Weapon. All attacks made by this weapon have the Armour Piercing (3) and Parry (6+) special rules."
+          },
+          {
+            "name": "Amulet of Pahuax",
+            "text": "Talisman. This item gives the wearer the Regeneration (4+) special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Conqueror of the New World",
+      "raw": "FRANCISCO CORTEZ\nConqueror of the New World\nProfile                                          M     WS     BS        S   T     W      I      A    Ld     Points\nFrancisco Cortez                                 4      5      5        4   4     2      5      3     8      115\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Pistol, medium armour\n\nMAGIC ITEMS:\n  • Rapier of Quietude: Magic Weapon. All attacks made by this weapon have the Armour Piercing (3) and Parry\n        (6+) special rules.\n    •   Amulet of Pahuax: Talisman. This item gives the wearer the Regeneration (4+) special rule.\n\nOPTIONS:\n  • May be mounted on a Warhorse                                                                          +15 points\n\nSPECIAL RULES: Tactical Supremacy\n   • Conquistador Commander: If Cortez is in your army, units of Conquistadors count as Core Units instead of\n        Special Units."
+    },
+    {
+      "id": "diego-montoya",
+      "name": "Diego Montoya",
+      "category": "SPECIAL CHARACTERS",
+      "page": 33,
+      "profiles": [
+        {
+          "name": "Diego Montoya",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 130
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Pistol"
+      ],
+      "specialRules": [
+        {
+          "name": "Duelling Techniques (see Maestro)"
+        },
+        {
+          "name": "Face Me, You Coward! (see Maestro)"
+        },
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Avenger",
+          "text": "At the start of the game, choose one enemy character. Against this model, Diego Montoya has the Hatred special rule. In addition, the target must re-roll all successful To Wound rolls against him."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Blades of the Duellist",
+            "text": "Magic Weapon. Two hand weapons. For every attack that misses Diego in close combat, he may immediately make an attack back at that model."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "DIEGO MONTOYA\nProfile                                          M     WS     BS        S   T     W      I      A    Ld     Points\nDiego Montoya                                    4      6      5        4   4     2      6      3     8      130\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Pistol\n\nMAGIC ITEMS:\n  • Blades of the Duellist: Magic Weapon. Two hand weapons. For every attack that misses Diego in close\n        combat, he may immediately make an attack back at that model.\n\nSPECIAL RULES: Duelling Techniques (see Maestro), Face Me, You Coward! (see Maestro), Tactical\nSupremacy\n   • Avenger: At the start of the game, choose one enemy character. Against this model, Diego Montoya has the\n      Hatred special rule. In addition, the target must re-roll all successful To Wound rolls against him."
+    },
+    {
+      "id": "don-lomente",
+      "name": "Don Lomente",
+      "category": "SPECIAL CHARACTERS",
+      "page": 34,
+      "profiles": [
+        {
+          "name": "Don Lomente",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 4,
+          "W": 2,
+          "I": 3,
+          "A": 2,
+          "Ld": 10,
+          "points": 100
+        },
+        {
+          "name": "Rocinante (Warhorse)",
+          "M": 7,
+          "WS": 2,
+          "BS": 0,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 4,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Rocinante (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Heavy lance",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Unbreakable"
+        },
+        {
+          "name": "Tilting at Windmills",
+          "text": "Don Lomente may never be the Army General. If he has Line of Sight to a Monster or building, he must always move directly towards the nearest one whenever possible (charging if possible, even if the building is empty or garrisoned by a friendly unit). If he moves into contact with an empty or friendly building, he may move normally in his next turn."
+        },
+        {
+          "name": "Insane Luck",
+          "text": "Don Lomente has a 3+ invulnerable save."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "DON LOMENTE\nProfile                                              M     WS      BS     S    T      W      I      A     Ld    Points\nDon Lomente                                          4      3       3     3    4      2      3      2     10     100\nRocinante (Warhorse)                                 7      2       0     2    2      1      2      1      4\n\nTROOP TYPE: Cavalry (Special Character, Human)\n\nMOUNT: Rocinante (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Heavy lance, medium armour, shield\n\nSPECIAL RULES: Unbreakable\n   • Tilting at Windmills: Don Lomente may never be the Army General. If he has Line of Sight to a Monster or\n         building, he must always move directly towards the nearest one whenever possible (charging if possible, even\n         if the building is empty or garrisoned by a friendly unit). If he moves into contact with an empty or friendly\n         building, he may move normally in his next turn.\n     •   Insane Luck: Don Lomente has a 3+ invulnerable save."
+    },
+    {
+      "id": "maria-de-salvo",
+      "name": "Maria De Salvo",
+      "category": "SPECIAL CHARACTERS",
+      "page": 34,
+      "profiles": [
+        {
+          "name": "Maria de Salvo",
+          "M": 4,
+          "WS": 7,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 7,
+          "A": 3,
+          "Ld": 9,
+          "points": 150
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Throwing weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Dodge (5+)"
+        },
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Tactical Supremacy"
+        },
+        {
+          "name": "Mark of Death",
+          "text": "At the start of the game, secretly nominate one enemy character to be Maria's chosen target. Against this character, she has the Killing Blow special rule."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "The Eradicators",
+            "text": "Magic Weapon. Two hand weapons. All attacks made with the Eradicators have the Always Strikes First, Poisoned Attacks and Armour Piercing (1) special rules."
+          },
+          {
+            "name": "Seal of Myrmidia",
+            "text": "Talisman. The Seal of Myrmidia gives Maria a 2+ invulnerable save against Magical Attacks."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Sister Assassin of the Order of the Eagle",
+      "raw": "MARIA DE SALVO\nSister Assassin of the Order of the Eagle\nProfile                                              M     WS      BS     S    T      W      I      A     Ld    Points\nMaria de Salvo                                       4      7       5     4    4      2      7      3      9     150\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Throwing weapons\n\nMAGIC ITEMS:\n  • The Eradicators: Magic Weapon. Two hand weapons. All attacks made with the Eradicators have the Always\n         Strikes First, Poisoned Attacks and Armour Piercing (1) special rules.\n     •   Seal of Myrmidia: Talisman. The Seal of Myrmidia gives Maria a 2+ invulnerable save against Magical\n         Attacks.\n\nSPECIAL RULES: Dodge (5+), Hidden, Immunity (Psychology), Tactical Supremacy\n   • Mark of Death: At the start of the game, secretly nominate one enemy character to be Maria's chosen target.\n         Against this character, she has the Killing Blow special rule."
+    }
+  ]
+}

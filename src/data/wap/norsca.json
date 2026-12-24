@@ -1,0 +1,3978 @@
+{
+  "army": "norsca",
+  "title": "norsca",
+  "source": "sources/text/norsca.txt",
+  "armyRules": [
+    {
+      "name": "BLOOD RAGE",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Whenever a model with this special rule makes a successful charge (including Counter-Charge, Pursuit and Overrun), they are subject to Frenzy in the following round of close combat and count each of their ranks as double for the purpose of Steadfast."
+    },
+    {
+      "name": "FUR CLOAK",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "A fur cloak gives the wearer the Natural Armour (6+) special rule against missile attacks."
+    }
+  ],
+  "spells": [],
+  "magicItems": [
+    {
+      "name": "SAGA OF THE FEARLESS LEADER",
+      "points": 35,
+      "type": null,
+      "page": 4,
+      "text": "The character and any unit they are with have the Cold- Blooded special rule."
+    },
+    {
+      "name": "SAGA OF THE EVER-VIGILANT",
+      "points": 30,
+      "type": null,
+      "page": 4,
+      "text": "Model on foot with shield only. The character gains the Parry (6+) special rule, and enemies suffer -1 To Hit the model in close combat."
+    },
+    {
+      "name": "SAGA OF THE RELENTLESS WARRIOR",
+      "points": 30,
+      "type": null,
+      "page": 4,
+      "text": "The character gains +1 Attack for every enemy model in base contact with them when it is their turn to strike, up to a maximum of +3."
+    },
+    {
+      "name": "SAGA OF THE SHINING HERO",
+      "points": 25,
+      "type": "SAGAS",
+      "page": 4,
+      "text": "The model gains the Inspiring Presence (6) special rule."
+    },
+    {
+      "name": "SAGA OF THE BEASTSLAYER",
+      "points": 20,
+      "type": null,
+      "page": 4,
+      "text": "The model gains Immunity (Terror). In addition, they gain +1 To Hit and To Wound when fighting War Beasts, Monstrous Beasts, Monstrous Creatures or Monsters in close combat."
+    },
+    {
+      "name": "SAGA OF THE ETERNAL WARRIOR",
+      "points": 20,
+      "type": null,
+      "page": 4,
+      "text": "Once this model is reduced to 0 Wounds, roll a D6; on a 4+ the model remains fighting with 1 Wound. This has no effect against Killing Blow or other attacks that would instantly kill the model."
+    },
+    {
+      "name": "SAGA OF THE GLORIOUS HUNTER",
+      "points": 15,
+      "type": null,
+      "page": 4,
+      "text": "Model on foot only. After deployment, but before the first turn begins, select a single character, Monstrous Creature or Monster in your opponent’s army. This is the character’s primary quarry. The character may re-roll all failed To Hit and To Wound rolls against his primary quarry in close combat and with missile attacks."
+    },
+    {
+      "name": "KAOSFAENIR",
+      "points": 60,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Great Weapon. No Magical Ward saves may be taken against wounds caused by Kaosfaenir. In addition, for each unsaved Wound a model suffers from this\nweapon, they must pass a Strength test or be instantly\nslain."
+    },
+    {
+      "name": "THE SWAYING SPEAR",
+      "points": 55,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Spear/javelin. All close combat and missile attacks\nmade with the Swaying Spear always Hit on a 2+ and have the Heroic Killing Blow special rule."
+    },
+    {
+      "name": "THE CRUSHER",
+      "points": 50,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Attacks made with the Crusher have the Lightning Attacks and Multiple Wounds (D6) special rules."
+    },
+    {
+      "name": "SKAR'S KRAKEN-KILLER",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "This weapon gives the wielder the Armour Piercing (3) special rule. In addition; once per game, at the start of any round of close combat, the bearer can choose to ignore all damage suffered for the duration of this close combat phase, as long as they do not flee from combat."
+    },
+    {
+      "name": "TYRFANG",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Tyrfang gives its wielder +1 To Hit in close combat, and the Ignores Armour Saves and Flaming Attacks special rules. If the wielder does not kill at least one opponent in each round of close combat he is in, they suffer 1 Wound which Ignores Armour Saves and Regeneration saves as the sword strikes its wielder instead."
+    },
+    {
+      "name": "NAEGLING",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "The wielder of Naegling gains the Mighty Blow (2) special rule and gains +2 Attacks in the first round of Combat."
+    },
+    {
+      "name": "FLAMING AXE OF CORMAC",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "This weapon gives the wielder +1 Strength, +1 Attack and the Flaming Attacks special rule. However, if they ever flee during the battle, the weapon loses all its magical effects."
+    },
+    {
+      "name": "CHIEFTAIN'S BLADE",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "This weapon gives the wielder +1 Strength. In addition, they gain +1 To Hit while fighting in a challenge."
+    },
+    {
+      "name": "GARMR & GORMR",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Two hand weapons. One enemy model of your choice in base contact with the wielder loses 1 Attack. In addition, a challenge issued by the wielder cannot be refused."
+    },
+    {
+      "name": "SWORD OF RAGE",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "This weapon gives the wielder the Frenzy special rule. For every natural 6 when rolling To Hit, the wielder may immediately make an additional Attack."
+    },
+    {
+      "name": "ARMOUR-RIPPER OF SKORLM",
+      "points": 15,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Great weapon. Enemies wounded by this weapon must\nre-roll successful armour saves."
+    },
+    {
+      "name": "TROLL-FANG DAGGER",
+      "points": 15,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Additional hand weapon. The wielder gains the\nPoisoned Attacks special rule."
+    },
+    {
+      "name": "ARMOUR OF BEOWULF",
+      "points": 50,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Medium armour. The wearer of this armour gains +1 Wound and the Regeneration (4+) special rule"
+    },
+    {
+      "name": "BERSERKER HELM",
+      "points": 45,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Model on foot only. This armour gives the wearer a 6+ armour save and the Frenzy special rule. In addition, enemy models must re-roll successful To Wound rolls against them."
+    },
+    {
+      "name": "ANCIENT FROST-WYRM SCALE",
+      "points": 40,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Medium armour. The wearer of this armour gains the Ice Attacks special rule."
+    },
+    {
+      "name": "MIGHTY SERPENT'S SCALEMAIL",
+      "points": 35,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Medium armour. The wearer of this armour gains the Always Strike First special rule."
+    },
+    {
+      "name": "GJERMUNDBU MAIL SHIRT",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Model on foot only. Light armour. All attacks against the wearer of this armour cannot exceed Strength 4, any excess Strength is Ignored."
+    },
+    {
+      "name": "HUSKARL PLATES",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Medium armour. The wearer of this armour gains +1 Toughness."
+    },
+    {
+      "name": "SHIELD OF SVALINN",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Shield. For each successful armour save or Parry save roll of a natural 6 that the bearer makes, all models attacking suffer -1 To Hit until the end of the next turn. In addition, the bearer gains the Immunity (Flaming Attacks) special rule."
+    },
+    {
+      "name": "REAVER'S HELM",
+      "points": 15,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Model on foot only. This armour gives the wearer a 6+ armour save and the Ambushers special rule. In addition, any enemy unit that gets destroyed by them in close combat or from pursuit is worth +100 Victory Points."
+    },
+    {
+      "name": "THE GLEAMING TORC",
+      "points": 30,
+      "type": "TALISMANS",
+      "page": 6,
+      "text": "A model equipped with the Gleaming Torc adds +1 to\ntheir leadership. In addition, all enemy models in base\ncontact with the wearer must pass a Leadership test at\nthe start of each close combat phase. If failed, they will be unable to attack this turn."
+    },
+    {
+      "name": "TALISMAN OF THE CARRION CROW",
+      "points": 30,
+      "type": "TALISMANS",
+      "page": 6,
+      "text": "The bearer of the Talisman of the Carrion Crow has the Regeneration (5+) and Poisoned Attacks special rules."
+    },
+    {
+      "name": "TALISMAN OF THE SOARING EAGLE",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 6,
+      "text": "The bearer of the Talisman of the Soaring Eagle has the Magic Resistance (2) special rule. In addition, the bearer has a 5+ invulnerable save against Magical Attacks."
+    },
+    {
+      "name": "IDUNN'S APPLE",
+      "points": 15,
+      "type": "TALISMAN OF THE SOARING",
+      "page": 6,
+      "text": "The bearer gains the Regeneration (4+) special rule. If they roll a 1 when making their Regeneration save,\nthey lose this special rule for the remainder of the game."
+    },
+    {
+      "name": "THE WEB OF WYRD",
+      "points": 25,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Relic. The Wizard may re-roll any single D6 when casting or dispelling once per turn."
+    },
+    {
+      "name": "BONE OF ULLR",
+      "points": 10,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Relic. At the start of each of your Magic phases, choose any of the eight Winds of Magic and roll 2D6; the result is the spell they receive and may use for the remainder of this Magic phase, even if this spell would normally be unavailable to them."
+    },
+    {
+      "name": "HENBANE POTION",
+      "points": 10,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Charm. One use only. The Wizard may use this item at the start of any Magic phase. To do so, roll a D6; on a\n2+, they gain D3 Power or Dispel dice. If a 1 is rolled,\nthey lose one Wound with no saves allowed."
+    },
+    {
+      "name": "GIRDLE OF MIGHT",
+      "points": 50,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The Girdle of Might doubles the Strength characteristic of anyone wearing it."
+    },
+    {
+      "name": "THE HOLLERING HORN",
+      "points": 50,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. The Horn can be used at the start of any of your turns. When the Horn is sounded, all enemy units within 12\" must take an immediate Panic test. After this, all friendly units with the Blood Rage special rule within 12\" will move towards the nearest foe using the Random Movement (D6) rule."
+    },
+    {
+      "name": "HRUNGNIR'S HEART",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "This item can be used at the start of each round of close combat. Take a Leadership test; if successful the bearer and all models in their unit gain +1 To Hit this turn.\nAlternatively, you can force one enemy unit in base\ncontact to take a Leadership test; if failed that unit\nsuffer -1 To Hit this turn."
+    },
+    {
+      "name": "VEGVISIR",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The bearer and any unit they join may re-roll failed charge and pursuit distances."
+    },
+    {
+      "name": "VIAL OF TROLL BLOOD",
+      "points": 15,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. This item may be used at the start of any round of close combat. The bearer gains the\nUnbreakable special rule for the duration of the turn. If\nthey are in a unit, the unit may still break and flee as normal, while the model remains in combat."
+    },
+    {
+      "name": "WOLF-TEETH AMULET",
+      "points": 5,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The model gains the Devastating Charge special rule. However, they must always pursue a fleeing enemy."
+    },
+    {
+      "name": "RAVEN BANNER",
+      "points": 50,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "All friendly units within 12\" of this standard gain the Immunity (Fear/Panic) special rule."
+    },
+    {
+      "name": "SKALLAGRIM'S BANNER",
+      "points": 30,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard gains the Mighty Blow (1) special rule when charging or counter-charging. In addition, enemy units cannot get the Outnumber bonus against them."
+    },
+    {
+      "name": "BANNER OF THE VALKYRIE",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "Infantry only. Bound Spell (Level 3, cast on 9+). This item contains a conveyance spell that targets the unit carrying this standard. The unit may immediately make a Fly (10) move as if it were the Remaining Moves sub-phase."
+    },
+    {
+      "name": "SEA RAIDER'S CREST",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "Reavers only. The unit carrying this standard gains the\nthe Fear special rule. If the unit charges an enemy unit\ninto their flank or rear, it gains the Terror special rule against their target for the duration of the turn."
+    },
+    {
+      "name": "BANNER OF THE BAYING HOUND",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard gains the Vanguard special rule."
+    }
+  ],
+  "frontPreamble": [
+    "p3: This section of the book describes all the different units",
+    "p3: used in a Norscan army, along with any rules necessary",
+    "p3: to use them in your games of Warhammer. Where a",
+    "p3: model has a special rule that is explained in the",
+    "p3: Warhammer rulebook, only the name of that rule is",
+    "p3: given. If a model has a special rule that is unique to it,",
+    "p3: that rule is detailed alongside its description. However,",
+    "p3: there are a number of commonly recurring ‘army",
+    "p3: special rules’ that apply to several Norscan units, and",
+    "p3: these are detailed here.",
+    "p4: Certain characters in the Norscan army can choose one of the",
+    "p4: Saga may be taken more than once per army (excluding Special",
+    "p5: This section contains the rules for some of the most iconic a",
+    "p5: These may be used in addition to the magic items found in the"
+  ],
+  "frontUnparsed": [],
+  "units": [
+    {
+      "id": "warleaders",
+      "name": "Warleaders",
+      "category": "CHARACTERS",
+      "page": 7,
+      "profiles": [
+        {
+          "name": "Jarl",
+          "M": 4,
+          "WS": 7,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 95
+        },
+        {
+          "name": "Hersir",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 55
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Spear",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Light lance",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Flail",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 15,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Javelins",
+              "points": 6,
+              "perModel": false
+            },
+            {
+              "text": "Throwing axes",
+              "points": 6,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 9,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a shield",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take a fur cloak",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Warhorse",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "War Wolf Chariot (replacing one of the crew)",
+              "points": 70,
+              "perModel": false
+            },
+            {
+              "text": "War Mammoth (Jarl only, replacing one of the crew)",
+              "points": 325,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "One Hersir may carry the Battle Standard",
+          "points": 25,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Hersir may take one Saga and/or Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Jarl may take one Saga and/or Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic Items they might have."
+      ],
+      "unparsed": [],
+      "raw": "WARLEADERS\nProfile                                             M     WS     BS        S   T   W   I     A     Ld     Points\nJarl                                                4      7      5        4   4   3   6     4      9      95\nHersir                                              4      6      5        4   4   2   5     3      8      55\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Blood Rage\n\nOPTIONS:\n  • May choose one of the following:\n          - Additional hand weapon                                                                       +5 points\n          - Spear                                                                                        +5 points\n          - Light lance                                                                                  +5 points\n          - Flail                                                                                       +10 points\n          - Great weapon                                                                                +15 points\n    •     May choose one of the following:\n          - Javelins                                                                                     +6 points\n          - Throwing axes                                                                                +6 points\n    •     May choose one of the following:\n          - Light armour                                                                                 +3 points\n          - Medium armour                                                                                +9 points\n    •     May take a shield                                                                              +5 points\n    •     May take a fur cloak                                                                           +3 points\n    •     May be mounted on one of the following:\n          - Warhorse                                                                                  +15 points\n          - War Wolf Chariot (replacing one of the crew)                                              +70 points\n          - War Mammoth (Jarl only, replacing one of the crew)                                       +325 points\n    •     One Hersir may carry the Battle Standard                                                    +25 points\n    •     A Hersir may take one Saga and/or Magic Items up to a total of                               50 points\n    •     A Jarl may take one Saga and/or Magic Items up to a total of                                100 points\n\nNOTES:\n  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic\n          Items they might have."
+    },
+    {
+      "id": "shamans",
+      "name": "Shamans",
+      "category": "CHARACTERS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Vitki",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 160
+        },
+        {
+          "name": "Seer",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 65
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Wizard Level",
+          "points": 35,
+          "perModel": false
+        },
+        {
+          "text": "May take a fur cloak",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Warhorse",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "War Wolf Chariot (replacing one of the crew)",
+              "points": 70,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Seer may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Vitki may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "A Seer is a Level 1 Wizard. A Vitki is a Level 3 Wizard. They use one of the following Lores of Magic: Beasts, Death, Fire, Heavens, Shadow",
+      "notes": [],
+      "unparsed": [],
+      "raw": "SHAMANS\nProfile                                          M     WS     BS     S      T     W      I     A     Ld     Points\nVitki                                            4      4      3     3      3     3      4     2      8      160\nSeer                                             4      3      3     3      3     2      3     1      7       65\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC: A Seer is a Level 1 Wizard. A Vitki is a Level 3 Wizard. They use one of the following Lores of Magic:\n  • Beasts\n  • Death\n  • Fire\n  • Heavens\n  • Shadow\nSPECIAL RULES: Blood Rage\n\nOPTIONS:\n  • May take an additional Wizard Level                                                                   +35 points\n  • May take a fur cloak                                                                                   +3 points\n  • May be mounted on one of the following:\n          - Warhorse                                                                                      +15 points\n          - War Wolf Chariot (replacing one of the crew)                                                  +70 points\n    •     May take Magic Items up to a total of                                                           100 points\n    •     A Seer may take Magic Items up to a total of                                                     50 points\n    •     A Vitki may take Magic Items up to a total of                                                   100 points"
+    },
+    {
+      "id": "skald",
+      "name": "Skald",
+      "category": "CHARACTERS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Skald",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 70
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Skald",
+          "text": "A Skald knows the three songs listed below. He may choose to use one of them at the start of each round of close combat.\n- The Ballad of Three Heroes: All models in the unit gain +1 Attack for the duration of this turn.\n- The Tale of Beowulf: All models in the unit gain the Stubborn special rule for the duration of this turn. If they are already Stubborn, they gain the Unbreakable special rule for the duration of this turn instead.\n- The War Chant of Hunlaf: All models in the unit gain +1 To Wound in close combat for the duration of this turn."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 10,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Javelins",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Throwing axes",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May take a fur cloak",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "One Skald may carry the Battle Standard",
+          "points": 25,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on a Warhorse",
+          "points": 12,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take one Saga and/or Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A Skald may never be the Army General.",
+        "The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic Items they might have."
+      ],
+      "unparsed": [],
+      "raw": "SKALD\nProfile                                              M     WS     BS      S     T      W      I     A      Ld     Points\nSkald                                                4      4      4      4     4      2      4     2       8      70\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Blood Rage\n   • Skald: A Skald knows the three songs listed below. He may choose to use one of them at the start of each\n          round of close combat.\n          - The Ballad of Three Heroes: All models in the unit gain +1 Attack for the duration of this turn.\n          - The Tale of Beowulf: All models in the unit gain the Stubborn special rule for the duration of this turn. If\n              they are already Stubborn, they gain the Unbreakable special rule for the duration of this turn instead.\n          - The War Chant of Hunlaf: All models in the unit gain +1 To Wound in close combat for the duration of\n              this turn.\n\nOPTIONS:\n  • May choose one of the following:\n          - Additional hand weapon                                                                               +5 points\n          - Great weapon                                                                                        +10 points\n    •     May choose one of the following:\n          - Javelins                                                                                             +5 points\n          - Throwing axes                                                                                        +5 points\n    •     May take light armour                                                                                  +3 points\n    •     May take a fur cloak                                                                                   +3 points\n    •     One Skald may carry the Battle Standard                                                               +25 points\n    •     May be mounted on a Warhorse                                                                          +12 points\n    •     May take one Saga and/or Magic Items up to a total of                                                  50 points\n\nNOTES:\n  • A Skald may never be the Army General.\n  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic\n          Items they might have."
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "category": "CHARACTERS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Beastmaster",
+          "M": 4,
+          "WS": 5,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 40
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Beastmaster",
+          "text": "A Beastmaster may only join units of War Wolves, Ice Wolves or Snow Trolls, following the rules for Mixed Units. All War Wolves, Ice Wolves or Snow Trolls joined by a Beastmaster gain the Devastating Charge special rule."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Spear",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Javelins",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Throwing axes",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a fur cloak",
+          "points": 3,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 25,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A Beastmaster may never be the Army General."
+      ],
+      "unparsed": [],
+      "raw": "BEASTMASTER\nProfile                                            M     WS     BS     S      T     W      I     A     Ld     Points\nBeastmaster                                        4      5      4     4      4     2      4     2      8      40\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Blood Rage\n   • Beastmaster: A Beastmaster may only join units of War Wolves, Ice Wolves or Snow Trolls, following the\n         rules for Mixed Units. All War Wolves, Ice Wolves or Snow Trolls joined by a Beastmaster gain the\n         Devastating Charge special rule.\n\nOPTIONS:\n  • May choose one of the following:\n         - Additional hand weapon                                                                            +5 points\n         - Spear                                                                                             +5 points\n     •   May choose one of the following:\n         - Javelins                                                                                          +5 points\n         - Throwing axes                                                                                     +5 points\n     •   May take a fur cloak                                                                                +3 points\n     •   May take Magic Items up to a total of                                                               25 points\n\nNOTES:\n  • A Beastmaster may never be the Army General."
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "category": "CHARACTERS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Valkyrie",
+          "M": 4,
+          "WS": 7,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 55
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Fly (10)"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Inspiring Presence (6)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take a spear",
+          "points": 2,
+          "perModel": false
+        },
+        {
+          "text": "May take light armour",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May take a shield",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take a fur cloak",
+          "points": 3,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A Valkyrie may never be the Army General."
+      ],
+      "unparsed": [],
+      "raw": "VALKYRIE\nProfile                                     M     WS       BS   S   T     W     I     A    Ld      Points\nValkyrie                                    4      7        4   4   4     2     6     4     9       55\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Blood Rage, Fly (10), Immunity (Psychology), Independent, Inspiring Presence (6)\n\nOPTIONS:\n  • May take a spear                                                                              +2 points\n  • May take light armour                                                                         +3 points\n  • May take a shield                                                                             +5 points\n  • May take a fur cloak                                                                          +3 points\n  • May take Magic Items up to a total of                                                         50 points\n\nNOTES:\n  • A Valkyrie may never be the Army General."
+    },
+    {
+      "id": "ulfjarl",
+      "name": "Ulfjarl",
+      "category": "CHARACTERS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Ulfjarl",
+          "M": 7,
+          "WS": 6,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": 5,
+          "A": 4,
+          "Ld": 8,
+          "points": 165
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Character",
+        "Werecreature"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Regeneration (5+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Talismans up to a total of",
+          "points": 50,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "An Ulfjarl may never be the Army General."
+      ],
+      "unparsed": [],
+      "raw": "ULFJARL\nProfile                                     M     WS       BS   S   T     W     I     A    Ld      Points\nUlfjarl                                     7      6        0   5   5     4     5     4     8       165\n\nTROOP TYPE: Monstrous Infantry (Character, Werecreature)\n\nBASE SIZE: 40x40 or 50x50\n\nSPECIAL RULES: Frenzy, Hidden, Regeneration (5+)\n\nOPTIONS:\n  • May take Talismans up to a total of                                                           50 points\n\nNOTES:\n  • An Ulfjarl may never be the Army General."
+    },
+    {
+      "id": "warhorse",
+      "name": "Warhorse",
+      "category": "CHARACTER MOUNTS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Equine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [],
+      "specialRules": [],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WARHORSE\nProfile                          M   WS   BS   S   T   W   I   A   Ld   Points\nWarhorse                         8    3    0   3   3   1   3   1    5     -\n\nTROOP TYPE: War Beast (Equine)\n\nBASE SIZE: 25x50 or 30x60"
+    },
+    {
+      "id": "bondsmen",
+      "name": "Bondsmen",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Bondsman",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 4
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take spears",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Bondsman to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bondsman to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bondsman to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Bondsman to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "BONDSMEN\nProfile                                           M   WS   BS   S     T    W      I    A      Ld    Points\nBondsman                                          4    3    3   3     3    1      3    1       7      4\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Blood Rage\n\nOPTIONS:\n  • May take spears                                                                        +0.5 point/model\n  • May take light armour                                                                  +0.5 point/model\n  • May take fur cloaks                                                                    +0.5 point/model\n  • May upgrade one Bondsman to a Leader                                                           +5 points\n  • May upgrade one Bondsman to a Musician                                                         +5 points\n  • May upgrade one Bondsman to a Standard Bearer                                                +10 points\n          -   May take a Magic Standard worth up to                                                25 points"
+    },
+    {
+      "id": "bowmen",
+      "name": "Bowmen",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Bowman",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Bowman to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bowman to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bowman to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Bowman to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You may not take more units of Bowmen than you have units of Bondsmen and/or Marauders."
+      ],
+      "unparsed": [],
+      "raw": "BOWMEN\nProfile                                           M   WS   BS   S     T    W      I    A      Ld    Points\nBowman                                            4    3    3   3     3    1      3    1       7      5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Blood Rage\n\nOPTIONS:\n  • May take light armour                                                                  +0.5 point/model\n  • May take fur cloaks                                                                    +0.5 point/model\n  • May upgrade one Bowman to a Leader                                                             +5 points\n  • May upgrade one Bowman to a Musician                                                           +5 points\n  • May upgrade one Bowman to a Standard Bearer                                                  +10 points\n          -   May take a Magic Standard worth up to                                                25 points\n\nNOTES:\n  • You may not take more units of Bowmen than you have units of Bondsmen and/or Marauders."
+    },
+    {
+      "id": "marauders",
+      "name": "Marauders",
+      "category": "CORE UNITS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Marauder",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Replace shields with additional hand weapons                                         free",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Spears",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Replace shields with flails",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Replace shields with great weapons",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take throwing axes",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Marauder to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Marauder to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Marauder to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Marauder to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MARAUDERS\nProfile                                         M    WS   BS   S   T   W   I   A      Ld    Points\nMarauder                                        4     4    3   3   3   1   3   1       7      5\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Blood Rage\n\nOPTIONS:\n  • May choose one of the following:\n         - Replace shields with additional hand weapons                                         free\n         - Spears                                                                  +0.5 point/model\n         - Replace shields with flails                                              +1 point/model\n         - Replace shields with great weapons                                       +2 points/model\n     •   May take throwing axes                                                     +2 points/model\n     •   May take light armour                                                     +0.5 point/model\n     •   May take fur cloaks                                                       +0.5 point/model\n     •   May upgrade one Marauder to a Leader                                              +5 points\n     •   May upgrade one Marauder to a Musician                                            +5 points\n     •   May upgrade one Marauder to a Standard Bearer                                   +10 points\n         - May take a Magic Standard worth up to                                           25 points"
+    },
+    {
+      "id": "reavers",
+      "name": "Reavers",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Reaver",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 7
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Ambushers"
+        },
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace shields with additional hand weapons                                             free",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May take throwing axes",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Reaver to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Reaver to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Reaver to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Reaver to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "REAVERS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nReaver                                            4    4    3   3   3   1   3   1       7      7\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Ambushers, Blood Rage, Skirmishers\n\nOPTIONS:\n  • May replace shields with additional hand weapons                                             free\n  • May take throwing axes                                                           +2 points/model\n  • May take light armour                                                           +0.5 point/model\n  • May take fur cloaks                                                             +0.5 point/model\n  • May upgrade one Reaver to a Leader                                                      +5 points\n  • May upgrade one Reaver to a Musician                                                    +5 points\n  • May upgrade one Reaver to a Standard Bearer                                           +10 points\n          -   May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "whalers",
+      "name": "Whalers",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Whaler",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 6
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "javelins"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Whaler to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Whaler to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WHALERS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nWhaler                                            4    3    3   3   3   1   3   1       7      6\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, javelins\n\nSPECIAL RULES: Blood Rage, Skirmishers\n\nOPTIONS:\n  • May take shields                                                                 +1 point/model\n  • May upgrade one Whaler to a Leader                                                     +5 points\n  • May upgrade one Whaler to a Musician                                                   +5 points"
+    },
+    {
+      "id": "horsemen",
+      "name": "Horsemen",
+      "category": "CORE UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Horseman",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 13
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warhorse (Animal)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Fast Cavalry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Replace shields with flails",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Javelins",
+              "points": 2,
+              "perModel": true
+            },
+            {
+              "text": "Throwing axes",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Horseman to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Horseman to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Horseman to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Horseman to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You may not take more units of Horsemen than you have units of Bondsmen or Marauders."
+      ],
+      "unparsed": [],
+      "raw": "HORSEMEN\nProfile                                         M    WS   BS     S    T     W      I    A      Ld    Points\nHorseman                                        4     4    3     3    3     1      3    1       7     13\nWarhorse                                        8     3    0     3    3     1      3    1       5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Warhorse (Animal)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Blood Rage, Fast Cavalry\n\nOPTIONS:\n  • May choose one of the following:\n         - Light lances                                                                      +1 point/model\n         - Replace shields with flails                                                       +1 point/model\n         - Javelins                                                                          +2 points/model\n         - Throwing axes                                                                     +2 points/model\n     •   May take light armour                                                              +0.5 point/model\n     •   May take shields                                                                    +1 point/model\n     •   May take fur cloaks                                                                +0.5 point/model\n     •   May upgrade one Horseman to a Leader                                                       +5 points\n     •   May upgrade one Horseman to a Musician                                                     +5 points\n     •   May upgrade one Horseman to a Standard Bearer                                            +10 points\n         - May take a Magic Standard worth up to                                                    25 points\n\nNOTES:\n  • You may not take more units of Horsemen than you have units of Bondsmen or Marauders."
+    },
+    {
+      "id": "thralls",
+      "name": "Thralls",
+      "category": "CORE UNITS",
+      "page": 17,
+      "profiles": [
+        {
+          "name": "Thrall",
+          "M": 4,
+          "WS": 2,
+          "BS": 2,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": 2
+        },
+        {
+          "name": "Slaver",
+          "M": 4,
+          "WS": 3,
+          "BS": 2,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 20,
+        "max": 60
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Expendable"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Spears",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Javelins",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Slings",
+              "points": 1,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May include a Slaver",
+          "points": 20,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Slaver",
+          "text": "A Slaver follows the rules for Handlers from the Mixed Unit special rule."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "THRALLS\nProfile                                          M    WS     BS     S      T    W       I   A     Ld    Points\nThrall                                           4     2      2     3      3    1       3   1      5      2\nSlaver                                           4     3      2     3      3    1       3   1      7\n\nUNIT SIZE: 20-60\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Expendable\n\nUPGRADES:\n  • Slaver: A Slaver follows the rules for Handlers from the Mixed Unit special rule.\nOPTIONS:\n  • May choose one of the following:\n          - Spears                                                                              +0.5 point/model\n          - Javelins                                                                             +1 point/model\n          - Slings                                                                               +1 point/model\n    •     May include a Slaver                                                                        +20 points"
+    },
+    {
+      "id": "war-wolves",
+      "name": "War Wolves",
+      "category": "CORE UNITS",
+      "page": 17,
+      "profiles": [
+        {
+          "name": "War Wolf",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": 6
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "War Beast",
+      "troopTags": [
+        "Canine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [],
+      "specialRules": [],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WAR WOLVES\nProfile                                          M    WS     BS     S      T    W       I   A     Ld    Points\nWar Wolf                                         9     3      0     3      3    1       3   1      5      6\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: War Beast (Canine)\n\nBASE SIZE: 25x50"
+    },
+    {
+      "id": "huscarls",
+      "name": "Huscarls",
+      "category": "SPECIAL UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Huscarl",
+          "M": 4,
+          "WS": 5,
+          "BS": 3,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 11
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "light armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Shieldwall",
+          "text": "All models with this special rule gain an additional +1 to their armour save against missile attacks to their front and sides from their shields."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take great weapons",
+          "points": 3,
+          "perModel": true
+        },
+        {
+          "text": "May take throwing axes",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take medium armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Huscarl to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Huscarl to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Huscarl to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Huscarl to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "HUSCARLS\nProfile                                                  M   WS   BS   S      T     W      I     A      Ld    Points\nHuscarl                                                  4    5    3   4      3     1      4     1       8     11\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, light armour, shield\n\nSPECIAL RULES: Blood Rage, Stubborn\n   • Shieldwall: All models with this special rule gain an additional +1 to their armour save against missile attacks\n          to their front and sides from their shields.\n\nOPTIONS:\n  • May take great weapons                                                                            +3 points/model\n  • May take throwing axes                                                                            +2 points/model\n  • May take medium armour                                                                            +1 point/model\n  • May take fur cloaks                                                                              +0.5 point/model\n  • May upgrade one Huscarl to a Leader                                                                      +5 points\n  • May upgrade one Huscarl to a Musician                                                                    +5 points\n  • May upgrade one Huscarl to a Standard Bearer                                                           +10 points\n          -   May take a Magic Standard worth up to                                                          50 points"
+    },
+    {
+      "id": "berserkers",
+      "name": "Berserkers",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Berserker",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 12
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield",
+        "fur cloak"
+      ],
+      "specialRules": [
+        {
+          "name": "Devastating Charge"
+        },
+        {
+          "name": "Frenzy"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be upgraded to Skirmishers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May replace shields with one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapons                                                                free",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Great weapons",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May upgrade one Berserker to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Berserker to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Berserker to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Berserker to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "BERSERKERS\nProfile                                         M        WS   BS   S   T   W   I   A    Ld    Points\nBerserker                                       4         4    3   4   4   1   4   1     8     12\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield, fur cloak\n\nSPECIAL RULES: Devastating Charge, Frenzy\n\nOPTIONS:\n  • May be upgraded to Skirmishers                                                     +1 point/model\n  • May replace shields with one of the following:\n        - Additional hand weapons                                                                free\n        - Great weapons                                                                +2 points/model\n    •   May upgrade one Berserker to a Leader                                                +5 points\n    •   May upgrade one Berserker to a Musician                                              +5 points\n    •   May upgrade one Berserker to a Standard Bearer                                      +10 points\n        - May take a Magic Standard worth up to                                              50 points"
+    },
+    {
+      "id": "shieldmaidens",
+      "name": "Shieldmaidens",
+      "category": "SPECIAL UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Shieldmaiden",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 6
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Parry (6+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Spears",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Javelins",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Shieldmaiden to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Shieldmaiden to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Shieldmaiden to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Shieldmaiden to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SHIELDMAIDENS\nProfile                                          M     WS     BS   S   T   W   I   A      Ld    Points\nShieldmaiden                                     4      4      4   3   3   1   4   1       7      6\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Blood Rage, Parry (6+)\n\nOPTIONS:\n  • May choose one of the following:\n          - Spears                                                                     +0.5 point/model\n          - Javelins                                                                    +2 points/model\n     •    May take light armour                                                        +0.5 point/model\n     •    May take fur cloaks                                                          +0.5 point/model\n     •    May upgrade one Shieldmaiden to a Leader                                             +5 points\n     •    May upgrade one Shieldmaiden to a Musician                                           +5 points\n     •    May upgrade one Shieldmaiden to a Standard Bearer                                  +10 points\n          - May take a Magic Standard worth up to                                              25 points"
+    },
+    {
+      "id": "hunters",
+      "name": "Hunters",
+      "category": "SPECIAL UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Hunter",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 9
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take additional hand weapons",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Hunter to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Hunter to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "HUNTERS\nProfile                                          M     WS     BS   S   T   W   I   A      Ld    Points\nHunter                                           4      4      4   3   3   1   4   1       7      9\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Blood Rage, Scouts, Skirmishers\n\nOPTIONS:\n  • May take additional hand weapons                                                    +1 point/model\n  • May take fur cloaks                                                                +0.5 point/model\n  • May upgrade one Hunter to a Leader                                                         +5 points\n  • May upgrade one Hunter to a Musician                                                       +5 points"
+    },
+    {
+      "id": "war-wolf-chariot",
+      "name": "War Wolf Chariot",
+      "category": "SPECIAL UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "War Wolf Chariot",
+          "M": 8,
+          "WS": null,
+          "BS": null,
+          "S": 5,
+          "T": 4,
+          "W": 4,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 80
+        },
+        {
+          "name": "Marauder Crew",
+          "M": null,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        },
+        {
+          "name": "War Wolf",
+          "M": null,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": null,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Chariot",
+      "troopTags": [],
+      "armourSave": "6+",
+      "crew": "2 Marauder Crew (Human)",
+      "drawnBy": "2 War Wolves (Canine)",
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100",
+      "equipment": [
+        "Light lance",
+        "javelins"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace javelins with throwing axes                                                free",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May take fur cloaks",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May take light armour",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take scythes",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May be upgrade to a standard bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WAR WOLF CHARIOT\nProfile                                       M   WS   BS   S   T   W   I   A    Ld     Points\nWar Wolf Chariot                              8    -    -   5   4   4   -   -     -      80\nMarauder Crew                                 -    4    3   3   -   -   3   1     7\nWar Wolf                                      -    3    0   3   -   -   3   1     -\n\nTROOP TYPE: Chariot (Armour Save 6+)\n\nCREW: 2 Marauder Crew (Human)\n\nDRAWN BY: 2 War Wolves (Canine)\n\nBASE SIZE: 50x100\n\nEQUIPMENT: Light lance, javelins\n\nSPECIAL RULES: Blood Rage\n\nOPTIONS:\n  • May replace javelins with throwing axes                                                free\n  • May take fur cloaks                                                                +3 points\n  • May take light armour                                                              +5 points\n  • May take scythes                                                                   +5 points\n  • May be upgrade to a standard bearer                                               +10 points"
+    },
+    {
+      "id": "ulfwerenar",
+      "name": "Ulfwerenar",
+      "category": "SPECIAL UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "Ulfwerenar",
+          "M": 7,
+          "WS": 5,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 5,
+          "A": 2,
+          "Ld": 7,
+          "points": 16
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Werecreature"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x25 or 30x30",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fear"
+        },
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Regeneration (5+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be upgraded to Skirmishers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Ulfwerenar to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ULFWERENAR\nProfile                                       M   WS   BS   S   T   W   I   A    Ld     Points\nUlfwerenar                                    7    5    0   4   4   1   5   2     7      16\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Werecreature)\n\nBASE SIZE: 25x25 or 30x30\n\nSPECIAL RULES: Fear, Frenzy, Regeneration (5+)\n\nOPTIONS:\n  • May be upgraded to Skirmishers                                              +1 point/model\n  • May upgrade one Ulfwerenar to a Leader                                            +5 points"
+    },
+    {
+      "id": "skin-wolves",
+      "name": "Skin Wolves",
+      "category": "SPECIAL UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Skin Wolf",
+          "M": 7,
+          "WS": 5,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 3,
+          "Ld": 7,
+          "points": 38
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Werecreature"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Regeneration (5+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Skin Wolf to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SKIN WOLVES\nProfile                                     M   WS   BS   S   T   W   I   A   Ld    Points\nSkin Wolf                                   7    5    0   4   4   3   5   3    7     38\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Werecreature)\n\nBASE SIZE: 40x40 or 50x50\n\nSPECIAL RULES: Frenzy, Regeneration (5+)\n\nOPTIONS:\n  • May upgrade one Skin Wolf to a Leader                                          +5 points"
+    },
+    {
+      "id": "ice-wolves",
+      "name": "Ice Wolves",
+      "category": "SPECIAL UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Ice Wolf",
+          "M": 9,
+          "WS": 4,
+          "BS": 0,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 4,
+          "A": 3,
+          "Ld": 6,
+          "points": 40
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Beast",
+      "troopTags": [
+        "Canine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 or 50x75",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Ice Attacks"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ICE WOLVES\nProfile                                     M   WS   BS   S   T   W   I   A   Ld    Points\nIce Wolf                                    9    4    0   5   4   3   4   3    6     40\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Beast (Canine)\n\nBASE SIZE: 50x50 or 50x75\n\nSPECIAL RULES: Ice Attacks, Natural Armour (6+)"
+    },
+    {
+      "id": "snow-trolls",
+      "name": "Snow Trolls",
+      "category": "SPECIAL UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Snow Troll",
+          "M": 6,
+          "WS": 3,
+          "BS": 1,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 2,
+          "A": 3,
+          "Ld": 6,
+          "points": 47
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Troll"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Regeneration (4+)"
+        },
+        {
+          "name": "Stupidity"
+        },
+        {
+          "name": "Frost Breath",
+          "text": "In addition to their normal Attacks, models with this special rule inflicts one automatic Strength 4 hit with the Ice Attacks and Ignores Armour Saves special rules after resolving all their normal Attacks. This counts as a non-physical missile attack. This cannot be used with supporting attacks."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapons",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Great weapons",
+              "points": 6,
+              "perModel": true
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SNOW TROLLS\nProfile                                            M      WS     BS      S     T      W      I      A     Ld    Points\nSnow Troll                                         6       3      1      5     4      3      2      3      6     47\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Troll)\n\nBASE SIZE: 40x40 or 50x50\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Frenzy, Regeneration (4+), Stupidity\n   • Frost Breath: In addition to their normal Attacks, models with this special rule inflicts one automatic Strength\n        4 hit with the Ice Attacks and Ignores Armour Saves special rules after resolving all their normal Attacks. This\n        counts as a non-physical missile attack. This cannot be used with supporting attacks.\n\nOPTIONS:\n  • May choose one of the following:\n        -    Additional hand weapons                                                                    +3 points/model\n        -    Great weapons                                                                              +6 points/model"
+    },
+    {
+      "id": "werebeast",
+      "name": "Werebeast",
+      "category": "RARE UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Werebeast",
+          "M": 7,
+          "WS": 4,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": 4,
+          "A": 4,
+          "Ld": 6,
+          "points": 150
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Creature",
+      "troopTags": [
+        "Werecreature"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 or 50x75",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Hatred"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Regeneration (5+)"
+        },
+        {
+          "name": "Unbreakable"
+        },
+        {
+          "name": "Raging Beast",
+          "text": "For the purposes of calculating combat result bonuses, a Werebeast counts as having no flanks or rear."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Scaly Hide",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take Steel-hard Claws",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take Knitting Flesh",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May take Snarling Fangs",
+          "points": 15,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Knitting Flesh",
+          "text": "The Werebeast gains the Regeneration (6+) special rule."
+        },
+        {
+          "name": "Scaly Hide",
+          "text": "The Werebeast gains the Natural Armour (6+) special rule."
+        },
+        {
+          "name": "Snarling Fangs",
+          "text": "The Werebeast gains the Multiple Wounds (D3) special rule."
+        },
+        {
+          "name": "Steel-hard Claws",
+          "text": "The Werebeast gains the Armour Piercing (1) special rule."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WEREBEAST\nProfile                                          M     WS     BS     S     T     W      I     A     Ld     Points\nWerebeast                                        7      4      0     5     5     4      4     4      6      150\n\nTROOP TYPE: Monstrous Creature (Werecreature)\n\nBASE SIZE: 50x50 or 50x75\n\nSPECIAL RULES: Frenzy, Hatred, Natural Armour (6+), Regeneration (5+), Unbreakable\n   • Raging Beast: For the purposes of calculating combat result bonuses, a Werebeast counts as having no flanks\n         or rear.\n\nUPGRADES:\n  • Knitting Flesh: The Werebeast gains the Regeneration (6+) special rule.\n  • Scaly Hide: The Werebeast gains the Natural Armour (6+) special rule.\n  • Snarling Fangs: The Werebeast gains the Multiple Wounds (D3) special rule.\n  • Steel-hard Claws: The Werebeast gains the Armour Piercing (1) special rule.\nOPTIONS:\n  • May take Scaly Hide                                                                                   +5 points\n  • May take Steel-hard Claws                                                                             +5 points\n  • May take Knitting Flesh                                                                              +10 points\n  • May take Snarling Fangs                                                                              +15 points"
+    },
+    {
+      "id": "frost-giant",
+      "name": "Frost Giant",
+      "category": "RARE UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Frost Giant",
+          "M": 6,
+          "WS": 4,
+          "BS": 0,
+          "S": 6,
+          "T": 6,
+          "W": 6,
+          "I": 3,
+          "A": 5,
+          "Ld": 10,
+          "points": 180
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Giant"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50, 50x75 or 100x100",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Ice Attacks"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Stubborn"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Shield",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 10,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 20,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a fur cloak",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "FROST GIANT\nProfile                                          M     WS     BS     S     T     W      I     A     Ld     Points\nFrost Giant                                      6      4      0     6     6     6      3     5     10      180\n\nTROOP TYPE: Monster (Giant)\n\nBASE SIZE: 50x50, 50x75 or 100x100\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Ice Attacks, Immunity (Psychology), Natural Armour (6+), Stubborn\n\nOPTIONS:\n  • May choose one of the following:\n         - Additional hand weapon                                                                        +10 points\n         - Shield                                                                                        +10 points\n         - Great weapon                                                                                  +10 points\n     •   May choose one of the following:\n         - Light armour                                                                                  +10 points\n         - Medium armour                                                                                 +20 points\n     •   May take a fur cloak                                                                             +5 points"
+    },
+    {
+      "id": "cursed-ettin",
+      "name": "Cursed Ettin",
+      "category": "RARE UNITS",
+      "page": 25,
+      "profiles": [
+        {
+          "name": "Cursed Ettin",
+          "M": 6,
+          "WS": 4,
+          "BS": 0,
+          "S": 6,
+          "T": 6,
+          "W": 6,
+          "I": 2,
+          "A": 5,
+          "Ld": 7,
+          "points": 215
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Giant"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 or 50x100",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Regeneration (5+)"
+        },
+        {
+          "name": "Bitter Cruelty",
+          "text": "When the Cursed Ettin charges an enemy unit in the flank or rear, the combat resolution bonus for doing so is doubled for that round of close combat."
+        },
+        {
+          "name": "Hammer Hand",
+          "text": "The Hammer Hand is an additional Attack that is resolved at Strength 8 with the Heroic Killing Blow special rule."
+        },
+        {
+          "name": "Two-headed",
+          "text": "Choose which personality of the Cursed Ettin will be in control at the start of the game. At the end of any phase in which the Cursed Ettin has suffered a Wound, it must take a Leadership test. If passed, the Cursed Ettin retains its current personality, if failed the other takes over. The effects of the two separate heads are as follows:\n- The Betrayer: The Cursed Ettin has the Hatred and Bitter Cruelty special rules.\n- The Savage: The Cursed Ettin has +1 Strength, -1 Weapon Skill, -1 Leadership and the Frenzy special rule."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Gibberer",
+          "points": 15,
+          "perModel": false
+        },
+        {
+          "text": "May take Scaled Horror",
+          "points": 25,
+          "perModel": false
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Man Scyther",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Rune Caller",
+              "points": 25,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Gibberer",
+          "text": "All enemy units within 8\" of the Cursed Ettin suffer -1 to their Leadership. This has no effect on models with Immunity (Psychology)."
+        },
+        {
+          "name": "Man Scyther",
+          "text": "The Cursed Ettin loses the Hammer Hand special rule but gains the Impact Hits (D6+1) special rule and +1 Attack."
+        },
+        {
+          "name": "Rune Caller",
+          "text": "The Cursed Ettin loses the Hammer Hand special rule but becomes a Level 1 Wizard that uses the Lore of Beasts, Shadows or Death. Should the Cursed Ettin miscast, their personality will automatically shift (with no Leadership test required) after resolving it."
+        },
+        {
+          "name": "Scaled Horror",
+          "text": "The Cursed Ettin gains the Natural Armour (4+) special rule. In addition, whenever it suffers an unsaved Wound in close combat, the unit which inflicted the wound suffer D6 Strength 2 Hits with the Poisoned Attacks special rule."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CURSED ETTIN\nProfile                                              M     WS      BS      S     T      W       I     A      Ld     Points\nCursed Ettin                                         6      4       0      6     6      6       2     5       7      215\n\nTROOP TYPE: Monster (Giant)\n\nBASE SIZE: 50x75 or 50x100\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Stubborn, Natural Armour (6+), Regeneration (5+)\n   • Bitter Cruelty: When the Cursed Ettin charges an enemy unit in the flank or rear, the combat resolution bonus\n        for doing so is doubled for that round of close combat.\n    •   Hammer Hand: The Hammer Hand is an additional Attack that is resolved at Strength 8 with the Heroic\n        Killing Blow special rule.\n    •   Two-headed: Choose which personality of the Cursed Ettin will be in control at the start of the game. At the\n        end of any phase in which the Cursed Ettin has suffered a Wound, it must take a Leadership test. If passed, the\n        Cursed Ettin retains its current personality, if failed the other takes over. The effects of the two separate heads\n        are as follows:\n        - The Betrayer: The Cursed Ettin has the Hatred and Bitter Cruelty special rules.\n        - The Savage: The Cursed Ettin has +1 Strength, -1 Weapon Skill, -1 Leadership and the Frenzy special\n             rule.\n\nUPGRADES:\n  • Gibberer: All enemy units within 8\" of the Cursed Ettin suffer -1 to their Leadership. This has no effect on\n        models with Immunity (Psychology).\n    •   Man Scyther: The Cursed Ettin loses the Hammer Hand special rule but gains the Impact Hits (D6+1) special\n        rule and +1 Attack.\n    •   Rune Caller: The Cursed Ettin loses the Hammer Hand special rule but becomes a Level 1 Wizard that uses\n        the Lore of Beasts, Shadows or Death. Should the Cursed Ettin miscast, their personality will automatically\n        shift (with no Leadership test required) after resolving it.\n    •   Scaled Horror: The Cursed Ettin gains the Natural Armour (4+) special rule. In addition, whenever it suffers\n        an unsaved Wound in close combat, the unit which inflicted the wound suffer D6 Strength 2 Hits with the\n        Poisoned Attacks special rule.\n\nOPTIONS:\n  • May take Gibberer                                                                                             +15 points\n  • May take Scaled Horror                                                                                        +25 points\n  • May choose one of the following:\n        -      Man Scyther                                                                                        +10 points\n        -      Rune Caller                                                                                        +25 points"
+    },
+    {
+      "id": "ice-drake",
+      "name": "Ice Drake",
+      "category": "RARE UNITS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Ice Drake",
+          "M": 6,
+          "WS": 5,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": 4,
+          "A": 4,
+          "Ld": 7,
+          "points": 200
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Draconid"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 100x150",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (8)"
+        },
+        {
+          "name": "Ice Attacks"
+        },
+        {
+          "name": "Natural Armour (4+)"
+        },
+        {
+          "name": "Ice Breath",
+          "text": "Ice Breath is a Breath Weapon Attack. Hits are resolved at Strength 4 with the Ignores Armour saves and Ice Attacks special rule."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ICE DRAKE\nProfile                                          M     WS     BS     S     T     W      I     A     Ld    Points\nIce Drake                                        6      5      0     5     5     5      4     4      7     200\n\nTROOP TYPE: Monster (Draconid)\n\nBASE SIZE: 50x100 or 100x150\n\nSPECIAL RULES: Fly (8), Ice Attacks, Natural Armour (4+)\n   • Ice Breath: Ice Breath is a Breath Weapon Attack. Hits are resolved at Strength 4 with the Ignores Armour\n        saves and Ice Attacks special rule."
+    },
+    {
+      "id": "war-mammoth",
+      "name": "War Mammoth",
+      "category": "RARE UNITS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "War Mammoth",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 7,
+          "T": 6,
+          "W": 10,
+          "I": 1,
+          "A": "*",
+          "Ld": 5,
+          "points": 325
+        },
+        {
+          "name": "Marauder Crew",
+          "M": null,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Elephantine"
+      ],
+      "armourSave": null,
+      "crew": "5 Marauder Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "100x150",
+      "equipment": [
+        "Hand weapon",
+        "javelins (Marauder Crew only)"
+      ],
+      "specialRules": [
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Impact Hits (D6+1)"
+        },
+        {
+          "name": "Natural Armour (5+)"
+        },
+        {
+          "name": "Mammoth Attacks",
+          "text": "When the War Mammoth attacks, roll on the appropriate following table to determine its action. If no suitable target is in base contact, roll again on the chart until you get another result.\nMAN-SIZED THINGS CHART Use this chart when fighting Infantry, Cavalry, War Beasts or Swarms. D6 Attack Type 1-2 Trample 3-4 Stomp 5     Bellow 6     Pick up and...\nBIG THINGS CHART Use this chart when fighting Monsters, Monstrous Creatures, Monstrous Beasts, Monstrous Infantry, Monstrous Cavalry, Chariots, War Machines, and Shrines. D6 Attack Type 1-2 Butt 3-5 Gore 6     Bellow\n- Trample: A single enemy unit in base contact suffers D6 Strength 7 hits, plus an additional D3 Hits for each rank of five or more models it has.\n- Bellow: Neither the Mammoth nor any unit in contact with it fight if they have not already done so this turn. The Mammoth automatically wins the combat by 3 points. This result has no effect against Animated Constructs.\n- Butt: The Mammoth inflicts one automatic hit against one model in base contact (your choice), causing D3 Strength 7 hits with the Multiple Wounds (D3) special rule\n- Stomp: The Mammoth inflicts 3D6 Hits with its Stomp Attack this turn.\n- Gore: The Mammoth makes D6 attacks against a chosen unit in close combat with the Heroic Killing Blow special rule.\n- Pick up and...: The Mammoth grabs a Character from the target unit (Mammoth player's choice). Roll a D6 to see what unfortunate fate befalls the victim.\nD6    Result 1-2   Throw back into combat: The victim is hurled back into their own unit like a missile. The victim suffers D3 Strength 6 Hits which Ignores Armour saves, and D6 Strength 3 hits are inflicted on their unit (save as normal). 3-4   Hurl: The victim is hurled into an enemy unit within 12\" of the Mammoth – randomly determine which. The victim is removed as a casualty, and the unit takes D6 Strength 3 hits. Unsaved Wounds from these hits count towards the Mammoth's combat result. 5    Eat: The victim model is removed as a casualty, and the Mammoth may immediately recover a single Wound it has lost previously in the game. 6    Squash and grab another: The model is removed as a casualty and the Mammoth then picks another victim. Roll again on this table to see what happens."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light armour",
+          "points": 15,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A War Mammoth has a Line of Sight value of 10."
+      ],
+      "unparsed": [],
+      "raw": "WAR MAMMOTH\nProfile                                          M     WS     BS     S     T     W      I     A     Ld    Points\nWar Mammoth                                      8      3      0     7     6     10     1     *      5     325\nMarauder Crew                                    -      4      3     3     -      -     3     1      7\n\nTROOP TYPE: Monster (Elephantine)\n\nCREW: 5 Marauder Crew (Human)\n\nBASE SIZE: 100x150\n\nEQUIPMENT: Hand weapon, javelins (Marauder Crew only)\n\nSPECIAL RULES: Immunity (Psychology), Impact Hits (D6+1), Natural Armour (5+)\n\n   •   Mammoth Attacks: When the War Mammoth attacks, roll on the appropriate following table to determine its\n       action. If no suitable target is in base contact, roll again on the chart until you get another result.\n\n           MAN-SIZED THINGS CHART\n           Use this chart when fighting Infantry, Cavalry, War Beasts or Swarms.\n           D6 Attack Type\n           1-2 Trample\n           3-4 Stomp\n            5     Bellow\n            6     Pick up and...\n\n           BIG THINGS CHART\n           Use this chart when fighting Monsters, Monstrous Creatures, Monstrous Beasts, Monstrous Infantry,\n           Monstrous Cavalry, Chariots, War Machines, and Shrines.\n           D6 Attack Type\n           1-2 Butt\n           3-5 Gore\n            6     Bellow\n\n       -      Trample: A single enemy unit in base contact suffers D6 Strength 7 hits, plus an additional D3 Hits for\n              each rank of five or more models it has.\n       -      Bellow: Neither the Mammoth nor any unit in contact with it fight if they have not already done so this\n              turn. The Mammoth automatically wins the combat by 3 points. This result has no effect against Animated\n              Constructs.\n       -      Butt: The Mammoth inflicts one automatic hit against one model in base contact (your choice), causing\n              D3 Strength 7 hits with the Multiple Wounds (D3) special rule\n       -      Stomp: The Mammoth inflicts 3D6 Hits with its Stomp Attack this turn.\n       -      Gore: The Mammoth makes D6 attacks against a chosen unit in close combat with the Heroic Killing\n              Blow special rule.\n       -      Pick up and...: The Mammoth grabs a Character from the target unit (Mammoth player's choice). Roll a\n              D6 to see what unfortunate fate befalls the victim.\n\n                D6    Result\n                1-2   Throw back into combat: The victim is hurled back into their own unit like a missile. The\n                      victim suffers D3 Strength 6 Hits which Ignores Armour saves, and D6 Strength 3 hits are\n                      inflicted on their unit (save as normal).\n                3-4   Hurl: The victim is hurled into an enemy unit within 12\" of the Mammoth – randomly\n                      determine which. The victim is removed as a casualty, and the unit takes D6 Strength 3 hits.\n                      Unsaved Wounds from these hits count towards the Mammoth's combat result.\n                 5    Eat: The victim model is removed as a casualty, and the Mammoth may immediately recover a\n                      single Wound it has lost previously in the game.\n                 6    Squash and grab another: The model is removed as a casualty and the Mammoth then picks\n                      another victim. Roll again on this table to see what happens.\n\nOPTIONS:\n  • May take light armour                                                                                  +15 points\n\nNOTES:\n  • A War Mammoth has a Line of Sight value of 10."
+    },
+    {
+      "id": "erik-redaxe",
+      "name": "Erik Redaxe",
+      "category": "SPECIAL CHARACTERS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Erik Redaxe",
+          "M": 4,
+          "WS": 7,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 5,
+          "Ld": 10,
+          "points": 265
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Shield",
+        "medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Saga of the Eternal Warrior (see Sagas)"
+        },
+        {
+          "name": "Saga of the Fearless Leader (see Sagas)"
+        },
+        {
+          "name": "Invocation of Thunder",
+          "text": "Once per game, at the beginning of any of your turns, Erik may call upon the Invocation of Thunder. The effects of the Invocation last until the start of the next Norse turn. All missile fire during this time suffers -l to hit. One enemy unit of your choice suffers D6 Strength 4 hits which Ignores Armour saves."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Battle-Troll",
+            "text": "Magic Weapon. Attacks from this weapon have the Ignores Armour Saves special rule. In addition, it gives Erik a Magical Ward (4+)."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "High King of the Norse",
+      "raw": "ERIK REDAXE\nHigh King of the Norse\nProfile                                               M     WS      BS      S      T     W       I      A     Ld     Points\nErik Redaxe                                           4      7       4      4      4     3       6      5     10      265\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Shield, medium armour\n\nMAGIC ITEMS:\n  • Battle-Troll: Magic Weapon. Attacks from this weapon have the Ignores Armour Saves special rule. In\n         addition, it gives Erik a Magical Ward (4+).\n\nSPECIAL RULES: Blood Rage, Saga of the Eternal Warrior (see Sagas), Saga of the Fearless Leader (see\nSagas)\n     •   Invocation of Thunder: Once per game, at the beginning of any of your turns, Erik may call upon the\n         Invocation of Thunder. The effects of the Invocation last until the start of the next Norse turn. All missile fire\n         during this time suffers -l to hit. One enemy unit of your choice suffers D6 Strength 4 hits which Ignores\n         Armour saves."
+    },
+    {
+      "id": "keorl-thunderhand",
+      "name": "Keorl Thunderhand",
+      "category": "SPECIAL CHARACTERS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Keorl Thunderhand",
+          "M": 4,
+          "WS": 7,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 210
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Saga of the Beastslayer (see Sagas)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Dragonslayer",
+            "text": "Magic Weapon. Dragonslayer gives the wielder +3 to his Strength and the Multiple Wounds (D3) special rule. When used against Dragons, it Wounds on a 2+ and has the Multiple Wounds (D6) special rule. In addition, it causes Fear against Dragons even if they are normally immune to it."
+          },
+          {
+            "name": "Torgrim's Circlet",
+            "text": "Talisman. This item gives Keorl the Immunity (Flaming Attacks) special rule. In addition, any model targeting Keorl or the unit he has joined with a Flaming Attack must roll a D6 for each Hit; on a 4+, the Hit is instead reflected back onto the attacker."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Dragon Slayer, King of the Stormraven Clan",
+      "raw": "KEORL THUNDERHAND\nThe Dragon Slayer, King of the Stormraven Clan\nProfile                                               M     WS      BS      S      T     W       I      A     Ld     Points\nKeorl Thunderhand                                     4      7       4      4      4     3       6      4      9      210\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Medium armour\n\nMAGIC ITEMS:\n  • Dragonslayer: Magic Weapon. Dragonslayer gives the wielder +3 to his Strength and the Multiple Wounds\n         (D3) special rule. When used against Dragons, it Wounds on a 2+ and has the Multiple Wounds (D6) special\n         rule. In addition, it causes Fear against Dragons even if they are normally immune to it.\n     •   Torgrim's Circlet: Talisman. This item gives Keorl the Immunity (Flaming Attacks) special rule. In addition,\n         any model targeting Keorl or the unit he has joined with a Flaming Attack must roll a D6 for each Hit; on a 4+,\n         the Hit is instead reflected back onto the attacker.\n\nSPECIAL RULES: Blood Rage, Saga of the Beastslayer (see Sagas)"
+    },
+    {
+      "id": "floki-lostson",
+      "name": "Floki 'lostson'",
+      "category": "SPECIAL CHARACTERS",
+      "page": 29,
+      "profiles": [
+        {
+          "name": "Flóki 'Lostson'",
+          "M": 4,
+          "WS": 6,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 140
+        },
+        {
+          "name": "Cold One",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Cold One (Saurian)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Light armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Fear"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Stupidity"
+        },
+        {
+          "name": "Fearless",
+          "text": "Flóki 'Lostson' and any unit he joined may re-roll Psychology tests."
+        },
+        {
+          "name": "Warhird of Skeggi",
+          "text": "If your army contains Flóki 'Lostson', you may upgrade one unit of Horsemen to Norse Cold One Riders, gaining the Fear, Natural Armour (6+) and Stupidity special rules. They are mounted on Cold Ones and counts as a Special Unit."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Obsinite Axe",
+            "text": "Magic Item. Great weapon. All attacks made with this weapon have the Ignores Armour Saves special rule."
+          },
+          {
+            "name": "Old Bloodied Cloak",
+            "text": "Magic Armour. Fur Cloak. Lizardmen are subject to Hatred when fighting against Flóki and any unit he joined. Whenever Flóki rolls a 6 To Hit in close combat, he immediately makes another Attack; roll To Hit and To Wound as normal. Attacks generated this way do not generate further Attacks."
+          },
+          {
+            "name": "Gilded Trinket",
+            "text": "Talisman. The Gilded Trinket grants Flóki a Ward save (5+). In addition, he and any unit he has joined has the Forest Strider special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Peerless Adventurer, Descendant of Losteriksson",
+      "raw": "FLOKI 'LOSTSON'\nPeerless Adventurer, Descendant of Losteriksson\nProfile                                            M     WS     BS      S     T     W      I      A     Ld    Points\nFlóki 'Lostson'                                    4      6      4      4     4     2      5      3      8     140\nCold One                                           7      3      0      4     4     1      2      1      3\n\nTROOP TYPE: Cavalry (Special Character, Human)\n\nMOUNT: Cold One (Saurian)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Light armour, shield\n\nMAGIC ITEMS:\n  • Obsinite Axe: Magic Item. Great weapon. All attacks made with this weapon have the Ignores Armour Saves\n         special rule.\n    •    Old Bloodied Cloak: Magic Armour. Fur Cloak. Lizardmen are subject to Hatred when fighting against Flóki\n         and any unit he joined. Whenever Flóki rolls a 6 To Hit in close combat, he immediately makes another Attack;\n         roll To Hit and To Wound as normal. Attacks generated this way do not generate further Attacks.\n    •    Gilded Trinket: Talisman. The Gilded Trinket grants Flóki a Ward save (5+). In addition, he and any unit he\n         has joined has the Forest Strider special rule.\n\nSPECIAL RULES: Blood Rage, Fear, Natural Armour (6+), Stupidity\n  • Fearless: Flóki 'Lostson' and any unit he joined may re-roll Psychology tests.\n  • Warhird of Skeggi: If your army contains Flóki 'Lostson', you may upgrade one unit of Horsemen to Norse\n         Cold One Riders, gaining the Fear, Natural Armour (6+) and Stupidity special rules. They are mounted on Cold\n         Ones and counts as a Special Unit."
+    },
+    {
+      "id": "drenok-johansen",
+      "name": "Drenok Johansen",
+      "category": "SPECIAL CHARACTERS",
+      "page": 30,
+      "profiles": [
+        {
+          "name": "Drenok Johansen",
+          "M": 4,
+          "WS": 6,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 135
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Saga of the Relentless Warrior (see Sagas)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Ice Fang Axe",
+            "text": "Magic Weapon. Great Weapon. The Ice Fang Axe gives Drenok the Armour Piercing (1) and Multiple Wounds (D3) special rule."
+          },
+          {
+            "name": "Sabertusk Tiger Hide",
+            "text": "Magic Armour. Fur cloak. The Sabertusk Tiger Hide gives the wearer the Fear special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Wielder of the Great Axe",
+      "raw": "DRENOK JOHANSEN\nWielder of the Great Axe\nProfile                                             M     WS      BS     S      T     W       I     A     Ld     Points\nDrenok Johansen                                     4      6       4     4      4     2       5     3      8      135\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Light armour\n\nMAGIC ITEMS:\n  • Ice Fang Axe: Magic Weapon. Great Weapon. The Ice Fang Axe gives Drenok the Armour Piercing (1) and\n         Multiple Wounds (D3) special rule.\n     •   Sabertusk Tiger Hide: Magic Armour. Fur cloak. The Sabertusk Tiger Hide gives the wearer the Fear special\n         rule.\n\nSPECIAL RULES: Blood Rage, Saga of the Relentless Warrior (see Sagas)"
+    },
+    {
+      "id": "sigrun-the-proud",
+      "name": "Sigrun the Proud",
+      "category": "SPECIAL CHARACTERS",
+      "page": 30,
+      "profiles": [
+        {
+          "name": "Sigrun the Proud",
+          "M": 4,
+          "WS": 6,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 175
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Saga of the Ever-Vigilant (see Sagas)"
+        },
+        {
+          "name": "Parry (6+)"
+        },
+        {
+          "name": "Defiant",
+          "text": "Sigrun, and any unit of Shieldmaidens that she joins, has the Stubborn special rule."
+        },
+        {
+          "name": "Shield Bash",
+          "text": "For every successful Parry save made by Sigrun, she immediately gets to make an additional Attack back against the model that struck the blow. This attack does not benefit from the effects of her weapon."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Eagle's Talon",
+            "text": "Magic Weapon. Eagle's Talon gives Sigrun the Flaming Attacks and Mighty Blow (2) special rules."
+          },
+          {
+            "name": "Valkmira, Protector's Shield",
+            "text": "Magic Armour. Shield. Any models targeting Sigrun in close combat or with missile attacks must re-roll successful rolls To Hit."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Defiant, She Who Stands Firm",
+      "raw": "SIGRUN THE PROUD\nThe Defiant, She Who Stands Firm\nProfile                                             M     WS      BS     S      T     W       I     A     Ld     Points\nSigrun the Proud                                    4      6       4     4      4     2       6     3      8      175\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Light armour\n\nMAGIC ITEMS:\n  • Eagle's Talon: Magic Weapon. Eagle's Talon gives Sigrun the Flaming Attacks and Mighty Blow (2) special\n         rules.\n     •   Valkmira, Protector's Shield: Magic Armour. Shield. Any models targeting Sigrun in close combat or with\n         missile attacks must re-roll successful rolls To Hit.\n\nSPECIAL RULES: Blood Rage, Saga of the Ever-Vigilant (see Sagas), Parry (6+)\n  • Defiant: Sigrun, and any unit of Shieldmaidens that she joins, has the Stubborn special rule.\n  • Shield Bash: For every successful Parry save made by Sigrun, she immediately gets to make an additional\n         Attack back against the model that struck the blow. This attack does not benefit from the effects of her weapon."
+    },
+    {
+      "id": "njal-troelson",
+      "name": "Njal Troelson",
+      "category": "SPECIAL CHARACTERS",
+      "page": 31,
+      "profiles": [
+        {
+          "name": "Njal Troelson",
+          "M": 4,
+          "WS": 5,
+          "BS": 6,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 155
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Two hand weapons",
+        "throwing axes"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Hatred (Empire)"
+        },
+        {
+          "name": "Saga of the Glorious Hunter (see Sagas)"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Sniper"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Steelbane",
+            "text": "Magic Weapon. Longbow. Attacks made with Steelbane are resolved at Strength 4 with the Killing Blow special rule."
+          },
+          {
+            "name": "Scrimshaw Talisman",
+            "text": "Talisman. The Scrimshaw Talisman grants Njal a Magical Ward (5+), and enemy missile attacks targeted at him or his unit suffer -1 To Hit."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Relentless Strider, The Savage Hunter",
+      "raw": "NJAL TROELSON\nRelentless Strider, The Savage Hunter\nProfile                                               M      WS     BS      S      T     W       I      A     Ld     Points\nNjal Troelson                                         4       5      6      4      4     2       5      3      8      155\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Two hand weapons, throwing axes\n\nMAGIC ITEMS:\n  • Steelbane: Magic Weapon. Longbow. Attacks made with Steelbane are resolved at Strength 4 with the Killing\n          Blow special rule.\n    •     Scrimshaw Talisman: Talisman. The Scrimshaw Talisman grants Njal a Magical Ward (5+), and enemy\n          missile attacks targeted at him or his unit suffer -1 To Hit.\n\nSPECIAL RULES: Blood Rage, Hatred (Empire), Saga of the Glorious Hunter (see Sagas), Scouts, Sniper"
+    },
+    {
+      "id": "jora-and-bjorn",
+      "name": "Jora and Bjorn",
+      "category": "SPECIAL CHARACTERS",
+      "page": 31,
+      "profiles": [
+        {
+          "name": "Jora",
+          "M": 4,
+          "WS": 5,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 85
+        },
+        {
+          "name": "Bjorn",
+          "M": 6,
+          "WS": 6,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": 5,
+          "A": 4,
+          "Ld": 8,
+          "points": 160
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human – Jora",
+        "Special Character",
+        "Werecreature – Bjorn"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25 (Jora), 40x40 or 50x50 (Bjorn)",
+      "equipment": [
+        "Light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage (Jora only)"
+        },
+        {
+          "name": "Frenzy (Bjorn only)"
+        },
+        {
+          "name": "Regeneration (4+) (Bjorn only)"
+        },
+        {
+          "name": "Deep Bond",
+          "text": "Jora and Bjorn must always be in the same unit if they join one. As long as both Jora and Bjorn are alive, they have Immunity (Psychology). Roll a D6 for each Hit Jora suffers, on a 4+, Bjorn steps in to protect her; resolve the Hit against him instead. If Jora is slain, Bjorn becomes Unbreakable. If Bjorn is slain, then Jora becomes Unbreakable and Hates the unit that killed him."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Baernsonling Broadsword",
+            "text": "Jora only. Magic Weapon. Great weapon. Each successful Hit with this weapon is multiplied into 2 Hits."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "Jora and Bjorn may never be the Army General."
+      ],
+      "unparsed": [],
+      "title": "The Maiden and the Bear",
+      "raw": "JORA AND BJORN\nThe Maiden and the Bear\nProfile                                               M      WS     BS      S      T     W       I      A     Ld     Points\nJora                                                  4       5      4      4      4     2       5      3      8       85\nBjorn                                                 6       6      0      5      5     4       5      4      8      160\n\nTROOP TYPE: Infantry (Special Character, Human – Jora), Monstrous Infantry (Special Character, Werecreature –\nBjorn)\n\nBASE SIZE: 20x20 or 25x25 (Jora), 40x40 or 50x50 (Bjorn)\n\nEQUIPMENT: Light armour\n\nMAGIC ITEMS:\n  • Baernsonling Broadsword: Jora only. Magic Weapon. Great weapon. Each successful Hit with this weapon is\n          multiplied into 2 Hits.\n\nSPECIAL RULES: Blood Rage (Jora only), Frenzy (Bjorn only), Regeneration (4+) (Bjorn only)\n  • Deep Bond: Jora and Bjorn must always be in the same unit if they join one. As long as both Jora and Bjorn\n          are alive, they have Immunity (Psychology). Roll a D6 for each Hit Jora suffers, on a 4+, Bjorn steps in to\n          protect her; resolve the Hit against him instead. If Jora is slain, Bjorn becomes Unbreakable. If Bjorn is slain,\n          then Jora becomes Unbreakable and Hates the unit that killed him.\n\nNOTES:\n  • Jora and Bjorn may never be the Army General."
+    },
+    {
+      "id": "sturmjarl",
+      "name": "Sturmjarl",
+      "category": "SPECIAL CHARACTERS",
+      "page": 32,
+      "profiles": [
+        {
+          "name": "Sturmjarl",
+          "M": 4,
+          "WS": 5,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 2,
+          "Ld": 8,
+          "points": 315
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Hymns of Malice",
+          "text": "If Sturmjarl is in a unit with the Blood Rage rule, then the unit is subject to Hatred."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Staff of Storms",
+            "text": "Arcane Item. Staff. Sturmjarl and any unit he joins are treated as if in soft cover. In addition, whenever Sturmjarl casts a magic missile spell, he may re-roll the number of hits caused by the spell."
+          },
+          {
+            "name": "Gift of Tchar",
+            "text": "Arcane Item. Relic. Every time Sturmjarl casts a spell he may use one additional free power dice. If you roll a 1 on this dice, Sturmjarl must immediately pass a Leadership test or suffer a miscast."
+          },
+          {
+            "name": "Ejsgard Runes",
+            "text": "Arcane Item. Relic. Sturmjarl may reroll one failed attempt to dispel a spell once per Magic phase."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "Sturmjarl is a Level 4 Wizard who uses spells from the Lore of Heavens or Shadows.",
+      "notes": [],
+      "unparsed": [],
+      "title": "Shaman Lord of Ejsgard",
+      "raw": "STURMJARL\nShaman Lord of Ejsgard\nProfile                                            M     WS      BS     S      T     W       I     A     Ld     Points\nSturmjarl                                          4      5       3     4      4     3       5     2      8      315\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC: Sturmjarl is a Level 4 Wizard who uses spells from the Lore of Heavens or Shadows.\n\nMAGIC ITEMS:\n  • Staff of Storms: Arcane Item. Staff. Sturmjarl and any unit he joins are treated as if in soft cover. In addition,\n         whenever Sturmjarl casts a magic missile spell, he may re-roll the number of hits caused by the spell.\n     •   Gift of Tchar: Arcane Item. Relic. Every time Sturmjarl casts a spell he may use one additional free power\n         dice. If you roll a 1 on this dice, Sturmjarl must immediately pass a Leadership test or suffer a miscast.\n     •   Ejsgard Runes: Arcane Item. Relic. Sturmjarl may reroll one failed attempt to dispel a spell once per Magic\n         phase.\n\nSPECIAL RULES: Blood Rage\n   • Hymns of Malice: If Sturmjarl is in a unit with the Blood Rage rule, then the unit is subject to Hatred."
+    },
+    {
+      "id": "bragi-sturluson",
+      "name": "Bragi Sturluson",
+      "category": "SPECIAL CHARACTERS",
+      "page": 32,
+      "profiles": [
+        {
+          "name": "Bragi Sturluson",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 130
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Skald (see Skald)"
+        },
+        {
+          "name": "Rune-etched Tongue",
+          "text": "Any Skald song sung by Bragi affects all friendly units within 8\" of him, rather than just his unit."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Loreweaver's Harp",
+            "text": "Magic Weapon. The Loreweaver's Harp fires as a missile weapon with the following profile:\nRange:      Strength:       Special Rules: 18\"            4           Ignores Armour Saves, Multiple Shots (D6), Quick Shot"
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Ever-Skald, Poet of Legends",
+      "raw": "BRAGI STURLUSON\nThe Ever-Skald, Poet of Legends\nProfile                                            M     WS      BS     S      T     W       I     A     Ld     Points\nBragi Sturluson                                    4      4       4     4      4     2       4     2      8      130\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, light armour\n\nMAGIC ITEMS:\n  • Loreweaver's Harp: Magic Weapon. The Loreweaver's Harp fires as a missile weapon with the following\n         profile:\n\n            Range:      Strength:       Special Rules:\n             18\"            4           Ignores Armour Saves, Multiple Shots (D6), Quick Shot\n\nSPECIAL RULES: Blood Rage, Skald (see Skald)\n  • Rune-etched Tongue: Any Skald song sung by Bragi affects all friendly units within 8\" of him, rather than just his\n         unit."
+    },
+    {
+      "id": "the-ravenswyrd",
+      "name": "The Ravenswyrd",
+      "category": "SPECIAL CHARACTERS",
+      "page": 33,
+      "profiles": [
+        {
+          "name": "Ravenswyrd",
+          "M": 4,
+          "WS": 7,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 10,
+          "points": 145
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Fur cloak"
+      ],
+      "specialRules": [
+        {
+          "name": "Ambushers"
+        },
+        {
+          "name": "Blood Rage"
+        },
+        {
+          "name": "Unbreakable"
+        },
+        {
+          "name": "The Ravens",
+          "text": "Each of the two Ravens gives the Ravenswyrd an additional Attack that are resolved at Weapon Skill 3 and Strength 3. These attacks do not benefit from any bonuses or Magic Weapons.\nIf the Ravenswyrd is wounded, roll a D6 for each wound suffered. On a 2+, the Ravenswyrd may ignore the wound and reduce his Strength, Toughness or Attacks by 1 instead.\nIn addition, roll a D6 at beginning of the Norse turn. On a roll of a 6 the Ravenswyrd may increase his Strength, Toughness or Attacks by 1. This increase may not take it above the Ravenwyrd's starting characteristics."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Gram and Balmung",
+            "text": "Magic Weapon. Two hand weapons. Gram gives the Ravenswyrd the Always Strikes First special rule, and Balmung gives him the Armour Piercing (1) and Mighty Blow (1) special rules."
+          },
+          {
+            "name": "Helm of the Norns",
+            "text": "Magic Armour. This armour gives the Ravenswyrd a 6+ armour save. Any missile attacks targeting him suffer -1 To Hit."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "The Ravenswyrd may never be the Army General."
+      ],
+      "unparsed": [],
+      "title": "Chosen of the Gods",
+      "raw": "THE RAVENSWYRD\nChosen of the Gods\nProfile                                           M     WS      BS     S      T     W       I     A     Ld       Points\nRavenswyrd                                        4      7       5     4      4     2       6     3     10        145\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Fur cloak\n\nMAGIC ITEMS:\n  • Gram and Balmung: Magic Weapon. Two hand weapons. Gram gives the Ravenswyrd the Always Strikes\n       First special rule, and Balmung gives him the Armour Piercing (1) and Mighty Blow (1) special rules.\n   •   Helm of the Norns: Magic Armour. This armour gives the Ravenswyrd a 6+ armour save. Any missile attacks\n       targeting him suffer -1 To Hit.\n\nSPECIAL RULES: Ambushers, Blood Rage, Unbreakable\n  • The Ravens: Each of the two Ravens gives the Ravenswyrd an additional Attack that are resolved at Weapon\n       Skill 3 and Strength 3. These attacks do not benefit from any bonuses or Magic Weapons.\n\n       If the Ravenswyrd is wounded, roll a D6 for each wound suffered. On a 2+, the Ravenswyrd may ignore the\n       wound and reduce his Strength, Toughness or Attacks by 1 instead.\n\n       In addition, roll a D6 at beginning of the Norse turn. On a roll of a 6 the Ravenswyrd may increase his\n       Strength, Toughness or Attacks by 1. This increase may not take it above the Ravenwyrd's starting\n       characteristics.\n\nNOTES:\n  • The Ravenswyrd may never be the Army General."
+    },
+    {
+      "id": "fenrir-wolfclaw",
+      "name": "Fenrir Wolfclaw",
+      "category": "SPECIAL CHARACTERS",
+      "page": 34,
+      "profiles": [
+        {
+          "name": "Fenrir Wolfclaw",
+          "M": 7,
+          "WS": 7,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": 6,
+          "A": 5,
+          "Ld": 9,
+          "points": 235
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Special Character",
+        "Werecreature"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Regeneration (5+)"
+        },
+        {
+          "name": "King of the Wolfkin",
+          "text": "If Fenrir is your Army General, Ulfwerenar counts as Core Units instead of Special Units. In addition, all friendly units of Ulfwerenar and Skin Wolves within 12\" of Fenrir may re-roll their charge distance results (including Counter-charges)."
+        },
+        {
+          "name": "Tormented Mind",
+          "text": "At the start of each of your turns, Fenrir must take a Leadership test. If passed, Fenrir retains control over his mind and acts as normal this turn. If failed, he will automatically fail any Berserk Rage test he is required to make this turn, but he may also re-roll all failed rolls To Hit in close combat."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Runic Shackles",
+            "text": "Talisman. The Runic Shackles grant Fenrir a Magical Ward (6+) and the Magic Resistance (2) special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Shackled King, First Among the Werekin",
+      "raw": "FENRIR WOLFCLAW\nThe Shackled King, First Among the Werekin\nProfile                                              M     WS      BS      S      T     W       I     A      Ld    Points\nFenrir Wolfclaw                                      7      7       0      5      5     5       6     5       9     235\n\nTROOP TYPE: Monstrous Infantry (Special Character, Werecreature)\n\nBASE SIZE: 40x40 or 50x50\n\nMAGIC ITEMS:\n  • Runic Shackles: Talisman. The Runic Shackles grant Fenrir a Magical Ward (6+) and the Magic Resistance\n         (2) special rule.\n\nSPECIAL RULES: Frenzy, Regeneration (5+)\n   • King of the Wolfkin: If Fenrir is your Army General, Ulfwerenar counts as Core Units instead of Special\n         Units. In addition, all friendly units of Ulfwerenar and Skin Wolves within 12\" of Fenrir may re-roll their\n         charge distance results (including Counter-charges).\n     •   Tormented Mind: At the start of each of your turns, Fenrir must take a Leadership test. If passed, Fenrir\n         retains control over his mind and acts as normal this turn. If failed, he will automatically fail any Berserk Rage\n         test he is required to make this turn, but he may also re-roll all failed rolls To Hit in close combat."
+    },
+    {
+      "id": "styrmir-rimefrost",
+      "name": "Styrmir Rimefrost",
+      "category": "SPECIAL CHARACTERS",
+      "page": 34,
+      "profiles": [
+        {
+          "name": "Styrmir Rimefrost",
+          "M": 6,
+          "WS": 6,
+          "BS": 3,
+          "S": 7,
+          "T": 6,
+          "W": 7,
+          "I": 3,
+          "A": 6,
+          "Ld": 10,
+          "points": 460
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Special Character",
+        "Giant"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50, 50x75 or 100x100",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Ice Breath"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Ice Breath",
+          "text": "Ice Breath is a Breath Weapon Attack. Hits are resolved at Strength 4 with the Ignores Armour saves and Ice Attacks special rule."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Rixbrand",
+            "text": "Magic Weapon. Great weapon. Rixbrand gives Styrmir the Heroic Killing Blow and Ice Attacks special rules."
+          },
+          {
+            "name": "Glacier Plates",
+            "text": "Magic Armour. Heavy armour. The Glacier Plates gives Styrmir a Magical Ward (4+) against all missile attacks."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "King of the Frost Giants",
+      "raw": "STYRMIR RIMEFROST\nKing of the Frost Giants\nProfile                                              M     WS      BS      S      T     W       I     A      Ld    Points\nStyrmir Rimefrost                                    6      6       3      7      6     7       3     6      10     460\n\nTROOP TYPE: Monster (Special Character, Giant)\n\nBASE SIZE: 50x50, 50x75 or 100x100\n\nMAGIC ITEMS:\n  • Rixbrand: Magic Weapon. Great weapon. Rixbrand gives Styrmir the Heroic Killing Blow and Ice Attacks\n         special rules.\n     •   Glacier Plates: Magic Armour. Heavy armour. The Glacier Plates gives Styrmir a Magical Ward (4+) against\n         all missile attacks.\n\nSPECIAL RULES: Ice Breath, Immunity (Psychology), Stubborn\n   • Ice Breath: Ice Breath is a Breath Weapon Attack. Hits are resolved at Strength 4 with the Ignores Armour\n         saves and Ice Attacks special rule."
+    }
+  ]
+}

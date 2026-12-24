@@ -1,0 +1,751 @@
+[
+ {
+  "name": "Relic Sword",
+  "points": 20,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Attacks made with the Relic Sword will always wound on a 3+, unless they would normally need a lower result."
+ },
+ {
+  "name": "Sword of Fortitude",
+  "points": 20,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "The character, and any unit they are with, gains the Immunity (Psychology) special rule."
+ },
+ {
+  "name": "Blade of Sea Gold",
+  "points": 15,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A character using this blade gains the Armour Piercing (3) special rule."
+ },
+ {
+  "name": "Shrieking Blade",
+  "points": 15,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "The wielder of the Shrieking Blade causes Fear."
+ },
+ {
+  "name": "Sword of Battle",
+  "points": 15,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A character using this blade gains +1 on their Attacks characteristic."
+ },
+ {
+  "name": "Sword of Might",
+  "points": 15,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Close combat attacks made with this sword are resolved at +1 Strength."
+ },
+ {
+  "name": "Sword of Striking",
+  "points": 15,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Attacks made with the Sword of Striking receive a +1 bonus to hit."
+ },
+ {
+  "name": "Berserker Sword",
+  "points": 10,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "The bearer has the Frenzy special rule and can never lose their Frenzy."
+ },
+ {
+  "name": "Blade of Slicing",
+  "points": 10,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A character using this blade gains the Armour Piercing (2) special rule."
+ },
+ {
+  "name": "Venom Sword",
+  "points": 10,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Attacks made with the Venom Sword have the Poisoned Attacks special rule."
+ },
+ {
+  "name": "Biting Blade",
+  "points": 5,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A character using this blade gains the Armour Piercing (1) special rule."
+ },
+ {
+  "name": "Tormentor Sword",
+  "points": 5,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A monster or character that suffers an unsaved wound from the Tormentor Sword has the Stupidity special rule for the rest of the game."
+ },
+ {
+  "name": "Warrior Bane",
+  "points": 5,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A monster or character that suffers an unsaved wound from the Warrior Bane permanently loses one Attack for each unsaved wound (to a minimum of 1 Attack)."
+ },
+ {
+  "name": "Dragon Blade",
+  "points": 70,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Any successful To Hit rolls in close combat with this sword are multiplied into 2 Hits."
+ },
+ {
+  "name": "Giant Blade",
+  "points": 45,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Close combat attacks made with this sword are resolved at +3 Strength."
+ },
+ {
+  "name": "Sword of Bloodshed",
+  "points": 45,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A character using this blade gains +3 on their Attacks characteristic."
+ },
+ {
+  "name": "Ogre Blade",
+  "points": 30,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Close combat attacks made with this sword are resolved at +2 Strength."
+ },
+ {
+  "name": "Sword of Anti-Heroes",
+  "points": 30,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "The bearer has +1 Strength and +1 Attack for every enemy character in base contact with them or their unit. These bonuses are calculated at the start of each round of close combat and last until its end."
+ },
+ {
+  "name": "Sword of Strife",
+  "points": 30,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A character using this blade gains +2 on their Attacks characteristic."
+ },
+ {
+  "name": "Fencer's Blades",
+  "points": 25,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Two hand weapons. The bearer has Weapon Skill 10."
+ },
+ {
+  "name": "Obsidian Blade",
+  "points": 25,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Close combat attacks made with this sword have the Ignores Armour saves special rule."
+ },
+ {
+  "name": "Sword of Swift Slaying",
+  "points": 25,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "A character using this sword gains the Always Strikes First special rule."
+ },
+ {
+  "name": "Bone Blade",
+  "points": 20,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "Attacks made with the Bone Blade have the Multiple Wounds (D3) special rule."
+ },
+ {
+  "name": "Parrying Blade",
+  "points": 20,
+  "category": "Magic Weapon",
+  "page": 95,
+  "text": "The character wielding this blade gains the Parry (5+) special rule."
+ },
+ {
+  "name": "Armour of Destiny",
+  "points": 50,
+  "category": "Magic Armour",
+  "page": 95,
+  "text": "Heavy armour. The Armour of Destiny grants the wearer a Ward save (4+)."
+ },
+ {
+  "name": "Armour of Fortune",
+  "points": 35,
+  "category": "Magic Armour",
+  "page": 95,
+  "text": "Medium armour. The Armour of Fortune grants the wearer a Ward save (5+)."
+ },
+ {
+  "name": "Armour of Resilience",
+  "points": 30,
+  "category": "Magic Armour",
+  "page": 95,
+  "text": "Heavy armour. The Armour of Resilience grants the wearer +1 to their Toughness characteristic."
+ },
+ {
+  "name": "Trickster's Helm",
+  "points": 30,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "Model on foot only. The helmet gives the wearer a 6+ armour save. Any successful roll to wound made against the wearer of the Trickster's Helm must be rerolled."
+ },
+ {
+  "name": "Armour of Silvered Steel",
+  "points": 25,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "Heavy armour. The Armour of Silvered Steel grants its wearer a 2+ armour save that cannot be improved by any means."
+ },
+ {
+  "name": "Glittering Scales",
+  "points": 25,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "Light armour. Enemies suffer a -1 to hit penalty when attempting to strike the wearer in close combat."
+ },
+ {
+  "name": "Gambler's Armour",
+  "points": 20,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "Light armour. The Gambler's Armour grants the wearer a Ward Save (6+)."
+ },
+ {
+  "name": "Helm of Discord",
+  "points": 20,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "The helmet gives the wearer a 6+ armour save. In addition, at the start of each Close Combat phase, choose an enemy character in base contact with the bearer or his unit. That character must immediately take a Leadership test. If the test is failed, the character succumbs to the helm's sibilant whispers of malice and jealousy. In this Close Combat phase, the victim cannot make attacks and is hit automatically."
+ },
+ {
+  "name": "Shield of Ptolos",
+  "points": 20,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "Shield. The bearer has a 1+ armour save against shooting attacks."
+ },
+ {
+  "name": "Spellshield",
+  "points": 15,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "Shield. The bearer gains Magic Resistance (1)."
+ },
+ {
+  "name": "Dragonhelm",
+  "points": 10,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "The helmet gives the wearer a 6+ armour save. The wearer has the Immunity (Flaming Attacks) special rule."
+ },
+ {
+  "name": "Enchanted Shield",
+  "points": 10,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "Shield. The bearer gains +2 to their armour save, rather than +1 that a normal shield would give."
+ },
+ {
+  "name": "Charmed Shield",
+  "points": 5,
+  "category": "Magic Armour",
+  "page": 96,
+  "text": "Shield. One use only. The first hit suffered by the bearer of the Charmed Shield is ignored on a roll of 2+."
+ },
+ {
+  "name": "Talisman of Preservation",
+  "points": 45,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The Talisman of Preservation grants the bearer a Ward save (4+)."
+ },
+ {
+  "name": "Obsidian Lodestone",
+  "points": 30,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The Obsidian Lodestone grants Magic Resistance (3)."
+ },
+ {
+  "name": "Talisman of Endurance",
+  "points": 30,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The Talisman of Endurance grants the bearer a Ward save (5+)."
+ },
+ {
+  "name": "Dawnstone",
+  "points": 25,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The bearer re-rolls failed armour saves."
+ },
+ {
+  "name": "Obsidian Amulet",
+  "points": 20,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The Obsidian Amulet grants the bearer Magic Resistance (2)."
+ },
+ {
+  "name": "Opal Amulet",
+  "points": 15,
+  "category": "Talisman",
+  "page": 96,
+  "text": "One use only. The Opal Amulet bestows a Ward Save (2+) against the first unsaved wound suffered by the bearer, after which its power fades and it cannot be used again during the game."
+ },
+ {
+  "name": "Talisman of Protection",
+  "points": 15,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The Talisman of Protection grants the bearer a Ward save (6+)."
+ },
+ {
+  "name": "Obsidian Trinket",
+  "points": 10,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The Obsidian Trinket grants Magic Resistance (1)."
+ },
+ {
+  "name": "Seed of Rebirth",
+  "points": 10,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The bearer of the Seed of Rebirth has the Regeneration (6+) special rule."
+ },
+ {
+  "name": "Dragonbane Gem",
+  "points": 5,
+  "category": "Talisman",
+  "page": 96,
+  "text": "The bearer of the Dragonbane Gem has the Immunity (Flaming Attacks) special rule."
+ },
+ {
+  "name": "Lucky Trinket",
+  "points": 5,
+  "category": "Talisman",
+  "page": 96,
+  "text": "One use only. The Lucky Trinket allows the bearer to re-roll a single failed armour or Ward save."
+ },
+ {
+  "name": "Channeling Staff",
+  "points": 40,
+  "category": "Arcane Item",
+  "page": 96,
+  "text": "The Wizard adds +1 to all of their channelling attempts."
+ },
+ {
+  "name": "Destroy Magic Scroll",
+  "points": 35,
+  "category": "Arcane Item",
+  "page": 96,
+  "text": "One use only. When an enemy cast a spell, the bearer may immediately counter its effects by reading the Destroy Magic Scroll to release the spell written upon it instead of attempting to dispel the spell by using dispel dice. This gives them 6 free dispel dice to attempt to dispel the spell, which cannot be combined with any other dispel dice (Ultimate Power applies as normal). In addition, roll a D6. On a 4+, the spell is destroyed and the enemy caster loses access to the spell for the rest of the game (note that this has no effect on Innate Bound spells)."
+ },
+ {
+  "name": "Feedback Scroll",
+  "points": 35,
+  "category": "Arcane Item",
+  "page": 96,
+  "text": "One use only. When an enemy spell has been cast, a Wizard who has a Feedback Scroll can read it instead of attempting to dispel the spell. The spell is cast as normal, but, after the spell has been resolved, roll a dice for every dice used to cast the spell. The casting Wizard suffer 1 Wound which Ignores Armour Saves for every result of 5+ rolled."
+ },
+ {
+  "name": "Sivejir's Hex Scroll",
+  "points": 35,
+  "category": "Arcane Item",
+  "page": 96,
+  "text": "One use only. When an enemy spell has been cast, a Wizard who has a Hex Scroll can read it instead of attempting to dispel the spell. The spell is cast as normal, but a portion of the spell's energy is transformed and redirected at the caster. The enemy wizard can resist the spell's effects by rolling equal to or under his wizard level on a D6. If he fails, an amphibian transformation takes hold and he becomes a small, slimy toad! Whilst transformed, the wizard cannot channel or cast spells, all of his magic items and mundane equipment (armour, weapons, etc.) temporarily stop working and all of his characteristics are reduced to 1 (except for his wounds, which are unaffected). His controlling player can roll a D6 at the start of each of his subsequent magic phases; the spell dissipates on a roll of 4+ and the wizard returns to his normal form (but still attempts to eat flies for several days afterward)."
+ },
+ {
+  "name": "Rod of Power",
+  "points": 30,
+  "category": "Arcane Item",
+  "page": 96,
+  "text": "At the end of each magic phase (yours and enemy's), you can save up to three unused power/dispel dice from the pool and store them in the rod. At the beginning of each successive magic phase (yours and enemy's), roll a dice. If the result is equal or higher to the number of dice stored, add them to the power/dispel dice pool, if the result is lower than the number of dice stored, they are lost."
+ },
+ {
+  "name": "Dispel Scroll",
+  "points": 25,
+  "category": "Arcane Item",
+  "page": 96,
+  "text": "One use only. When an enemy spell has been cast, a wizard who has a dispel scroll can read it instead of attempting to dispel the spell by using dispel dice. This gives them 6 free dispel dice to attempt to dispel the spell, which cannot be combined with any other dispel dice (Ultimate Power applies as normal). This may also be used to dispel spells that Remains in Play."
+ },
+ {
+  "name": "The Mystic Shield of Brag",
+  "points": 25,
+  "category": "Arcane Item",
+  "page": 96,
+  "text": "One use only. The Mystic Shield of Brag may be used against any enemy spell that directly targets any friendly unit. The enemy spell has no effect."
+ },
+ {
+  "name": "Scroll of Leeching",
+  "points": 25,
+  "category": "Arcane Item",
+  "page": 96,
+  "text": "One use only. When an enemy spell has been cast, a Wizard who has a Scroll of Leeching can read it instead of attempting to dispel the spell. The spell is cast as normal, but, after the spell has been resolved, the bearer of the scroll adds a number of dispel dice to his pool equal to the number of dice used to cast the spell."
+ },
+ {
+  "name": "Book of Ashur",
+  "points": 20,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "The Wizard gains the Loremaster special rule."
+ },
+ {
+  "name": "Spell Familiar",
+  "points": 10,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "The Wizard knows one additional spell from those normally allowed to them."
+ },
+ {
+  "name": "Wizard's Staff",
+  "points": 10,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "The Wizard's Staff allows the bearer to use one more dice than they are normally allowed to when casting a spell (eg, a Wizard that can normally use up to two dice to cast spells will be able to use up to three dice)."
+ },
+ {
+  "name": "Mystic Maze",
+  "points": 20,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. The Mystic Maze may be used against any enemy spell that directly targets any friendly unit. Roll 3D6 measured from the centre of the unit; this is the distance the spell scatters in a random direction. Should the spell end up on another unit, this unit will become the target of the spell; otherwise the spell has no effect."
+ },
+ {
+  "name": "Power Familiar",
+  "points": 20,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "The Familiar adds one Power Dice in each of your Magic phases. Only the owner may use this power dice."
+ },
+ {
+  "name": "Sceptre of Stability",
+  "points": 20,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "The bearer gains a +1 bonus to the result of their spell dispelling attempts."
+ },
+ {
+  "name": "Fozzriks Folding Fortress",
+  "points": 100,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "After deployment zones have been agreed, but before the armies have been deployed, place a watchtower building no more than 10x10 cm in base size in your deployment zone to represent the Folding Fortress. This is treated as a standard building. If you do not have a suitable building to place, you cannot use Fozzrik's Folding Fortress."
+ },
+ {
+  "name": "Trickster's Shard",
+  "points": 20,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. Declare you are using this item at the start of one of your magic phases. For the duration of the phase, when one of the bearer's spells is dispelled by an enemy wizard, roll a D6. On a 4+, that wizard suffers a wound with no armour saves allowed."
+ },
+ {
+  "name": "Wizarding Hat",
+  "points": 50,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "The wearer is treated as being a Level 2 Wizard who can use a randomly chosen spell lore from any of the Eight Lores of Magic at the start of the game. However, they also have the Stupidity special rule. Note that they may not choose any Arcane Items."
+ },
+ {
+  "name": "Wand of Jet",
+  "points": 20,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "The bearer gains a +1 bonus to the result of their spell casting attempts."
+ },
+ {
+  "name": "Crown of Command",
+  "points": 40,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "The Crown of Command gives the bearer and any unit they join the Stubborn special rule for as long as the bearer remains with the unit."
+ },
+ {
+  "name": "Earthing Rod",
+  "points": 15,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. If the wizard rolls on the miscast table they can choose to re-roll the result."
+ },
+ {
+  "name": "Forbidden Rod",
+  "points": 15,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. The Forbidden Rod adds +D6 dice to the power pool at the start of the caster's own magic phase, but also inflicts 1 Wound which Ignores Armour Saves on the bearer."
+ },
+ {
+  "name": "Hypnotic Eye Scroll",
+  "points": 15,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. The Hypnotic Eye Scroll can be used whenever an enemy wizard successfully casts a spell instead of attempting to dispel. The casting wizard must pass a Leadership test; if failed, you may choose the target of the spell just as if you had cast the spell yourself. If no target can be chosen, the spell has no effect. Note that the spell is still cast from the original Wizard as normal."
+ },
+ {
+  "name": "Power Scroll",
+  "points": 15,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. A Power Scroll can be used when the Wizard makes a casting attempt. During that casting attempt, any roll of a double (except 1's) counts as a 6 for the purpose of resolving Ultimate Power."
+ },
+ {
+  "name": "The Gem of Taranto",
+  "points": 10,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. The Gem of Taranto can be used whenever you successfully dispel an enemy spell (except Bound Spells). The bearer of the Gem will be able to cast the spell themselves (limited by their Wizard level as normal) for the remainder of the game, even if it is from a lore not normally available to them."
+ },
+ {
+  "name": "Luckstone",
+  "points": 10,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. The bearer can re-roll all of the dice rolled to cast or dispel a spell. This can effectively cancel a miscast result, and cause Ultimate Power or a miscast."
+ },
+ {
+  "name": "Power Stone",
+  "points": 10,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. The Wizard can declare that they are using the power stone immediately before casting a spell. If they do so, +D3 dice are added to the power dice that they are going to roll (you still need to roll at least one dice from the power pool)."
+ },
+ {
+  "name": "Scroll of Shielding",
+  "points": 10,
+  "category": "Arcane Item",
+  "page": 97,
+  "text": "One use only. When an enemy spell has been cast, a Wizard who has a Scroll of Shielding can read it instead of attempting to dispel the spell. The spell is cast as normal, but the target of the spell is granted Magic Resistance (3) against the spell."
+ },
+ {
+  "name": "Ruby Ring of Ruin",
+  "points": 35,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "Bound spell, Power level 4. The Ruby Ring of Ruin contains the Fireball spell from the Lore of Fire."
+ },
+ {
+  "name": "Lifestone of Ashraaz",
+  "points": 30,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "One use only. The Lifestone of Ashraaz can be used at the start of any close combat phase. The bearer can swap his current number Wounds with the current number of Wounds of any one enemy model in base contact. The effect lasts the remainder of the game."
+ },
+ {
+  "name": "Orb of Thunder",
+  "points": 30,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "Bound Spell, Power Level 4. Remains in play. The Orb of Thunder contains a hex spell that effects all models with the Fly special rule. When cast, no models may use their Fly special rule and must move on the ground at their normal Movement rate."
+ },
+ {
+  "name": "Arabyan Carpet",
+  "points": 25,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "Infantry models on foot only. The owner of this magical carpet has the Fly (10) special rule. However, they cannot join units."
+ },
+ {
+  "name": "Healing Potion",
+  "points": 25,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "One use only. The Healing Potion can be drunk at the start of the controlling player's turn. The model immediately recovers D3 Wounds (ignoring any additional Wounds from mounts) up to their starting value."
+ },
+ {
+  "name": "The Other Trickster's Shard",
+  "points": 25,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "The bearer, and all units in base contact with them (friend and foe) must re-roll successful ward saves."
+ },
+ {
+  "name": "The Terrifying Mask of Eee!",
+  "points": 25,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "The wearer of this mask causes Terror. However, other models can never use their Leadership."
+ },
+ {
+  "name": "Boots of Flight",
+  "points": 20,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "Model on foot only. The Boots of Flight gives the wearer Movement 10 as well as the Strider and Swiftstride special rules."
+ },
+ {
+  "name": "Potion of Speed",
+  "points": 10,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "One use only. The Potion of Speed can be drunk at the start of any phase. The character gains +D3 Attacks until the end of the turn."
+ },
+ {
+  "name": "Potion of Strength",
+  "points": 10,
+  "category": "Enchanted Item",
+  "page": 97,
+  "text": "One use only. The Potion of Strength can be drunk at the start of any phase. The character gains +D3 Strength until the end of the turn."
+ },
+ {
+  "name": "Potion of Toughness",
+  "points": 10,
+  "category": "Enchanted Item",
+  "page": 98,
+  "text": "One use only. The Potion of Toughness can be drunk at the start of any phase. The character gains +D3 Toughness until the end of the turn."
+ },
+ {
+  "name": "Lichbone Pennant",
+  "points": 10,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains the Magic Resistance (1) special rule."
+ },
+ {
+  "name": "Banner of Duty",
+  "points": 5,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains +1 to their Leadership when taking Rally tests."
+ },
+ {
+  "name": "Ironcurse Icon",
+  "points": 5,
+  "category": "Enchanted Item",
+  "page": 98,
+  "text": "The character (and any unit they are with) gain a Ward Save (6+) against war machine weapons."
+ },
+ {
+  "name": "Gleaming Pennant",
+  "points": 5,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "One use only. A unit with this magic standard can re-roll its first failed Leadership test."
+ },
+ {
+  "name": "Warrior Familiar",
+  "points": 5,
+  "category": "Enchanted Item",
+  "page": 98,
+  "text": "The model gains an additional Strength 3 Attack. This does not benefit from any weapon used by the character. You may still take another Enchanted Item in addition to the Warrior Familiar, and it also does not count against the maximum points limit of magic items normally allowed for the character."
+ },
+ {
+  "name": "Scarecrow Banner",
+  "points": 5,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard causes Fear in models with the Fly special rule."
+ },
+ {
+  "name": "Battle Banner",
+  "points": 70,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard adds +D6 to combat resolution, rolled each time it is used."
+ },
+ {
+  "name": "Banner of Might",
+  "points": 55,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains +1 To Hit in the first round of close combat."
+ },
+ {
+  "name": "Banner of Defiance",
+  "points": 50,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this standard gains the Stubborn special rule."
+ },
+ {
+  "name": "Wailing Banner",
+  "points": 50,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard causes Terror in its enemies."
+ },
+ {
+  "name": "Rampager's Standard",
+  "points": 35,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard can re-roll its charge distance dice."
+ },
+ {
+  "name": "Razor Standard",
+  "points": 30,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains the Armour Piercing (1) special rule."
+ },
+ {
+  "name": "Ranger's Standard",
+  "points": 25,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains the Strider special rule. If the unit is riding a mount, the mount benefit from the Strider special rule as well."
+ },
+ {
+  "name": "Standard of Shielding",
+  "points": 25,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains a Ward save (6+) against missile attacks."
+ },
+ {
+  "name": "Banner of Swiftness",
+  "points": 20,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains the Swiftstride special rule."
+ },
+ {
+  "name": "Banner of Valour",
+  "points": 20,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains the Immunity (Panic) special rule."
+ },
+ {
+  "name": "Standard of Arcane Warding",
+  "points": 20,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains the Magic Resistance (2) special rule."
+ },
+ {
+  "name": "War Banner",
+  "points": 20,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard adds +1 to combat resolution."
+ },
+ {
+  "name": "Banner of Courage",
+  "points": 15,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard re-roll failed Break tests."
+ },
+ {
+  "name": "Standard of Discipline",
+  "points": 15,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard has +1 Leadership, but cannot use the General's Inspiring Presence special rule. If the General joins this unit, other units using their Inspiring Presence does not benefit from the +1 Leadership."
+ },
+ {
+  "name": "Banner of Eternal Flame",
+  "points": 10,
+  "category": "Magic Standard",
+  "page": 98,
+  "text": "A unit with this magic standard gains the Flaming Attacks special rule."
+ }
+]

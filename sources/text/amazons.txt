@@ -1,0 +1,1189 @@
+SOURCE: Warhammer - Amazons 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+AMAZONS
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                SPECIAL UNITS .............................................................. 14
+MAGIC ITEMS.................................................................... 4            Piranha Warriors ................................................ 14
+       Magic Weapons ....................................................4                   Eagle Warriors ................................................... 15
+       Magic Armour ......................................................4                  Jaguar Warriors .................................................. 16
+       Talismans .............................................................4              Python Warriors ................................................. 16
+       Arcane Items ........................................................5                Culchan Riders .................................................. 17
+       Enchanted Items ...................................................5                  Cold One Riders ................................................ 18
+       Magic Standards ...................................................5                  Terradon Riders ................................................. 19
+CHARACTERS ...................................................................6              Gorols ................................................................ 19
+       Matriarchs ............................................................6      RARE UNITS ......................................................................20
+       Serpent Priestesses ...............................................7                  Serpent Guard .................................................... 20
+CHARACTER MOUNTS ............................................... 8                           Bolt Thrower ..................................................... 21
+                                                                                             Ancient Sentinels ............................................... 21
+       Jaguar ...................................................................8           Stegadon ............................................................ 22
+       Culchan ................................................................8             Amaxon Swamp Python .................................... 23
+       Cold One ..............................................................8              Avatar of Rigg ................................................... 23
+       Terradon ...............................................................9
+       Great Wyrm ..........................................................9        SPECIAL CHARACTERS ........................................... 24
+CORE UNITS..................................................................... 10           Thalestris ........................................................... 24
+                                                                                             Azura ................................................................. 24
+       Warriors ..............................................................10             Melandra Hawkeye............................................ 25
+       Archers ...............................................................10             Penthesilea ......................................................... 25
+       Skirmishers......................................................... 11               Lysippe .............................................................. 26
+       Huntresses ..........................................................12               Lwaxana ............................................................ 27
+       Jaguar Hunting Pack ..........................................12
+       Snake Swarms ....................................................13           CREDITS ............................................................................. 28
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+This section of the book describes all the different units   KOKA
+used in an Amazon army, along with any rules                 Models with this upgrade gain the Frenzy special rule,
+necessary to use them in your games of Warhammer.            and they do not lose Frenzy by losing a round of
+Where a model has a special rule that is explained in        combat.
+the Warhammer rulebook, only the name of that rule is
+given. If a model has a special rule that is unique to it,   CLAW OF THE OLD ONES
+that rule is detailed alongside its description. However,    Claws of the Old Ones have the following profile:
+there are a number of commonly recurring ‘army
+special rules’ that apply to several Amazon units, and         Range:      Strength:      Special Rules:
+these are detailed here.                                       Combat         +1          Armour Piercing (2),
+                                                                                          Magical Attacks
+SACRIFICIAL HUNT
+All models with this special rule may re-roll the            PAIRED CLAWS OF THE OLD ONES
+distance they pursue a broken enemy from combat.             Paired Claws of the Old Ones have the following
+                                                             profile:
+GUERRILLA WARFARE
+The following applies to models with this special rule:        Range:      Strength:      Special Rules:
+                                                               Combat         +1          Armour Piercing (2),
+Serpent's Strike                                                                          Magical Attacks,
+Models with this rule gain the Devastating Charge                                         Requires Two Hands,
+special rule. In any turn in which they successfully                                      Parry (6+)
+charge an enemy unit in the flank or rear, they may re-
+roll 1's To Hit and To Wound.                                A model with paired Claws of the Old Ones gains +1
+                                                             Attack.
+Predator's Feint
+In the first round of close combat in which a unit with      SUN GAUNTLET
+this special rule does not win the combat or the enemy       Sun Gauntlets have the following profile:
+passes their Break test, it may choose to disengage
+from combat instead of taking a Break test or making a         Range:      Strength:      Special Rules:
+combat reform. Units affected by Frenzy cannot                  12"            4          Armour Piercing (2),
+attempt to disengage from combat.                                                         Magical Attacks,
+                                                                                          March & Shoot,
+If the unit chooses to disengage, it makes a Flee move                                    Quick Shot
+as if it had broken from combat. However, this does not
+cause Panic for breaking within 6" of friendly units.        SUNSTAFF
+The enemy unit may only choose to pursue if they won         Sunstaffs have the following profile:
+the combat.
+                                                               Range:      Strength:      Special Rules:
+In addition, whenever a unit with this rule chooses Flee        24"            4          Armour Piercing (2),
+as a charge reaction or to disengage from combat, it                                      Magical Attacks
+gains the Swiftstride special rule.
+                                                             AMULET OF THE MOON
+Hunter's Step                                                All missile and close combat attacks targeting a model
+Unless it charged, marched or fled during the                with an Amulet of the Moon suffer -1 to Hit.
+Movement phase of its turn, a unit with the Fast
+Cavalry or Skirmishers special rules armed with              ENCHANTED CHARMS
+missile weapons may move up to its Movement value
+                                                             A model with Enchanted Charms has the Magical Ward
+directly backwards after resolving its missile attacks in
+                                                             (6+) and Magic Resistance (1) special rules.
+its Shooting phase. This counts as Moving & Shooting.
+
+
+
+
+                                                                                                                  3
+
+=== PAGE 4 ===
+                                MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Amazons.
+These may be used in addition to the magic items found in the Warhammer rulebook.
+
+             MAGIC WEAPONS                                  MOONBLADE                                       20 points
+                                                            Additional hand weapon. This weapon gives the
+STAR SWORD                                     60 points    wielder the Parry (6+) special rule. In addition, for
+                                                            every successful Parry save they make, the model that
+The Star Sword gives the wielder the Always Strikes
+                                                            struck the blow suffers a Strength 4 Hit.
+First, Ignores Armour Saves, and Parry (6+) special
+rules.
+                                                                        MAGIC ARMOUR
+ARC CLAWS                                      40 points
+Two hand weapons. Attacks made with the Arc Claws           SHIELD OF FEATHER IRON                          40 points
+have the Lightning Attacks special rule, and the wielder    Shield. All enemy units in base contact with the bearer
+may reroll any failed To Wound rolls in close combat.       are subject to the Always Strikes Last special rule.
+
+HAND OF RIGG                                   40 points    CRYSTALLINE ARMOUR                              30 points
+All attacks made with the Hand of Rigg are resolved at      Light armour. For every spell successfully cast upon
+Strength 8 and have the Always Strikes Last special         the bearer or the unit they are with, the Amazon player
+rule.                                                       gains an additional Power Dice or Dispel dice to their
+                                                            current pool.
+BRIGHT STAFF                                   30 points
+Sunstaff. The Bright Staff has the following profile:       ARMOUR OF THE SWAMP DRAKE                       10 points
+                                                            Light armour. The wearer gains the Aquatic and
+                                                            Natural Armour (6+) special rule.
+    Range:    Strength:      Special Rules:
+     30"          4          Armour Piercing (2),                            TALISMANS
+                             Magical Attacks,
+                             Multiple Shots (D6)            MAGIC FEATHERS OF NATALINA                      45 points
+JAGUAR MACE                                    25 points    Enemies must re-roll successful rolls To Hit in close
+                                                            combat and with missile weapons against the wearer. In
+The wielder gains the Armour Piercing (1) special rule,
+                                                            addition, they gain a Magical Ward (6+).
+and enemies attacking the wielder in close combat
+suffer -1 To Hit.                                           ASPECT OF AXLBERYN                              40 points
+SKYPIERCER                                     25 points    Model on foot only. The wearer gains Ethereal special
+                                                            rule, but cannot join any units.
+Shortbow. All shots from Skypiercer are resolved at
+Strength 5 with the Flaming Attacks special rule. Each      SHIELD AMULET                                   40 points
+shot penetrates ranks like a bolt thrower, but does not
+                                                            For every Wound the wearer suffers, roll a D6. If this
+suffer any Strength penalties for each rank.
+                                                            number is equal to or higher than the Strength of the
+METEOR SPEAR                                   25 points    Attack, the Wound is nullified.
+Light lance/spear. Attacks made with the Meteor Spear       SIGN OF POTEC                                   30 points
+have the Flaming Attacks special rule. When charging,
+                                                            The wearer has Magic Resistance (1) special rule.
+all attacks made with it have +1 Strength with the
+                                                            Additionally, models with the Daemonic, Undead and
+Armour Piercing (1) and Multiple Wounds (D3) special
+                                                            Vampiric special rules must reroll successful To Hit
+rules.
+                                                            rolls made against the wearer in close combat.
+ROAR OF CHOTEC                                 25 points
+                                                            MIRAGE OF AMAXONIA                              20 points
+Sun Gauntlet. Shots from the Roar of Chotec have
+                                                            The wearer gains the Dodge (5+) special rule.
+Strength 6. When firing the Roar of Chotec, you may
+choose to overcharge it, making the shot have Strength
+                                                            ITZL'S BEAST-WARD                               15 points
+7 and the Multiple Wounds (2) special rule. If you do
+                                                            Any unit containing Warbeasts, Monstrous Beasts,
+so, on a To Hit roll of a natural 1 the wielder suffers
+                                                            Monstrous Creatures, Monsters, Cavalry, Monstrous
+one automatic hit from the weapon, using the normal
+                                                            Cavalry and Chariots that wants to declare a charge at
+profile.
+                                                            the character bearing this amulet or their unit must first
+                                                            pass a Leadership test. If failed, the unit may choose a
+                                                            different target for their charge or to not make a charge.
+
+4
+
+=== PAGE 5 ===
+              ARCANE ITEMS                                  EMERALD OF THE MOON                              15 points
+                                                            The bearer gains the Armour Piercing (1) and Poisoned
+BRIGHT WAND OF XOLOC                            35 points   Attacks special rules.
+Staff. Bound Spell (Level 3, cast on 10+). The Bright
+                                                            AUGUR SKULL                                      10 points
+Wand of Xoloc contains a magic missile with a range
+of 24" that is resolved like a hit from a bolt thrower      Enemy units deploying with the Scout special rule
+with the Flaming Attacks special rule.                      cannot be set up closer than 18" away from the bearer
+                                                            of this item.
+LOCKET OF RIGG                                  35 points
+Relic. Bound Spell. This item contains a random spell
+                                                            DEATH WHISTLE                                    10 points
+from the Lore of Light (Level 1-2). At the start of the     Any enemy unit that is charged by the bearer of this
+game, roll a D6 to determine which spell the result         item must take a Terror test.
+corresponds to – you may replace the rolled spell with
+Shem's Burning Gaze if you wish.                            STATUE OF SOTEK                                  10 points
+                                                            All Skink units in base contact with the bearer are
+THE COBRA STAFF                                 30 points   subject to the Always Strikes Last and Hatred special
+Staff. Bound Spell (Level 2, cast on 7+). The Cobra         rules.
+Staff contains a magic missile with a range of 18" that
+causes 2D6 hits. These hits always Wound on a 4+ with       WARRIOR'S SUN RING                               10 points
+the Armour Piercing (2) special rule.                       The bearer can reroll one failed To Wound roll in each
+                                                            of their combat phases.
+TIARA OF SERENA                                 20 points
+Relic. The bearer may attempt to cast the same spell
+                                                            HUANCHI'S JAGUAR HEADDRESS                        5 points
+twice in each Magic phase if the first attempt was          Infantry or Cavalry only. The wearer gains the
+either unsuccessful or dispelled.                           Ambushers special rule.
+
+         ENCHANTED ITEMS                                             MAGIC STANDARDS
+ELIXIR OF LIFE                                  50 points   BANNER OF THE FIRST QUEEN                        55 points
+The bearer of the Elixir of Life gains the Regeneration     The range of the bearer’s Hold Your Ground special
+(6+) special rule, and automatically heals one Wound        rule is increased by 6". Additionally, the bearer of this
+suffered earlier in the game at the start of each turn.     standard and any unit accompanying them has the
+                                                            Strider special rule and are Stubborn in the first round
+FIERY WINGS                                     30 points   of close combat.
+Model on foot only. The wearer has the Fly (10) and
+Impact Hits (1) special rules.
+                                                            JAGUAR STANDARD                                  50 points
+                                                            The unit carrying the Jaguar Standard gain the Cold-
+PLAQUE OF THE OLD ONES                          25 points   blooded and Mighty Blow (1) special rules.
+The bearer becomes a Level 1 Wizard who can use any
+of the eight Winds of Magic from the Warhammer
+                                                            EAGLE BANNER                                     40 points
+Rulebook. However, they do not get any bonus to             The unit carrying this standard gains the Swiftstride
+casting or dispelling and cannot channel dice.              special rule and may reroll any 1's for their Charge
+                                                            distance roll.
+BLUE STUMP BREW                                 20 points
+One use only. This item may be used at the start of any
+                                                            PIRANHA TOTEM                                    30 points
+phase. Roll a D6; this is the number of points the          The unit carrying this standard gains the Killing Blow
+character may increase their characteristics by. They       special rule.
+may freely divide them between several different
+characteristics if you wish. The effects of the brew last   PENNANT OF SERENA                                25 points
+until the start of the your next turn.                      The unit carrying this standard automatically passes
+                                                            Leadership tests to disengage from combat when using
+EYE OF TZCALLI                                  20 points   Guerrilla Warfare, and may choose to move normally
+The bearer gains the Sniper special rule.                   in the Remaining Moves phase after rallying, even if
+                                                            they are not Skirmishers or Fast Cavalry.
+
+                                                            TAPESTRY OF INHAMEX                              15 points
+                                                            If a friendly unit within 6" is destroyed or involuntarily
+                                                            flees, the unit carrying this standard may re-roll 1's
+                                                            when rolling To Hit and To Wound in the next close
+                                                            combat phase.
+
+
+                                                                                                                        5
+
+=== PAGE 6 ===
+                             CHARACTERS
+MATRIARCHS
+Profile                                         M     WS     BS     S     T     W      I     A     Ld     Points
+Matriarch                                       4      6      5     4     4     3      6     4      9      90
+Mistress                                        4      5      5     4     4     2      5     3      8      50
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt
+
+OPTIONS:
+  • May choose one of the following:
+        - Spear                                                                                          +3 points
+        - Additional hand weapon                                                                         +5 points
+        - Light lance                                                                                    +5 points
+        - Polearm                                                                                       +10 points
+        - Great weapon                                                                                  +15 points
+        - Claw of the Old Ones                                                                          +25 points
+    •   May choose one of the following:
+        - Shortbow                                                                                       +4 points
+        - Javelins                                                                                       +5 points
+        - Sun Gauntlet                                                                                   +5 points
+        - Sunstaff                                                                                       +5 points
+    •   May take light armour                                                                            +3 points
+    •   May take a shield                                                                                +5 points
+    •   May take an Amulet of the Moon                                                                  +25 points
+    •   May take Enchanted Charms                                                                       +15 points
+    •   May take Koka                                                                                   +10 points
+    •   May be mounted on one of the following:
+        - Jaguar                                                                                      +15 points
+        - Culchan                                                                                     +20 points
+        - Cold One                                                                                    +25 points
+        - Terradon                                                                                    +35 points
+        - Stegadon (Matriarch only, replacing one of the crew)                                       +215 points
+        - Great Wyrm (Matriarch only)                                                                +260 points
+    •   One Mistress may carry the Battle Standard                                                    +25 points
+    •   A Mistress may take Magic Items up to a total of                                               50 points
+    •   A Matriarch may take Magic Items up to a total of                                             100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+        Items they might have.
+
+
+
+
+6
+
+=== PAGE 7 ===
+                              CHARACTERS
+SERPENT PRIESTESSES
+Profile                                           M     WS     BS        S   T    W       I     A     Ld     Points
+Serpent High Priestess                            4      4      3        3   3    3       4     2      8      160
+Serpent Priestess                                 4      3      3        3   3    2       3     1      7       65
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Serpent Priestess is a Level 1 Wizard. A Serpent High Priestess is a Level 3 Wizard. They use one of the
+following Lores of Magic:
+     • Beasts
+     • Death
+     • Heavens
+     • Fire
+     • Life
+     • Light
+     • Metal
+     • Shadow
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                    +35 points
+  • May take a Claw of the Old Ones                                                                        +10 points
+  • May choose one of the following:
+        - Sun Gauntlet                                                                                      +4 points
+        - Sunstaff                                                                                          +4 points
+    •   May take an Amulet of the Moon                                                                     +25 points
+    •   May take Enchanted Charms                                                                          +15 points
+    •   May take Koka                                                                                       +5 points
+    •   May be mounted on one of the following:
+        - Jaguar                                                                                         +15 points
+        - Culchan                                                                                        +20 points
+        - Cold One                                                                                       +25 points
+        - Terradon                                                                                       +35 points
+        - Stegadon (High Priestess only, replacing one of the crew)                                     +215 points
+        - Great Wyrm (High Priestess only)                                                              +260 points
+    •   A Serpent Priestess may take Magic Items up to a total of                                         50 points
+    •   A Serpent High Priestess may take Magic Items up to a total of                                   100 points
+
+
+
+
+                                                                                                                    7
+
+=== PAGE 8 ===
+           CHARACTER MOUNTS
+JAGUAR
+Profile                                     M    WS     BS    S       T   W   I   A   Ld   Points
+Jaguar                                      9     3      0    3       3   1   4   1    5     -
+
+TROOP TYPE: War Beast (Feline)
+
+BASE SIZE: 25x50
+
+SPECIAL RULES: Forest Strider, Mighty Blow (1)
+
+
+
+CULCHAN
+Profile                                     M    WS     BS    S       T   W   I   A   Ld   Points
+Culchan                                     8     3      0    4       3   1   4   1    5     -
+
+TROOP TYPE: War Beast (Phorusrhacid)
+
+BASE SIZE: 25x50
+
+SPECIAL RULES: Armour Piercing (1), Forest Strider
+
+
+
+COLD ONE
+Profile                                     M    WS     BS    S       T   W   I   A   Ld   Points
+Cold One                                    7     3      0    4       4   1   2   2    3     -
+
+TROOP TYPE: War Beast (Saurian)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Fear, Forest Strider, Natural Armour (6+), Stupidity
+
+
+
+
+8
+
+=== PAGE 9 ===
+               CHARACTER MOUNTS
+TERRADON
+Profile                                                M     WS      BS     S      T      W      I      A     Ld    Points
+Terradon                                               2      3       0     4      3      2      2      1      3      -
+
+TROOP TYPE: War Beast (Saurian)
+
+BASE SIZE: 40x40
+
+SPECIAL RULES: Fear, Fly (9), Forest Strider
+   • Drop Rocks: Once per game, during the Remaining Moves sub-phase, models with this special rule may drop
+           rocks unless they are fleeing or have declared a charge that turn. All models in a unit must drop rocks at the
+           same time. To drop rocks, select one unengaged enemy unit that the Terradons moved over in that turn. That
+           target immediately suffers D3 Strength 4 hits for each Terradon in the unit, distributed as for shooting attacks
+           against the rear.
+
+
+
+
+GREAT WYRM
+Profile                                                M     WS      BS     S      T      W      I      A     Ld    Points
+Great Wyrm                                             6      4       0     6      6      6      3      5      6      -
+
+TROOP TYPE: Monster (Ophidian)
+
+BASE SIZE: 50x100 or 100x150
+
+SPECIAL RULES: Fly (7), Natural Armour (4+)
+
+
+
+
+                                                                                                                              9
+
+=== PAGE 10 ===
+                                 CORE UNITS
+WARRIORS
+Profile                                           M   WS   BS   S    T   W   I   A      Ld     Points
+Warrior                                           4    3    3   3    3   1   3   1       7       4
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt
+
+OPTIONS:
+  • May choose one of the following:
+          - Replace shields with additional hand weapons                                          free
+          - Spears                                                                   +0.5 point/model
+     •    May upgrade one Warrior to a Leader                                                +5 points
+     •    May upgrade one Warrior to a Musician                                              +5 points
+     •    May upgrade one Warrior to a Standard Bearer                                     +10 points
+          - May take a Magic Standard worth up to                                            25 points
+
+
+
+
+ARCHERS
+Profile                                           M   WS   BS   S    T   W   I   A      Ld     Points
+Archer                                            4    3    3   3    3   1   3   1       7       5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shortbow
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt
+
+OPTIONS:
+  • May upgrade one Archer to a Leader                                                        +5 points
+  • May upgrade one Archer to a Musician                                                      +5 points
+  • May upgrade one Archer to a Standard Bearer                                              +10 points
+          -   May take a Magic Standard worth up to                                           25 points
+
+
+
+
+10
+
+=== PAGE 11 ===
+                               CORE UNITS
+SKIRMISHERS
+Profile                                          M       WS   BS   S   T   W      I   A    Ld    Points
+Skirmisher                                       4        3    3   3   3   1      3   1     7      6
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, javelins
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt, Skirmishers
+
+OPTIONS:
+  • May choose one of the following:
+        - Replace javelins with slings                                                               free
+        - Replace javelins with blowpipes                                                            free
+        - Upgrade javelins to have Poisoned Attacks                                       +2 points/model
+    •   May take shields (unless armed with blowpipes)                                    +1 point/model
+    •   May upgrade one Skirmisher to a Leader                                                  +5 points
+    •   May upgrade one Skirmisher to a Musician                                                +5 points
+
+
+
+
+                                                                                                      11
+
+=== PAGE 12 ===
+                                  CORE UNITS
+HUNTRESSES
+Profile                                             M       WS   BS   S      T   W   I   A     Ld     Points
+Huntress                                            4        3    3   3      3   1   3   1      7      13
+Jaguar                                              9        3    0   3      3   1   4   1      5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Jaguar (Feline)
+
+BASE SIZE: 25x50
+
+EQUIPMENT: Light lance
+
+SPECIAL RULES: Fast Cavalry, Forest Strider, Guerrilla Warfare, Mighty Blow (1) (Jaguar only), Sacrificial
+Hunt
+
+OPTIONS:
+  • May replace light lances with one of the following:
+           - Shortbows                                                                                  free
+           - Javelins                                                                        +1 point/model
+     •     May take shields (unless armed with shortbows)                                    +1 point/model
+     •     May upgrade one Huntress to a Leader                                                    +5 points
+     •     May upgrade one Huntress to a Musician                                                  +5 points
+     •     May upgrade one Huntress to a Standard Bearer                                         +10 points
+           - May take a Magic Standard worth up to                                                 25 points
+
+
+
+
+JAGUAR HUNTING PACK
+Profile                                             M       WS   BS   S      T   W   I   A     Ld     Points
+Jaguar                                              9        3    0   3      3   1   4   1      5       7
+Beastmistress                                       4        3    3   3      3   1   3   1      7      10
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: War Beast (Feline)
+
+HANDLER: Beastmistress (Human)
+
+BASE SIZE: 25x25 or 25x50 (Jaguar), 20x20 or 25x25 (Beastmistress)
+
+EQUIPMENT: Two hand weapons (Beastmistress only)
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare (Beastmistress only), Mighty Blow (1), Mixed Unit,
+Skirmishers
+
+NOTES:
+  • One Beastmistress must be included for every five Jaguars in the unit.
+
+12
+
+=== PAGE 13 ===
+                           CORE UNITS
+SNAKE SWARMS
+Profile                                   M    WS    BS   S   T   W   I   A   Ld   Points
+Snake Swarm                               5     3     0   2   2   6   1   6    3    30
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Swarm (Ophidian)
+
+BASE SIZE: 40x40
+
+SPECIAL RULES: Aquatic, Cold-Blooded, Poisoned Attacks
+
+
+
+
+                                                                                       13
+
+=== PAGE 14 ===
+                          SPECIAL UNITS
+PIRANHA WARRIORS
+Profile                                          M     WS       BS   S   T   W    I   A      Ld    Points
+Piranha Warrior                                  4      3        4   3   3   1    4   1       8      8
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, javelins
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt, Skirmishers
+
+OPTIONS:
+  • May choose one of the following:
+         - Upgrade javelins to have Poisoned Attacks                                       +2 points/model
+         - Replace javelins with Sun Gauntlets                                             +2 points/model
+     •   May take shields                                                                   +1 point/model
+     •   May take Enchanted Charms                                                        +1.5 points/model
+     •   May take Amulets of the Moon                                                      +2 points/model
+     •   May upgrade one Piranha Warrior to a Leader                                              +5 points
+     •   May upgrade one Piranha Warrior to a Musician                                            +5 points
+     •   May upgrade one Piranha Warrior to a Standard Bearer                                    +10 points
+         - May take a Magic Standard worth up to                                                  50 points
+
+
+
+
+14
+
+=== PAGE 15 ===
+                         SPECIAL UNITS
+EAGLE WARRIORS
+Profile                                         M   WS   BS    S    T     W     I     A      Ld    Points
+Eagle Warrior                                   4    4    4    3    3     1     4     1       8      8
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Spear, shield
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Immunity (Psychology), Sacrificial Hunt, Vanguard
+
+OPTIONS:
+  • May replace spears with Sunstaffs                                                      +4 points/model
+  • May take Enchanted Charms                                                             +1.5 points/model
+  • May take Amulets of the Moon                                                           +2 points/model
+  • May take Koka                                                                           +1 point/model
+  • May upgrade one Eagle Warrior to a Leader                                                     +5 points
+  • May upgrade one Eagle Warrior to a Musician                                                   +5 points
+  • May upgrade one Eagle Warrior to a Standard Bearer                                           +10 points
+        -   May take a Magic Standard worth up to                                                 50 points
+
+
+
+
+                                                                                                        15
+
+=== PAGE 16 ===
+                          SPECIAL UNITS
+JAGUAR WARRIORS
+Profile                                         M     WS       BS   S   T   W      I    A      Ld    Points
+Jaguar Warrior                                  4      4        3   3   3   1      4    1       8      7
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Ambushers, Forest Strider, Guerrilla Warfare, Mighty Blow (1), Sacrificial Hunt
+
+OPTIONS:
+  • May choose one of the following:
+         - Claws of the Old Ones                                                             +3 points/model
+         - Replace shields with paired Claws of the Old Ones                                 +3 points/model
+     •   May take Enchanted Charms                                                          +1.5 points/model
+     •   May take Amulets of the Moon                                                        +2 points/model
+     •   May take Koka                                                                        +1 point/model
+     •   May upgrade one Jaguar Warrior to a Leader                                                 +5 points
+     •   May upgrade one Jaguar Warrior to a Musician                                               +5 points
+     •   May upgrade one Jaguar Warrior to a Standard Bearer                                       +10 points
+         - May take a Magic Standard worth up to                                                    50 points
+
+
+
+
+PYTHON WARRIORS
+Profile                                         M     WS       BS   S   T   W      I    A      Ld    Points
+Python Warrior                                  4      3        4   3   3   1      4    1       8     12
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shortbow
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Poisoned Attacks, Rapid Fire, Sacrificial Hunt, Scouts,
+Skirmishers
+
+OPTIONS:
+  • May take additional hand weapons                                                          +1 point/model
+  • May take Enchanted Charms                                                               +1.5 points/model
+  • May take Amulets of the Moon                                                             +2 points/model
+  • May upgrade one Python Warrior to a Leader                                                      +5 points
+  • May upgrade one Python Warrior to a Musician                                                    +5 points
+
+
+16
+
+=== PAGE 17 ===
+                         SPECIAL UNITS
+CULCHAN RIDERS
+Profile                                         M    WS      BS   S   T    W      I    A      Ld    Points
+Culchan Rider                                   4     4       4   3   3    1      4    1       8     17
+Culchan                                         8     3       0   4   3    1      4    1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Culchan (Phorusrhacid)
+
+BASE SIZE: 25x50
+
+EQUIPMENT: Light lance, shield
+
+SPECIAL RULES: Armour Piercing (1) (Culchan only), Fast Cavalry, Forest Strider, Guerrilla Warfare,
+Sacrificial Hunt
+
+OPTIONS:
+  • May choose one of the following:
+        - Replace light lances & shields with shortbows                                                 free
+        - Replace light lances with javelins                                                +2 points/model
+    •   May take Enchanted Charms                                                          +1.5 points/model
+    •   May take Amulets of the Moon                                                        +2 points/model
+    •   May upgrade one Culchan Rider to a Leader                                                  +5 points
+    •   May upgrade one Culchan Rider to a Musician                                                +5 points
+    •   May upgrade one Culchan Rider to a Standard Bearer                                        +10 points
+        - May take a Magic Standard worth up to                                                    50 points
+
+
+
+
+                                                                                                         17
+
+=== PAGE 18 ===
+                          SPECIAL UNITS
+COLD ONE RIDERS
+Profile                                          M   WS   BS    S     T     W     I     A      Ld    Points
+Noblewoman                                       4    4    3    3     3     1     4     1       8     20
+Cold One                                         7    3    0    4     4     1     2     2       3
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+BASE SIZE: 25x50
+
+MOUNT: Cold One (Saurian)
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Fear, Forest Strider, Guerrilla Warfare, Natural Armour (6+), Sacrificial Hunt, Stupidity
+
+OPTIONS:
+  • May take light lances                                                                     +1 point/model
+  • May take light armour                                                                   +1.5 points/model
+  • May take Enchanted Charms                                                               +1.5 points/model
+  • May take Amulets of the Moon                                                             +2 points/model
+  • May take Koka                                                                             +1 point/model
+  • May upgrade one Noblewoman to a Leader                                                          +5 points
+  • May upgrade one Noblewoman to a Musician                                                        +5 points
+  • May upgrade one Noblewoman to a Standard Bearer                                                +10 points
+       -     May take a Magic Standard worth up to                                                  50 points
+
+
+
+
+18
+
+=== PAGE 19 ===
+                             SPECIAL UNITS
+TERRADON RIDERS
+Profile                                               M     WS      BS     S      T      W      I      A     Ld    Points
+Terradon Rider                                        4      3       3     3      3      1      4      1      7     27
+Terradon                                              2      3       0     4      3      2      2      1      3
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Terradon (Saurian)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapons
+
+SPECIAL RULES: Fast Cavalry, Fear, Fly (9), Forest Strider, Guerrilla Warfare, Sacrificial Hunt
+   • Drop Rocks: Once per game, during the Remaining Moves sub-phase, models with this special rule may drop
+          rocks unless they are fleeing or have declared a charge that turn. All models in a unit must drop rocks at the
+          same time. To drop rocks, select one unengaged enemy unit that the Terradons moved over in that turn. That
+          target immediately suffers D3 Strength 4 hits for each Terradon in the unit, distributed as for shooting attacks
+          against the rear.
+
+OPTIONS:
+  • May choose one of the following:
+          - Light lances                                                                                   +1 point/model
+          - Shortbows                                                                                      +1 point/model
+          - Javelins                                                                                       +2 points/model
+    •     May take shields                                                                                 +2 points/model
+    •     May upgrade one Terradon Rider to a Leader                                                             +5 points
+
+
+
+
+GOROLS
+Profile                                               M     WS      BS     S      T      W      I      A     Ld    Points
+Gorol                                                 6      4       0     5      4      3      4      3      6     30
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Hominid)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Forest Strider
+
+OPTIONS:
+  • May take great weapons                                                                                 +6 points/model
+  • May take light armour                                                                                  +3 points/model
+  • May upgrade one Gorol to a Leader                                                                            +5 points
+
+
+                                                                                                                         19
+
+=== PAGE 20 ===
+                                 RARE UNITS
+SERPENT GUARD
+Profile                                          M    WS      BS   S   T   W   I   A      Ld    Points
+Serpent Guard                                    4     5       4   4   3   1   4   1       8     12
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Polearm, light armour, shield
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt, Stubborn
+
+OPTIONS:
+  • May replace polearms with Claws of the Old Ones                                     +2 points/model
+  • May choose one of the following:
+         - Sun Gauntlets                                                                +3 points/model
+         - Sunstaffs                                                                    +5 points/model
+     •   May take Enchanted Charms                                                     +1.5 points/model
+     •   May take Amulets of the Moon                                                   +2 points/model
+     •   May take Koka                                                                   +1 point/model
+     •   May upgrade one Serpent Guard to a Leader                                             +5 points
+     •   May upgrade one Serpent Guard to a Musician                                           +5 points
+     •   May upgrade one Serpent Guard to a Standard Bearer                                   +10 points
+         - May take a Magic Standard worth up to                                               50 points
+
+
+
+
+20
+
+=== PAGE 21 ===
+                               RARE UNITS
+BOLT THROWER
+Profile                                       M     WS    BS   S   T    W     I     A    Ld     Points
+Bolt Thrower                                  -      -     -   -   7    -     -     -     -      35
+Crew                                          4      3     3   3   3    1     3     1     7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x50 (Bolt Thrower), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, bolt thrower
+
+NOTES:
+  • You may take 1-2 Bolt Throwers as a single Rare choice.
+
+
+
+ANCIENT SENTINELS
+Profile                                       M     WS    BS   S   T    W     I     A    Ld     Points
+Ancient Sentinel                              6      3     0   5   5    3     1     3    10      50
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Animated Construct)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Animated Construct, Magical Attacks, Magic Resistance (2), Natural Armour (4+)
+
+OPTIONS:
+  • May take great weapons                                                              +6 points/model
+
+
+
+
+                                                                                                    21
+
+=== PAGE 22 ===
+                                    RARE UNITS
+STEGADON
+Profile                                              M     WS      BS     S     T      W      I      A     Ld     Points
+Stegadon                                             6      3       0     5     6      5      2      5      6      215
+Crew                                                 -      3       3     3     3      -      3      1      8
+
+TROOP TYPE: Monster (Saurian)
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Giant Bow (Stegadon only), javelins (Crew only)
+  • Giant Bow: Instead of firing another missile weapon in the Shooting phase, one of the Crew may fire the giant
+         bow. This is a bolt thrower with the following profile:
+
+            Range:          Strength:    Special Rules:
+            28/42"              5        Cumbersome, Multiple Wounds (D3)
+
+SPECIAL RULES: Cold-Blooded, Sacrificial Hunt, Immunity (Psychology), Natural Armour (4+), Stubborn
+   • Thunderous Charge: The Stegadon gains the Devastating Charge and Mighty Blow (1) special rule in any
+         turn it charges.
+
+UPGRADES:
+  • Gyroscope of Eternal Radiance: Arcane Item. Relic. Bound spell (Level 3, cast on 9+). This is a conveyance
+         spell with a range of 12". The target unit immediately makes a move with the Fly (10) special rule as if it were
+         the Remaining Moves sub-phase.
+     •   Sharpened Horns: The Stegadon gains the Multiple Wounds (D3) special rule in any turn it charges.
+
+OPTIONS:
+  • May replace javelins with shortbows                                                                              free
+  • May replace giant bow with a Gyroscope of Eternal Radiance                                                  +20 points
+  • May take Sharpened Horns                                                                                    +10 points
+
+
+
+
+22
+
+=== PAGE 23 ===
+                                  RARE UNITS
+AMAXON SWAMP PYTHON
+Profile                                             M     WS      BS      S      T     W       I     A      Ld    Points
+Amaxon Swamp Python                                 8      4       0      6      6     6       4     5       7     210
+
+TROOP TYPE: Monster (Ophidian)
+
+BASE SIZE: 50x100, 60x100 or 100x100
+
+SPECIAL RULES: Aquatic, Cold-Blooded, Natural Armour (4+)
+   • Constrict: This is a special attack that can be used instead of Stomp (even against units that are normally
+        immune to Stomp). Choose one model in base contact. The model must pass a Toughness test or suffer D6
+        Wounds which Ignores Armour saves.
+
+
+
+
+AVATAR OF RIGG
+Profile                                             M     WS      BS      S      T     W       I     A      Ld    Points
+Avatar of Rigg                                      6      6       5      5      5     4       6     5      10     260
+
+TROOP TYPE: Monstrous Infantry (Deity)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Magical Attacks, Magical Ward (4+), Terror, Unstable
+   • Blessings of Rigg: At the start of the Amazon turn, the Avatar of Rigg may choose one of the following
+        Blessings to bestow. Each blessing affects all friendly Human units within 12", and lasts until the start of the
+        next Amazon turn.
+        - Blood: The units gain the Hatred special rule.
+        - Violent Death: The units gain the Killing blow special rule.
+        - Warfare: The units may re-roll all failed charge distances.
+
+NOTES:
+  • You may only have one Avatar of Rigg included in your army.
+
+
+
+
+                                                                                                                           23
+
+=== PAGE 24 ===
+             SPECIAL CHARACTERS
+THALESTRIS
+Queen of the Amazons
+Profile                                               M     WS      BS      S    T      W      I      A     Ld    Points
+Thalestris                                            4      7       5      4    4      3      6      5     10     300
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Sword of Rigg: Magic Weapon. All attacks with this sword have the Ignore Armour Saves and Multiple
+          Wounds (D3) special rules. If the opponent carries a magic weapon, roll a D6 for each hit caused by the sword.
+          On a 4+, the enemy’s magic weapon is destroyed.
+     •    Crown of the Amazon Queen: Talisman. The crown gives the wearer a Magical Ward (4+).
+     •    Pendant of Delmair: Enchanted Item. If the wearer loses a round of combat, but remains in combat, they may
+          choose to transform into a were-jaguar for the duration of the next turn. While in were-jaguar form the wearer's
+          Strength and Toughness are increased by 1 and they gain the Fear, Hatred and Frenzy special rules. However,
+          they cannot use any weapon or shield while in this form.
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt
+   • Queen of the Amazons: Thalestris, and all friendly Amazon units within 12" her gain the Immunity
+          (Psychology) special rule. However, if she is removed as a casualty, all Amazon break tests are taken at -1 for
+          the rest of the game.
+
+OPTIONS:
+  • May take a shortbow                                                                                          +4 points
+  • May take a shield                                                                                            +5 points
+
+
+
+
+AZURA
+The Ice Maiden
+Profile                                               M     WS      BS      S    T      W      I      A     Ld    Points
+Azura                                                 4      6       5      4    4      2      6      3      9     185
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Azure Fire: Magic Weapon. Claw of the Old Ones. Enemies attacking the wielder in close combat suffer -1 To
+          Hit. In the shooting phase, Azure Fire follows the rules for Sunstaffs with Strength 5 and Multiple Shots (D3)
+          special rules.
+     •    The Talisman of Rendar: Talisman. The Talisman of Rendar gives the wearer a Magical Ward (5+) and the
+          Immunity (Flaming Attacks) special rule.
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Immunity (Psychology), Sacrificial Hunt
+   • Mesmerising Dance: All models in base contact with Azura must take a Psychology test at the start of each
+          close combat phase. If they fail they cannot attack this round.
+
+
+24
+
+=== PAGE 25 ===
+              SPECIAL CHARACTERS
+MELANDRA HAWKEYE
+The Adventuress
+Profile                                            M    WS     BS     S      T     W      I     A     Ld    Points
+Melandra Hawkeye                                   4     5      5     4      4     2      6     3      8     125
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Shortbow, Amulet of the Moon
+
+MAGIC ITEMS:
+  • Blade of the Hawk: Magic Weapon. This blade gives the wielder +1 Attack and +1 to Hit.
+  • Pendant of the Old Ones: Enchanted Item. Unless the model has charged or is fleeing, they may teleport
+        anywhere on the battlefield (facing any direction) in the Remaining Moves sub-phase instead of moving, but
+        they may not be placed within 1" of enemy models.
+
+SPECIAL RULES: Dodge (5+), Forest Strider, Guerrilla Warfare, Sacrificial Hunt, Scouts
+   • Evasion: At the end of each combat Melandra is in, before Break tests are taken, she may choose to move out
+        of combat. Place her anywhere within 1" of the enemy unit she was fighting. She may move as normal in her
+        next turn.
+
+
+
+
+PENTHESILEA
+The Mark of the Serpent
+Profile                                            M    WS     BS     S      T     W      I     A     Ld    Points
+Penthesilea                                        4     6      5     4      4     2      6     3      8     150
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon.
+
+MAGIC ITEMS:
+  • Throatcutter: Magic Weapon. Additional hand weapon. This dagger gives the wielder the Poisoned Attacks
+        and Killing Blow special rules.
+
+SPECIAL RULES: Forest Strider, Frenzy, Hatred, Guerrilla Warfare, Sacrificial Hunt
+   • Mark of the Serpent: Penthesilea has the Always Strike First rule. Enemy models attacking her must re-roll
+        successful rolls To Hit in close combat.
+
+
+
+
+                                                                                                                 25
+
+=== PAGE 26 ===
+            SPECIAL CHARACTERS
+LYSIPPE
+The Mounted Avenger
+Profile                                           M     WS      BS     S     T     W       I     A     Ld    Points
+Lysippe                                           4      5       5     4     4     2       5     3      8     130
+Blackfang (Jaguar)                                8      4       0     4     3     1       4     2      7
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Blackfang (Feline)
+
+BASE SIZE: 25x50
+
+EQUIPMENT: Hand weapon, light armour
+
+MAGIC ITEMS:
+  • Lizard Bane: Magic Weapon. Light lance. All attacks with this weapon always Hit on a 2+. Against
+         Lizardmen, it always Wounds on at least a 3+.
+     •   Lysippe's Horned Helmet: Magic Armour. This helmet gives Lysippe a 6+ armour save. In addition, she
+         becomes subject to Frenzy.
+
+SPECIAL RULES: Fast Cavalry, Forest Strider, Guerrilla Warfare, Hatred (Lizardmen), Mighty Blow (1)
+(Blackfang only), Sacrificial Hunt
+    • Lysippe's War Cry: Whenever Lysippe charges, she causes Fear. In addition, any unit charged suffers -1 to
+        their Weapon Skill and Ballistic Skill when being charged by her. This has no effect on models with Immunity
+        (Fear).
+
+
+
+
+26
+
+=== PAGE 27 ===
+           SPECIAL CHARACTERS
+LWAXANA
+Curse Witch of Blue Stumps
+Profile                                             M     WS     BS      S      T     W       I     A     Ld     Points
+Lwaxana                                             4      4      4      3      3     3       4     2      8      305
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC: Lwaxana is a Level 4 Wizard who uses one of the following Lores of Magic:
+  • Death
+  • Shadow
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • Blue Nightshade Dagger: Magic Weapon. All close combat attacks with this dagger have the Poisoned
+        Attacks special rule. In addition, these attacks automatically Wound on a To Hit roll of 5+.
+    •   Staff of Retribution: Arcane Item. Staff. Bound Spell (Level 2, cast on 7+). The Staff of Retribution contains
+        a magic missile with a range of 24" that causes D6 Strength 5 hits. Roll a D6 each time the Staff has been
+        used. On a roll of a 1, the staff can no longer be used for the rest of the battle.
+    •   Voodoo Dolls: Enchanted Item. Instead of attacking normally, the bearer may nominate a single enemy model
+        in base contact and make a To Hit roll. If successful, that model is marked. At the start of each of the bearer’s
+        Magic phases, the marked model must take a Strength test. If failed, it suffers D3 Wounds with no saves of any
+        kind allowed.
+    •   Amulet of the Great Toad: Talisman. Roll a D6 any time a spell is cast at the wearer of this Amulet or any
+        unit they are with, before making any normal dispel attempt. On a 4+, the spell is automatically dispelled.
+
+SPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt
+
+
+
+
+                                                                                                                      27
+
+=== PAGE 28 ===
+                           CREDITS
+                             Written & Edited by:
+                                   Mathias Eliasson
+
+                 Based on Warhammer Fantasy by Games-Workshop
+
+                             Additional Material:
+                                    Antti Sinivuori
+
+     Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+28

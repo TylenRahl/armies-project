@@ -1,0 +1,5434 @@
+{
+ "tow-emp-general": {
+  "file": "tow-emp-general.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-captain-bsb": {
+  "file": "tow-emp-captain-bsb.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-master-mage": {
+  "file": "tow-emp-master-mage.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-halberdier": {
+  "file": "tow-emp-halberdier.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-halberdier-champion": {
+  "file": "tow-emp-halberdier-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-halberdier-standard": {
+  "file": "tow-emp-halberdier-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-halberdier-musician": {
+  "file": "tow-emp-halberdier-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-spearman": {
+  "file": "tow-emp-spearman.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-spearman-champion": {
+  "file": "tow-emp-spearman-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-spearman-standard": {
+  "file": "tow-emp-spearman-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-spearman-musician": {
+  "file": "tow-emp-spearman-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-handgunner": {
+  "file": "tow-emp-handgunner.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-handgunner-champion": {
+  "file": "tow-emp-handgunner-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-crossbowman": {
+  "file": "tow-emp-crossbowman.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-crossbowman-champion": {
+  "file": "tow-emp-crossbowman-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-greatsword": {
+  "file": "tow-emp-greatsword.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-greatsword-champion": {
+  "file": "tow-emp-greatsword-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-greatsword-standard": {
+  "file": "tow-emp-greatsword-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-greatsword-musician": {
+  "file": "tow-emp-greatsword-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-knight": {
+  "file": "tow-emp-knight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-emp-knight-champion": {
+  "file": "tow-emp-knight-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-emp-knight-standard": {
+  "file": "tow-emp-knight-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-emp-knight-musician": {
+  "file": "tow-emp-knight-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-emp-pistolier": {
+  "file": "tow-emp-pistolier.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-emp-pistolier-champion": {
+  "file": "tow-emp-pistolier-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-emp-great-cannon": {
+  "file": "tow-emp-great-cannon.png",
+  "baseMm": [
+   30,
+   50
+  ],
+  "kind": "machine"
+ },
+ "tow-emp-mortar": {
+  "file": "tow-emp-mortar.png",
+  "baseMm": [
+   25,
+   35
+  ],
+  "kind": "machine"
+ },
+ "tow-emp-helblaster": {
+  "file": "tow-emp-helblaster.png",
+  "baseMm": [
+   30,
+   50
+  ],
+  "kind": "machine"
+ },
+ "tow-emp-artillery-crew": {
+  "file": "tow-emp-artillery-crew.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-warboss": {
+  "file": "tow-og-warboss.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-bigboss-bsb": {
+  "file": "tow-og-bigboss-bsb.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-weirdboy": {
+  "file": "tow-og-weirdboy.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-orc-boy": {
+  "file": "tow-og-orc-boy.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-orc-boy-champion": {
+  "file": "tow-og-orc-boy-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-orc-boy-standard": {
+  "file": "tow-og-orc-boy-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-orc-boy-musician": {
+  "file": "tow-og-orc-boy-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-orc-archer": {
+  "file": "tow-og-orc-archer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-night-goblin": {
+  "file": "tow-og-night-goblin.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-night-goblin-champion": {
+  "file": "tow-og-night-goblin-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-night-goblin-standard": {
+  "file": "tow-og-night-goblin-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-night-goblin-musician": {
+  "file": "tow-og-night-goblin-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-black-orc": {
+  "file": "tow-og-black-orc.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-og-black-orc-champion": {
+  "file": "tow-og-black-orc-champion.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-og-black-orc-standard": {
+  "file": "tow-og-black-orc-standard.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-og-black-orc-musician": {
+  "file": "tow-og-black-orc-musician.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-og-wolf-rider": {
+  "file": "tow-og-wolf-rider.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-og-wolf-rider-champion": {
+  "file": "tow-og-wolf-rider-champion.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-og-wolf-rider-standard": {
+  "file": "tow-og-wolf-rider-standard.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-og-wolf-rider-musician": {
+  "file": "tow-og-wolf-rider-musician.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-og-wolf-chariot": {
+  "file": "tow-og-wolf-chariot.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-og-boar-boy": {
+  "file": "tow-og-boar-boy.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-og-boar-boy-champion": {
+  "file": "tow-og-boar-boy-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-og-boar-boy-standard": {
+  "file": "tow-og-boar-boy-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-og-boar-boy-musician": {
+  "file": "tow-og-boar-boy-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-og-boar-chariot": {
+  "file": "tow-og-boar-chariot.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-og-troll": {
+  "file": "tow-og-troll.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-og-giant": {
+  "file": "tow-og-giant.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-og-rock-lobber": {
+  "file": "tow-og-rock-lobber.png",
+  "baseMm": [
+   30,
+   40
+  ],
+  "kind": "machine"
+ },
+ "tow-og-bolt-throwa": {
+  "file": "tow-og-bolt-throwa.png",
+  "baseMm": [
+   25,
+   35
+  ],
+  "kind": "machine"
+ },
+ "tow-og-goblin-crew": {
+  "file": "tow-og-goblin-crew.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-fanatic": {
+  "file": "tow-og-fanatic.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-squig-hopper": {
+  "file": "tow-og-squig-hopper.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-squig-hopper-champion": {
+  "file": "tow-og-squig-hopper-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-mangler-squigs": {
+  "file": "tow-og-mangler-squigs.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-emp-griffon-rider": {
+  "file": "tow-emp-griffon-rider.png",
+  "baseMm": [
+   60,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-emp-priest-of-sigmar": {
+  "file": "tow-emp-priest-of-sigmar.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-emp-priest-of-ulric": {
+  "file": "tow-emp-priest-of-ulric.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-og-wyvern-rider": {
+  "file": "tow-og-wyvern-rider.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-og-cave-squig-rider": {
+  "file": "tow-og-cave-squig-rider.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-og-orc-bully": {
+  "file": "tow-og-orc-bully.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-knight": {
+  "file": "tow-brt-knight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-knight-errant": {
+  "file": "tow-brt-knight-errant.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-questing-knight": {
+  "file": "tow-brt-questing-knight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-grail-knight": {
+  "file": "tow-brt-grail-knight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-pegasus-knight": {
+  "file": "tow-brt-pegasus-knight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-man-at-arms": {
+  "file": "tow-brt-man-at-arms.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-knight-champion": {
+  "file": "tow-brt-knight-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-knight-errant-champion": {
+  "file": "tow-brt-knight-errant-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-questing-knight-champion": {
+  "file": "tow-brt-questing-knight-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-grail-knight-champion": {
+  "file": "tow-brt-grail-knight-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-pegasus-knight-champion": {
+  "file": "tow-brt-pegasus-knight-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-man-at-arms-champion": {
+  "file": "tow-brt-man-at-arms-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-knight-standard": {
+  "file": "tow-brt-knight-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-knight-errant-standard": {
+  "file": "tow-brt-knight-errant-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-questing-knight-standard": {
+  "file": "tow-brt-questing-knight-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-grail-knight-standard": {
+  "file": "tow-brt-grail-knight-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-pegasus-knight-standard": {
+  "file": "tow-brt-pegasus-knight-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-man-at-arms-standard": {
+  "file": "tow-brt-man-at-arms-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-knight-musician": {
+  "file": "tow-brt-knight-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-knight-errant-musician": {
+  "file": "tow-brt-knight-errant-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-questing-knight-musician": {
+  "file": "tow-brt-questing-knight-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-grail-knight-musician": {
+  "file": "tow-brt-grail-knight-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-pegasus-knight-musician": {
+  "file": "tow-brt-pegasus-knight-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-man-at-arms-musician": {
+  "file": "tow-brt-man-at-arms-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-bowman": {
+  "file": "tow-brt-bowman.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-bowman-champion": {
+  "file": "tow-brt-bowman-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-squire": {
+  "file": "tow-brt-squire.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-pilgrim": {
+  "file": "tow-brt-pilgrim.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-reliquae": {
+  "file": "tow-brt-reliquae.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-grail-monk": {
+  "file": "tow-brt-grail-monk.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-damsel": {
+  "file": "tow-brt-damsel.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-prophetess": {
+  "file": "tow-brt-prophetess.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-sergeant": {
+  "file": "tow-brt-sergeant.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-lord": {
+  "file": "tow-brt-lord.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-lord-bsb": {
+  "file": "tow-brt-lord-bsb.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-brt-lord-mounted": {
+  "file": "tow-brt-lord-mounted.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-green-knight": {
+  "file": "tow-brt-green-knight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-brt-mounted-yeoman": {
+  "file": "tow-brt-mounted-yeoman.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-brt-trebuchet": {
+  "file": "tow-brt-trebuchet.png",
+  "baseMm": [
+   60,
+   100
+  ],
+  "kind": "machine"
+ },
+ "tow-brt-peasant-crew": {
+  "file": "tow-brt-peasant-crew.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-halberd": {
+  "file": "tow-ren-sellsword-halberd.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-spear": {
+  "file": "tow-ren-sellsword-spear.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-great": {
+  "file": "tow-ren-sellsword-great.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-crossbow": {
+  "file": "tow-ren-sellsword-crossbow.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-handgun": {
+  "file": "tow-ren-sellsword-handgun.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-freeblade": {
+  "file": "tow-ren-freeblade.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-ren-brigand": {
+  "file": "tow-ren-brigand.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-militia": {
+  "file": "tow-ren-militia.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-halberd-champion": {
+  "file": "tow-ren-sellsword-halberd-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-spear-champion": {
+  "file": "tow-ren-sellsword-spear-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-great-champion": {
+  "file": "tow-ren-sellsword-great-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-crossbow-champion": {
+  "file": "tow-ren-sellsword-crossbow-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-handgun-champion": {
+  "file": "tow-ren-sellsword-handgun-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-freeblade-champion": {
+  "file": "tow-ren-freeblade-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-ren-brigand-champion": {
+  "file": "tow-ren-brigand-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-militia-champion": {
+  "file": "tow-ren-militia-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-halberd-standard": {
+  "file": "tow-ren-sellsword-halberd-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-spear-standard": {
+  "file": "tow-ren-sellsword-spear-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-great-standard": {
+  "file": "tow-ren-sellsword-great-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-crossbow-standard": {
+  "file": "tow-ren-sellsword-crossbow-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-handgun-standard": {
+  "file": "tow-ren-sellsword-handgun-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-freeblade-standard": {
+  "file": "tow-ren-freeblade-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-ren-brigand-standard": {
+  "file": "tow-ren-brigand-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-militia-standard": {
+  "file": "tow-ren-militia-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-halberd-musician": {
+  "file": "tow-ren-sellsword-halberd-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-spear-musician": {
+  "file": "tow-ren-sellsword-spear-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-great-musician": {
+  "file": "tow-ren-sellsword-great-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-crossbow-musician": {
+  "file": "tow-ren-sellsword-crossbow-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-sellsword-handgun-musician": {
+  "file": "tow-ren-sellsword-handgun-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-freeblade-musician": {
+  "file": "tow-ren-freeblade-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-ren-brigand-musician": {
+  "file": "tow-ren-brigand-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-militia-musician": {
+  "file": "tow-ren-militia-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-prince": {
+  "file": "tow-ren-prince.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-captain-bsb": {
+  "file": "tow-ren-captain-bsb.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ren-lord-mounted": {
+  "file": "tow-ren-lord-mounted.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-ren-organ-gun": {
+  "file": "tow-ren-organ-gun.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "machine"
+ },
+ "tow-dw-warrior": {
+  "file": "tow-dw-warrior.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard": {
+  "file": "tow-dw-longbeard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer": {
+  "file": "tow-dw-hammerer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker": {
+  "file": "tow-dw-ironbreaker.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake": {
+  "file": "tow-dw-irondrake.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner": {
+  "file": "tow-dw-miner.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer": {
+  "file": "tow-dw-slayer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-champion": {
+  "file": "tow-dw-warrior-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-champion": {
+  "file": "tow-dw-longbeard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer-champion": {
+  "file": "tow-dw-hammerer-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker-champion": {
+  "file": "tow-dw-ironbreaker-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake-champion": {
+  "file": "tow-dw-irondrake-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner-champion": {
+  "file": "tow-dw-miner-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-champion": {
+  "file": "tow-dw-slayer-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-standard": {
+  "file": "tow-dw-warrior-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-standard": {
+  "file": "tow-dw-longbeard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer-standard": {
+  "file": "tow-dw-hammerer-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker-standard": {
+  "file": "tow-dw-ironbreaker-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake-standard": {
+  "file": "tow-dw-irondrake-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner-standard": {
+  "file": "tow-dw-miner-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-standard": {
+  "file": "tow-dw-slayer-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-musician": {
+  "file": "tow-dw-warrior-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-musician": {
+  "file": "tow-dw-longbeard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer-musician": {
+  "file": "tow-dw-hammerer-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker-musician": {
+  "file": "tow-dw-ironbreaker-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake-musician": {
+  "file": "tow-dw-irondrake-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner-musician": {
+  "file": "tow-dw-miner-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-musician": {
+  "file": "tow-dw-slayer-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-quarreller": {
+  "file": "tow-dw-quarreller.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thunderer": {
+  "file": "tow-dw-thunderer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ranger": {
+  "file": "tow-dw-ranger.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-quarreller-champion": {
+  "file": "tow-dw-quarreller-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thunderer-champion": {
+  "file": "tow-dw-thunderer-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ranger-champion": {
+  "file": "tow-dw-ranger-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-king": {
+  "file": "tow-dw-king.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thane": {
+  "file": "tow-dw-thane.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thane-bsb": {
+  "file": "tow-dw-thane-bsb.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-runesmith": {
+  "file": "tow-dw-runesmith.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-engineer": {
+  "file": "tow-dw-engineer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-hero": {
+  "file": "tow-dw-slayer-hero.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-crew": {
+  "file": "tow-dw-crew.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-gyrocopter": {
+  "file": "tow-dw-gyrocopter.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dw-gyrobomber": {
+  "file": "tow-dw-gyrobomber.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dw-shieldbearers": {
+  "file": "tow-dw-shieldbearers.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dw-anvil": {
+  "file": "tow-dw-anvil.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "machine"
+ },
+ "tow-dw-flame-cannon": {
+  "file": "tow-dw-flame-cannon.png",
+  "baseMm": [
+   25,
+   37
+  ],
+  "kind": "machine"
+ },
+ "tow-dw-goblin-hewer": {
+  "file": "tow-dw-goblin-hewer.png",
+  "baseMm": [
+   25,
+   37
+  ],
+  "kind": "machine"
+ },
+ "tow-woc-warrior": {
+  "file": "tow-woc-warrior.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-chosen": {
+  "file": "tow-woc-chosen.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-marauder": {
+  "file": "tow-woc-marauder.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-knight": {
+  "file": "tow-woc-knight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-woc-horseman": {
+  "file": "tow-woc-horseman.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-woc-warrior-champion": {
+  "file": "tow-woc-warrior-champion.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-chosen-champion": {
+  "file": "tow-woc-chosen-champion.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-marauder-champion": {
+  "file": "tow-woc-marauder-champion.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-knight-champion": {
+  "file": "tow-woc-knight-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-woc-horseman-champion": {
+  "file": "tow-woc-horseman-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-woc-warrior-standard": {
+  "file": "tow-woc-warrior-standard.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-chosen-standard": {
+  "file": "tow-woc-chosen-standard.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-marauder-standard": {
+  "file": "tow-woc-marauder-standard.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-knight-standard": {
+  "file": "tow-woc-knight-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-woc-horseman-standard": {
+  "file": "tow-woc-horseman-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-woc-warrior-musician": {
+  "file": "tow-woc-warrior-musician.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-chosen-musician": {
+  "file": "tow-woc-chosen-musician.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-marauder-musician": {
+  "file": "tow-woc-marauder-musician.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-knight-musician": {
+  "file": "tow-woc-knight-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-woc-horseman-musician": {
+  "file": "tow-woc-horseman-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-woc-hound": {
+  "file": "tow-woc-hound.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-woc-lord": {
+  "file": "tow-woc-lord.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-sorcerer": {
+  "file": "tow-woc-sorcerer.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-forsaken": {
+  "file": "tow-woc-forsaken.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-woc-ogre": {
+  "file": "tow-woc-ogre.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-woc-daemon-prince": {
+  "file": "tow-woc-daemon-prince.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-woc-spawn": {
+  "file": "tow-woc-spawn.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-woc-monster": {
+  "file": "tow-woc-monster.png",
+  "baseMm": [
+   60,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-woc-dragon-ogre": {
+  "file": "tow-woc-dragon-ogre.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-woc-hellcannon": {
+  "file": "tow-woc-hellcannon.png",
+  "baseMm": [
+   100,
+   150
+  ],
+  "kind": "machine"
+ },
+ "tow-bm-gor": {
+  "file": "tow-bm-gor.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-ungor": {
+  "file": "tow-bm-ungor.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-bestigor": {
+  "file": "tow-bm-bestigor.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-bm-minotaur": {
+  "file": "tow-bm-minotaur.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-bm-centigor": {
+  "file": "tow-bm-centigor.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-bm-gor-champion": {
+  "file": "tow-bm-gor-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-ungor-champion": {
+  "file": "tow-bm-ungor-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-bestigor-champion": {
+  "file": "tow-bm-bestigor-champion.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-bm-minotaur-champion": {
+  "file": "tow-bm-minotaur-champion.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-bm-centigor-champion": {
+  "file": "tow-bm-centigor-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-bm-gor-standard": {
+  "file": "tow-bm-gor-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-ungor-standard": {
+  "file": "tow-bm-ungor-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-bestigor-standard": {
+  "file": "tow-bm-bestigor-standard.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-bm-minotaur-standard": {
+  "file": "tow-bm-minotaur-standard.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-bm-centigor-standard": {
+  "file": "tow-bm-centigor-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-bm-gor-musician": {
+  "file": "tow-bm-gor-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-ungor-musician": {
+  "file": "tow-bm-ungor-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-bestigor-musician": {
+  "file": "tow-bm-bestigor-musician.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-bm-minotaur-musician": {
+  "file": "tow-bm-minotaur-musician.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-bm-centigor-musician": {
+  "file": "tow-bm-centigor-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-bm-beastlord": {
+  "file": "tow-bm-beastlord.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-bm-shaman": {
+  "file": "tow-bm-shaman.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-bm-harpy": {
+  "file": "tow-bm-harpy.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-bm-boar": {
+  "file": "tow-bm-boar.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-bm-doombull": {
+  "file": "tow-bm-doombull.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-ok-bull": {
+  "file": "tow-ok-bull.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-irongut": {
+  "file": "tow-ok-irongut.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-leadbelcher": {
+  "file": "tow-ok-leadbelcher.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-gnoblar": {
+  "file": "tow-ok-gnoblar.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ok-bull-champion": {
+  "file": "tow-ok-bull-champion.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-irongut-champion": {
+  "file": "tow-ok-irongut-champion.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-leadbelcher-champion": {
+  "file": "tow-ok-leadbelcher-champion.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-gnoblar-champion": {
+  "file": "tow-ok-gnoblar-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ok-bull-standard": {
+  "file": "tow-ok-bull-standard.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-irongut-standard": {
+  "file": "tow-ok-irongut-standard.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-leadbelcher-standard": {
+  "file": "tow-ok-leadbelcher-standard.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-gnoblar-standard": {
+  "file": "tow-ok-gnoblar-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ok-bull-musician": {
+  "file": "tow-ok-bull-musician.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-irongut-musician": {
+  "file": "tow-ok-irongut-musician.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-leadbelcher-musician": {
+  "file": "tow-ok-leadbelcher-musician.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-gnoblar-musician": {
+  "file": "tow-ok-gnoblar-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-ok-tyrant": {
+  "file": "tow-ok-tyrant.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-butcher": {
+  "file": "tow-ok-butcher.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-ok-mournfang": {
+  "file": "tow-ok-mournfang.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-ok-sabretusk": {
+  "file": "tow-ok-sabretusk.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-he-spearman": {
+  "file": "tow-he-spearman.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-archer": {
+  "file": "tow-he-archer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-seaguard": {
+  "file": "tow-he-seaguard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-swordmaster": {
+  "file": "tow-he-swordmaster.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-whitelion": {
+  "file": "tow-he-whitelion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-phoenixguard": {
+  "file": "tow-he-phoenixguard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-silverhelm": {
+  "file": "tow-he-silverhelm.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-reaver": {
+  "file": "tow-he-reaver.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-dragonprince": {
+  "file": "tow-he-dragonprince.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-spearman-champion": {
+  "file": "tow-he-spearman-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-archer-champion": {
+  "file": "tow-he-archer-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-seaguard-champion": {
+  "file": "tow-he-seaguard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-swordmaster-champion": {
+  "file": "tow-he-swordmaster-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-whitelion-champion": {
+  "file": "tow-he-whitelion-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-phoenixguard-champion": {
+  "file": "tow-he-phoenixguard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-silverhelm-champion": {
+  "file": "tow-he-silverhelm-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-reaver-champion": {
+  "file": "tow-he-reaver-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-dragonprince-champion": {
+  "file": "tow-he-dragonprince-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-spearman-standard": {
+  "file": "tow-he-spearman-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-archer-standard": {
+  "file": "tow-he-archer-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-seaguard-standard": {
+  "file": "tow-he-seaguard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-swordmaster-standard": {
+  "file": "tow-he-swordmaster-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-whitelion-standard": {
+  "file": "tow-he-whitelion-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-phoenixguard-standard": {
+  "file": "tow-he-phoenixguard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-silverhelm-standard": {
+  "file": "tow-he-silverhelm-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-reaver-standard": {
+  "file": "tow-he-reaver-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-dragonprince-standard": {
+  "file": "tow-he-dragonprince-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-spearman-musician": {
+  "file": "tow-he-spearman-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-archer-musician": {
+  "file": "tow-he-archer-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-seaguard-musician": {
+  "file": "tow-he-seaguard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-swordmaster-musician": {
+  "file": "tow-he-swordmaster-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-whitelion-musician": {
+  "file": "tow-he-whitelion-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-phoenixguard-musician": {
+  "file": "tow-he-phoenixguard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-silverhelm-musician": {
+  "file": "tow-he-silverhelm-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-reaver-musician": {
+  "file": "tow-he-reaver-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-dragonprince-musician": {
+  "file": "tow-he-dragonprince-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-he-prince": {
+  "file": "tow-he-prince.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-mage": {
+  "file": "tow-he-mage.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-sister": {
+  "file": "tow-he-sister.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-he-eagle": {
+  "file": "tow-he-eagle.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladeguard": {
+  "file": "tow-we-gladeguard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-scout": {
+  "file": "tow-we-scout.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-eternalguard": {
+  "file": "tow-we-eternalguard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-wardancer": {
+  "file": "tow-we-wardancer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-ranger": {
+  "file": "tow-we-ranger.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladerider": {
+  "file": "tow-we-gladerider.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-wildrider": {
+  "file": "tow-we-wildrider.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-sister": {
+  "file": "tow-we-sister.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-dryad": {
+  "file": "tow-we-dryad.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-treekin": {
+  "file": "tow-we-treekin.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladeguard-champion": {
+  "file": "tow-we-gladeguard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-scout-champion": {
+  "file": "tow-we-scout-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-eternalguard-champion": {
+  "file": "tow-we-eternalguard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-wardancer-champion": {
+  "file": "tow-we-wardancer-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-ranger-champion": {
+  "file": "tow-we-ranger-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladerider-champion": {
+  "file": "tow-we-gladerider-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-wildrider-champion": {
+  "file": "tow-we-wildrider-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-sister-champion": {
+  "file": "tow-we-sister-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-dryad-champion": {
+  "file": "tow-we-dryad-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-treekin-champion": {
+  "file": "tow-we-treekin-champion.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladeguard-standard": {
+  "file": "tow-we-gladeguard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-scout-standard": {
+  "file": "tow-we-scout-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-eternalguard-standard": {
+  "file": "tow-we-eternalguard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-wardancer-standard": {
+  "file": "tow-we-wardancer-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-ranger-standard": {
+  "file": "tow-we-ranger-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladerider-standard": {
+  "file": "tow-we-gladerider-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-wildrider-standard": {
+  "file": "tow-we-wildrider-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-sister-standard": {
+  "file": "tow-we-sister-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-dryad-standard": {
+  "file": "tow-we-dryad-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-treekin-standard": {
+  "file": "tow-we-treekin-standard.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladeguard-musician": {
+  "file": "tow-we-gladeguard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-scout-musician": {
+  "file": "tow-we-scout-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-eternalguard-musician": {
+  "file": "tow-we-eternalguard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-wardancer-musician": {
+  "file": "tow-we-wardancer-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-ranger-musician": {
+  "file": "tow-we-ranger-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladerider-musician": {
+  "file": "tow-we-gladerider-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-wildrider-musician": {
+  "file": "tow-we-wildrider-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-sister-musician": {
+  "file": "tow-we-sister-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-we-dryad-musician": {
+  "file": "tow-we-dryad-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-treekin-musician": {
+  "file": "tow-we-treekin-musician.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-we-gladelord": {
+  "file": "tow-we-gladelord.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-mage": {
+  "file": "tow-we-mage.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-waystalker": {
+  "file": "tow-we-waystalker.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-shadowdancer": {
+  "file": "tow-we-shadowdancer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-waywatcher": {
+  "file": "tow-we-waywatcher.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-treeman": {
+  "file": "tow-we-treeman.png",
+  "baseMm": [
+   60,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-we-branchwraith": {
+  "file": "tow-we-branchwraith.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-we-warhawk": {
+  "file": "tow-we-warhawk.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-we-orion": {
+  "file": "tow-we-orion.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-de-warrior": {
+  "file": "tow-de-warrior.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-crossbow": {
+  "file": "tow-de-crossbow.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-corsair": {
+  "file": "tow-de-corsair.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-witchelf": {
+  "file": "tow-de-witchelf.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-executioner": {
+  "file": "tow-de-executioner.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-blackguard": {
+  "file": "tow-de-blackguard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-darkrider": {
+  "file": "tow-de-darkrider.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-de-coldone": {
+  "file": "tow-de-coldone.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-de-warrior-champion": {
+  "file": "tow-de-warrior-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-crossbow-champion": {
+  "file": "tow-de-crossbow-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-corsair-champion": {
+  "file": "tow-de-corsair-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-witchelf-champion": {
+  "file": "tow-de-witchelf-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-executioner-champion": {
+  "file": "tow-de-executioner-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-blackguard-champion": {
+  "file": "tow-de-blackguard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-darkrider-champion": {
+  "file": "tow-de-darkrider-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-de-coldone-champion": {
+  "file": "tow-de-coldone-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-de-warrior-standard": {
+  "file": "tow-de-warrior-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-crossbow-standard": {
+  "file": "tow-de-crossbow-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-corsair-standard": {
+  "file": "tow-de-corsair-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-witchelf-standard": {
+  "file": "tow-de-witchelf-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-executioner-standard": {
+  "file": "tow-de-executioner-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-blackguard-standard": {
+  "file": "tow-de-blackguard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-darkrider-standard": {
+  "file": "tow-de-darkrider-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-de-coldone-standard": {
+  "file": "tow-de-coldone-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-de-warrior-musician": {
+  "file": "tow-de-warrior-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-crossbow-musician": {
+  "file": "tow-de-crossbow-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-corsair-musician": {
+  "file": "tow-de-corsair-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-witchelf-musician": {
+  "file": "tow-de-witchelf-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-executioner-musician": {
+  "file": "tow-de-executioner-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-blackguard-musician": {
+  "file": "tow-de-blackguard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-darkrider-musician": {
+  "file": "tow-de-darkrider-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-de-coldone-musician": {
+  "file": "tow-de-coldone-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-de-dreadlord": {
+  "file": "tow-de-dreadlord.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-sorceress": {
+  "file": "tow-de-sorceress.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-hag": {
+  "file": "tow-de-hag.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-shade": {
+  "file": "tow-de-shade.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-harpy": {
+  "file": "tow-de-harpy.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-de-monster": {
+  "file": "tow-de-monster.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-de-medusa": {
+  "file": "tow-de-medusa.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-vc-skeleton": {
+  "file": "tow-vc-skeleton.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-zombie": {
+  "file": "tow-vc-zombie.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-ghoul": {
+  "file": "tow-vc-ghoul.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-graveguard": {
+  "file": "tow-vc-graveguard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-blackknight": {
+  "file": "tow-vc-blackknight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-bloodknight": {
+  "file": "tow-vc-bloodknight.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-hexwraith": {
+  "file": "tow-vc-hexwraith.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-direwolf": {
+  "file": "tow-vc-direwolf.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-vc-skeleton-champion": {
+  "file": "tow-vc-skeleton-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-zombie-champion": {
+  "file": "tow-vc-zombie-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-ghoul-champion": {
+  "file": "tow-vc-ghoul-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-graveguard-champion": {
+  "file": "tow-vc-graveguard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-blackknight-champion": {
+  "file": "tow-vc-blackknight-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-bloodknight-champion": {
+  "file": "tow-vc-bloodknight-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-hexwraith-champion": {
+  "file": "tow-vc-hexwraith-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-direwolf-champion": {
+  "file": "tow-vc-direwolf-champion.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-vc-skeleton-standard": {
+  "file": "tow-vc-skeleton-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-zombie-standard": {
+  "file": "tow-vc-zombie-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-ghoul-standard": {
+  "file": "tow-vc-ghoul-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-graveguard-standard": {
+  "file": "tow-vc-graveguard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-blackknight-standard": {
+  "file": "tow-vc-blackknight-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-bloodknight-standard": {
+  "file": "tow-vc-bloodknight-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-hexwraith-standard": {
+  "file": "tow-vc-hexwraith-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-direwolf-standard": {
+  "file": "tow-vc-direwolf-standard.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-vc-skeleton-musician": {
+  "file": "tow-vc-skeleton-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-zombie-musician": {
+  "file": "tow-vc-zombie-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-ghoul-musician": {
+  "file": "tow-vc-ghoul-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-graveguard-musician": {
+  "file": "tow-vc-graveguard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-blackknight-musician": {
+  "file": "tow-vc-blackknight-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-bloodknight-musician": {
+  "file": "tow-vc-bloodknight-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-hexwraith-musician": {
+  "file": "tow-vc-hexwraith-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-vc-direwolf-musician": {
+  "file": "tow-vc-direwolf-musician.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-vc-vampire": {
+  "file": "tow-vc-vampire.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-necromancer": {
+  "file": "tow-vc-necromancer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-wight": {
+  "file": "tow-vc-wight.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-wraith": {
+  "file": "tow-vc-wraith.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-vc-horror": {
+  "file": "tow-vc-horror.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-vc-bat": {
+  "file": "tow-vc-bat.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-vc-spirit": {
+  "file": "tow-vc-spirit.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-vc-monster": {
+  "file": "tow-vc-monster.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-tk-skeleton": {
+  "file": "tow-tk-skeleton.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-archer": {
+  "file": "tow-tk-archer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-tombguard": {
+  "file": "tow-tk-tombguard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-horseman": {
+  "file": "tow-tk-horseman.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-tk-skeleton-champion": {
+  "file": "tow-tk-skeleton-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-archer-champion": {
+  "file": "tow-tk-archer-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-tombguard-champion": {
+  "file": "tow-tk-tombguard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-horseman-champion": {
+  "file": "tow-tk-horseman-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-tk-skeleton-standard": {
+  "file": "tow-tk-skeleton-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-archer-standard": {
+  "file": "tow-tk-archer-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-tombguard-standard": {
+  "file": "tow-tk-tombguard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-horseman-standard": {
+  "file": "tow-tk-horseman-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-tk-skeleton-musician": {
+  "file": "tow-tk-skeleton-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-archer-musician": {
+  "file": "tow-tk-archer-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-tombguard-musician": {
+  "file": "tow-tk-tombguard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-horseman-musician": {
+  "file": "tow-tk-horseman-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-tk-king": {
+  "file": "tow-tk-king.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-priest": {
+  "file": "tow-tk-priest.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-tk-construct": {
+  "file": "tow-tk-construct.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-tk-sphinx": {
+  "file": "tow-tk-sphinx.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-tk-swarm": {
+  "file": "tow-tk-swarm.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-sk-clanrat": {
+  "file": "tow-sk-clanrat.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-stormvermin": {
+  "file": "tow-sk-stormvermin.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-monk": {
+  "file": "tow-sk-monk.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-runner": {
+  "file": "tow-sk-runner.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-clanrat-champion": {
+  "file": "tow-sk-clanrat-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-stormvermin-champion": {
+  "file": "tow-sk-stormvermin-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-monk-champion": {
+  "file": "tow-sk-monk-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-runner-champion": {
+  "file": "tow-sk-runner-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-clanrat-standard": {
+  "file": "tow-sk-clanrat-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-stormvermin-standard": {
+  "file": "tow-sk-stormvermin-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-monk-standard": {
+  "file": "tow-sk-monk-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-runner-standard": {
+  "file": "tow-sk-runner-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-clanrat-musician": {
+  "file": "tow-sk-clanrat-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-stormvermin-musician": {
+  "file": "tow-sk-stormvermin-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-monk-musician": {
+  "file": "tow-sk-monk-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-runner-musician": {
+  "file": "tow-sk-runner-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-warlord": {
+  "file": "tow-sk-warlord.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-seer": {
+  "file": "tow-sk-seer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-sk-team": {
+  "file": "tow-sk-team.png",
+  "baseMm": [
+   40,
+   20
+  ],
+  "kind": "model"
+ },
+ "tow-sk-rat": {
+  "file": "tow-sk-rat.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-sk-ogre": {
+  "file": "tow-sk-ogre.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-sk-abomination": {
+  "file": "tow-sk-abomination.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-lz-saurus": {
+  "file": "tow-lz-saurus.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-templeguard": {
+  "file": "tow-lz-templeguard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-skink": {
+  "file": "tow-lz-skink.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-coldone": {
+  "file": "tow-lz-coldone.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-lz-saurus-champion": {
+  "file": "tow-lz-saurus-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-templeguard-champion": {
+  "file": "tow-lz-templeguard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-skink-champion": {
+  "file": "tow-lz-skink-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-coldone-champion": {
+  "file": "tow-lz-coldone-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-lz-saurus-standard": {
+  "file": "tow-lz-saurus-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-templeguard-standard": {
+  "file": "tow-lz-templeguard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-skink-standard": {
+  "file": "tow-lz-skink-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-coldone-standard": {
+  "file": "tow-lz-coldone-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-lz-saurus-musician": {
+  "file": "tow-lz-saurus-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-templeguard-musician": {
+  "file": "tow-lz-templeguard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-skink-musician": {
+  "file": "tow-lz-skink-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-coldone-musician": {
+  "file": "tow-lz-coldone-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-lz-saurushero": {
+  "file": "tow-lz-saurushero.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-skinkhero": {
+  "file": "tow-lz-skinkhero.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-lz-slann": {
+  "file": "tow-lz-slann.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-lz-krox": {
+  "file": "tow-lz-krox.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-lz-flyer": {
+  "file": "tow-lz-flyer.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-lz-beast": {
+  "file": "tow-lz-beast.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-lz-salamander": {
+  "file": "tow-lz-salamander.png",
+  "baseMm": [
+   25,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-cd-guard": {
+  "file": "tow-cd-guard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-ironsworn": {
+  "file": "tow-cd-ironsworn.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-hobgoblin": {
+  "file": "tow-cd-hobgoblin.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-centaur": {
+  "file": "tow-cd-centaur.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-cd-guard-champion": {
+  "file": "tow-cd-guard-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-ironsworn-champion": {
+  "file": "tow-cd-ironsworn-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-hobgoblin-champion": {
+  "file": "tow-cd-hobgoblin-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-centaur-champion": {
+  "file": "tow-cd-centaur-champion.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-cd-guard-standard": {
+  "file": "tow-cd-guard-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-ironsworn-standard": {
+  "file": "tow-cd-ironsworn-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-hobgoblin-standard": {
+  "file": "tow-cd-hobgoblin-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-centaur-standard": {
+  "file": "tow-cd-centaur-standard.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-cd-guard-musician": {
+  "file": "tow-cd-guard-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-ironsworn-musician": {
+  "file": "tow-cd-ironsworn-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-hobgoblin-musician": {
+  "file": "tow-cd-hobgoblin-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-centaur-musician": {
+  "file": "tow-cd-centaur-musician.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-cd-sorcerer": {
+  "file": "tow-cd-sorcerer.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-castellan": {
+  "file": "tow-cd-castellan.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-cd-kdaai": {
+  "file": "tow-cd-kdaai.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-gc-jade": {
+  "file": "tow-gc-jade.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-levy": {
+  "file": "tow-gc-levy.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-gunner": {
+  "file": "tow-gc-gunner.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-lancer": {
+  "file": "tow-gc-lancer.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-gc-jade-champion": {
+  "file": "tow-gc-jade-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-levy-champion": {
+  "file": "tow-gc-levy-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-gunner-champion": {
+  "file": "tow-gc-gunner-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-lancer-champion": {
+  "file": "tow-gc-lancer-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-gc-jade-standard": {
+  "file": "tow-gc-jade-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-levy-standard": {
+  "file": "tow-gc-levy-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-gunner-standard": {
+  "file": "tow-gc-gunner-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-lancer-standard": {
+  "file": "tow-gc-lancer-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-gc-jade-musician": {
+  "file": "tow-gc-jade-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-levy-musician": {
+  "file": "tow-gc-levy-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-gunner-musician": {
+  "file": "tow-gc-gunner-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-lancer-musician": {
+  "file": "tow-gc-lancer-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-gc-lord": {
+  "file": "tow-gc-lord.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-mage": {
+  "file": "tow-gc-mage.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-gc-dragon": {
+  "file": "tow-gc-dragon.png",
+  "baseMm": [
+   50,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-gc-sentinel": {
+  "file": "tow-gc-sentinel.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne": {
+  "file": "tow-dc-khorne.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-champion": {
+  "file": "tow-dc-khorne-champion.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-standard": {
+  "file": "tow-dc-khorne-standard.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-musician": {
+  "file": "tow-dc-khorne-musician.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-herald": {
+  "file": "tow-dc-khorne-herald.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-cavalry": {
+  "file": "tow-dc-khorne-cavalry.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-greater": {
+  "file": "tow-dc-khorne-greater.png",
+  "baseMm": [
+   100,
+   150
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle": {
+  "file": "tow-dc-nurgle.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-champion": {
+  "file": "tow-dc-nurgle-champion.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-standard": {
+  "file": "tow-dc-nurgle-standard.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-musician": {
+  "file": "tow-dc-nurgle-musician.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-herald": {
+  "file": "tow-dc-nurgle-herald.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-cavalry": {
+  "file": "tow-dc-nurgle-cavalry.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-greater": {
+  "file": "tow-dc-nurgle-greater.png",
+  "baseMm": [
+   150,
+   100
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh": {
+  "file": "tow-dc-slaanesh.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-champion": {
+  "file": "tow-dc-slaanesh-champion.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-standard": {
+  "file": "tow-dc-slaanesh-standard.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-musician": {
+  "file": "tow-dc-slaanesh-musician.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-herald": {
+  "file": "tow-dc-slaanesh-herald.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-cavalry": {
+  "file": "tow-dc-slaanesh-cavalry.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-greater": {
+  "file": "tow-dc-slaanesh-greater.png",
+  "baseMm": [
+   100,
+   150
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch": {
+  "file": "tow-dc-tzeentch.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-champion": {
+  "file": "tow-dc-tzeentch-champion.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-standard": {
+  "file": "tow-dc-tzeentch-standard.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-musician": {
+  "file": "tow-dc-tzeentch-musician.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-herald": {
+  "file": "tow-dc-tzeentch-herald.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-cavalry": {
+  "file": "tow-dc-tzeentch-cavalry.png",
+  "baseMm": [
+   40,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-greater": {
+  "file": "tow-dc-tzeentch-greater.png",
+  "baseMm": [
+   100,
+   150
+  ],
+  "kind": "model"
+ },
+ "tow-dc-fury": {
+  "file": "tow-dc-fury.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-cavalry-champion": {
+  "file": "tow-dc-khorne-cavalry-champion.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-cavalry-standard": {
+  "file": "tow-dc-khorne-cavalry-standard.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-cavalry-musician": {
+  "file": "tow-dc-khorne-cavalry-musician.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-prince": {
+  "file": "tow-dc-khorne-prince.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-cavalry-champion": {
+  "file": "tow-dc-nurgle-cavalry-champion.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-cavalry-standard": {
+  "file": "tow-dc-nurgle-cavalry-standard.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-cavalry-musician": {
+  "file": "tow-dc-nurgle-cavalry-musician.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-prince": {
+  "file": "tow-dc-nurgle-prince.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-cavalry-champion": {
+  "file": "tow-dc-slaanesh-cavalry-champion.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-cavalry-standard": {
+  "file": "tow-dc-slaanesh-cavalry-standard.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-cavalry-musician": {
+  "file": "tow-dc-slaanesh-cavalry-musician.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-prince": {
+  "file": "tow-dc-slaanesh-prince.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-cavalry-champion": {
+  "file": "tow-dc-tzeentch-cavalry-champion.png",
+  "baseMm": [
+   40,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-cavalry-standard": {
+  "file": "tow-dc-tzeentch-cavalry-standard.png",
+  "baseMm": [
+   40,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-cavalry-musician": {
+  "file": "tow-dc-tzeentch-cavalry-musician.png",
+  "baseMm": [
+   40,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-prince": {
+  "file": "tow-dc-tzeentch-prince.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dc-prince": {
+  "file": "tow-dc-prince.png",
+  "baseMm": [
+   50,
+   50
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-blue": {
+  "file": "tow-dc-tzeentch-blue.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-nurglings": {
+  "file": "tow-dc-nurgle-nurglings.png",
+  "baseMm": [
+   40,
+   40
+  ],
+  "kind": "model"
+ },
+ "tow-dc-khorne-hound": {
+  "file": "tow-dc-khorne-hound.png",
+  "baseMm": [
+   30,
+   60
+  ],
+  "kind": "model"
+ },
+ "tow-dc-slaanesh-fiend": {
+  "file": "tow-dc-slaanesh-fiend.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dc-tzeentch-flamer": {
+  "file": "tow-dc-tzeentch-flamer.png",
+  "baseMm": [
+   30,
+   30
+  ],
+  "kind": "model"
+ },
+ "tow-dc-nurgle-beast": {
+  "file": "tow-dc-nurgle-beast.png",
+  "baseMm": [
+   50,
+   75
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-shield": {
+  "file": "tow-dw-warrior-shield.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-great": {
+  "file": "tow-dw-warrior-great.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-shield": {
+  "file": "tow-dw-longbeard-shield.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-great": {
+  "file": "tow-dw-longbeard-great.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-paired": {
+  "file": "tow-dw-slayer-paired.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-great": {
+  "file": "tow-dw-slayer-great.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-v1": {
+  "file": "tow-dw-warrior-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-v2": {
+  "file": "tow-dw-warrior-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-v3": {
+  "file": "tow-dw-warrior-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-v4": {
+  "file": "tow-dw-warrior-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-v5": {
+  "file": "tow-dw-warrior-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-v1": {
+  "file": "tow-dw-longbeard-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-v2": {
+  "file": "tow-dw-longbeard-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-v3": {
+  "file": "tow-dw-longbeard-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-v4": {
+  "file": "tow-dw-longbeard-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-v5": {
+  "file": "tow-dw-longbeard-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer-v1": {
+  "file": "tow-dw-hammerer-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer-v2": {
+  "file": "tow-dw-hammerer-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer-v3": {
+  "file": "tow-dw-hammerer-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer-v4": {
+  "file": "tow-dw-hammerer-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-hammerer-v5": {
+  "file": "tow-dw-hammerer-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker-v1": {
+  "file": "tow-dw-ironbreaker-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker-v2": {
+  "file": "tow-dw-ironbreaker-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker-v3": {
+  "file": "tow-dw-ironbreaker-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker-v4": {
+  "file": "tow-dw-ironbreaker-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ironbreaker-v5": {
+  "file": "tow-dw-ironbreaker-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake-v1": {
+  "file": "tow-dw-irondrake-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake-v2": {
+  "file": "tow-dw-irondrake-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake-v3": {
+  "file": "tow-dw-irondrake-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake-v4": {
+  "file": "tow-dw-irondrake-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-irondrake-v5": {
+  "file": "tow-dw-irondrake-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner-v1": {
+  "file": "tow-dw-miner-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner-v2": {
+  "file": "tow-dw-miner-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner-v3": {
+  "file": "tow-dw-miner-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner-v4": {
+  "file": "tow-dw-miner-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-miner-v5": {
+  "file": "tow-dw-miner-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-quarreller-v1": {
+  "file": "tow-dw-quarreller-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-quarreller-v2": {
+  "file": "tow-dw-quarreller-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-quarreller-v3": {
+  "file": "tow-dw-quarreller-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-quarreller-v4": {
+  "file": "tow-dw-quarreller-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-quarreller-v5": {
+  "file": "tow-dw-quarreller-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thunderer-v1": {
+  "file": "tow-dw-thunderer-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thunderer-v2": {
+  "file": "tow-dw-thunderer-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thunderer-v3": {
+  "file": "tow-dw-thunderer-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thunderer-v4": {
+  "file": "tow-dw-thunderer-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-thunderer-v5": {
+  "file": "tow-dw-thunderer-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ranger-v1": {
+  "file": "tow-dw-ranger-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ranger-v2": {
+  "file": "tow-dw-ranger-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ranger-v3": {
+  "file": "tow-dw-ranger-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ranger-v4": {
+  "file": "tow-dw-ranger-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-ranger-v5": {
+  "file": "tow-dw-ranger-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-v1": {
+  "file": "tow-dw-slayer-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-v2": {
+  "file": "tow-dw-slayer-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-v3": {
+  "file": "tow-dw-slayer-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-v4": {
+  "file": "tow-dw-slayer-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-v5": {
+  "file": "tow-dw-slayer-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-shield-v1": {
+  "file": "tow-dw-warrior-shield-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-shield-v2": {
+  "file": "tow-dw-warrior-shield-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-shield-v3": {
+  "file": "tow-dw-warrior-shield-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-shield-v4": {
+  "file": "tow-dw-warrior-shield-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-shield-v5": {
+  "file": "tow-dw-warrior-shield-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-great-v1": {
+  "file": "tow-dw-warrior-great-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-great-v2": {
+  "file": "tow-dw-warrior-great-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-great-v3": {
+  "file": "tow-dw-warrior-great-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-great-v4": {
+  "file": "tow-dw-warrior-great-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-warrior-great-v5": {
+  "file": "tow-dw-warrior-great-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-shield-v1": {
+  "file": "tow-dw-longbeard-shield-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-shield-v2": {
+  "file": "tow-dw-longbeard-shield-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-shield-v3": {
+  "file": "tow-dw-longbeard-shield-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-shield-v4": {
+  "file": "tow-dw-longbeard-shield-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-shield-v5": {
+  "file": "tow-dw-longbeard-shield-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-great-v1": {
+  "file": "tow-dw-longbeard-great-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-great-v2": {
+  "file": "tow-dw-longbeard-great-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-great-v3": {
+  "file": "tow-dw-longbeard-great-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-great-v4": {
+  "file": "tow-dw-longbeard-great-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-longbeard-great-v5": {
+  "file": "tow-dw-longbeard-great-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-paired-v1": {
+  "file": "tow-dw-slayer-paired-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-paired-v2": {
+  "file": "tow-dw-slayer-paired-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-paired-v3": {
+  "file": "tow-dw-slayer-paired-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-paired-v4": {
+  "file": "tow-dw-slayer-paired-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-paired-v5": {
+  "file": "tow-dw-slayer-paired-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-great-v1": {
+  "file": "tow-dw-slayer-great-v1.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-great-v2": {
+  "file": "tow-dw-slayer-great-v2.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-great-v3": {
+  "file": "tow-dw-slayer-great-v3.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-great-v4": {
+  "file": "tow-dw-slayer-great-v4.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ },
+ "tow-dw-slayer-great-v5": {
+  "file": "tow-dw-slayer-great-v5.png",
+  "baseMm": [
+   25,
+   25
+  ],
+  "kind": "model"
+ }
+}

@@ -1,0 +1,95 @@
+/* The Battle screen (ui/setup.js): the 40k battle screen's Diorama (src/ui/screens.css #setup.diorama),
+   copied and scoped here — the 40k stylesheet is not loaded by this page. Iron and brass, the
+   Old World's one look; blue and red only on the two players' cards and their table edges. */
+#setup.ow-setup {
+  --bg2: #3d3833; --border: rgba(176, 141, 69, .35); --border2: #b08d45;
+  --text: #f4e6c2; --muted: #c9b78e; --dim: #8e8470; --accent: #d8b86a;
+  --df-iron: linear-gradient(160deg, #5c564d, #3d3833 70%);
+  --df-lacquer: linear-gradient(90deg, #8e1d14, #5e120c);
+  position: fixed; inset: 0; padding: 0; display: flex; flex-direction: column; align-items: stretch; overflow: hidden;
+  color: var(--text);
+  background: radial-gradient(ellipse 60% 70% at 50% -5%, rgba(255, 240, 200, .35), transparent 70%), linear-gradient(#3a3e36, #1c1e1a);
+}
+#setup.ow-setup[hidden] { display: none; }
+.ow-setup .df-screen { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; }
+
+.ow-setup .bl-topbar { height: 56px; flex-shrink: 0; display: flex; align-items: center; gap: 1.5rem; padding: 0 2rem;
+  background: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .1)); border-bottom: 1px solid var(--border); }
+.ow-setup .bl-topbar-title { font-family: var(--display); font-size: 24px; letter-spacing: 3px; color: var(--accent); text-shadow: 0 3px 5px rgba(0, 0, 0, .6); }
+.ow-setup .bl-back-btn { margin-left: auto; background: transparent; border: 1px solid var(--border2); color: var(--text);
+  padding: 6px 16px; font-family: var(--label); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+.ow-setup .bl-back-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.ow-setup .df-versus { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 20px; padding: 18px 24px 12px; perspective: 1400px; }
+
+/* the players' cards, turned in towards the table */
+.ow-setup .df-card { position: relative; min-height: 0; overflow-y: auto; padding: 16px 18px; border-radius: 4px;
+  background: var(--df-iron); box-shadow: 0 22px 34px rgba(0, 0, 0, .6), inset 0 1px 0 rgba(255, 255, 255, .12); transform: var(--card-t); }
+.ow-setup .df-card::before { content: ''; position: absolute; inset: 0; border-radius: 4px; pointer-events: none; }
+.ow-setup .df-card.blue { --card-t: rotateY(24deg) scale(.95); transform-origin: left center; }
+.ow-setup .df-card.blue::before { background: rgba(40, 70, 140, .3); }
+.ow-setup .df-card.red { --card-t: rotateY(-24deg) scale(.95); transform-origin: right center; }
+.ow-setup .df-card.red::before { background: rgba(140, 30, 20, .3); }
+.ow-setup .df-card > * { position: relative; }
+.ow-setup .df-card::-webkit-scrollbar { width: 8px; } .ow-setup .df-card::-webkit-scrollbar-thumb { background: #6a645a; border-radius: 4px; }
+
+.ow-setup .bl-saved-heading { display: flex; align-items: center; gap: 8px; padding: 0 0 8px; font-family: var(--label); font-size: 17px;
+  letter-spacing: 5px; text-transform: uppercase; color: var(--accent); }
+.ow-setup .bl-saved-heading::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, var(--border2), transparent); }
+.ow-setup .bl-field { margin-bottom: .6rem; }
+.ow-setup .bl-computer { display: flex; align-items: center; gap: .5rem; margin: 0 0 .7rem; font-size: .85rem; color: var(--text); cursor: pointer; }
+.ow-setup .bl-computer input { width: auto; margin: 0; }
+.ow-setup .bl-label { display: block; margin-bottom: 5px; font-family: var(--label); font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); }
+.ow-setup .bl-field select { width: 100%; background: rgba(0, 0, 0, .35); border-color: var(--border2); color: var(--text);
+  font-family: var(--label); font-size: 16px; font-weight: 600; }
+.ow-setup select option { background: #3d3833; color: #f4e6c2; }
+.ow-setup .bl-picker-group { padding: .8rem 0 .3rem; font-family: var(--label); font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--dim); }
+
+.ow-setup .bl-list-card { padding: 7px 12px; margin-bottom: 4px; cursor: pointer; background: rgba(0, 0, 0, .28); border-left: 4px solid transparent; transition: background .15s; }
+.ow-setup .bl-list-card:hover { background: rgba(0, 0, 0, .4); }
+.ow-setup .bl-list-card-header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 2px; }
+.ow-setup .bl-list-card-name { font-family: var(--label); font-size: 18px; font-weight: 600; letter-spacing: .5px; color: var(--text);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ow-setup .bl-list-card-pts { flex-shrink: 0; white-space: nowrap; font-family: var(--label); font-size: 12px; letter-spacing: 1px; color: var(--muted); }
+.ow-setup .bl-list-card-meta { display: flex; justify-content: space-between; gap: 8px; font-family: var(--label); font-size: 11px;
+  letter-spacing: 2px; text-transform: uppercase; color: var(--dim); }
+.ow-setup .bl-list-card.chosen { background: var(--df-lacquer); border-left-color: var(--accent); box-shadow: inset 0 0 0 1px rgba(216, 184, 106, .5); }
+.ow-setup .bl-list-card.chosen .bl-list-card-name::after { content: ' \2713'; }
+.ow-setup .bl-list-card.chosen .bl-list-card-pts, .ow-setup .bl-list-card.chosen .bl-list-card-meta { color: rgba(244, 230, 194, .8); }
+.ow-setup .bl-empty-state { display: flex; flex-direction: column; align-items: center; gap: .4rem; padding: .8rem 0; text-align: center; color: var(--dim); }
+.ow-setup .bl-empty-icon { font-size: 26px; opacity: .4; }
+.ow-setup .bl-empty-text { font-family: var(--label); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+
+/* the middle: VS over the battlefield, lying like a table */
+.ow-setup .df-mid { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 0; }
+/* (on a short window the table picture gives way, so the battle's name and the line under it never slide under the
+   console below: the picture's width, and so its height, is held to the height that is left) */
+.ow-setup .df-mid .df-frame { flex: 0 0 auto; max-width: max(240px, calc((100vh - 470px) * 1.55)); }
+.ow-setup .df-vs { font: 700 clamp(56px, 13vh, 124px)/1 var(--display); letter-spacing: 4px; color: var(--text); transform: translateY(20px);
+  text-shadow: 0 0 18px rgba(255, 120, 40, .7), 0 3px 0 #000; }
+.ow-setup .df-frame { position: relative; width: 100%; padding: 10px; border-radius: 4px; background: var(--df-iron);
+  transform: perspective(900px) rotateX(50deg) scale(.9); margin: -20px 0 -30px;
+  box-shadow: 0 50px 40px rgba(0, 0, 0, .7), inset 0 1px 0 rgba(255, 255, 255, .12); }
+.ow-setup .ow-field { display: block; width: 100%; height: auto; outline: 1px solid #b08d45; }
+.ow-setup .df-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 12px; font-family: var(--label); font-size: 14px; color: var(--muted); }
+.ow-setup .df-mission { font: 700 clamp(16px, 3vh, 26px) var(--display); letter-spacing: 2px; line-height: 1.2; text-align: center; text-shadow: 0 3px 5px rgba(0, 0, 0, .6); }
+.ow-setup .df-mission span { color: var(--accent); font-size: .7em; }
+.ow-setup .df-sub { margin-top: -4px; font-family: var(--label); font-size: 15px; text-align: center; color: var(--muted); }
+
+/* the console along the bottom */
+.ow-setup .df-console { display: flex; align-items: stretch; margin: 0 24px 22px; border-radius: 4px; background: var(--df-iron);
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .12); }
+.ow-setup .df-cell { flex: 1; min-width: 0; padding: 8px 14px; border-right: 1px solid rgba(176, 141, 69, .45); }
+.ow-setup .df-cell.wide { flex: 1.6; }
+.ow-setup .df-cell.df-seed { flex: .75; }
+.ow-setup .df-label { display: block; font-family: var(--label); font-size: 12px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); }
+.ow-setup .df-cell select, .ow-setup .df-cell input[type=number] { width: 100%; margin-top: 3px; padding: 3px 6px; background: rgba(0, 0, 0, .35);
+  border: 1px solid var(--border2); color: var(--text); font-family: var(--label); font-size: 17px; font-weight: 600; }
+.ow-setup .df-tick label:not(.df-label) { display: inline-flex; align-items: center; gap: 5px; margin: 6px 14px 0 0; cursor: pointer;
+  font-family: var(--label); font-size: 16px; font-weight: 600; white-space: nowrap; }
+.ow-setup .df-tick input { margin: 0; }
+.ow-setup .df-go { padding: 0 38px; border: 0; border-radius: 0 4px 4px 0; font: 700 28px var(--display); letter-spacing: 4px;
+  color: #f4e6c2; background: linear-gradient(#a8261a, #5e120c); text-shadow: 0 0 10px rgba(255, 160, 80, .7); }
+.ow-setup .df-go:hover:enabled { background: linear-gradient(#d8341f, #7a1810); }
+.ow-setup .df-go:disabled { opacity: .45; cursor: not-allowed; text-shadow: none; }

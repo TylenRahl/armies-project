@@ -1,0 +1,3266 @@
+{
+  "army": "hobgoblins",
+  "title": "hobgoblins",
+  "source": "sources/text/hobgoblins.txt",
+  "armyRules": [
+    {
+      "name": "BACKSTABBERS",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "A unit with this special rule that successfully restrains from pursuit causes D6 Strength 3 hits for every complete rank the unit has (up to a maximum of 3D6) on the fleeing unit. Resolve any casualties before moving the fleeing unit. COWARDLY DESPOILERS Models with this special rule gain +1 To Hit in the first round of combat if they successfully charge an enemy in the rear or flank."
+    },
+    {
+      "name": "CUNNING RETREAT",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "When an enemy unit declares to fire at a unit with this special rule in their Shooting phase, it may choose to make a Feigned Flight move directly away from the enemy unit shooting at it. Once the unit has completed its move, the enemy unit may continue with its shooting as declared (provided they are still in range)."
+    },
+    {
+      "name": "DED SHOOTY",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Mounted models with this special rule do not suffer penalties To Hit for Moving and Shooting and may Volley Fire even while moving."
+    },
+    {
+      "name": "HIIYAAARRGHH!",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "If a model with this special rule is your Army General, then once per game he may call a Hiiyaaarrghh! The Hiiyaaarrghh! may only be called if the model first declares a charge, and must be announced immediately after making the charge declaration, before any charge reaction takes place. In the turn a Hiiyaaarrghh! is called, every friendly Hobgoblin unit within 12\" add +D3\" to their charge move this turn. The Army General himself, and any unit he joins, adds +D6 to their charge move instead. In addition, every friendly unit within 12\" of the Army General add their rank bonus to the result rolled on the Treacherous Gits table (to a maximum of 6)."
+    },
+    {
+      "name": "QUELL TREACHERY",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Any friendly unit joined by a model with this special rule may re-roll failed Treachery tests."
+    },
+    {
+      "name": "TREACHEROUS GITS",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Units with this special rule must test for Treachery in the Charge sub-phase after all normal charges have been declared during each of your turns, by every unit that is subject to Treachery, unless any of the following applies:\n• The unit has less than 5 models. • The unit has declared a charge this turn. • The unit is engaged in close combat. • The unit is garrisoning a building. • The unit is fleeing or currently off the battlefield.\nRoll a D6 for each eligible unit. If the dice roll is a 2 or more, the unit behaves normally this turn. If the roll is a 1, however, the unit has failed its Treachery test and must roll on the Treachery table below: D6     Result 1      Traitor! If the unit is armed with missile weapons, they will immediately resolve a round of shooting against the nearest friendly unit within Line of Sight. If the unit does not have any missile weapons or if there are no friendly units within Line of Sight, they will inflict D3 Strength 3 Hits for every complete rank the unit has on themselves instead (any Wounds suffered will not cause a Panic test). The unit may not move, shoot or cast spells this turn. 2     We'll get a better view from further back! The unit must immediately take a Panic test. If it's passed, the unit may not voluntarily move this turn. 3-4     We Stayz 'Ere! The unit may not voluntarily move this turn. 5     Bloody Murder! The unit suffers D3 Strength 3 Hits for every complete rank the unit has (any Wounds suffered will not cause a Panic test). The unit may move as normal afterwards. 6     Cut 'em good! Pivot the unit on the spot to face the nearest visible enemy unit, and then make a full normal move in a straight line towards it. If there is no visible enemy, the unit must move straight ahead instead. If it is impossible for the unit to pivot to face the closest enemy, it will pivot towards it as far as it can, and will then move as far forward as it can while still keeping the enemy within its forward arc. After the move is complete the unit must declare a charge against the closest visible enemy unit, if it is possible to do so. If the unit cannot declare a charge then it may carry on with the rest of its turn normally, as if it had not yet moved this turn."
+    }
+  ],
+  "spells": [
+    {
+      "name": "SNEAKY STEALIN'",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "attribute",
+      "level": null,
+      "castingValue": null,
+      "text": "When a Spell of da Hiiyaaarrghh! is successfully cast, and after its effects have been resolved, roll a D6. On a 6 you may take one dispel dice from the opponent's dispel pool and add it to your power pool. If there are no dice left in the opponent's dispel pool, then this lore attribute has no effect.",
+      "range": null,
+      "spellType": null,
+      "remainsInPlay": false
+    },
+    {
+      "name": "VINDICTIVE GLARE",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "signature",
+      "level": null,
+      "castingValue": "6+",
+      "text": "Vindictive Glare is a magic missile with a range of 24\" and causes 2D6 Strength 3 hits.",
+      "range": "24\"",
+      "spellType": "magic missile",
+      "remainsInPlay": false
+    },
+    {
+      "name": "OI! GERROFF!",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 1,
+      "castingValue": "5+",
+      "text": "Oi! Gerroff! is a magic missile with a range of 18\". The target is 'pushed' 2D3\" directly away from the caster (it does not change facing). If the target comes into contact with impassable terrain or another unit it stops 1\" away and both units suffer D6 Strength 3 hits. Targets that cannot move are not pushed back at all, but still suffer D6 Strength 3 hits.",
+      "range": "18\"",
+      "spellType": "magic missile",
+      "remainsInPlay": false
+    },
+    {
+      "name": "SNEAKY STABBIN'",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 1,
+      "castingValue": "5+",
+      "text": "Sneaky Stabbin' is an augment spell with a range of 24\" that targets Hobgoblins. The target unit's close combat attacks have the Armour Piercing (1) special rule until the start of the caster's next Magic phase. In addition, while the spell is in effect, they can re-roll all failed To Hit and To Wound rolls when attacking in close combat against an enemy's flank or rear.",
+      "range": "24\"",
+      "spellType": "augment",
+      "remainsInPlay": false
+    },
+    {
+      "name": "BRAIN BURSTA",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 1,
+      "castingValue": "6+",
+      "text": "Brain Bursta is a direct damage spell with a range of 18\" that targets a single enemy model (even a character in a unit). The target suffers a Strength 5 hit.",
+      "range": "18\"",
+      "spellType": "direct damage spell",
+      "remainsInPlay": false
+    },
+    {
+      "name": "MORK-KHAN SAVE UZ!",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 2,
+      "castingValue": "6+",
+      "text": "Mork-khan Save Uz! is an augment spell with a range of 24\" that targets Hobgoblins. The target unit gains the Magic Resistance (5) special rule until the start of the caster's next Magic phase.",
+      "range": "24\"",
+      "spellType": "augment",
+      "remainsInPlay": false
+    },
+    {
+      "name": "GAZE OF GORK-KHAN",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 2,
+      "castingValue": "8+",
+      "text": "Gaze of Gork-khan is a direct damage area spell that uses the line template. Place it 24\" in length, directly away from the caster's front arc. Any model whose base falls under the line suffers a Strength 3 hit with the Ignores Armour Saves special rule.",
+      "range": null,
+      "spellType": "direct damage area spell",
+      "remainsInPlay": false
+    },
+    {
+      "name": "GORK-KHAN'LL FIX IT",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 2,
+      "castingValue": "8+",
+      "text": "Gork-khan'll Fix It is a hex spell with a range of 24\". The target unit must re-roll any of its To Hit, To Wound and armour save rolls of 6 (in shooting and close combat) until the start of the caster's next Magic phase.",
+      "range": "24\"",
+      "spellType": "hex",
+      "remainsInPlay": false
+    },
+    {
+      "name": "THE HAND OF GORK-KHAN",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 3,
+      "castingValue": "8+",
+      "text": "The Hand of Gork-khan is a conveyance spell with a range of 24\". The target is immediately picked up and may be moved to any point on the battlefield within 4D6\" of its original position, just like a summoning spell.",
+      "range": "24\"",
+      "spellType": "conveyance",
+      "remainsInPlay": false
+    },
+    {
+      "name": "ITCHY NUISANCE",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 3,
+      "castingValue": "8+",
+      "text": "Itchy Nuisance is a hex spell with a range of 24\". Roll a D6. The target unit immediately reduces its Movement and Initiative by this number (to a minimum of 1), until the start of the caster's next Magic phase.",
+      "range": "24\"",
+      "spellType": "hex",
+      "remainsInPlay": false
+    },
+    {
+      "name": "SNEAKY DISTRACTION",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 3,
+      "castingValue": "8+",
+      "text": "Sneaky Distraction is a hex aura with a range of 12\". The targets suffer -1 To Hit with missile attacks and in close combat until the start of the caster's next Magic phase.",
+      "range": "12\"",
+      "spellType": "hex",
+      "remainsInPlay": false
+    },
+    {
+      "name": "NIKKIT! NIKKIT!",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 4,
+      "castingValue": "11+",
+      "text": "Nikkit! Nikkit! is a direct damage spell with a range of 12\" that targets a single enemy character (even a character in a unit). If the target has one or more magic items, randomly select one of them and roll a D6 – that item is stolen on a 3+. If the caster does not already have a magic item of this type they can now use it, otherwise it is destroyed. In addition, the target suffers D3 Strength 4 Hits which Ignores Armour Saves.",
+      "range": "12\"",
+      "spellType": "direct damage spell",
+      "remainsInPlay": false
+    },
+    {
+      "name": "THE GREAT GREEN SPITE",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 4,
+      "castingValue": "12+",
+      "text": "The Great Green Spite is a direct damage spell with a range of 24\". The target enemy unit suffers D6 Strength 4 hits with the Armour Piercing (1) special rule for every 10 points of Unit Strength the Wizard and any unit they are with have, up to a maximum of 4D6.",
+      "range": "24\"",
+      "spellType": "direct damage spell",
+      "remainsInPlay": false
+    },
+    {
+      "name": "MORK-KHAN WANTS YA!",
+      "lore": "LORE OF DA",
+      "page": 4,
+      "kind": "spell",
+      "level": 4,
+      "castingValue": "13+",
+      "text": "Mork-khan Wants Ya! is a direct damage spell with a range of 12\" that targets a single enemy model (even a character in a unit). The target suffers D3 Strength 10 hits.",
+      "range": "12\"",
+      "spellType": "direct damage spell",
+      "remainsInPlay": false
+    }
+  ],
+  "magicItems": [
+    {
+      "name": "LIGHTNING SPEAR",
+      "points": 50,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Light lance/spear. All attacks made with this weapon have the Lightning Attacks special rule. On the round that the wielder of the Lightning Spear charges, for each successful Wound made with this weapon it strikes the model behind the hit model with an attack at -1 Strength. If this attack wounds, then the model behind the second wounded model is struck with an attack at an additional -1 Strength."
+    },
+    {
+      "name": "AXE HEADROOM",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Great weapon. All attacks made with this weapon have the Killing Blow and Ignores Armour Saves special rule."
+    },
+    {
+      "name": "THE BLACK BOW",
+      "points": 35,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Shortbow. This weapon gives the wielder the Sniper special rule. Any model hit by the Black Bow must re-roll successful armour saves."
+    },
+    {
+      "name": "COMET BOW",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Shortbow. If the wielder of this bow Hits their target one or more times, all other friendly units targeting the same unit this Shooting phase receive +1 To Hit."
+    },
+    {
+      "name": "SERPENT'S FANG",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "All attacks made with this weapon are considered to be made at 1 Strength higher than the target’s Toughness. This also affects armour saves."
+    },
+    {
+      "name": "WARPSTONE SCIMITAR",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "This weapon gives the wielder Poisoned Attacks. In addition, any enemy model in base contact with the wielder at the end of the close combat phase must pass a Toughness test or suffer a single Wound which Ignores Armour save. However, the wielder must roll a D6 at the start of each of their turns. On a roll of 1 they suffer a Wound which Ignores Armour saves."
+    },
+    {
+      "name": "ZANZILL'S THREE-SECTION STAFF",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Polearm. This weapon gives the wielder +2 Attacks. However, if a 1 is rolled To Hit, the hit is resolved against the wielder rather than the opponent."
+    },
+    {
+      "name": "OUTRIDER'S MACE",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 5,
+      "text": "Attacks made with this weapon have the Armour Piercing (1) and Mighty Blow (1) special rules, and their effects are doubled on turns during which the wielder successfully charges an enemy in the flank or rear.\nd powerful magical artefacts used by the ound in the Warhammer rulebook."
+    },
+    {
+      "name": "WOLF-HOWL HELM",
+      "points": 45,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "The Helm gives the bearer a 6+ armour save and the Fear special rule. In addition, enemies must re-roll successful To Hit roll against the wearer in close combat."
+    },
+    {
+      "name": "ARMOUR OF THE WIND FORTRESS",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Medium armour. At any time during your Movement phase, the wearer of the Armour of the Wind Fortress may be placed anywhere within 6\" of their initial position. The model may be placed facing any direction at its new location. This ability may not be used to enter or leave combat."
+    },
+    {
+      "name": "SHIELD OF THE INHOSPITABLE STEPPES",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Shield. Enemy models attempting to strike the bearer in close combat suffer a -1 penalty to their Weapon Skill and Strength."
+    },
+    {
+      "name": "HIDE OF THE FALLEN TYRANT",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Light armour. The wearer of this armour gains +1 to their Toughness."
+    },
+    {
+      "name": "SCORPION SHIELD",
+      "points": 15,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "Shield. Enemy models suffer a Strength 4 hit with the Poisoned Attacks and Killing Blow special rules for each To Hit roll of 1 against the bearer in close combat."
+    },
+    {
+      "name": "SABRETUSK CLAW GAUNTLETS*",
+      "points": 10,
+      "type": "MAGIC ARMOUR",
+      "page": 5,
+      "text": "These gauntlets give the bearer a 6+ armour save and the Devastating Charge special rule."
+    },
+    {
+      "name": "LUCKY'S PAW",
+      "points": 45,
+      "type": "TALISMANS",
+      "page": 6,
+      "text": "The bearer of Lucky’s Paw may re-roll failed Armour and Ward saves."
+    },
+    {
+      "name": "CRIMSON JADE PENDANT",
+      "points": 30,
+      "type": "TALISMANS",
+      "page": 6,
+      "text": "All enemies targeting the wearer in close combat suffer -D3 to their Attacks (to a minimum of 0)."
+    },
+    {
+      "name": "WYRDSTONE CROWN",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 6,
+      "text": "The Wyrdstone Crown grants the wearer a Magical Ward (4+). If the result is a 1 when rolling the save, the bearer suffers a permanent -1 penalty to his Leadership."
+    },
+    {
+      "name": "SPIRIT AMULET",
+      "points": 15,
+      "type": "TALISMANS",
+      "page": 6,
+      "text": "The wearer of this amulet gains a Magical Ward (5+) after suffering their first Wound. This has no effect against Attacks that would instantly kill the wearer."
+    },
+    {
+      "name": "SPIDER SILK SHIRT",
+      "points": 10,
+      "type": "TALISMANS",
+      "page": 6,
+      "text": "The wearer gains a Magical Ward (3+) against missile attacks with Strength 4 or lower."
+    },
+    {
+      "name": "FENDRIZZ' ORB OF THEFT",
+      "points": 50,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Relic. At the start of each enemy Magic phase, the bearer can remove 1 of the enemy’s Power dice and add it to their own Dispel dice pool."
+    },
+    {
+      "name": "SPIRIT TOTEM STAFF",
+      "points": 40,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Staff. The bearer may re-roll failed channelling rolls."
+    },
+    {
+      "name": "CLOAK OF SORCERY",
+      "points": 35,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Relic. The wearer of the Cloak of Sorcery gains +1 Power Dice. In addition, there is no limit on the maximum amount of dice they are allowed to use to cast spells."
+    },
+    {
+      "name": "STEALER OF THUNDER",
+      "points": 25,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Relic. Whenever the Wizard carrying this item\nsuccessfully dispels a spell, they may immediately attempt to channel Dispel Dice equal to the number of dice used to cast the spell (including any bonus dice used)."
+    },
+    {
+      "name": "VAZZAK'S STAFF OF PROCRASTINATION",
+      "points": 20,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Staff. At the end of each Magic phase the wielder can choose to save 1 unused Power or Dispel dice and use in the next Magic phase."
+    },
+    {
+      "name": "TELLING BONES*",
+      "points": 10,
+      "type": "ARCANE ITEMS",
+      "page": 6,
+      "text": "Charm. One use only. The wizard can reroll a single dice when casting or dispelling a spell."
+    },
+    {
+      "name": "EVERSHIFTING MAP",
+      "points": 30,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Before starting deployment, the model carrying the Evershifting Map and one unit they must be assigned to can deploy as Scouts."
+    },
+    {
+      "name": "DEATHSEEKER GEM",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The model carrying this item gains the Frenzy special rule. They can never lose their Frenzy, and gain +D3 Attacks rather than just 1."
+    },
+    {
+      "name": "BAG O' SNEAKY TRICKS",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "At the start of the game, roll a D6 and consult the following chart to determine what the item retrieved for that battle actually does:\nD6    Result 1    Worthless Scrap: The item does nothing. 2    Red Gem: The item grants the bearer the Flaming Attacks and Immunity (Flaming Attacks) special rules. 3    Protective Amulet: The item grants the Magical Ward save (6+) special rule. 4    Obsidian Bracelet: The item grants the Magic Resistance (2) special rule. 5    Trollbone Torc: The item grants the Regeneration (4+) special rule. 6    Daemon Skull: The item grants the bearer +1 Strength as well as the Magical Attacks and Magical Ward (5+) special rules."
+    },
+    {
+      "name": "THE HIDDEN SHEATH",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "On any turn that the model equipped with the Hidden Sheath enters a challenge, they get to make one extra round of attacks against their opponent with the Always Strikes First special rule."
+    },
+    {
+      "name": "YATZSUP'S THUMB RING",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The wearer ignores all To Hit penalties with missile weapons."
+    },
+    {
+      "name": "BLOOD DEBT TOKEN*",
+      "points": 5,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. This item may be used whenever the bearer and any unit they are with fails a Treacherous Gits test. Roll a D6; on a 2+ they pass the Treacherous Gits test."
+    },
+    {
+      "name": "STANDARD OF THE GREAT KHAN",
+      "points": 55,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard gains +D3 to its combat resolution. In addition, all Hobgoblins within\n12\" of this banner may re-roll failed Treacherous Gits\ntests."
+    },
+    {
+      "name": "SPIRIT BANNER",
+      "points": 50,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "One use only. The banner may be activated at the start of any of your turns. For the remainder of the turn, all\nmodels in the unit gains the Ethereal special rule."
+    },
+    {
+      "name": "LAUGHING SKULL BANNER",
+      "points": 40,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "All enemy units within 12\" of this standard suffer -1 to their Leadership."
+    },
+    {
+      "name": "WAR BANNER OF MORK-KHAN",
+      "points": 40,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "A unit carrying this magic standard has the Hatred and Fear special rules."
+    },
+    {
+      "name": "TAUNTING EFFIGY",
+      "points": 35,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "All enemy units within charge range of this unit at the start of their Charge sub-phase must pass a Leadership test or be forced to declare a charge against it. This has no effect on models with Immunity (Psychology)."
+    },
+    {
+      "name": "STANDARD OF THE DEVOURING WOLF",
+      "points": 30,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard gains the Devastating Charge special rule."
+    },
+    {
+      "name": "WINDRIDER BANNER",
+      "points": 30,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard gains a Magical Ward\n(4+) against all missile attacks with Strength 4 or less."
+    },
+    {
+      "name": "STANDARD OF THE OPEN STEPPE",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard may add +D6\" to their charge range."
+    },
+    {
+      "name": "BANNER OF THE GREAT WOLF",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "All mounts in a unit carrying this banner gain +1 to their Strength."
+    },
+    {
+      "name": "CRAVEN BANNER",
+      "points": 10,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard may re-roll its Flee distance (before your opponent rolls their Charge/Pursuit distance)."
+    }
+  ],
+  "frontPreamble": [
+    "p3: This section of the book describes all the different units",
+    "p3: used in a Hobgoblin army, along with any rules",
+    "p3: necessary to use them in your games of Warhammer.",
+    "p3: Where a model has a special rule that is explained in",
+    "p3: the Warhammer rulebook, only the name of that rule is",
+    "p3: given. If a model has a special rule that is unique to it,",
+    "p3: that rule is detailed alongside its description. However,",
+    "p3: there are a number of commonly recurring ‘army",
+    "p3: special rules’ that apply to several Hobgoblin units, and",
+    "p3: these are detailed here.",
+    "p4: HIIYAAARRGHH!",
+    "p5: This section contains the rules for some of the most iconic an",
+    "p5: Hobgoblins. These may be used in addition to the magic items f"
+  ],
+  "frontUnparsed": [],
+  "units": [
+    {
+      "id": "warlords",
+      "name": "Warlords",
+      "category": "CHARACTERS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Khan",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 4,
+          "Ld": 8,
+          "points": 70
+        },
+        {
+          "name": "Orlok",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 3,
+          "Ld": 7,
+          "points": 40
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Hiiyaaarrghh!"
+        },
+        {
+          "name": "Quell Treachery"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Spear",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Light lance",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Polearm",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 15,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a shortbow",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 9,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a shield",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Giant Wolf",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Snarlfang",
+              "points": 40,
+              "perModel": false
+            },
+            {
+              "text": "Wolf Chariot (replacing one of the crew)",
+              "points": 55,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "One Orlok may carry the Battle Standard",
+          "points": 25,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "An Orlok may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Khan may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic Items they might have."
+      ],
+      "unparsed": [],
+      "raw": "WARLORDS\nProfile                                            M       WS   BS   S    T     W      I     A     Ld     Points\nKhan                                               4        6    5   4    4     3      5     4      8      70\nOrlok                                              4        5    5   4    4     2      4     3      7      40\n\nTROOP TYPE: Infantry (Character, Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty, Hiiyaaarrghh!, Quell Treachery\n\nOPTIONS:\n  • May choose one of the following:\n          - Additional hand weapon                                                                       +5 points\n          - Spear                                                                                        +5 points\n          - Light lance                                                                                  +5 points\n          - Polearm                                                                                     +10 points\n          - Great weapon                                                                                +15 points\n    •     May take a shortbow                                                                            +5 points\n    •     May choose one of the following:\n          - Light armour                                                                                 +3 points\n          - Medium armour                                                                                +9 points\n    •     May take a shield                                                                              +3 points\n    •     May be mounted on one of the following:\n          - Giant Wolf                                                                                  +15 points\n          - Snarlfang                                                                                   +40 points\n          - Wolf Chariot (replacing one of the crew)                                                    +55 points\n    •     One Orlok may carry the Battle Standard                                                       +25 points\n    •     An Orlok may take Magic Items up to a total of                                                 50 points\n    •     A Khan may take Magic Items up to a total of                                                  100 points\n\nNOTES:\n  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic\n          Items they might have."
+    },
+    {
+      "id": "shamans",
+      "name": "Shamans",
+      "category": "CHARACTERS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Great Shaman",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 3,
+          "A": 2,
+          "Ld": 7,
+          "points": 155
+        },
+        {
+          "name": "Shaman",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": 60
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Wizard Level",
+          "points": 35,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Giant Wolf",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Snarlfang",
+              "points": 40,
+              "perModel": false
+            },
+            {
+              "text": "Corpseripper Vulture (Great Shaman only)",
+              "points": 175,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Shaman may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Great Shaman may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "A Shaman is a Level 1 Wizard. A Great Shaman is a Level 3 Wizard. They use the Lore of da Hiiyaaarrghh!",
+      "notes": [],
+      "unparsed": [],
+      "raw": "SHAMANS\nProfile                                          M    WS       BS   S    T     W      I     A     Ld     Points\nGreat Shaman                                     4     4        3   3    3     3      3     2      7      155\nShaman                                           4     3        3   3    3     2      2     1      6       60\n\nTROOP TYPE: Infantry (Character, Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC: A Shaman is a Level 1 Wizard. A Great Shaman is a Level 3 Wizard. They use the Lore of da Hiiyaaarrghh!\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers\n\nOPTIONS:\n  • May take an additional Wizard Level                                                                +35 points\n  • May be mounted on one of the following:\n        - Giant Wolf                                                                                 +15 points\n        - Snarlfang                                                                                  +40 points\n        - Corpseripper Vulture (Great Shaman only)                                                  +175 points\n    •   A Shaman may take Magic Items up to a total of                                                50 points\n    •   A Great Shaman may take Magic Items up to a total of                                         100 points"
+    },
+    {
+      "id": "throat-slasher",
+      "name": "Throat-Slasher",
+      "category": "CHARACTERS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Throat-Slasher",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 7,
+          "points": 100
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Two hand weapons",
+        "throwing weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Dodge (5+)"
+        },
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Poisoned Attacks"
+        },
+        {
+          "name": "Scouts"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "THROAT-SLASHER\nProfile                                          M    WS       BS   S    T     W      I     A     Ld     Points\nThroat-Slasher                                   4     6        5   4    4     2      6     3      7      100\n\nTROOP TYPE: Infantry (Character, Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Two hand weapons, throwing weapons\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Dodge (5+), Hidden, Poisoned Attacks, Scouts\n\nOPTIONS:\n  • May take Magic Items up to a total of                                                               50 points"
+    },
+    {
+      "id": "giant-wolf",
+      "name": "Giant Wolf",
+      "category": "CHARACTER MOUNTS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Giant Wolf",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Canine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take barding",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GIANT WOLF\nProfile                                M   WS   BS   S   T   W   I   A   Ld    Points\nGiant Wolf                             9    3    0   3   3   1   3   1    3      -\n\nTROOP TYPE: War Beast (Canine)\n\nBASE SIZE: 25x50\n\nOPTIONS:\n  • May take barding                                                          +5 points"
+    },
+    {
+      "id": "snarlfang",
+      "name": "Snarlfang",
+      "category": "CHARACTER MOUNTS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Snarlfang",
+          "M": 9,
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 4,
+          "A": 3,
+          "Ld": 4,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Beast",
+      "troopTags": [
+        "Canine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75",
+      "equipment": [],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take barding",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SNARLFANG\nProfile                                M   WS   BS   S   T   W   I   A   Ld    Points\nSnarlfang                              9    4    0   4   4   3   4   3    4      -\n\nTROOP TYPE: Monstrous Beast (Canine)\n\nBASE SIZE: 50x75\n\nOPTIONS:\n  • May take barding                                                          +5 points"
+    },
+    {
+      "id": "cutthroats",
+      "name": "Cutthroats",
+      "category": "CORE UNITS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Cutthroat",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": 3.5
+        }
+      ],
+      "unitSize": {
+        "min": 20,
+        "max": 60
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Treacherous Gits"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take spears",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take throwing weapons",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Cutthroat to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Cutthroat to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Cutthroat to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Cutthroat to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CUTTHROATS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nCutthroat                                         4    3    3   3   3   1   2   1       6     3.5\n\nUNIT SIZE: 20-60\n\nTROOP TYPE: Infantry (Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Treacherous Gits\n\nOPTIONS:\n  • May take spears                                                                 +0.5 point/model\n  • May take throwing weapons                                                        +1 point/model\n  • May take light armour                                                           +0.5 point/model\n  • May upgrade one Cutthroat to a Leader                                                   +5 points\n  • May upgrade one Cutthroat to a Musician                                                 +5 points\n  • May upgrade one Cutthroat to a Standard Bearer                                        +10 points\n          -   May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "archers",
+      "name": "Archers",
+      "category": "CORE UNITS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Archer",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": 4.5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Treacherous Gits"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Archer to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Archer to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Archer to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Archer to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ARCHERS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nArcher                                            4    3    3   3   3   1   2   1       6     4.5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Treacherous Gits\n\nOPTIONS:\n  • May take light armour                                                           +0.5 point/model\n  • May upgrade one Archer to a Leader                                                      +5 points\n  • May upgrade one Archer to a Musician                                                    +5 points\n  • May upgrade one Archer to a Standard Bearer                                           +10 points\n          -   May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "wolf-raiders",
+      "name": "Wolf Raiders",
+      "category": "CORE UNITS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Wolf Raider",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": 9
+        },
+        {
+          "name": "Giant Wolf",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Giant Wolf (Canine)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Cunning Retreat"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Treacherous Gits"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light lances",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shortbows",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May be upgraded to Ambushers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Wolf Raider to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Wolf Raider to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Wolf Raider to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Wolf Raider to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WOLF RAIDERS\nProfile                                        M      WS   BS   S   T   W   I    A    Ld   Points\nWolf Raider                                    4       3    3   3   3   1   2    1     6     9\nGiant Wolf                                     9       3    0   3   3   1   3    1     3\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Hobgoblin)\n\nMOUNT: Giant Wolf (Canine)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Cunning Retreat, Ded Shooty, Fast Cavalry,\nTreacherous Gits\n\nOPTIONS:\n  • May take light lances                                                              +1 point/model\n  • May take shortbows                                                                 +1 point/model\n  • May take light armour                                                              +1 point/model\n  • May take shields                                                                  +0.5 point/model\n  • May be upgraded to Ambushers                                                       +1 point/model\n  • May upgrade one Wolf Raider to a Leader                                                   +5 points\n  • May upgrade one Wolf Raider to a Musician                                                 +5 points\n  • May upgrade one Wolf Raider to a Standard Bearer                                        +10 points\n        -     May take a Magic Standard worth up to                                           25 points"
+    },
+    {
+      "id": "kharash",
+      "name": "Kharash",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Kharash",
+          "M": 4,
+          "WS": 2,
+          "BS": 2,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": 2
+        },
+        {
+          "name": "Slavedriver",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 2,
+          "Ld": 6,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 20,
+        "max": 60
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": "Slavedriver (Hobgoblin)",
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Expendable"
+        },
+        {
+          "name": "Mixed Unit"
+        },
+        {
+          "name": "Slavedriver",
+          "text": "Each unit of Kharash must take a leadership test at the start of each of their turns. If failed, the unit will suffer D6 Strength 3 Hits for each Slavedriver."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take throwing weapons",
+          "points": 0.5,
+          "perModel": true
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You must include one Slavedriver for every 10 Kharash in the unit."
+      ],
+      "unparsed": [],
+      "raw": "KHARASH\nProfile                                           M     WS      BS     S     T     W       I     A     Ld    Points\nKharash                                           4      2       2     3     3     1       3     1      3      2\nSlavedriver                                       4      3       3     3     3     1       2     2      6     10\n\nUNIT SIZE: 20-60\n\nTROOP TYPE: Infantry (Human)\n\nHANDLER: Slavedriver (Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Expendable, Mixed Unit\n   • Slavedriver: Each unit of Kharash must take a leadership test at the start of each of their turns. If failed, the\n         unit will suffer D6 Strength 3 Hits for each Slavedriver.\n\nOPTIONS:\n  • May take throwing weapons                                                                          +0.5 point/model\n\nNOTES:\n  • You must include one Slavedriver for every 10 Kharash in the unit."
+    },
+    {
+      "id": "hobhounds",
+      "name": "Hobhounds",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Hobhound",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": 6
+        },
+        {
+          "name": "Packmaster",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": null
+      },
+      "troopType": "War Beast",
+      "troopTags": [
+        "Canine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": "Packmaster (Hobgoblin)",
+      "baseSize": "25x50 (Hobhound), 20x20 or 25x25 (Packmaster)",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Mixed Unit"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You must include one Packmaster for every 5 Hobhounds in the unit."
+      ],
+      "unparsed": [],
+      "raw": "HOBHOUNDS\nProfile                                           M     WS      BS     S     T     W       I     A     Ld    Points\nHobhound                                          8      3       0     3     3     1       3     1      3      6\nPackmaster                                        4      3       3     3     3     1       2     1      6     10\n\nUNIT SIZE: 10+\n\nTROOP TYPE: War Beast (Canine)\n\nHANDLER: Packmaster (Hobgoblin)\n\nBASE SIZE: 25x50 (Hobhound), 20x20 or 25x25 (Packmaster)\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Frenzy, Mixed Unit\n\nNOTES:\n  • You must include one Packmaster for every 5 Hobhounds in the unit."
+    },
+    {
+      "id": "kheshig-wolf-riders",
+      "name": "Kheshig Wolf Riders",
+      "category": "SPECIAL UNITS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Kheshig",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 17
+        },
+        {
+          "name": "Giant Wolf",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Giant Wolf (Canine)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Light lance",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Treacherous Gits"
+        },
+        {
+          "name": "Khan's Guard",
+          "text": "If a unit with this special rule is joined by a character with the Quell Treachery special rule, they become Stubborn as long as the character remains in the unit."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Poisoned Attacks (close combat only)",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shortbows",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take barding",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Kheshig to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Kheshig to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Kheshig to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Kheshig to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "KHESHIG WOLF RIDERS\nProfile                                         M     WS     BS      S       T   W      I     A     Ld    Points\nKheshig                                         4      4      3      4       3   1      3     1      7     17\nGiant Wolf                                      9      3      0      3       3   1      3     1      3\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Hobgoblin)\n\nMOUNT: Giant Wolf (Canine)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Light lance, medium armour, shield\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty, Fast Cavalry, Treacherous Gits\n   • Khan's Guard: If a unit with this special rule is joined by a character with the Quell Treachery special rule,\n        they become Stubborn as long as the character remains in the unit.\n\nOPTIONS:\n  • May take Poisoned Attacks (close combat only)                                                     +1 point/model\n  • May take shortbows                                                                                +2 points/model\n  • May take barding                                                                                  +1 point/model\n  • May upgrade one Kheshig to a Leader                                                                     +5 points\n  • May upgrade one Kheshig to a Musician                                                                   +5 points\n  • May upgrade one Kheshig to a Standard Bearer                                                           +10 points\n        -    May take a Magic Standard worth up to                                                          50 points"
+    },
+    {
+      "id": "ravagers",
+      "name": "Ravagers",
+      "category": "SPECIAL UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Ravager",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 11
+        },
+        {
+          "name": "Hobhound",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Hobhound (Canine)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Two hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Frenzy (Ravagers & Hobhounds)"
+        },
+        {
+          "name": "Treacherous Gits"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Poisoned Attacks",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Ravager to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Ravager to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Ravager to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Ravager to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "RAVAGERS\nProfile                                     M      WS   BS   S   T    W     I    A    Ld    Points\nRavager                                     4       4    3   3   3    1     3    1     7     11\nHobhound                                    8       3    0   3   3    1     3    1     3\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Hobgoblin)\n\nMOUNT: Hobhound (Canine)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Two hand weapons\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Fast Cavalry, Frenzy (Ravagers & Hobhounds),\nTreacherous Gits\n\nOPTIONS:\n  • May take Poisoned Attacks                                                           +1 point/model\n  • May upgrade one Ravager to a Leader                                                       +5 points\n  • May upgrade one Ravager to a Musician                                                     +5 points\n  • May upgrade one Ravager to a Standard Bearer                                            +10 points\n       -   May take a Magic Standard worth up to                                              50 points"
+    },
+    {
+      "id": "mangudai",
+      "name": "Mangudai",
+      "category": "SPECIAL UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Mangudai",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 7,
+          "points": 13
+        },
+        {
+          "name": "Giant Wolf",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Giant Wolf (Canine)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Cunning Retreat"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Treacherous Gits"
+        },
+        {
+          "name": "Deft Hands",
+          "text": "Mangudai can fire Multiple Shots even if they have marched during the Movement phase."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Poisoned Attacks",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Mangudai to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Mangudai to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Mangudai to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Mangudai to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MANGUDAI\nProfile                                       M      WS   BS    S     T     W     I     A    Ld    Points\nMangudai                                      4       3    4    3     3     1     2     1     7     13\nGiant Wolf                                    9       3    0    3     3     1     3     1     3\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Hobgoblin)\n\nMOUNT: Giant Wolf (Canine)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Cunning Retreat, Ded Shooty, Fast Cavalry,\nTreacherous Gits\n    • Deft Hands: Mangudai can fire Multiple Shots even if they have marched during the Movement phase.\nOPTIONS:\n  • May take Poisoned Attacks                                                                  +2 points/model\n  • May take light armour                                                                      +1 point/model\n  • May upgrade one Mangudai to a Leader                                                             +5 points\n  • May upgrade one Mangudai to a Musician                                                           +5 points\n  • May upgrade one Mangudai to a Standard Bearer                                                   +10 points\n        -    May take a Magic Standard worth up to                                                   50 points"
+    },
+    {
+      "id": "sneaky-gits",
+      "name": "Sneaky Gits",
+      "category": "SPECIAL UNITS",
+      "page": 17,
+      "profiles": [
+        {
+          "name": "Sneaky Git",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 6,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Two hand weapons",
+        "throwing weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Poisoned Attacks"
+        },
+        {
+          "name": "Treacherous Gits"
+        },
+        {
+          "name": "Cunning Retreat"
+        },
+        {
+          "name": "Dirty, Rotten, Sneaky",
+          "text": "After each round of combat is fought, the Sneaky Gits may Fight in an Extra Rank each turn for as long as they are in combat. So, after one turn, they fight in one additional rank, after two turns they fight in two additional ranks, and so on."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be upgraded to Scouts",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May be upgraded to Skirmishers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Sneaky Git to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SNEAKY GITS\nProfile                                              M     WS      BS      S     T      W       I     A      Ld    Points\nSneaky Git                                           4      3       3      3     3      1       3     1       6      5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Two hand weapons, throwing weapons\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Poisoned Attacks, Treacherous Gits, Cunning Retreat\n   • Dirty, Rotten, Sneaky: After each round of combat is fought, the Sneaky Gits may Fight in an Extra Rank\n        each turn for as long as they are in combat. So, after one turn, they fight in one additional rank, after two turns\n        they fight in two additional ranks, and so on.\n\nOPTIONS:\n  • May be upgraded to Scouts                                                                              +1 point/model\n  • May be upgraded to Skirmishers                                                                         +1 point/model\n  • May upgrade one Sneaky Git to a Leader                                                                      +5 points"
+    },
+    {
+      "id": "wolf-chariot",
+      "name": "Wolf Chariot",
+      "category": "SPECIAL UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Wolf Chariot",
+          "M": 8,
+          "WS": null,
+          "BS": null,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 60
+        },
+        {
+          "name": "Hobgoblin",
+          "M": null,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": null
+        },
+        {
+          "name": "Giant Wolf",
+          "M": null,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": null,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Chariot",
+      "troopTags": [],
+      "armourSave": "6+",
+      "crew": "3 (Hobgoblin)",
+      "drawnBy": "2 Giant Wolves (Canine)",
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Giant Wolf",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May take light lances",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May take shortbows",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May take scythes",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May be upgraded to a standard bearer                                                   ´",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WOLF CHARIOT\nProfile                                           M     WS      BS     S     T      W      I     A     Ld     Points\nWolf Chariot                                      8      -       -     5     4      3      -     -      -      60\nHobgoblin                                         -      3       3     3     -      -      2     1      6\nGiant Wolf                                        -      3       0     3     -      -      3     1      -\n\nTROOP TYPE: Chariot (Armour Save 6+)\n\nCREW: 3 (Hobgoblin)\n\nDRAWN BY: 2 Giant Wolves (Canine)\n\nBASE SIZE: 50x100\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty\n\nOPTIONS:\n  • May take an additional Giant Wolf                                                                        +3 points\n  • May take light lances                                                                                    +3 points\n  • May take shortbows                                                                                       +3 points\n  • May take scythes                                                                                         +5 points\n  • May be upgraded to a standard bearer                                                   ´                +10 points"
+    },
+    {
+      "id": "bolt-throwa",
+      "name": "Bolt Throwa",
+      "category": "SPECIAL UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Bolt Throwa",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": 3,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 35
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Hobgoblins (Hobgoblin)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 (Bolt Throwa), 20x20 or 25x25 (Hobgoblin)",
+      "equipment": [
+        "Hand weapon",
+        "bolt thrower"
+      ],
+      "specialRules": [
+        {
+          "name": "Slipshod",
+          "text": "If the To Hit roll for a shooting attack made by a Bolt Throwa is a 1 (before any modifiers are applied), then it misfires. Roll on the Stone Thrower Misfire table in the Warhammer rulebook and apply the result to the Bolt Throwa."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "BOLT THROWA\nProfile                                           M     WS      BS     S     T      W      I     A     Ld     Points\nBolt Throwa                                       -      -       -     -     7      3      -     -      -      35\nCrew                                              4      3       3     3     3      1      2     1      6\n\nTROOP TYPE: War Machine\n\nCREW: 3 Hobgoblins (Hobgoblin)\n\nBASE SIZE: 50x50 (Bolt Throwa), 20x20 or 25x25 (Hobgoblin)\n\nEQUIPMENT: Hand weapon, bolt thrower\n\nSPECIAL RULES:\n   • Slipshod: If the To Hit roll for a shooting attack made by a Bolt Throwa is a 1 (before any modifiers are\n        applied), then it misfires. Roll on the Stone Thrower Misfire table in the Warhammer rulebook and apply the\n        result to the Bolt Throwa."
+    },
+    {
+      "id": "almaslar",
+      "name": "Almaslar",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Almas",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 2,
+          "A": 4,
+          "Ld": 6,
+          "points": 43
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Primate"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Armour Piercing (1)"
+        },
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Regeneration (5+)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ALMASLAR\nProfile                                         M    WS     BS     S      T    W    I   A   Ld   Points\nAlmas                                           6     3      0     5      4    3    2   4    6    43\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Primate)\n\nBASE SIZE: 40x40 or 50x50\n\nSPECIAL RULES: Armour Piercing (1), Frenzy, Regeneration (5+)"
+    },
+    {
+      "id": "giant-scorpions",
+      "name": "Giant Scorpions",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Giant Scorpion",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 3,
+          "A": 3,
+          "Ld": 4,
+          "points": 42
+        },
+        {
+          "name": "Scorpion Herder",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Beast",
+      "troopTags": [
+        "Arachnid"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": "Scorpion Herder (Hobgoblin)",
+      "baseSize": "50x50 or 50x75 (Giant Scorpion), 20x20 or 25x25 (Packmaster)",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Killing Blow"
+        },
+        {
+          "name": "Natural Armour (5+)"
+        },
+        {
+          "name": "Mixed Unit"
+        },
+        {
+          "name": "Poisoned Attacks"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You must include one Scorpion Herder for every 3 Giant Scorpions in the unit."
+      ],
+      "unparsed": [],
+      "raw": "GIANT SCORPIONS\nProfile                                         M    WS     BS     S      T    W    I   A   Ld   Points\nGiant Scorpion                                  7     3      0     5      4    3    3   3    4    42\nScorpion Herder                                 4     3      3     3      3    1    2   1    6    10\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Beast (Arachnid)\n\nHANDLER: Scorpion Herder (Hobgoblin)\n\nBASE SIZE: 50x50 or 50x75 (Giant Scorpion), 20x20 or 25x25 (Packmaster)\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Killing Blow, Natural Armour (5+), Mixed Unit, Poisoned Attacks\n\nNOTES:\n  • You must include one Scorpion Herder for every 3 Giant Scorpions in the unit."
+    },
+    {
+      "id": "kheshig-snarlfang-riders",
+      "name": "Kheshig Snarlfang Riders",
+      "category": "RARE UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Kheshig",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 48
+        },
+        {
+          "name": "Snarlfang",
+          "M": 9,
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 4,
+          "A": 3,
+          "Ld": 4,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 6
+      },
+      "troopType": "Monstrous Cavalry",
+      "troopTags": [
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Snarlfang (Canine)",
+      "handler": null,
+      "baseSize": "50x75",
+      "equipment": [
+        "Light lance",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Treacherous Gits"
+        },
+        {
+          "name": "Khan's Guard",
+          "text": "If a unit with this special rule is joined by a character with the Quell Treachery special rule, they become Stubborn as long as the character remains in the unit."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Poisoned Attacks (close combat only)",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shortbows",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take barding",
+          "points": 3,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Kheshig to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Kheshig to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Kheshig to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Kheshig to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "KHESHIG SNARLFANG RIDERS\nProfile                                         M     WS     BS      S       T   W      I     A     Ld    Points\nKheshig                                         4      4      3      4       3   1      3     1      7     48\nSnarlfang                                       9      4      0      4       4   3      4     3      4\n\nUNIT SIZE: 3-6\n\nTROOP TYPE: Monstrous Cavalry (Hobgoblin)\n\nMOUNT: Snarlfang (Canine)\n\nBASE SIZE: 50x75\n\nEQUIPMENT: Light lance, medium armour, shield\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty, Treacherous Gits\n   • Khan's Guard: If a unit with this special rule is joined by a character with the Quell Treachery special rule,\n        they become Stubborn as long as the character remains in the unit.\n\nOPTIONS:\n  • May take Poisoned Attacks (close combat only)                                                     +1 point/model\n  • May take shortbows                                                                                +2 points/model\n  • May take barding                                                                                  +3 points/model\n  • May upgrade one Kheshig to a Leader                                                                     +5 points\n  • May upgrade one Kheshig to a Musician                                                                   +5 points\n  • May upgrade one Kheshig to a Standard Bearer                                                           +10 points\n        -    May take a Magic Standard worth up to                                                          50 points"
+    },
+    {
+      "id": "war-wagon",
+      "name": "War Wagon",
+      "category": "RARE UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "War Wagon",
+          "M": 8,
+          "WS": null,
+          "BS": null,
+          "S": 4,
+          "T": 5,
+          "W": 4,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 85
+        },
+        {
+          "name": "Hobgoblin",
+          "M": null,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": null
+        },
+        {
+          "name": "Giant Wolf",
+          "M": null,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": null,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Chariot",
+      "troopTags": [],
+      "armourSave": "3+",
+      "crew": "3 (Hobgoblin)",
+      "drawnBy": "2 Giant Wolves (Canine)",
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100",
+      "equipment": [
+        "Hand weapon",
+        "giant bow • Giant Bow: Instead of firing another missile weapon in the Shooting phase",
+        "one of the Hobgoblin crew may fire the giant bow. This is a bolt thrower with the following profile.\nRange:     Strength:       Special Rules: 28/42\"         5           Cumbersome",
+        "Multiple Wounds (D3)"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Giant Wolf",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May take shortbows",
+          "points": 3,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WAR WAGON\nProfile                                              M     WS      BS      S     T   W   I   A   Ld    Points\nWar Wagon                                            8      -       -      4     5   4   -   -    -     85\nHobgoblin                                            -      3       3      3     -   -   2   1    6\nGiant Wolf                                           -      3       0      3     -   -   3   1    -\n\nTROOP TYPE: Chariot (Armour Save 3+)\n\nCREW: 3 (Hobgoblin)\n\nDRAWN BY: 2 Giant Wolves (Canine)\n\nBASE SIZE: 50x100\n\nEQUIPMENT: Hand weapon, giant bow\n  • Giant Bow: Instead of firing another missile weapon in the Shooting phase, one of the Hobgoblin crew may\n        fire the giant bow. This is a bolt thrower with the following profile.\n\n             Range:     Strength:       Special Rules:\n             28/42\"         5           Cumbersome, Multiple Wounds (D3)\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty\n\nOPTIONS:\n  • May take an additional Giant Wolf                                                                 +3 points\n  • May take shortbows                                                                                +3 points"
+    },
+    {
+      "id": "rokkit-launcha",
+      "name": "Rokkit Launcha",
+      "category": "RARE UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Rokkit Launcha",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": 3,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 80
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 2,
+          "A": 1,
+          "Ld": 6,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Hobgoblins (Hobgoblin)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 (Rokkit Launcha), 20x20 or 25x25 (Hobgoblin)",
+      "equipment": [
+        "Hand weapon",
+        "rocket launcher"
+      ],
+      "specialRules": [],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ROKKIT LAUNCHA\nProfile                                           M     WS     BS     S      T     W      I     A     Ld    Points\nRokkit Launcha                                    -      -      -     -      7     3      -     -      -     80\nCrew                                              4      3      3     3      3     1      2     1      6\n\nTROOP TYPE: War Machine\n\nCREW: 3 Hobgoblins (Hobgoblin)\n\nBASE SIZE: 50x50 (Rokkit Launcha), 20x20 or 25x25 (Hobgoblin)\n\nEQUIPMENT: Hand weapon, rocket launcher"
+    },
+    {
+      "id": "wind-daemons",
+      "name": "Wind Daemons",
+      "category": "RARE UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Wind Daemon",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 3,
+          "A": 3,
+          "Ld": 7,
+          "points": 50
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Elemental"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Ethereal"
+        },
+        {
+          "name": "Fly (7)"
+        },
+        {
+          "name": "Unstable"
+        },
+        {
+          "name": "Gust Charge",
+          "text": "Any unit charged by a model with this special rule is Disrupted in the first round of close combat."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WIND DAEMONS\nProfile                                           M     WS     BS     S      T     W      I     A     Ld    Points\nWind Daemon                                       6      3      0     4      4     3      3     3      7     50\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Elemental)\n\nBASE SIZE: 40x40 or 50x50\n\nSPECIAL RULES: Ethereal, Fly (7), Unstable\n   • Gust Charge: Any unit charged by a model with this special rule is Disrupted in the first round of close\n         combat."
+    },
+    {
+      "id": "corpseripper-vulture",
+      "name": "Corpseripper Vulture",
+      "category": "RARE UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Corpseripper Vulture",
+          "M": 4,
+          "WS": 4,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": 4,
+          "A": 5,
+          "Ld": 7,
+          "points": 175
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Avian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 100x150",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (8)"
+        },
+        {
+          "name": "Preying on the Weak",
+          "text": "A Corpseripper Vulture gains the Heroic Killing Blow special rule against models with half or less of their starting Wounds left."
+        },
+        {
+          "name": "Scavenger",
+          "text": "Each time a Corpseripper Vulture causes an unsaved Wound, roll a D6. On a 6, they regain one Wound lost earlier during the game."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CORPSERIPPER VULTURE\nProfile                                           M     WS     BS     S      T     W      I     A     Ld    Points\nCorpseripper Vulture                              4      4      0     5      5     5      4     5      7     175\n\nTROOP TYPE: Monster (Avian)\n\nBASE SIZE: 50x100 or 100x150\n\nSPECIAL RULES: Fly (8)\n   • Preying on the Weak: A Corpseripper Vulture gains the Heroic Killing Blow special rule against models with\n         half or less of their starting Wounds left.\n     •   Scavenger: Each time a Corpseripper Vulture causes an unsaved Wound, roll a D6. On a 6, they regain one\n         Wound lost earlier during the game."
+    },
+    {
+      "id": "dread-maw",
+      "name": "Dread Maw",
+      "category": "RARE UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Dread Maw",
+          "M": "*",
+          "WS": 2,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": 1,
+          "A": 5,
+          "Ld": 7,
+          "points": 225
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Vermian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 100x150",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Impact Hits (D6)"
+        },
+        {
+          "name": "Multiple Wounds (D3)"
+        },
+        {
+          "name": "Random Movement (2D6)"
+        },
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Natural Armour (4+)."
+        },
+        {
+          "name": "Death From Below",
+          "text": "The Dread Maw has the Ambushers special rule, with the following exception. When it enters the battle in the Remaining Moves sub-phase, it does not move onto the board as reinforcements in the normal way. Instead, when a Dread Maw enters the battle, place a small marker anywhere on the battlefield, but not in impassable terrain or within 1\" of a deployed unit.\nRoll a scatter dice and an artillery dice. If you roll a Hit on the scatter dice, the marker stays in place. If you roll an arrow, move the marker the number, in inches, indicated by the artillery dice in the direction shown. If the marker is under a friendly unit, impassable terrain or a building, place it 1\" away from the closest edge of the unit/terrain.\nOnce the final position of the marker is established, place the emerging Dread Maw such that it touches the marker, facing any direction. If the marker is under an enemy unit, you may place your Dread Maw into base contact with the enemy unit in their front arc; the Dread Maw will counts as charging this turn.\nIf you roll a misfire, or if for any reason some of the models in the unit cannot be placed, then the unit does not emerge this turn. You may roll for it to appear again the next turn."
+        },
+        {
+          "name": "Tunneller",
+          "text": "The Dread Maw moves the same way as a creature with the Fly special rule. Any unit charged by a Dread Maw counts as being Disrupted in the first round of combat."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Clawed Mandibles",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May take Hooked Spines",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May take Poisonous Blood",
+          "points": 20,
+          "perModel": false
+        },
+        {
+          "text": "May take Slime Spray",
+          "points": 20,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Clawed Mandibles",
+          "text": "The Dread Maw gains the Armour Piercing (1) special rule."
+        },
+        {
+          "name": "Hooked Spines",
+          "text": "The Dread Maw gains the Devastating Charge special rule."
+        },
+        {
+          "name": "Poisonous Blood",
+          "text": "Any model that inflicts a wound on the Dread Maw in close combat immediately suffer a single Strength 4 hit."
+        },
+        {
+          "name": "Slime Spray",
+          "text": "The Dread Maw gains a Breath weapon that forces any unit under the flame template to pass an Initiative test or suffer -2\" to their move for the next turn."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "DREAD MAW\nProfile                                              M     WS      BS      S      T      W      I      A      Ld     Points\nDread Maw                                            *      2       0      5      5      5      1      5       7      225\n\nTROOP TYPE: Monster (Vermian)\n\nBASE SIZE: 50x100 or 100x150\n\nSPECIAL RULES: Impact Hits (D6), Multiple Wounds (D3), Random Movement (2D6), Stubborn, Natural\nArmour (4+).\n   • Death From Below: The Dread Maw has the Ambushers special rule, with the following exception. When it\n      enters the battle in the Remaining Moves sub-phase, it does not move onto the board as reinforcements in the\n      normal way. Instead, when a Dread Maw enters the battle, place a small marker anywhere on the battlefield,\n      but not in impassable terrain or within 1\" of a deployed unit.\n\n        Roll a scatter dice and an artillery dice. If you roll a Hit on the scatter dice, the marker stays in place. If you\n        roll an arrow, move the marker the number, in inches, indicated by the artillery dice in the direction shown. If\n        the marker is under a friendly unit, impassable terrain or a building, place it 1\" away from the closest edge of\n        the unit/terrain.\n\n        Once the final position of the marker is established, place the emerging Dread Maw such that it touches the\n        marker, facing any direction. If the marker is under an enemy unit, you may place your Dread Maw into base\n        contact with the enemy unit in their front arc; the Dread Maw will counts as charging this turn.\n\n        If you roll a misfire, or if for any reason some of the models in the unit cannot be placed, then the unit does not\n        emerge this turn. You may roll for it to appear again the next turn.\n    •   Tunneller: The Dread Maw moves the same way as a creature with the Fly special rule. Any unit charged by a\n        Dread Maw counts as being Disrupted in the first round of combat.\n\nUPGRADES:\n  • Clawed Mandibles: The Dread Maw gains the Armour Piercing (1) special rule.\n  • Hooked Spines: The Dread Maw gains the Devastating Charge special rule.\n  • Poisonous Blood: Any model that inflicts a wound on the Dread Maw in close combat immediately suffer a\n        single Strength 4 hit.\n    •   Slime Spray: The Dread Maw gains a Breath weapon that forces any unit under the flame template to pass an\n        Initiative test or suffer -2\" to their move for the next turn.\n\nOPTIONS:\n  • May take Clawed Mandibles                                                                                      +10 points\n  • May take Hooked Spines                                                                                         +10 points\n  • May take Poisonous Blood                                                                                       +20 points\n  • May take Slime Spray                                                                                           +20 points"
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "category": "RARE UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Giant",
+          "M": 6,
+          "WS": 3,
+          "BS": 3,
+          "S": 6,
+          "T": 6,
+          "W": 6,
+          "I": 3,
+          "A": "*",
+          "Ld": 10,
+          "points": 180
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Giant"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 or 50x75",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Fall Over",
+          "text": "A Giant must test to see whether it falls over if any of the following apply:\n- If it is beaten in close combat. Test once results are established but before taking a Break test.\n- If it is fleeing at the start of the Movement phase.\n- When it crosses an obstacle. Test when the obstacle is reached.\n- If the Giant decides to Jump Up and Down on an enemy. Test immediately beforehand.\nTo see if a Giant falls over roll a D6. On a roll of 1, the Giant falls over. A slain Giant falls over automatically. To determine in which direction the Giant falls, roll a scatter dice. Place the small round template in base contact with the Giant in the direction of the scatter dice, measured from the centre of the Giant's base. A model hit by a falling Giant suffers a Strength 6 Hit with the Multiple Wounds (D3) special rule. If the unit is in combat and the Giant has fallen over whilst attempting to Jump Up and Down, wounds inflicted by a falling Giant count towards the combat result. A Giant that falls over automatically suffers 1 wound. If the Giant is in combat then this Wound counts towards combat resolution.\nOnce on the ground, a Giant may get up in his following Movement phase, but may not move in the Movement phase that turn. Whilst on the ground a Giant may not attack, but he can still defend himself after a fashion so the enemy must still roll to score hits on him. If forced to flee whilst on the ground the Giant is slain. If the Giant gets the opportunity to pursue his foes whilst he's on the ground he stands up instead. A Giant may attack in close combat as usual on the turn he stands up."
+        },
+        {
+          "name": "Giant Special Attacks",
+          "text": "To determine what a Giant does in each Close Combat phase, pick a unit in base contact with the Giant and roll a D6 on one of the following tables. Which table you use depends on the size of the Giant's victim. If no suitable target is in base contact, roll again on the chart until you get another result.\nMAN-SIZED THINGS CHART Use this chart when fighting Infantry, Large Infantry, Cavalry, War Beasts or Swarms. D6 Result 1     Yell and Bawl 2     Jump Up and Down 3     Pick Up and... 4-6 Swing with Club\nBIG THINGS CHART Use this chart when fighting Monsters, Monstrous Creatures, Monstrous Beasts, Monstrous Infantry, Monstrous Cavalry, Chariots, War Machines, and Shrines. D6 Result 1     Yell and Bawl 2-4 Thump with Club 5-6 'Eadbutt\n- 'Eadbutt: The Giant automatically inflicts D3 Wounds which Ignores Armour Saves. If the victim suffers one or more unsaved Wounds, then it loses all of its following attacks. If the target has not yet attacked in that combat round, it loses those attacks; if it has already attacked, then it loses the next round's attacks.\n- Jump Up and Down: The Giant must test to determine if it falls over (see previous page). If it falls over, work out where it falls and calculate damage as already described. Otherwise, it will attack using the Stomp (2D6) special rule this turn instead of its normal Stomp. A Giant that starts to Jump Up and Down will continue to do so on the same target until it falls over, the target is destroyed, or the combat ends.\n- Swing with Club: The Giant fights using the Random Attacks (2D6) special rule this round.\n- Thump with Club: The Giant chooses a single model from the target unit that is in base contact. The target may attempt to avoid the blow by passing an Initiative test (use the lowest if the model has several different values). If the test is failed, the model takes 2D3 Wounds which Ignores Armour Saves. If a double is rolled the Giant cannot attack at all in the following round of the same combat.\n- Yell and Bawl: Neither the Giant nor models in contact with it fight if they have not already done so this round. The Giant automatically wins the combat by 2 points.\n- Pick Up and...: The Giant stoops down and grabs a single Character in base contact from the target unit (Giant player's choice). The Giant grabs the model and the player rolls a D6 to see what happens next:\nD6     Result 1     Stuff into Bag: The model is effectively removed as a casualty and can do nothing whilst in the bag, but if the Giant should be slain, any enemy trapped in its bag are freed at the end of the battle, and no longer counts as casualties. 2     Throw Back into Combat: The victim suffers D3 Strength 6 Hits which Ignores Armour saves, and D6 Strength 3 hits are inflicted on their unit (save as normal). 3     Hurl: The victim is hurled into an enemy unit within 12\" of the Giant – randomly determine which. The victim is removed as a casualty, and the unit takes D6 Strength 3 hits. Unsaved Wounds from these hits count towards the Giant's combat result. 4-5    Squash or Eat: The model is removed as a casualty. 6     Pick Another: Treat the attack as if the Giant had rolled the Stuff into Bag result, above, and then choose another victim. Roll again on this table to see what the Giant does with it."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GIANT\nProfile                                                M      WS      BS      S     T      W       I      A     Ld     Points\nGiant                                                   6      3       3      6      6      6      3      *      10     180\n\nTROOP TYPE: Monster (Giant)\n\nBASE SIZE: 50x50 or 50x75\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Immunity (Psychology), Natural Armour (6+), Stubborn\n   • Fall Over: A Giant must test to see whether it falls over if any of the following apply:\n          -   If it is beaten in close combat. Test once results are established but before taking a Break test.\n          -   If it is fleeing at the start of the Movement phase.\n          -   When it crosses an obstacle. Test when the obstacle is reached.\n          -   If the Giant decides to Jump Up and Down on an enemy. Test immediately beforehand.\n\n          To see if a Giant falls over roll a D6. On a roll of 1, the Giant falls over. A slain Giant falls over automatically.\n          To determine in which direction the Giant falls, roll a scatter dice. Place the small round template in base\n          contact with the Giant in the direction of the scatter dice, measured from the centre of the Giant's base. A\n          model hit by a falling Giant suffers a Strength 6 Hit with the Multiple Wounds (D3) special rule. If the unit is\n          in combat and the Giant has fallen over whilst attempting to Jump Up and Down, wounds inflicted by a falling\n          Giant count towards the combat result. A Giant that falls over automatically suffers 1 wound. If the Giant is in\n          combat then this Wound counts towards combat resolution.\n\n          Once on the ground, a Giant may get up in his following Movement phase, but may not move in the Movement\n          phase that turn. Whilst on the ground a Giant may not attack, but he can still defend himself after a fashion so\n          the enemy must still roll to score hits on him. If forced to flee whilst on the ground the Giant is slain. If the\n          Giant gets the opportunity to pursue his foes whilst he's on the ground he stands up instead. A Giant may attack\n          in close combat as usual on the turn he stands up.\n\n•   Giant Special Attacks: To determine what a Giant does in each Close Combat phase, pick a unit in base\n    contact with the Giant and roll a D6 on one of the following tables. Which table you use depends on the size of\n    the Giant's victim. If no suitable target is in base contact, roll again on the chart until you get another result.\n\n        MAN-SIZED THINGS CHART\n        Use this chart when fighting Infantry, Large Infantry, Cavalry, War Beasts or Swarms.\n        D6 Result\n         1     Yell and Bawl\n         2     Jump Up and Down\n         3     Pick Up and...\n        4-6 Swing with Club\n\n        BIG THINGS CHART\n        Use this chart when fighting Monsters, Monstrous Creatures, Monstrous Beasts, Monstrous Infantry,\n        Monstrous Cavalry, Chariots, War Machines, and Shrines.\n        D6 Result\n         1     Yell and Bawl\n        2-4 Thump with Club\n        5-6 'Eadbutt\n\n    -      'Eadbutt: The Giant automatically inflicts D3 Wounds which Ignores Armour Saves. If the victim suffers\n           one or more unsaved Wounds, then it loses all of its following attacks. If the target has not yet attacked in\n           that combat round, it loses those attacks; if it has already attacked, then it loses the next round's attacks.\n    -      Jump Up and Down: The Giant must test to determine if it falls over (see previous page). If it falls over,\n           work out where it falls and calculate damage as already described. Otherwise, it will attack using the\n           Stomp (2D6) special rule this turn instead of its normal Stomp. A Giant that starts to Jump Up and Down\n           will continue to do so on the same target until it falls over, the target is destroyed, or the combat ends.\n    -      Swing with Club: The Giant fights using the Random Attacks (2D6) special rule this round.\n    -      Thump with Club: The Giant chooses a single model from the target unit that is in base contact. The\n           target may attempt to avoid the blow by passing an Initiative test (use the lowest if the model has several\n           different values). If the test is failed, the model takes 2D3 Wounds which Ignores Armour Saves. If a\n           double is rolled the Giant cannot attack at all in the following round of the same combat.\n    -      Yell and Bawl: Neither the Giant nor models in contact with it fight if they have not already done so this\n           round. The Giant automatically wins the combat by 2 points.\n    -      Pick Up and...: The Giant stoops down and grabs a single Character in base contact from the target unit\n           (Giant player's choice). The Giant grabs the model and the player rolls a D6 to see what happens next:\n\n             D6     Result\n              1     Stuff into Bag: The model is effectively removed as a casualty and can do nothing whilst in the\n                    bag, but if the Giant should be slain, any enemy trapped in its bag are freed at the end of the\n                    battle, and no longer counts as casualties.\n              2     Throw Back into Combat: The victim suffers D3 Strength 6 Hits which Ignores Armour saves,\n                    and D6 Strength 3 hits are inflicted on their unit (save as normal).\n              3     Hurl: The victim is hurled into an enemy unit within 12\" of the Giant – randomly determine\n                    which. The victim is removed as a casualty, and the unit takes D6 Strength 3 hits. Unsaved\n                    Wounds from these hits count towards the Giant's combat result.\n             4-5    Squash or Eat: The model is removed as a casualty.\n              6     Pick Another: Treat the attack as if the Giant had rolled the Stuff into Bag result, above, and\n                    then choose another victim. Roll again on this table to see what the Giant does with it."
+    },
+    {
+      "id": "hobgobla-khan",
+      "name": "Hobgobla Khan",
+      "category": "SPECIAL CHARACTERS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Hobgobla Khan",
+          "M": 4,
+          "WS": 7,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 5,
+          "Ld": 9,
+          "points": 225
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Hiiyaaarrghh!"
+        },
+        {
+          "name": "Quell Treachery"
+        },
+        {
+          "name": "The Great Khan",
+          "text": "Hobgobla Khan must always be the Army General. In addition, units of Kheshig Wolf Riders may be taken as Core units instead of Special Units."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Giant Wolf",
+              "points": 18,
+              "perModel": false
+            },
+            {
+              "text": "Snarlfang",
+              "points": 45,
+              "perModel": false
+            },
+            {
+              "text": "Wolf Chariot (replacing one of the crew)",
+              "points": 45,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Sabre of the First Khan",
+            "text": "Magic Weapon. The wielder of this weapon gains the Random Attacks (D3) special rule in addition to their normal Attacks. In addition, they have the Fear special rule."
+          },
+          {
+            "name": "Bow of Storms",
+            "text": "Magic Weapon. Shortbow. All shots from this bow are resolved at Strength 5 and have the Lightning Attacks Special rule."
+          },
+          {
+            "name": "Mask of the Great Deceiver",
+            "text": "Magic Armour. This Mask gives the bearer a 6+ armour save. In addition, they gain the Inspiring Presence (6) and Magical Ward (5+) special rules."
+          },
+          {
+            "name": "Horn of the Steppe",
+            "text": "Enchanted Item. One use only. This item can be used at the start of each of your Movement phases. Once used, all friendly Hobgoblin units within 12\" gain +1 to their Combat Resolution for the remainder of the turn."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Scourge of the Steppes",
+      "raw": "HOBGOBLA KHAN\nScourge of the Steppes\nProfile                                             M     WS     BS    S     T     W      I     A     Ld     Points\nHobgobla Khan                                       4      7      5    4     4     3      5     5      9      225\n\nTROOP TYPE: Infantry (Special Character, Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Medium armour, shield\n\nMAGIC ITEMS:\n  • Sabre of the First Khan: Magic Weapon. The wielder of this weapon gains the Random Attacks (D3) special\n         rule in addition to their normal Attacks. In addition, they have the Fear special rule.\n     •   Bow of Storms: Magic Weapon. Shortbow. All shots from this bow are resolved at Strength 5 and have the\n         Lightning Attacks Special rule.\n     •   Mask of the Great Deceiver: Magic Armour. This Mask gives the bearer a 6+ armour save. In addition, they\n         gain the Inspiring Presence (6) and Magical Ward (5+) special rules.\n     •   Horn of the Steppe: Enchanted Item. One use only. This item can be used at the start of each of your\n         Movement phases. Once used, all friendly Hobgoblin units within 12\" gain +1 to their Combat Resolution for\n         the remainder of the turn.\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty, Hiiyaaarrghh!, Quell Treachery\n   • The Great Khan: Hobgobla Khan must always be the Army General. In addition, units of Kheshig Wolf\n         Riders may be taken as Core units instead of Special Units.\n\nOPTIONS:\n  • May be mounted on one of the following:\n         -   Giant Wolf                                                                                    +18 points\n         -   Snarlfang                                                                                     +45 points\n         -   Wolf Chariot (replacing one of the crew)                                                      +45 points"
+    },
+    {
+      "id": "ghazak-khan",
+      "name": "Ghazak Khan",
+      "category": "SPECIAL CHARACTERS",
+      "page": 27,
+      "profiles": [
+        {
+          "name": "Ghazak Khan",
+          "M": 4,
+          "WS": 7,
+          "BS": 6,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 205
+        },
+        {
+          "name": "Warghan (Giant Wolf)",
+          "M": 9,
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 4,
+          "A": 2,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warghan (Canine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Shortbow",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Fear"
+        },
+        {
+          "name": "Hiiyaaarrghh!"
+        },
+        {
+          "name": "Quell Treachery"
+        },
+        {
+          "name": "War Cry of the Steppes",
+          "text": "Any unit that Ghazak Khan charges will not be able to Stand and Shoot or Flee as a Charge Reaction. This does not affect units that have Immunity (Psychology)."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "The Red Scimitar",
+            "text": "Magic Weapon. All Attacks made with this weapon have the Armour Piercing (3) and Multiple Wounds (D3) special rules."
+          },
+          {
+            "name": "Daemonhead Helmet",
+            "text": "Magic Armour. 6+ armour save. As soon as Ghazak suffers his first wound in battle, Ghazak gains the Magical Ward (4+) and Magic Resistance (1) special rules for the remainder of the battle. In addition, his Strength is doubled when fighting against the model or unit which caused the Wound."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Terror of the East",
+      "raw": "GHAZAK KHAN\nTerror of the East\nProfile                                           M     WS      BS     S      T     W      I      A     Ld    Points\nGhazak Khan                                       4      7       6     5      4     3      6      4      9     205\nWarghan (Giant Wolf)                              9      4       0     4      4     1      4      2      5\n\nTROOP TYPE: Cavalry (Special Character, Hobgoblin)\n\nMOUNT: Warghan (Canine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Shortbow, medium armour, shield\n\nMAGIC ITEMS:\n  • The Red Scimitar: Magic Weapon. All Attacks made with this weapon have the Armour Piercing (3) and\n        Multiple Wounds (D3) special rules.\n    •   Daemonhead Helmet: Magic Armour. 6+ armour save. As soon as Ghazak suffers his first wound in battle,\n        Ghazak gains the Magical Ward (4+) and Magic Resistance (1) special rules for the remainder of the battle. In\n        addition, his Strength is doubled when fighting against the model or unit which caused the Wound.\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty, Fear, Hiiyaaarrghh!, Quell Treachery\n   • War Cry of the Steppes: Any unit that Ghazak Khan charges will not be able to Stand and Shoot or Flee as a\n        Charge Reaction. This does not affect units that have Immunity (Psychology)."
+    },
+    {
+      "id": "maglah-khan",
+      "name": "Maglah Khan",
+      "category": "SPECIAL CHARACTERS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Maglah Khan",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 3,
+          "Ld": 7,
+          "points": 110
+        },
+        {
+          "name": "Giant Wolf",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Giant Wolf (Canine)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Light lance",
+        "shortbow",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Hiiyaaarrghh!"
+        },
+        {
+          "name": "Inspiring Presence (6)"
+        },
+        {
+          "name": "Quell Treachery"
+        },
+        {
+          "name": "Sniper"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": [
+          {
+            "name": "Trickster's Quiver",
+            "text": "Enchanted Item. At the start of your Shooting phase, roll a D6 and consult the table below to see what sort of arrow the bearer has access to this turn:\nD6     Result 1      Flame Arrows: All shots have the Flaming Attacks special rule. 2      Bodkin Arrows: All shots have the Armour Piercing (1) special rule. 3      Poisoned Arrows: All shots have the Poisoned Attacks special rule. 4      Burst Arrows: All shots have the Multiple Wounds (D3) special rule. 5      Storm Arrows: All shots have the Lightning Attacks special rule. 6      Frost Arrows: All shots have the Ice Attacks special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Eagle Eye",
+      "raw": "MAGLAH KHAN\nThe Eagle Eye\nProfile                                              M     WS      BS   S    T        W   I   A     Ld    Points\nMaglah Khan                                          4      5       5   4    4        2   4   3      7     110\nGiant Wolf                                           9      3       0   3    3        1   3   1      3\n\nTROOP TYPE: Cavalry (Special Character, Hobgoblin)\n\nMOUNT: Giant Wolf (Canine)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Light lance, shortbow, medium armour, shield\n\nMAGIC ITEMS:\n  • Trickster's Quiver: Enchanted Item. At the start of your Shooting phase, roll a D6 and consult the table below\n        to see what sort of arrow the bearer has access to this turn:\n\n         D6     Result\n         1      Flame Arrows: All shots have the Flaming Attacks special rule.\n         2      Bodkin Arrows: All shots have the Armour Piercing (1) special rule.\n         3      Poisoned Arrows: All shots have the Poisoned Attacks special rule.\n         4      Burst Arrows: All shots have the Multiple Wounds (D3) special rule.\n         5      Storm Arrows: All shots have the Lightning Attacks special rule.\n         6      Frost Arrows: All shots have the Ice Attacks special rule.\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty, Hiiyaaarrghh!, Inspiring Presence (6),\nQuell Treachery, Sniper\n\nOPTIONS:\n  • May take Magic Items up to a total of                                                                50 points"
+    },
+    {
+      "id": "sobutai",
+      "name": "Sobutai",
+      "category": "SPECIAL CHARACTERS",
+      "page": 29,
+      "profiles": [
+        {
+          "name": "Sobutai",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 3,
+          "Ld": 7,
+          "points": 100
+        },
+        {
+          "name": "Giant Wolf",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Giant Wolf (Canine)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Ded Shooty"
+        },
+        {
+          "name": "Hiiyaaarrghh!"
+        },
+        {
+          "name": "Kheshig Commander",
+          "text": "Any unit of Kheshig joined by Sobutai gains the Devastating Charge special rule as long as he remains in the unit."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take barding",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May replace Giant Wolf with Snarlfang",
+          "points": 25,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Blades of Begtsethulu",
+            "text": "Magic Weapon. Two hand weapons. These weapons allow the wielder to re-roll To Hit and To Wound in close combat and give them the Armour Piercing (1) special rule."
+          },
+          {
+            "name": "Wurmplate",
+            "text": "Magic Armour. This armour grants the wearer the Devastating Charge special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Crossed Knife",
+      "raw": "SOBUTAI\nThe Crossed Knife\nProfile                                         M     WS     BS     S     T     W      I     A        Ld     Points\nSobutai                                         4      6      5     4     4     2      4     3         7      100\nGiant Wolf                                      9      3      0     3     3     1      3     1         3\n\nTROOP TYPE: Cavalry (Special Character, Hobgoblin)\n\nMOUNT: Giant Wolf (Canine)\n\nBASE SIZE: 25x50\n\nMAGIC ITEMS:\n  • Blades of Begtsethulu: Magic Weapon. Two hand weapons. These weapons allow the wielder to re-roll To Hit\n        and To Wound in close combat and give them the Armour Piercing (1) special rule.\n    •   Wurmplate: Magic Armour. This armour grants the wearer the Devastating Charge special rule.\n\nOPTIONS:\n  • May take barding                                                                                        +5 points\n  • May replace Giant Wolf with Snarlfang                                                                  +25 points\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers, Ded Shooty, Hiiyaaarrghh!\n   • Kheshig Commander: Any unit of Kheshig joined by Sobutai gains the Devastating Charge special rule as\n        long as he remains in the unit."
+    },
+    {
+      "id": "nergui",
+      "name": "Nergui",
+      "category": "SPECIAL CHARACTERS",
+      "page": 30,
+      "profiles": [
+        {
+          "name": "Nergui",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 3,
+          "A": 2,
+          "Ld": 7,
+          "points": 300
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Hobgoblin"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Backstabbers"
+        },
+        {
+          "name": "Cowardly Despoilers"
+        },
+        {
+          "name": "Great Shaman of the Steppes",
+          "text": "Nergui may re-roll one Power Dice (except 1's) per casting attempt."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Giant Wolf",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Snarlfang",
+              "points": 40,
+              "perModel": false
+            },
+            {
+              "text": "Corpseripper Vulture",
+              "points": 175,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Staff of Wind Daemons",
+            "text": "Arcane Item. Staff. This item gives the bearer access to one additional spell. Once per game, during your Magic phase, the full power of the staff may be used. When it does, every enemy unit within 12\" of the bearer suffers D6 Strength 4 Hits."
+          },
+          {
+            "name": "Ongon",
+            "text": "Talisman. This item gives the bearer the Magical Ward (5+) and Magic Resistance (2) special rules."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "Nergui is a Level 4 Wizard who uses the Lore of da Hiiyaaarrghh! In addition, he knows the following spell: of 18\" that uses the small round template. Roll the artillery dice and the scatter dice. Unless a Hit! is rolled, move the template the distance shown on the artillery dice, in the direction indicated on the scatter dice. If a misfire is rolled, centre the template on the caster; it scatters D6\". All models under the template must take an Initiative test. Models that pass the test suffer a Strength 3 Hit. Models that fail the test suffer a Strength 5 hit with the Killing Blow and Multiple Wounds (D3) special rules. Summon Dread Maw: Level 4, cast on 12+. Summon Dread Maw is a direct damage area spell with a range of 18\" that uses the small round template. Roll the artillery dice and the scatter dice. Unless a Hit! is rolled, move the template the distance shown on the artillery dice, in the direction indicated on the scatter dice. If a misfire is rolled, centre the template on the caster; it scatters D6\". All models under the template must take an Initiative test. Models that pass the test suffer a Strength 3 Hit. Models that fail the test suffer a Strength 5 hit with the Killing Blow and Multiple Wounds (D3) special rules.",
+      "notes": [],
+      "unparsed": [],
+      "title": "Great Shaman of the Steppes",
+      "raw": "NERGUI\nGreat Shaman of the Steppes\nProfile                                                 M     WS      BS      S      T      W       I      A     Ld     Points\nNergui                                                  4      4       3      3      3      3       3      2      7      300\n\nTROOP TYPE: Infantry (Special Character, Hobgoblin)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC: Nergui is a Level 4 Wizard who uses the Lore of da Hiiyaaarrghh! In addition, he knows the following spell:\n  • Summon Dread Maw: Level 4, cast on 12+. Summon Dread Maw is a direct damage area spell with a range\n          of 18\" that uses the small round template. Roll the artillery dice and the scatter dice. Unless a Hit! is rolled,\n          move the template the distance shown on the artillery dice, in the direction indicated on the scatter dice. If a\n          misfire is rolled, centre the template on the caster; it scatters D6\". All models under the template must take an\n          Initiative test. Models that pass the test suffer a Strength 3 Hit. Models that fail the test suffer a Strength 5 hit\n          with the Killing Blow and Multiple Wounds (D3) special rules.\n\nMAGIC ITEMS:\n  • Staff of Wind Daemons: Arcane Item. Staff. This item gives the bearer access to one additional spell. Once\n          per game, during your Magic phase, the full power of the staff may be used. When it does, every enemy unit\n          within 12\" of the bearer suffers D6 Strength 4 Hits.\n     •    Ongon: Talisman. This item gives the bearer the Magical Ward (5+) and Magic Resistance (2) special rules.\n\nSPECIAL RULES: Backstabbers, Cowardly Despoilers\n   • Great Shaman of the Steppes: Nergui may re-roll one Power Dice (except 1's) per casting attempt.\nOPTIONS:\n  • May be mounted on one of the following:\n          -   Giant Wolf                                                                                             +15 points\n          -   Snarlfang                                                                                              +40 points\n          -   Corpseripper Vulture                                                                                  +175 points"
+    }
+  ]
+}

@@ -1,0 +1,3155 @@
+{
+  "army": "halflings",
+  "title": "HALFLINGS",
+  "source": "sources/text/halflings.txt",
+  "armyRules": [
+    {
+      "name": "DUCK & WEAVE",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Enemies attacking Infantry models with this special rule suffer -1 To Hit in close combat."
+    },
+    {
+      "name": "HOMESTEADERS",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Units with this special rule are Stubborn so long as they are at least partially within their Deployment Zone."
+    },
+    {
+      "name": "NATURAL RESISTANCE",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "When a Halfling army attempts to dispel, they have a +1 bonus to all dispel attempts."
+    },
+    {
+      "name": "PIGGYBACK RIDERS",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Models with this upgrade gain the Fight in Extra Ranks (1) special rule."
+    },
+    {
+      "name": "TRINKETS",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Models with this special rule may take up two Talismans and/or Enchanted Items rather than just one of each."
+    }
+  ],
+  "spells": [],
+  "magicItems": [
+    {
+      "name": "THE REAPER SCYTHE",
+      "points": 60,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Great weapon. The Reaper Scythe grants the wielder the Killing Blow special rule, as well as one extra attack for each enemy infantry model in base contact."
+    },
+    {
+      "name": "TIMBER AXE OF JONNO THE SLICK",
+      "points": 50,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder treats their Strength to be equal to that of their Initiative in close combat."
+    },
+    {
+      "name": "BOW OF APPLE OAK",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Shortbow. This weapon has the following profile:\nRange:        Strength:       Special Rules: 16/24\"            4           March & Shoot,\nMultiple Shots (4)"
+    },
+    {
+      "name": "THE EPIC FLAIL",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Flail. The wielder of this weapon may re-roll failed\nrolls To Hit and To Wound. However, they must always\npursue a fleeing enemy."
+    },
+    {
+      "name": "GILDED LADLE",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Master Chef only. The wielder gains +1 Strength.\nIn your Magic Phase, the Master Chef may\nattempt to heal one Wound lost previously during the game on themselves or another friendly Character in\nbase contact. Roll a D6; on a 4+ the Wound is restored."
+    },
+    {
+      "name": "KNEECAPPING HAMMER",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "All attacks made with this weapon may re-roll to Wound. In addition, if a 6 is rolled on the To Wound\nroll but the target model is not slain, it may not Attack\nthis round of close combat."
+    },
+    {
+      "name": "SPEAR OF JUSTICE",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Light lance/spear. A model carrying the Spear of\nJustice gains +1 to their Weapon Skill, Strength and\nInitiative characteristics."
+    },
+    {
+      "name": "OLD HOPEFUL",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Sling. Any shots fired with this weapon have the\nHeroic Killing Blow rule."
+    },
+    {
+      "name": "WAR CLUB OF ELDER BANDO",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Great Weapon. Attacks made with this weapon have the\nMultiple Wounds (D3) special rule.\nnd powerful magical artefacts used by the Halflings. Warhammer rulebook."
+    },
+    {
+      "name": "THE BLADDERWHACK",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Flail. Roll a D6 at start of each close combat: On the roll of a natural 6, all attacks made by this weapon will be resolved at Strength 10 with the Multiple Wounds (D6) special rule this turn."
+    },
+    {
+      "name": "BOW OF CORNGOLD",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Shortbow. The Bow of Corngold gives the wielder the Sniper special rule."
+    },
+    {
+      "name": "TERRY'S EYE-POKING STICK",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Spear. On the To Hit roll of a 6, the target is reduced to Weapon Skill 1 for the duration of the close combat round."
+    },
+    {
+      "name": "THE WHEATSHIELD",
+      "points": 40,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Shield. The Wheatshield confers the Regeneration (5+) special rule to its wielder. If the bearer is reduced to his\nfinal Wound, this is increased to Regeneration (3+)\ninstead as long as he remains at 1 Wound."
+    },
+    {
+      "name": "TRICKSTER'S ARMOUR",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Light armour. Whenever an enemy model rolls a\nnatural 6 To Hit or To Wound against the wearer of this\narmour, the Hit/Wound is ignored."
+    },
+    {
+      "name": "THE OAKGNARL",
+      "points": 25,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Medium armour. The Oakgnarl confers +1 Toughness upon the wearer. However, the wearer also becomes Flammable."
+    },
+    {
+      "name": "TRAILBLAZER'S HAUBERK",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Model on foot only. Medium armour. The wearer of\nthis armour gains the Scouts and Strider special rule."
+    },
+    {
+      "name": "LARGO'S LEATHER JERKIN",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Light armour. All enemy attacks targeting the wearer\nmust re-roll successful rolls To Wound."
+    },
+    {
+      "name": "COOKING POT HELM",
+      "points": 10,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Master Chef only. The Cooking Pot Helm confers a 6+\narmour save. In addition, the wearer gains the\nImmunity (Killing Blow) special rule."
+    },
+    {
+      "name": "PARRYING POT LID",
+      "points": 5,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Buckler. The wielder may re-roll failed Parry saves."
+    },
+    {
+      "name": "LUCKY'S COLLAR",
+      "points": 45,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The wearer gains a Magical Ward (2+). However, every\ntime the wearer successfully passes his Ward save, one\nfriendly model in base contact immediately suffers the Wound instead, with no saves of any kind allowed. If there are no eligible models to redirect the Wound onto,\nthen this save may not be taken."
+    },
+    {
+      "name": "RABBIT'S FOOT",
+      "points": 40,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The bearer can only be Hit on the roll of a 6 in close combat. This has no effect on Attacks that Hit\nautomatically."
+    },
+    {
+      "name": "AMULET OF HOKERY-POKERY",
+      "points": 35,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "One use only. When an enemy spell has been cast, a model with this item can use it instead of attempting to dispel the spell by using dispel dice. This gives them 6\nfree dispel dice to attempt to dispel the spell, which\ncannot be combined with any other dispel dice (Ultimate Power applies as normal). This may also be\nused to dispel spells that are Remains in Play. After it\nhas been used, roll a D6. On a 4+, you may use the item again as described above."
+    },
+    {
+      "name": "ESMERALDA'S LOCKET",
+      "points": 30,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "This item may be used when attempting to dispel an\nenemy spell. The first time it is used, you may add +3\nDispel dice to the dispel roll. The second time you may add +2 dice. The third time you may add +1 dice. After it has been used three times during the battle, the item has run out of power and has no further effect."
+    },
+    {
+      "name": "RING OF INVISIBILITY",
+      "points": 25,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "One use only. The wearer may use this item at the start of any of their turns. Once they do so, they cannot be directly targeted by any kind of attack until the start of\ntheir next turn. However, no friendly unit may use their\nLeadership during this time."
+    },
+    {
+      "name": "BLACK PEPPER SPRAY",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "All enemy models in base contact with the bearer of\nthe black pepper spray must re-roll all successful rolls to Hit in the first round of close combat."
+    },
+    {
+      "name": "SAM'S SPELLPOUCH",
+      "points": 10,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "Whenever an enemy spell is cast at the bearer or any\nunit they are with, roll a D6 before attempting any dispel attempt. On a 6, the spell is automatically dispelled."
+    },
+    {
+      "name": "DRAGONBANE GEM",
+      "points": 5,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The bearer gains the Immunity (Flaming Attacks)\nspecial rule."
+    },
+    {
+      "name": "LUCKY CHARM*",
+      "points": 5,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "One use only. The Halfling player may reroll any dice\nroll To Hit, To Wound, when taking armour saves or invulnerable saves."
+    },
+    {
+      "name": "PIDGEON PLUCKER PENDANT",
+      "points": 5,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "This item grants the bearer a Magical Ward (4+)\nagainst Wounds caused in close combat by models that\nhave the Fly special rule."
+    },
+    {
+      "name": "WIZARDING HAT",
+      "points": 50,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The wearer is treated as being a Level 2 Wizard who\ncan use a randomly chosen spell lore from any of the Winds of Magic from the Warhammer Rulebook at the\nstart of the game. However, they also have the\nStupidity special rule."
+    },
+    {
+      "name": "OLORIN THE GREY'S KNICKKNACK",
+      "points": 45,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Bound spell. This item contains both The Enfeebling\nFoe and The Withering spells from the Lore of Shadows. However, you may only attempt to cast one of these spells once per Magic phase."
+    },
+    {
+      "name": "TERRANCE CHUBBLY'S ENCHANTED ARROWS",
+      "points": 40,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "At the start of the game, roll a D6 and consult the table below to see what effect the Magic Arrows have on any shortbows carried by the bearer and any unit they are with the remainder of the game:\nD6    Result 1    All shots gain the Armour Piercing (1) special rule.\n2     Any enemy unit suffering 1 or more casualties must take a Panic test.\n3     The unit ignores all Shooting Modifiers that are not caused by magic items or spells.\n4     The unit may fire Multiple Shots even if they\nhave marched this turn.\n5     All shots gain the Poisoned Attacks special\nrule.\n6     You may choose any one of the results above."
+    },
+    {
+      "name": "THE BEEFUP BAUBLE",
+      "points": 35,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The bearer may use this item at the start of each round of close combat they are involved in. Roll a D6 and consult the chart below to see what effect it has:\nD6    Result 1    The bearer immediately suffers a wound, with no saves of any kind allowed.\n2-3   No effect. 4    The bearer gains +1 Weapon Skill, Initiative and Attack for the remainder of the turn. 5     The bearer gains +1 Strength and +1 Toughness for the remainder of the turn. 6     The bearer immediately makes a Strength 5 Breath Weapon attack with the Ignores Armour Saves special rule and then loses any statistics bonuses previously gained from this item."
+    },
+    {
+      "name": "CLOAK OF ILLUSION",
+      "points": 35,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Bound spell (Level 1, cast on 5+). This is an augment spell that targets the wearer and any unit they are with. All enemy missile attacks must re-roll successful rolls to Hit against this unit until the start of your next Magic phase."
+    },
+    {
+      "name": "DARCIE'S MAGICAL THINGIMABOB",
+      "points": 35,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Bound Spell. The Thingimabob contains the Signature spell from one of the eight Winds of Magic in the Warhammer Rulebook. Roll a D6 at the start of the\ngame and consult the table below to see which:\nD6     Result\n1     Your opponent chooses the Lore of Magic.\n2-5    Randomly determine the Lore of Magic. 6     You may choose the Lore of Magic."
+    },
+    {
+      "name": "THE EMERALD LODE",
+      "points": 35,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Bound Spell (Level 2, cast on 6+). This is a hex spell with a range of 24\". The target unit cannot use any kind of invulnerable save until the start of your next Magic phase."
+    },
+    {
+      "name": "JADE SICKLE",
+      "points": 35,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Bound spell. This item contains the Regrowth spell from the Lore of Life."
+    },
+    {
+      "name": "FOUR-LEAF CLOVER",
+      "points": 30,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The wearer may re-roll 1's To Hit and To Wound in close combat and with missile attacks."
+    },
+    {
+      "name": "ENCHANTED HONING STEEL",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Master Chef only. The bearer and any unit they are with gains the Armour Piercing (1) special rule."
+    },
+    {
+      "name": "COCKERELL SCROLL",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. Bound Spell (Level 1, cast on 5+). This\nis a hex spell with a range of 24\" that targets a single\ncharacter, even if within a unit. Until the start of your\nnext Magic phase, the target has all their characteristics\nreduced to 1 and may not channel, cast spells, use any equipment, magic items or special rules they might\nhave."
+    },
+    {
+      "name": "DIMMINU'S LOCKPICK",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Master Thief only. The bearer may roll 2D6 on the Light-fingered chart and choose the highest result."
+    },
+    {
+      "name": "OUTLANDISH UNIFORM",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The model gains the Inspiring Presence (6) special rule. However, they may never refuse a challenge."
+    },
+    {
+      "name": "EVERLASTING SCRUMPING BASKET",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The bearer may take an additional 50 points of Magic Items."
+    },
+    {
+      "name": "THE GLOVE OF SNEAKY PINCHING",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Master Thief only. If the wearer of this glove is fighting in a challenge, their opponent must take an Initiative test at the start of each close combat phase. If failed, they may only use their hand weapon this round."
+    },
+    {
+      "name": "HORN OF RIBALD TOMFOOLERY",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. This item may be used as a charge reaction by the bearer. When used, the bearer and any unit they are with gain the Feigned Flight (see Fast Cavalry/Skirmishers) and Immunity (Psychology) special rules for the duration of the turn."
+    },
+    {
+      "name": "STANDARD OF THE MOOT",
+      "points": 55,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard and all friendly units within 12\" have the Cold-blooded special rule when\ntaking Break tests."
+    },
+    {
+      "name": "SPELLBINDING STANDARD",
+      "points": 50,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard generate +1 Dispel dice for every point of rank bonus they currently have."
+    },
+    {
+      "name": "HONEYCOMB BANNER",
+      "points": 45,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard gains +1 Strength and\nthe Frenzy special rule."
+    },
+    {
+      "name": "THE BANNER OF THE JOLLY HALFLING",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard gains +1 to its\nToughness and the Stupidity special rule."
+    },
+    {
+      "name": "MIDSUMMER POLE",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard gains the Regeneration (6+) special rule."
+    },
+    {
+      "name": "PENNANT OF THE HOPPING HORSE",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "Cavalry only. The unit carrying this standard may re-\nroll 1's for their Movement distance when charging and pursuing."
+    },
+    {
+      "name": "WASHING LINE",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "Housewives only. Roll a D6 at the start of every round of close combat after the first. On a 4+, all Housewives in the unit may re-roll failed To Hit rolls this round as\nwell."
+    },
+    {
+      "name": "FLAMING PINWHEEL",
+      "points": 10,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "Both the unit carrying this standard and any units in\nbase contact must re-roll successful rolls To Hit in the\nfirst round of close combat."
+    },
+    {
+      "name": "SCARECROW BANNER",
+      "points": 5,
+      "type": "MAGIC STANDARDS",
+      "page": 7,
+      "text": "The unit carrying this standard causes Terror in models with the Fly special rule."
+    }
+  ],
+  "frontPreamble": [
+    "p3: This section of the book describes all the different units",
+    "p3: used in a Halfling army, along with any rules necessary",
+    "p3: to use them in your games of Warhammer. Where a",
+    "p3: model has a special rule that is explained in the",
+    "p3: Warhammer rulebook, only the name of that rule is",
+    "p3: given. If a model has a special rule that is unique to it,",
+    "p3: hat rule is detailed alongside its description. However,",
+    "p3: there are a number of commonly recurring ‘army",
+    "p3: special rules’ that apply to several Halfling units, and",
+    "p3: these are detailed here.",
+    "p4: This section contains the rules for some of the most iconic a",
+    "p4: These may be used in addition to the magic items found in the"
+  ],
+  "frontUnparsed": [],
+  "units": [
+    {
+      "id": "officials",
+      "name": "Officials",
+      "category": "CHARACTERS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Moot Elder",
+          "M": 4,
+          "WS": 5,
+          "BS": 7,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 8,
+          "A": 4,
+          "Ld": 10,
+          "points": 65
+        },
+        {
+          "name": "Sheriff",
+          "M": 4,
+          "WS": 4,
+          "BS": 6,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 7,
+          "A": 3,
+          "Ld": 9,
+          "points": 35
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Trinkets"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Spear",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Light lance",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Flail",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 15,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Throwing weapons",
+              "points": 4,
+              "perModel": false
+            },
+            {
+              "text": "Shortbow",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Sling",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 9,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Buckler",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Shield",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Farm Animal",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Giant Swan",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Ogre Bodyguard",
+              "points": 30,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "One Sheriff may carry the Battle Standard",
+          "points": 25,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Sheriff may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Moot Elder may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic Items they might have."
+      ],
+      "unparsed": [],
+      "raw": "OFFICIALS\nProfile                                          M     WS    BS     S     T     W      I     A     Ld     Points\nMoot Elder                                       4      5     7     3     3     3      8     4     10      65\nSheriff                                          4      4     6     3     3     2      7     3      9      35\n\nTROOP TYPE: Infantry (Character, Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Duck & Weave, Homesteaders, Trinkets\n\nOPTIONS:\n  • May choose one of the following:\n        - Additional hand weapon                                                                         +5 points\n        - Spear                                                                                          +5 points\n        - Light lance                                                                                    +5 points\n        - Flail                                                                                         +10 points\n        - Great weapon                                                                                  +15 points\n    •   May choose one of the following:\n        - Throwing weapons                                                                               +4 points\n        - Shortbow                                                                                       +5 points\n        - Sling                                                                                          +5 points\n    •   May choose one of the following:\n        - Light armour                                                                                   +3 points\n        - Medium armour                                                                                  +9 points\n    •   May choose one of the following:\n        - Buckler                                                                                        +3 points\n        - Shield                                                                                         +5 points\n    •   May be mounted on one of the following:\n        - Farm Animal                                                                                   +10 points\n        - Giant Swan                                                                                    +15 points\n        - Ogre Bodyguard                                                                                +30 points\n    •   One Sheriff may carry the Battle Standard                                                       +25 points\n    •   A Sheriff may take Magic Items up to a total of                                                  50 points\n    •   A Moot Elder may take Magic Items up to a total of                                              100 points\n\nNOTES:\n  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic\n        Items they might have."
+    },
+    {
+      "id": "master-chef",
+      "name": "Master Chef",
+      "category": "CHARACTERS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Master Chef",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 6,
+          "A": 2,
+          "Ld": 9,
+          "points": 35
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Trinkets"
+        },
+        {
+          "name": "Special Spices",
+          "text": "Unless fleeing, the Master Chef may use one of the following Spices at the start of each of your turns, which affect the unit they are with. Note that each unit can only be affected by one Spice at a time, any additional Spices have no effect.\n- Chili Pepper: The unit immediately moves forward using the Random Movement (2D6) special rule.\n- Rosemary: The unit gains Immunity (Psychology) until the start of their next turn.\n- Coriander: The unit may re-roll failed rolls To Wound in close combat until the start of their next turn.\n- Cumin: The unit adds +1 to their Toughness until the start of their next turn."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 2,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 6,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Shortbow",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Throwing weapons",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Sling",
+              "points": 6,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a buckler",
+          "points": 1,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on a Chuck Wagon (replacing one of the crew)",
+          "points": 70,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MASTER CHEF\nProfile                                             M     WS      BS      S     T      W      I      A     Ld     Points\nMaster Chef                                         4      3       4      3     3      2      6      2      9      35\n\nTROOP TYPE: Infantry (Character, Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Duck & Weave, Homesteaders, Trinkets\n   • Special Spices: Unless fleeing, the Master Chef may use one of the following Spices at the start of each of\n        your turns, which affect the unit they are with. Note that each unit can only be affected by one Spice at a time,\n        any additional Spices have no effect.\n        - Chili Pepper: The unit immediately moves forward using the Random Movement (2D6) special rule.\n        - Rosemary: The unit gains Immunity (Psychology) until the start of their next turn.\n        - Coriander: The unit may re-roll failed rolls To Wound in close combat until the start of their next turn.\n        - Cumin: The unit adds +1 to their Toughness until the start of their next turn.\n\nOPTIONS:\n  • May choose one of the following:\n        - Additional hand weapon                                                                                 +2 points\n        - Great weapon                                                                                           +6 points\n    •   May choose one of the following:\n        - Shortbow                                                                                               +5 points\n        - Throwing weapons                                                                                       +5 points\n        - Sling                                                                                                  +6 points\n    •   May take a buckler                                                                                       +1 point\n    •   May be mounted on a Chuck Wagon (replacing one of the crew)                                             +70 points\n    •   May take Magic Items up to a total of                                                                    50 points"
+    },
+    {
+      "id": "herbalist",
+      "name": "Herbalist",
+      "category": "CHARACTERS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Herbalist",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 2,
+          "I": 5,
+          "A": 0,
+          "Ld": 8,
+          "points": 40
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Trinkets"
+        },
+        {
+          "name": "Herbs",
+          "text": "Unless fleeing, the Herbalist may use one of the following Herbs at the start of each of your turns, which affect the unit they are with. Note that each unit can only be affected by one Herb at a time, any additional Herbs have no effect.\n- Heal-All: The unit gains the Regeneration (6+) special rule until the start of their next turn.\n- Graveroot: The unit gains the Poisoned Attacks special rule until the start of their next turn.\n- Spellwort: The unit gains the Magic Resistance (2) special rule until the start of their next turn.\n- Vigvort: The unit gains the Always Strikes First special rule until the start of their next turn."
+        },
+        {
+          "name": "Pacifist",
+          "text": "A Herbalist may be placed in the middle of the second rank of any unit they join, as long as the front rank has at least 5 models."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "HERBALIST\nProfile                                              M     WS     BS      S      T     W       I     A      Ld    Points\nHerbalist                                            4      2      4      2      2     2       5     0       8     40\n\nTROOP TYPE: Infantry (Character, Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Duck & Weave, Homesteaders, Trinkets\n   • Herbs: Unless fleeing, the Herbalist may use one of the following Herbs at the start of each of your turns,\n         which affect the unit they are with. Note that each unit can only be affected by one Herb at a time, any\n         additional Herbs have no effect.\n         - Heal-All: The unit gains the Regeneration (6+) special rule until the start of their next turn.\n         - Graveroot: The unit gains the Poisoned Attacks special rule until the start of their next turn.\n         - Spellwort: The unit gains the Magic Resistance (2) special rule until the start of their next turn.\n         - Vigvort: The unit gains the Always Strikes First special rule until the start of their next turn.\n     •   Pacifist: A Herbalist may be placed in the middle of the second rank of any unit they join, as long as the front\n         rank has at least 5 models.\n\nOPTIONS:\n  • May take Magic Items up to a total of                                                                        50 points"
+    },
+    {
+      "id": "master-thief",
+      "name": "Master Thief",
+      "category": "CHARACTERS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Master Thief",
+          "M": 4,
+          "WS": 4,
+          "BS": 6,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 8,
+          "A": 3,
+          "Ld": 9,
+          "points": 70
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Ambushers"
+        },
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Dodge (5+)"
+        },
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Trinkets"
+        },
+        {
+          "name": "Deft Hands",
+          "text": "Models with this special rule gain a +1 bonus to the result on the Light-fingered chart below."
+        },
+        {
+          "name": "Light-fingered",
+          "text": "Whenever a model with this special rule is in base contact with an enemy character who is not a Monster they may attempt to steal a magic item at the start of each close combat round. Roll a D6 whenever they wish to steal and consult the chart below:\nD6     Result 1     The model is caught and killed outright. 2     The model is chased back and may not attack this round. 3-4    The model is not noticed but fails to steal anything. 5     The model succeeds in stealing a random Talisman, Arcane Item or Enchanted Item (excluding mounts). 6     The model succeeds in stealing a Talisman, Arcane Item or Enchanted Item (excluding mounts) of their choice.\nIf a 5 or 6 is rolled, the target must reveal all Talismans, Arcane Items or Enchanted Items it might have. Each stolen Magic Item is removed from play and is worth 25 Victory Points."
+        },
+        {
+          "name": "Snatch and Grab",
+          "text": "Before Break Tests are taken, models with this special rule may choose to leave combat willingly (including leaving their unit). They will flee from the enemy as normal, but will rally automatically at the end of their move and may not be pursued. In addition, they do not cause Panic to friendly units while doing so."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional hand weapon",
+          "points": 2,
+          "perModel": false
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Shortbow",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Throwing weapons",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Sling",
+              "points": 6,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 2,
+          "perModel": false
+        },
+        {
+          "text": "May take a buckler",
+          "points": 1,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MASTER THIEF\nProfile                                           M     WS     BS      S      T     W      I      A      Ld      Points\nMaster Thief                                      4      4      6      3      3     2      8      3       9       70\n\nTROOP TYPE: Infantry (Character, Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Ambushers, Duck & Weave, Dodge (5+), Hidden, Homesteaders, Trinkets\n   • Deft Hands: Models with this special rule gain a +1 bonus to the result on the Light-fingered chart below.\n   • Light-fingered: Whenever a model with this special rule is in base contact with an enemy character who is not\n        a Monster they may attempt to steal a magic item at the start of each close combat round. Roll a D6 whenever\n        they wish to steal and consult the chart below:\n\n           D6     Result\n            1     The model is caught and killed outright.\n            2     The model is chased back and may not attack this round.\n           3-4    The model is not noticed but fails to steal anything.\n            5     The model succeeds in stealing a random Talisman, Arcane\n                  Item or Enchanted Item (excluding mounts).\n            6     The model succeeds in stealing a Talisman, Arcane Item or\n                  Enchanted Item (excluding mounts) of their choice.\n\n        If a 5 or 6 is rolled, the target must reveal all Talismans, Arcane Items or Enchanted Items it might have. Each\n        stolen Magic Item is removed from play and is worth 25 Victory Points.\n    •   Snatch and Grab: Before Break Tests are taken, models with this special rule may choose to leave combat\n        willingly (including leaving their unit). They will flee from the enemy as normal, but will rally automatically at\n        the end of their move and may not be pursued. In addition, they do not cause Panic to friendly units while\n        doing so.\n\nOPTIONS:\n  • May take an additional hand weapon                                                                          +2 points\n  • May choose one of the following:\n        - Shortbow                                                                                              +5 points\n        - Throwing weapons                                                                                      +5 points\n        - Sling                                                                                                 +6 points\n    •   May take light armour                                                                                   +2 points\n    •   May take a buckler                                                                                      +1 point\n    •   May take Magic Items up to a total of                                                                   50 points"
+    },
+    {
+      "id": "farm-animal",
+      "name": "Farm Animal",
+      "category": "CHARACTER MOUNTS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Farm Animal",
+          "M": 7,
+          "WS": 2,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Ungulate"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [],
+      "specialRules": [],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "Halflings use a wide variety of mounts such as ponies, pigs, goats, hounds, and giant roosters. For gameplay purposes, these go under the umbrella term Farm Animal."
+      ],
+      "unparsed": [],
+      "raw": "FARM ANIMAL\nProfile                                        M     WS     BS     S      T     W     I     A       Ld     Points\nFarm Animal                                    7      2      0     3      3     1     3     1        3       -\n\nTROOP TYPE: War Beast (Ungulate)\n\nBASE SIZE: 25x50\n\nNOTES:\n  • Halflings use a wide variety of mounts such as ponies, pigs, goats, hounds, and giant roosters. For gameplay\n        purposes, these go under the umbrella term Farm Animal."
+    },
+    {
+      "id": "giant-swan",
+      "name": "Giant Swan",
+      "category": "CHARACTER MOUNTS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Giant Swan",
+          "M": 2,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 4,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Avian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (9)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GIANT SWAN\nProfile                                        M     WS     BS     S      T     W     I     A       Ld     Points\nGiant Swan                                     2      3      0     3      3     2     4     1        5       -\n\nTROOP TYPE: War Beast (Avian)\n\nBASE SIZE: 40x40\n\nSPECIAL RULES: Fly (9)"
+    },
+    {
+      "id": "ogre-bodyguard",
+      "name": "Ogre Bodyguard",
+      "category": "CHARACTER MOUNTS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Ogre Bodyguard",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 2,
+          "A": 3,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Ogre"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Natural Armour (6+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Buckler",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Polearm",
+              "points": 6,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 9,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 3,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A model mounted on an Ogre Bodyguard follows the Split Profile rules for Cavalry. They have a Unit Strength of 3 and a Line of Sight value of 2."
+      ],
+      "unparsed": [],
+      "raw": "OGRE BODYGUARD\nProfile                                        M    WS    BS     S     T     W      I     A     Ld      Points\nOgre Bodyguard                                 6     3     0     4     4     3      2     3      7        -\n\nTROOP TYPE: Monstrous Infantry (Ogre)\n\nBASE SIZE: 40x40 or 50x50\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Natural Armour (6+)\n\nOPTIONS:\n  • May choose one of the following:\n        - Additional hand weapon                                                                      +3 points\n        - Buckler                                                                                     +3 points\n        - Polearm                                                                                     +6 points\n        - Great weapon                                                                                +9 points\n    •   May take light armour                                                                         +3 points\n\nNOTES:\n  • A model mounted on an Ogre Bodyguard follows the Split Profile rules for Cavalry. They have a Unit Strength\n        of 3 and a Line of Sight value of 2."
+    },
+    {
+      "id": "militia",
+      "name": "Militia",
+      "category": "CORE UNITS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Militiaman",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 3
+        }
+      ],
+      "unitSize": {
+        "min": 20,
+        "max": 60
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Spears",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Flails",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take throwing weapons",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shields (unless armed with flails)",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take Piggyback Riders",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Militiaman to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Militiaman to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Militiaman to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Militiaman to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MILITIA\nProfile                                           M     WS   BS   S   T   W   I   A    Ld     Points\nMilitiaman                                        4      2    4   2   2   1   5   1     8       3\n\nUNIT SIZE: 20-60\n\nTROOP TYPE: Infantry (Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Duck & Weave, Homesteaders\n\nOPTIONS:\n  • May choose one of the following:\n          - Spears                                                                    +1 point/model\n          - Flails                                                                    +2 points/model\n     •    May take throwing weapons                                                   +1 point/model\n     •    May take shields (unless armed with flails)                                 +1 point/model\n     •    May take Piggyback Riders                                                        +10 points\n     •    May upgrade one Militiaman to a Leader                                            +5 points\n     •    May upgrade one Militiaman to a Musician                                          +5 points\n     •    May upgrade one Militiaman to a Standard Bearer                                  +10 points\n          - May take a Magic Standard worth up to                                           25 points"
+    },
+    {
+      "id": "archers",
+      "name": "Archers",
+      "category": "CORE UNITS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Archer",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 6
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Archer to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Archer to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Archer to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Archer to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ARCHERS\nProfile                                           M     WS   BS   S   T   W   I   A    Ld     Points\nArcher                                            4      2    4   2   2   1   5   1     8       6\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Duck & Weave, Homesteaders\n\nOPTIONS:\n  • May upgrade one Archer to a Leader                                                       +5 points\n  • May upgrade one Archer to a Musician                                                     +5 points\n  • May upgrade one Archer to a Standard Bearer                                             +10 points\n          -   May take a Magic Standard worth up to                                          25 points"
+    },
+    {
+      "id": "fieldwardens",
+      "name": "Fieldwardens",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Fieldwarden",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 6
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "sling"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Fieldwarden to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Fieldwarden to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Fieldwarden to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Fieldwarden to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "FIELDWARDENS\nProfile                                           M    WS   BS   S   T   W   I   A    Ld     Points\nFieldwarden                                       4     2    4   2   2   1   5   1     8       6\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, sling\n\nSPECIAL RULES: Duck & Weave, Homesteaders, Skirmishers\n\nOPTIONS:\n  • May upgrade one Fieldwarden to a Leader                                                 +5 points\n  • May upgrade one Fieldwarden to a Musician                                               +5 points\n  • May upgrade one Fieldwarden to a Standard Bearer                                       +10 points\n        -     May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "hobilars",
+      "name": "Hobilars",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Hobilar",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 10
+        },
+        {
+          "name": "Farm Animal",
+          "M": 7,
+          "WS": 2,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Farm Animal (Ungulate)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Replace shields with shortbows",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Javelins",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Hobilar to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Hobilar to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Hobilar to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Hobilar to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "HOBILARS\nProfile                                           M    WS   BS   S   T   W   I   A    Ld     Points\nHobilar                                           4     2    4   2   2   1   5   1     8      10\nFarm Animal                                       7     2    0   3   3   1   3   1     3\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Halfling)\n\nMOUNT: Farm Animal (Ungulate)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Fast Cavalry, Homesteaders\n\nOPTIONS:\n  • May choose one of the following:\n        - Light lances                                                               +1 point/model\n        - Replace shields with shortbows                                             +1 point/model\n        - Javelins                                                                   +2 points/model\n    •   May take light armour                                                        +1 point/model\n    •   May upgrade one Hobilar to a Leader                                                +5 points\n    •   May upgrade one Hobilar to a Musician                                              +5 points\n    •   May upgrade one Hobilar to a Standard Bearer                                      +10 points\n        - May take a Magic Standard worth up to                                            25 points"
+    },
+    {
+      "id": "deputies",
+      "name": "Deputies",
+      "category": "SPECIAL UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Deputy",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 3.5
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Spears",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Polearms",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take Piggyback Riders",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Deputy to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Deputy to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Deputy to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Deputy to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "DEPUTIES\nProfile                                           M     WS   BS   S   T   W   I   A      Ld     Points\nDeputy                                            4      3    4   2   2   1   5   1       8      3.5\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Duck & Weave, Homesteaders\n\nOPTIONS:\n  • May choose one of the following:\n          - Spears                                                                    +0.5 point/model\n          - Polearms                                                                   +2 points/model\n     •    May take light armour                                                       +0.5 point/model\n     •    May take shields                                                             +1 point/model\n     •    May take Piggyback Riders                                                         +10 points\n     •    May upgrade one Deputy to a Leader                                                  +5 points\n     •    May upgrade one Deputy to a Musician                                                +5 points\n     •    May upgrade one Deputy to a Standard Bearer                                       +10 points\n          - May take a Magic Standard worth up to                                             50 points"
+    },
+    {
+      "id": "housewives",
+      "name": "Housewives",
+      "category": "SPECIAL UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Housewife",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 3,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Hatred"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take Piggyback Riders",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Housewife to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Housewife to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Housewife to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Housewife to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "HOUSEWIVES\nProfile                                           M     WS   BS   S   T   W   I   A      Ld     Points\nHousewife                                         4      2    4   2   3   1   5   1       8       5\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Duck & Weave, Hatred, Homesteaders\n\nOPTIONS:\n  • May take Piggyback Riders                                                                 +10 points\n  • May upgrade one Housewife to a Leader                                                      +5 points\n  • May upgrade one Housewife to a Musician                                                    +5 points\n  • May upgrade one Housewife to a Standard Bearer                                            +10 points\n          -   May take a Magic Standard worth up to                                            25 points"
+    },
+    {
+      "id": "gamekeepers",
+      "name": "Gamekeepers",
+      "category": "SPECIAL UNITS",
+      "page": 17,
+      "profiles": [
+        {
+          "name": "Gamekeeper",
+          "M": 4,
+          "WS": 2,
+          "BS": 5,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 9
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Forest Striders"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Gamekeeper to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Gamekeeper to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GAMEKEEPERS\nProfile                                    M    WS    BS     S    T    W     I    A   Ld    Points\nGamekeeper                                 4     2     5     2    2    1     5    1    8      9\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Duck & Weave, Forest Striders, Homesteaders, Scouts, Skirmishers\n\nOPTIONS:\n  • May upgrade one Gamekeeper to a Leader                                                 +5 points\n  • May upgrade one Gamekeeper to a Musician                                               +5 points"
+    },
+    {
+      "id": "thieves",
+      "name": "Thieves",
+      "category": "SPECIAL UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Thief",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 6,
+          "A": 1,
+          "Ld": 8,
+          "points": 8
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Ambushers"
+        },
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Dodge (6+)"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Light-fingered",
+          "text": "Whenever a model with this special rule is in base contact with an enemy character who is not a Monster they may attempt to steal a magic item at the start of each close combat round. Roll a D6 whenever they wish to steal and consult the chart below:\nD6      Result 1      The model is caught and killed outright. 2      The model is chased back and may not attack this round. 3-4     The model is not noticed but fails to steal anything. 5      The model succeeds in stealing a random Talisman, Arcane Item or Enchanted Item (excluding mounts). 6      The model succeeds in stealing a Talisman, Arcane Item or Enchanted Item (excluding mounts) of their choice.\nIf a 5 or 6 is rolled, the target must reveal all Talismans, Arcane Items or Enchanted Items it might have. Each stolen Magic Item is removed from play and is worth 25 Victory Points."
+        },
+        {
+          "name": "Snatch and Grab",
+          "text": "Before Break Tests are taken, models with this special rule may choose to leave combat willingly. They will flee from the enemy as normal, but will rally automatically and may not be pursued. In addition, they do not cause Panic to friendly units while doing so."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take additional hand weapons",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Throwing weapons",
+              "points": 2,
+              "perModel": true
+            },
+            {
+              "text": "Shortbows",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Slings",
+              "points": 3,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May upgrade one Thief to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "THIEVES\nProfile                                               M     WS     BS      S      T     W       I     A     Ld     Points\nThief                                                 4      3      4      2      2     1       6     1      8       8\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Ambushers, Duck & Weave, Dodge (6+), Homesteaders, Skirmishers\n   • Light-fingered: Whenever a model with this special rule is in base contact with an enemy character who is not\n          a Monster they may attempt to steal a magic item at the start of each close combat round. Roll a D6 whenever\n          they wish to steal and consult the chart below:\n\n            D6      Result\n             1      The model is caught and killed outright.\n             2      The model is chased back and may not attack this round.\n            3-4     The model is not noticed but fails to steal anything.\n             5      The model succeeds in stealing a random Talisman, Arcane\n                    Item or Enchanted Item (excluding mounts).\n             6      The model succeeds in stealing a Talisman, Arcane Item or\n                    Enchanted Item (excluding mounts) of their choice.\n\n          If a 5 or 6 is rolled, the target must reveal all Talismans, Arcane Items or Enchanted Items it might have. Each\n          stolen Magic Item is removed from play and is worth 25 Victory Points.\n     •    Snatch and Grab: Before Break Tests are taken, models with this special rule may choose to leave combat\n          willingly. They will flee from the enemy as normal, but will rally automatically and may not be pursued. In\n          addition, they do not cause Panic to friendly units while doing so.\n\nOPTIONS:\n  • May take additional hand weapons                                                                       +1 point/model\n  • May choose one of the following:\n          - Throwing weapons                                                                              +2 points/model\n          - Shortbows                                                                                     +3 points/model\n          - Slings                                                                                        +3 points/model\n     •    May upgrade one Thief to a Leader                                                                     +5 points"
+    },
+    {
+      "id": "beekeepers",
+      "name": "Beekeepers",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Beekeeper",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "beehives • Beehives: Beehives use the following profile: Range:     Strength:      Special Rules: 6/9\"          1          March & Shoot",
+        "Quick Shot\nEach Beehive Hit is multiplied by 2D6. Any unit that is Hit must take a Panic test"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "BEEKEEPERS\nProfile                                            M     WS      BS     S      T     W        I   A    Ld    Points\nBeekeeper                                          4      2       4     2      2     1        5   1     8     10\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, beehives\n  • Beehives: Beehives use the following profile:\n             Range:     Strength:      Special Rules:\n              6/9\"          1          March & Shoot, Quick Shot\n\n        Each Beehive Hit is multiplied by 2D6. Any unit that is Hit must take a Panic test.\n\nSPECIAL RULES: Duck & Weave, Homesteaders, Skirmishers"
+    },
+    {
+      "id": "swan-riders",
+      "name": "Swan Riders",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Swan Rider",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 6,
+          "A": 1,
+          "Ld": 8,
+          "points": 20
+        },
+        {
+          "name": "Giant Swan",
+          "M": 2,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 4,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Giant Swan (Avian)",
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Fly (9)"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Shortbows",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Swan Rider to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Swan Rider to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Swan Rider to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Swan Rider to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SWAN RIDERS\nProfile                                            M     WS      BS     S      T     W        I   A    Ld    Points\nSwan Rider                                         4      2       4     2      2     1        6   1     8     20\nGiant Swan                                         2      3       0     3      3     2        4   1     5\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Cavalry (Halfling)\n\nMOUNT: Giant Swan (Avian)\n\nBASE SIZE: 40x40\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Fast Cavalry, Fly (9), Homesteaders\n\nOPTIONS:\n  • May choose one of the following:\n        - Light lances                                                                                +1 point/model\n        - Shortbows                                                                                   +2 points/model\n    •   May take light armour                                                                         +1 point/model\n    •   May take shields                                                                              +1 point/model\n    •   May upgrade one Swan Rider to a Leader                                                              +5 points\n    •   May upgrade one Swan Rider to a Musician                                                            +5 points\n    •   May upgrade one Swan Rider to a Standard Bearer                                                    +10 points\n        - May take a Magic Standard worth up to                                                             25 points"
+    },
+    {
+      "id": "reaper",
+      "name": "Reaper",
+      "category": "SPECIAL UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Reaper",
+          "M": 7,
+          "WS": null,
+          "BS": null,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 40
+        },
+        {
+          "name": "Farmer",
+          "M": null,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": null,
+          "W": null,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        },
+        {
+          "name": "Farm Animal",
+          "M": null,
+          "WS": 2,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Chariot",
+      "troopTags": [],
+      "armourSave": "6+",
+      "crew": "2 Farmers (Halfling)",
+      "drawnBy": "2 Farm Animals (Ungulate)",
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 or 50x100",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take flails",
+          "points": 4,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "REAPER\nProfile                                M   WS   BS   S   T   W   I   A   Ld    Points\nReaper                                 7    -    -   5   4   3   -   -    -     40\nFarmer                                 -    2    4   2   -   -   5   1    8\nFarm Animal                            -    2    0   3   3   1   3   1    5\n\nTROOP TYPE: Chariot (Armour save 6+)\n\nCREW: 2 Farmers (Halfling)\n\nDRAWN BY: 2 Farm Animals (Ungulate)\n\nBASE SIZE: 50x75 or 50x100\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Homesteaders\n\nOPTIONS:\n  • May take flails                                                           +4 points"
+    },
+    {
+      "id": "chuck-wagon",
+      "name": "Chuck Wagon",
+      "category": "SPECIAL UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "Chuck Wagon",
+          "M": 7,
+          "WS": null,
+          "BS": null,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 60
+        },
+        {
+          "name": "Cook",
+          "M": null,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": null,
+          "W": null,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        },
+        {
+          "name": "Farm Animal",
+          "M": null,
+          "WS": 2,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Chariot",
+      "troopTags": [],
+      "armourSave": "6+",
+      "crew": "3 Cooks (Halfling)",
+      "drawnBy": "2 Farm Animals (Ungulate)",
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 or 50x100",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Field Provisions",
+          "text": "At the start of any of your turns, the Chuck Wagon may provide provisions to one non-fleeing friendly Halfling or Ogre unit within 6\". If they do so, roll a D6 and consult the table below to see what effect it has. Note that each unit can only be affected by one Field Provision at a time, any additional Field Provisions have no effect.\nD6    Result 1     Stale Rations: The unit suffer -1 to its Leadership but gains the Hatred special rule until the start of your next turn. 2 Rich Stew: The unit suffer -1 to its Movement value but gains the Stubborn special rule until the start of your next turn. 3 Sugary Sweets: The unit gains the Frenzy special rule until the start of your next turn. 4 Spicy Chicken: The unit gains the Strength Bonus (1) special rule until the start of your next turn. 5 Oxtail Soup: The unit gains +1 Combat Resolution until the start of your next turn. 6 Chef's Special: You may choose which of the options above that apply to the unit."
+        },
+        {
+          "name": "Irresistible Aroma",
+          "text": "All friendly fleeing Halfling units within 12\" of a Chuck Wagon have the Cold-blooded special rule when taking Rally tests."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A Master Chef mounted on a Chuck Wagon handing out Field Provisions may add their Special Spices to the effect."
+      ],
+      "unparsed": [],
+      "raw": "CHUCK WAGON\nProfile                                             M     WS      BS      S     T      W      I      A     Ld     Points\nChuck Wagon                                         7      -       -      4     4      3      -      -      -      60\nCook                                                -      2       4      2     -      -      5      1      8\nFarm Animal                                         -      2       0      3     3      1      3      1      5\n\nTROOP TYPE: Chariot (Armour save 6+)\n\nCREW: 3 Cooks (Halfling)\n\nDRAWN BY: 2 Farm Animals (Ungulate)\n\nBASE SIZE: 50x75 or 50x100\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Homesteaders\n   • Field Provisions: At the start of any of your turns, the Chuck Wagon may provide provisions to one non-\n        fleeing friendly Halfling or Ogre unit within 6\". If they do so, roll a D6 and consult the table below to see what\n        effect it has. Note that each unit can only be affected by one Field Provision at a time, any additional Field\n        Provisions have no effect.\n\n         D6    Result\n         1     Stale Rations: The unit suffer -1 to its Leadership but gains the Hatred special rule until the start of\n               your next turn.\n          2 Rich Stew: The unit suffer -1 to its Movement value but gains the Stubborn special rule until the start\n               of your next turn.\n          3 Sugary Sweets: The unit gains the Frenzy special rule until the start of your next turn.\n          4 Spicy Chicken: The unit gains the Strength Bonus (1) special rule until the start of your next turn.\n          5 Oxtail Soup: The unit gains +1 Combat Resolution until the start of your next turn.\n          6 Chef's Special: You may choose which of the options above that apply to the unit.\n    •   Irresistible Aroma: All friendly fleeing Halfling units within 12\" of a Chuck Wagon have the Cold-blooded\n        special rule when taking Rally tests.\n\nNOTE:\n  • A Master Chef mounted on a Chuck Wagon handing out Field Provisions may add their Special Spices to the\n        effect."
+    },
+    {
+      "id": "moot-ogres",
+      "name": "Moot Ogres",
+      "category": "SPECIAL UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Ogre",
+          "M": 6,
+          "WS": 3,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 2,
+          "A": 3,
+          "Ld": 7,
+          "points": 25
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Ogre"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [
+        "Hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Ogre Charge",
+          "text": "The model has the Impact Hits (1) special rule. In addition, they add their current Rank Bonus to the Strength of the Impact Hits they inflict. In addition, they count as having one more rank than their actual number for the purpose of determining Steadfast in any turn that they charge."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapons",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Bucklers",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Great weapons",
+              "points": 9,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 3,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Ogre to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Ogre to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Ogre to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Ogre to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MOOT OGRES\nProfile                                               M     WS      BS      S     T      W       I     A     Ld     Points\nOgre                                                  6      3       3      4     4      3       2     3      7      25\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Ogre)\n\nBASE SIZE: 40x40 or 50x50\n\nEQUIPMENT: Hand weapons\n\nSPECIAL RULES: Independent, Natural Armour (6+)\n   • Ogre Charge: The model has the Impact Hits (1) special rule. In addition, they add their current Rank Bonus\n          to the Strength of the Impact Hits they inflict. In addition, they count as having one more rank than their actual\n          number for the purpose of determining Steadfast in any turn that they charge.\n\nOPTIONS:\n  • May choose one of the following:\n          - Additional hand weapons                                                                        +3 points/model\n          - Bucklers                                                                                       +3 points/model\n          - Great weapons                                                                                  +9 points/model\n     •    May take light armour                                                                            +3 points/model\n     •    May upgrade one Ogre to a Leader                                                                       +5 points\n     •    May upgrade one Ogre to a Musician                                                                     +5 points\n     •    May upgrade one Ogre to a Standard Bearer                                                             +10 points\n          - May take a Magic Standard worth up to                                                                25 points"
+    },
+    {
+      "id": "hot-pot",
+      "name": "Hot Pot",
+      "category": "RARE UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Hot Pot",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 5,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 70
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Halfling)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20, 25x25 or 50x50 (Hot Pot), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "hot pot • Hot Pot: A hot pot is a stone thrower with the following profile: Range:      Strength:      Special Rules: 12-36\"         3(6)        Ignores Armour Saves",
+        "Multiple Wounds (D3)"
+      ],
+      "specialRules": [
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You may take 1-2 Hot Pots as a single Rare choice."
+      ],
+      "unparsed": [],
+      "raw": "HOT POT\nProfile                                          M      WS   BS     S       T   W   I   A   Ld   Points\nHot Pot                                          -       -    -     -       5   -   -   -    -    70\nCrew                                             4       2    4     2       2   1   5   1    8\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Halfling)\n\nBASE SIZE: 20x20, 25x25 or 50x50 (Hot Pot), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, hot pot\n  • Hot Pot: A hot pot is a stone thrower with the following profile:\n           Range:      Strength:      Special Rules:\n           12-36\"         3(6)        Ignores Armour Saves, Multiple Wounds (D3)\n\nSPECIAL RULES: Homesteaders\n\nNOTES:\n  • You may take 1-2 Hot Pots as a single Rare choice."
+    },
+    {
+      "id": "fireworks-cart",
+      "name": "Fireworks Cart",
+      "category": "RARE UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Fireworks Cart",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 5,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 60
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": 2,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Halfling)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 (Fireworks Cart), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "fireworks • Fireworks: Fireworks is a rocket launcher with the following profile: Range:      Strength:      Special Rules: 12-48\"          3          Flaming Attacks"
+      ],
+      "specialRules": [
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You may take 1-2 Fireworks Carts as a single Rare choice."
+      ],
+      "unparsed": [],
+      "raw": "FIREWORKS CART\nProfile                                          M      WS   BS     S       T   W   I   A   Ld   Points\nFireworks Cart                                   -       -    -     -       5   -   -   -    -    60\nCrew                                             4       2    4     2       2   1   5   1    8\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Halfling)\n\nBASE SIZE: 50x50 (Fireworks Cart), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, fireworks\n  • Fireworks: Fireworks is a rocket launcher with the following profile:\n           Range:      Strength:      Special Rules:\n           12-48\"          3          Flaming Attacks\n\nSPECIAL RULES: Homesteaders\n\nNOTES:\n  • You may take 1-2 Fireworks Carts as a single Rare choice."
+    },
+    {
+      "id": "shearer",
+      "name": "Shearer",
+      "category": "RARE UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Shearer",
+          "M": 7,
+          "WS": null,
+          "BS": null,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 70
+        },
+        {
+          "name": "Farmer",
+          "M": null,
+          "WS": 2,
+          "BS": 4,
+          "S": 2,
+          "T": null,
+          "W": null,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        },
+        {
+          "name": "Farm Animal",
+          "M": null,
+          "WS": 2,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Chariot",
+      "troopTags": [],
+      "armourSave": "6+",
+      "crew": "3 Farmers (Halfling)",
+      "drawnBy": "2 Farm Animals (Ungulate)",
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100",
+      "equipment": [
+        "Hand weapon",
+        "scythes"
+      ],
+      "specialRules": [
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take flails",
+          "points": 6,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You may take 1-2 Shearers as a single Rare choice."
+      ],
+      "unparsed": [],
+      "raw": "SHEARER\nProfile                                         M     WS     BS     S     T     W      I     A    Ld    Points\nShearer                                         7      -      -     5     5     4      -     -     -     70\nFarmer                                          -      2      4     2     -     -      5     1     8\nFarm Animal                                     -      2      0     3     3     1      3     1     5\n\nTROOP TYPE: Chariot (Armour save 6+)\n\nCREW: 3 Farmers (Halfling)\n\nDRAWN BY: 2 Farm Animals (Ungulate)\n\nBASE SIZE: 50x100\n\nEQUIPMENT: Hand weapon, scythes\n\nSPECIAL RULES: Homesteaders\n\nOPTIONS:\n  • May take flails                                                                                    +6 points\n\nNOTES:\n  • You may take 1-2 Shearers as a single Rare choice."
+    },
+    {
+      "id": "treeman",
+      "name": "Treeman",
+      "category": "RARE UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Treeman",
+          "M": 5,
+          "WS": 5,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": 2,
+          "A": 4,
+          "Ld": 9,
+          "points": 155
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Creature",
+      "troopTags": [
+        "Forest Spirit"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 or 75x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Flammable"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Magical Ward (5+)"
+        },
+        {
+          "name": "Natural Armour (3+)"
+        },
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Tree Whack",
+          "text": "A model with this rule can choose to make a single Tree Whack in place of making their normal close combat attacks. To resolve a Tree Whack, nominate an enemy model in base contact. That model must pass an Initiative test or suffer D6 Wounds which Ignores Armour Saves."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "TREEMAN\nProfile                                         M     WS     BS     S     T     W      I     A    Ld    Points\nTreeman                                         5      5      0     5     5     4      2     4     9     155\n\nTROOP TYPE: Monstrous Creature (Forest Spirit)\n\nBASE SIZE: 50x50 or 75x50\n\nSPECIAL RULES: Flammable, Forest Strider, Immunity (Psychology), Magical Attacks, Magical Ward (5+),\nNatural Armour (3+), Stubborn\n   • Tree Whack: A model with this rule can choose to make a single Tree Whack in place of making their normal\n        close combat attacks. To resolve a Tree Whack, nominate an enemy model in base contact. That model must\n        pass an Initiative test or suffer D6 Wounds which Ignores Armour Saves."
+    },
+    {
+      "id": "hisme-stoutheart",
+      "name": "Hisme Stoutheart",
+      "category": "SPECIAL CHARACTERS",
+      "page": 25,
+      "profiles": [
+        {
+          "name": "Hisme Stoutheart",
+          "M": 4,
+          "WS": 5,
+          "BS": 7,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 8,
+          "A": 4,
+          "Ld": 10,
+          "points": 175
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 9,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May be mounted on a Farm Animal",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Goblin Slayer",
+            "text": "Magic Weapon. The wielder gains +1 Strength and +1 Attack if they are in base contact with one or more enemies with Toughness 3 or lower."
+          },
+          {
+            "name": "Buckler of the Red Rooster",
+            "text": "Magic Armour. Buckler. The bearer ignores the first Hit suffered each close combat phase."
+          },
+          {
+            "name": "Brooch of Stoutheart",
+            "text": "Talisman. The wearer of this talisman gains a Magical Ward (5+) which may be re-rolled."
+          },
+          {
+            "name": "Hisme's Book of Sage Advice",
+            "text": "Enchanted Item. At the start of each of your turns, roll a D6 and consult the table below:\nD6     Result 1-2    Any unit the bearer is with may re-roll 1's To Hit in close combat. 3-4    Any unit the bearer is with may re-roll 1's To Wound in close combat. 5-6    Any unit the bearer is with gains +1 to their combat resolution."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "Hisme Stoutheart must be the Army General."
+      ],
+      "unparsed": [],
+      "title": "Elector Count/Elder of the Moot",
+      "raw": "HISME STOUTHEART\nElector Count/Elder of the Moot\nProfile                                           M     WS     BS      S     T      W      I     A     Ld     Points\nHisme Stoutheart                                  4      5      7      3     3      3      8     4     10      175\n\nTROOP TYPE: Infantry (Special Character, Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Goblin Slayer: Magic Weapon. The wielder gains +1 Strength and +1 Attack if they are in base contact with\n        one or more enemies with Toughness 3 or lower.\n    •   Buckler of the Red Rooster: Magic Armour. Buckler. The bearer ignores the first Hit suffered each close\n        combat phase.\n    •   Brooch of Stoutheart: Talisman. The wearer of this talisman gains a Magical Ward (5+) which may be re-\n        rolled.\n    •   Hisme's Book of Sage Advice: Enchanted Item. At the start of each of your turns, roll a D6 and consult the\n        table below:\n\n         D6     Result\n         1-2    Any unit the bearer is with may re-roll 1's To Hit in close combat.\n         3-4    Any unit the bearer is with may re-roll 1's To Wound in close combat.\n         5-6    Any unit the bearer is with gains +1 to their combat resolution.\n\nSPECIAL RULES: Duck & Weave, Homesteaders\n\nOPTIONS:\n  • May choose one of the following:\n        - Light armour                                                                                       +3 points\n        - Medium armour                                                                                      +9 points\n    •   May be mounted on a Farm Animal                                                                     +10 points\n\nNOTES:\n  • Hisme Stoutheart must be the Army General."
+    },
+    {
+      "id": "nicholas-warfoot",
+      "name": "Nicholas Warfoot",
+      "category": "SPECIAL CHARACTERS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Nicholas Warfoot",
+          "M": 4,
+          "WS": 6,
+          "BS": 7,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 8,
+          "A": 4,
+          "Ld": 10,
+          "points": 175
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on a Farm Animal",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Glammyding",
+            "text": "Magic Weapon. This sword gives Nicholas +1 Strength and the Multiple Wounds (2) and Armour Piercing (1) special rules."
+          },
+          {
+            "name": "The Warfoot's Crest",
+            "text": "Magic Armour. Shield. The bearer gains an additional 6+ armour save and the Magic Resistance (1) special rule."
+          },
+          {
+            "name": "Aladora's Necklace",
+            "text": "Talisman. Aladora’s Necklace gives the wearer a Magical Ward (5+). Once per battle, at the start of any Close Combat phase, the bearer may activate the amulet. Until the end of the turn, no attacks can be allocated against the bearer."
+          },
+          {
+            "name": "Potion of War",
+            "text": "Enchanted Item. One use only. The potion may be drunk at the start of any phase. The potion imbues the imbiber with +2 Strength and +1 Toughness for the remainder of the turn."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Defender of the Moot",
+      "raw": "NICHOLAS WARFOOT\nDefender of the Moot\nProfile                                             M     WS     BS      S     T      W      I     A      Ld     Points\nNicholas Warfoot                                    4      6      7      3     3      3      8     4      10      175\n\nTROOP TYPE: Infantry (Special Character, Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Medium armour\n\nMAGIC ITEMS:\n  • Glammyding: Magic Weapon. This sword gives Nicholas +1 Strength and the Multiple Wounds (2) and\n         Armour Piercing (1) special rules.\n     •   The Warfoot's Crest: Magic Armour. Shield. The bearer gains an additional 6+ armour save and the Magic\n         Resistance (1) special rule.\n     •   Aladora's Necklace: Talisman. Aladora’s Necklace gives the wearer a Magical Ward (5+). Once per battle, at\n         the start of any Close Combat phase, the bearer may activate the amulet. Until the end of the turn, no attacks\n         can be allocated against the bearer.\n     •   Potion of War: Enchanted Item. One use only. The potion may be drunk at the start of any phase. The potion\n         imbues the imbiber with +2 Strength and +1 Toughness for the remainder of the turn.\n\nSPECIAL RULES: Duck & Weave, Homesteaders\n\nOPTIONS:\n  • May be mounted on a Farm Animal                                                                            +10 points"
+    },
+    {
+      "id": "clegg-the-indomitable",
+      "name": "Clegg the Indomitable",
+      "category": "SPECIAL CHARACTERS",
+      "page": 27,
+      "profiles": [
+        {
+          "name": "Clegg",
+          "M": 4,
+          "WS": 5,
+          "BS": 7,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 8,
+          "A": 3,
+          "Ld": 9,
+          "points": 110
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Ambushers"
+        },
+        {
+          "name": "Deft Hands (see Master Thieves)"
+        },
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Dodge (5+)"
+        },
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Light-fingered (see Master Thieves)"
+        },
+        {
+          "name": "Snatch and Grab (see Master Thieves)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Magic 'Swag' Bag",
+            "text": "Enchanted Item. The Magic 'Swag' Bag allows Clegg to take away any of the enemy's magical items from them for one turn so he can possibly use them himself. At the start of any Halfling turn, nominate one enemy character; that model must reveal all its magic items (if any). Clegg may then take any random Magic Item from them (excluding mounts). If that model does not have a magic item, pick a new character until you find one with a magic item. Clegg may use whichever magic item is picked until the start of his next turn. After this the magic item magically appears back to the original character. Any magic item can be drawn out of the 'Swag' Bag, but special items that only work for specific characters cannot be used even though they may be picked. Note that each magic item may only be picked once per game."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Master Thief",
+      "raw": "CLEGG THE INDOMITABLE\nMaster Thief\nProfile                                              M     WS      BS     S      T     W       I     A     Ld     Points\nClegg                                                4      5       7     3      3     3       8     3      9      110\n\nTROOP TYPE: Infantry (Special Character, Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC ITEMS:\n  • Magic 'Swag' Bag: Enchanted Item. The Magic 'Swag' Bag allows Clegg to take away any of the enemy's\n          magical items from them for one turn so he can possibly use them himself. At the start of any Halfling turn,\n          nominate one enemy character; that model must reveal all its magic items (if any). Clegg may then take any\n          random Magic Item from them (excluding mounts). If that model does not have a magic item, pick a new\n          character until you find one with a magic item. Clegg may use whichever magic item is picked until the start of\n          his next turn. After this the magic item magically appears back to the original character. Any magic item can be\n          drawn out of the 'Swag' Bag, but special items that only work for specific characters cannot be used even\n          though they may be picked. Note that each magic item may only be picked once per game.\n\nSPECIAL RULES: Ambushers, Deft Hands (see Master Thieves), Duck & Weave, Dodge (5+), Hidden,\nHomesteaders, Light-fingered (see Master Thieves), Snatch and Grab (see Master Thieves)"
+    },
+    {
+      "id": "gabbo-flugbend",
+      "name": "Gabbo Flugbend",
+      "category": "SPECIAL CHARACTERS",
+      "page": 27,
+      "profiles": [
+        {
+          "name": "Gabbo Flugbend",
+          "M": 4,
+          "WS": 5,
+          "BS": 7,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 7,
+          "A": 3,
+          "Ld": 9,
+          "points": 130
+        },
+        {
+          "name": "Greywing (Pegasus)",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Greywing (Equine)",
+      "handler": null,
+      "baseSize": "25x50, 40x40 or 40x60",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Fly (9)"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Animal Traps",
+          "text": "Gabbo and Greywing have the Always Strikes First special rule when fighting War Beasts, Monstrous Infantry, Monstrous Cavalry and Monstrous Beasts."
+        },
+        {
+          "name": "Mesh Net",
+          "text": "At the beginning of the combat phase, Gabbo may attempt to net one enemy model. The targeted model must pass an Initiative test or count as having Weapon Skill 1 for the rest of the turn."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Halfling Adventurer",
+      "raw": "GABBO FLUGBEND\nHalfling Adventurer\nProfile                                              M     WS      BS     S      T     W       I     A     Ld     Points\nGabbo Flugbend                                       4      5       7     3      3     2       7     3      9      130\nGreywing (Pegasus)                                   8      3       0     4      4     2       4     2      7\n\nTROOP TYPE: Cavalry (Halfling)\n\nMOUNT: Greywing (Equine)\n\nBASE SIZE: 25x50, 40x40 or 40x60\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Fly (9), Homesteaders\n   • Animal Traps: Gabbo and Greywing have the Always Strikes First special rule when fighting War Beasts,\n          Monstrous Infantry, Monstrous Cavalry and Monstrous Beasts.\n    •     Mesh Net: At the beginning of the combat phase, Gabbo may attempt to net one enemy model. The targeted\n          model must pass an Initiative test or count as having Weapon Skill 1 for the rest of the turn."
+    },
+    {
+      "id": "ogglethorpe-bulnhelm",
+      "name": "Ogglethorpe Bulnhelm",
+      "category": "SPECIAL CHARACTERS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Ogglethorpe Bulnhelm",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 6,
+          "A": 2,
+          "Ld": 9,
+          "points": 85
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Halfling",
+        "Master Chef"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        },
+        {
+          "name": "Special Spices (see Master Chefs)"
+        },
+        {
+          "name": "Fireroot Pepper",
+          "text": "Instead of fighting normally, Ogglethorpe may make a special attack. If this Hits, the target suffer Multiple Wounds (D3) with no saves allowed. This has no effect on Animated Constructs, Daemons, Forest Spirits or Vampires."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on a Chuck Wagon (replacing one of the crew)",
+          "points": 70,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Champion Chef's Cleaver",
+            "text": "Magic Weapon. All attacks made with this weapon always Wound on at least a 4+ and have the Armour Piercing (2) special rule."
+          },
+          {
+            "name": "Magic Drumstick",
+            "text": "Enchanted Item. One use only. The Drumstick may be eaten at the beginning of any turn; it gives the eater +1 to his Weapon Skill, +1 to his Strength and +1 to his Attacks for the rest of the turn."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Travelling Master Chef",
+      "raw": "OGGLETHORPE BULNHELM\nTravelling Master Chef\nProfile                                           M     WS     BS       S    T     W      I     A     Ld     Points\nOgglethorpe Bulnhelm                              4      4      4       3    3     2      6     2      9      85\n\nTROOP TYPE: Infantry (Character, Halfling, Master Chef)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Champion Chef's Cleaver: Magic Weapon. All attacks made with this weapon always Wound on at least a 4+\n         and have the Armour Piercing (2) special rule.\n     •   Magic Drumstick: Enchanted Item. One use only. The Drumstick may be eaten at the beginning of any turn; it\n         gives the eater +1 to his Weapon Skill, +1 to his Strength and +1 to his Attacks for the rest of the turn.\n\nSPECIAL RULES: Duck & Weave, Homesteaders, Special Spices (see Master Chefs)\n   • Fireroot Pepper: Instead of fighting normally, Ogglethorpe may make a special attack. If this Hits, the target\n         suffer Multiple Wounds (D3) with no saves allowed. This has no effect on Animated Constructs, Daemons,\n         Forest Spirits or Vampires.\n\nOPTIONS:\n  • May be mounted on a Chuck Wagon (replacing one of the crew)                                            +70 points"
+    },
+    {
+      "id": "jolly-bolbottom",
+      "name": "Jolly Bolbottom",
+      "category": "SPECIAL CHARACTERS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Jolly Bolbottom",
+          "M": 4,
+          "WS": 3,
+          "BS": 6,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 7,
+          "A": 2,
+          "Ld": 9,
+          "points": 50
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Halfling"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Duck & Weave"
+        },
+        {
+          "name": "Homesteaders"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Antique Handgun",
+            "text": "Magic Weapon. This weapon has the following profile: Range:      Strength:      Special Rules: 15/30\"          5          Multiple Shots (D3), Ponderous\nAll shots with this weapon may re-roll failed rolls To Hit."
+          },
+          {
+            "name": "Dram of Invigoration",
+            "text": "Enchanted Item. One use only. The dram may be drunk at the start of any phase, instantly restoring one Wound lost previously during the battle."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Innkeeper of the Sow's Ear",
+      "raw": "JOLLY BOLBOTTOM\nInnkeeper of the Sow's Ear\nProfile                                           M     WS     BS       S    T     W      I     A     Ld     Points\nJolly Bolbottom                                   4      3      6       3    3     2      7     2      9      50\n\nTROOP TYPE: Infantry (Special Character, Halfling)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC ITEMS:\n  • Antique Handgun: Magic Weapon. This weapon has the following profile:\n            Range:      Strength:      Special Rules:\n            15/30\"          5          Multiple Shots (D3), Ponderous\n\n         All shots with this weapon may re-roll failed rolls To Hit.\n     •   Dram of Invigoration: Enchanted Item. One use only. The dram may be drunk at the start of any phase,\n         instantly restoring one Wound lost previously during the battle.\n\nSPECIAL RULES: Duck & Weave, Homesteaders"
+    }
+  ]
+}

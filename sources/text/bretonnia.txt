@@ -1,0 +1,1844 @@
+SOURCE: Warhammer - Bretonnia 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+BRETONNIA
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                SPECIAL UNITS .............................................................. 22
+THE LORE OF THE LADY .......................................... 4                            Questing Knights ............................................... 22
+VIRTUES OF THE CHIVALRIC KNIGHT ........... 5                                                Pegasus Knights ................................................ 22
+MAGIC ITEMS....................................................................6             Foot Knights ...................................................... 23
+                                                                                             Squires ............................................................... 24
+       Magic Weapons ....................................................6                   Yeomen .............................................................. 25
+       Magic Armour ......................................................7                  Battle Pilgrims ................................................... 26
+       Talismans .............................................................7              Herrimaults ........................................................ 27
+       Arcane Items ........................................................8                Brigands ............................................................ 27
+       Enchanted Items ...................................................8
+       Magic Standards ...................................................9
+                                                                                     RARE UNITS ..................................................................... 28
+CHARACTERS ................................................................. 10              Grail Knights ..................................................... 28
+                                                                                             Hippogryph Knights .......................................... 28
+       Lords ..................................................................10            Ballista ............................................................... 29
+       Handmaidens of the Lady .................................. 11                         Field Trebuchet .................................................. 30
+       Sergeants-at-Arms ..............................................12                    Bombard ............................................................ 31
+       Faceless ..............................................................13
+       Priestesses of Shallya .........................................13
+                                                                                     SPECIAL CHARACTERS ............................................32
+CHARACTER MOUNTS ............................................. 14                            Louen Leoncoeur ............................................... 32
+                                                                                             Bohemund the Beastslayer ................................ 33
+       Horse ..................................................................14            Tancred II .......................................................... 34
+       Warhorse ............................................................14               Alberic of Bordeleaux ....................................... 35
+       Unicorn ..............................................................14              Cecil Gastonne .................................................. 36
+       Pegasus ...............................................................15             Repanse of Lyonesse ......................................... 37
+       Royal Pegasus ....................................................15                  Tristan the Trobadour ........................................ 38
+       Royal Hippogryph ..............................................16                     Odo of Outremer ............................................... 39
+CORE UNITS......................................................................17           The Hermit Knight of Malmont......................... 39
+       Knights Errant ....................................................17                 Morgiana the Fay ............................................... 40
+       Knights of the Realm .........................................18                      Lady Elise Duchard ........................................... 41
+       Men-at-Arms ......................................................19                  The Green Knight .............................................. 42
+       Longbowmen .....................................................20                    Bertrand the Brigand ......................................... 43
+       Peasant Mob .......................................................21         CREDITS ............................................................................. 44
+       Bidowers ............................................................21
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+This section of the book describes all the different units   CHIVALROUS VOWS
+used in a Bretonnian army, along with any rules              Many units in the Bretonnian army have one of the
+necessary to use them in your games of Warhammer.            following Vows:
+Where a model has a special rule that is explained in
+the Warhammer rulebook, only the name of that rule is        The Knight's Vow
+given. If a model has a special rule that is unique to it,   Models with the Knight's Vow have Immunity (Panic)
+that rule is detailed alongside its description. However,    caused by friendly models without a Chivalrous Vow.
+there are a number of commonly recurring ‘army               However, they may only join units with the Knight's
+special rules’ that apply to several Bretonnian units,       Vow.
+and these are detailed here.
+                                                             The Crusader's Vow
+THE LANCE FORMATION                                          Models with the Crusader's Vow have Immunity
+Any Cavalry unit with this special rule may deploy in        (Panic) caused by friendly models without a Chivalrous
+the Lance Formation and/or reform into it during the         Vow and may re-roll failed Panic tests. In addition, a
+game. A unit in Lance Formation follow the rules for         model with the Crusader Vow roll an additional D6 for
+Ranks that apply to Monstrous Cavalry. In effect, if by      their charge distance roll and discard the lowest result.
+any means a unit of Bretonnian Knights is formed into        However, they may only join units with the Knight's
+a unit three models wide, it is treated as being in Lance    Vow or the Crusader's Vow.
+Formation. Note that if a unit is ever wider than three
+models, it no longer counts as being in Lance                The Questing Vow
+Formation. In addition to this, the unit may form a unit     Models with the Questing's Vow have Immunity
+up to 5 ranks deep.                                          (Panic) caused by friendly models without a Chivalrous
+                                                             Vow and may re-roll failed Psychology tests. In
+A Wizard may be placed in the centre of the second           addition, they may not use a heavy lance. However,
+rank of the Lance Formation rather than the front rank.      they may only join units with the Knight's Vow, the
+Note that she remains fully in play even if she is not in    Crusader's Vow or the Questing Vow.
+the front rank (so the unit may use her Leadership, she
+may cast magic, etc.). If a second Wizard joins the unit,    The Grail Vow
+she may be placed in the centre of the third rank. If the
+                                                             Models with the Grail Vow have the Immunity
+rank in front of the Wizard ever falls below three
+                                                             (Psychology) and Magical Attacks special rules. In
+models, she will move forward to take up the empty
+                                                             addition, characters with the Grail Vow gain +1
+space. A Wizard in the second rank still counts as
+                                                             Weapon Skill, Attacks and Leadership (excluding
+having line of sight for the purpose of casting spells.
+                                                             special characters). However, they may only join units
+When casting a direct damage or magical vortex spell
+                                                             with the Knight's Vow, the Crusader's Vow, the
+that originates from the Wizard's base, draw this spell
+                                                             Questing Vow or the Grail Vow.
+from the base of the model in front of the Wizard
+instead.
+                                                             THE PEASANT'S DUTY
+On a turn that a unit in Lance Formation makes a             Models with the Peasant's Duty treat all friendly
+successful charge, all models with this special rule gain    models with a Chivalrous Vow as having the Inspiring
+the Fight in Extra Ranks (1) special rule, and every         Presence (6) special rule. In addition, unit standards in
+rider that gets to fight can make up to 2 Supporting         units with the Peasant’s Duty do not confer any
+Attacks rather than 1. In addition, they count each of       additional victory points if captured. Characters with
+their ranks as double for the purpose of determining         the Peasant's Duty may not join units that have a
+Steadfast in turns that they charge.                         Chivalrous Vow.
+
+THE BLESSING OF THE LADY                                     PUREBRED WARHORSE
+Models with this special rule have the Magical Ward          Models with this special rule do not suffer any
+(6+) special rule. This is increased to Magical Ward         movement penalties for being barded.
+(5+) against missile attacks. Models with the Grail Vow
+always have a Magical Ward (5+). Models with the
+Blessing of the Lady will lose it if they flee for any
+reason or refuse a challenge.
+
+
+
+
+                                                                                                                     3
+
+=== PAGE 4 ===
+         THE LORE OF THE LADY
+FAVOUR OF THE LADY                                            THE LADY'S WRATH
+Lore Attribute                                                Level 3                                       Cast on 9+
+If a spell from the Lore of the Lady is successfully cast     The Lady's Wrath is an augment spell with a range of
+on a friendly unit that has the Blessing of the Lady, it      18" that targets a unit with a Chivalrous Vow. The
+may re-roll Magical Ward rolls of 1 until the start of the    target unit gains +1 Strength (excluding mounts) and
+next Bretonnian Magic phase.                                  the Armour Piercing (1) special rule until the start of
+                                                              your next Magic phase.
+THE LADY'S GIFT
+Signature Spell                               Cast on 6+      SHIELD OF THE LADY
+Remains in Play. The Lady's Gift is an augment spell          Level 3                                       Cast on 10+
+with a range of 18" that targets a unit with a Chivalrous     Shield of the Lady is an augment spell with a range of
+Vow. While this spell is in effect, the target unit has the   18" that targets a unit with a Chivalrous Vow. The
+Regeneration (6+) special rule.                               target unit may re-roll failed armour saves until the
+                                                              start of your next Magic phase.
+MIST OF CHALONS
+Level 1                                       Cast on 5+      THE CURSE OF THE LADY
+Mist of Châlons is an augment spell with a range of           Level 4                                       Cast on 11+
+18". All missile attacks targeting the unit suffer a -1 To    The Curse of the Lady is a hex spell with a range of 12"
+Hit penalty until the start of the caster's next Magic        that targets a single model (even a character in a unit).
+phase.                                                        If the spell is successfully cast, the enemy is turned into
+                                                              a frog. Replace the model with a frog familiar or
+BEGUILEMENT OF BLONDEL                                        similar marker. This marker cannot be damaged and
+Level 1                                       Cast on 6+      does not interfere with other units, simply move it so it
+Remains in Play. Beguilement of Blondel is a hex spell        is 1" away from all units and impassable terrain in a
+with a range of 24". While the spell is in effect, the        random direction if needed. While transformed,
+target is subject to the Stupidity special rule.              effectively treat the model as being out of play.
+
+DOOM OF DOL                                                   At the start of each enemy turn, the transformed model
+Level 2                                        Cast on 7+     must take a Leadership test; if successful it is
+Remains in play. Doom of Dol is a hex spell with a            transformed back into its original shape, facing in a
+range of 24" that targets a single enemy Character            random direction. If the test is failed, move the marker
+(even a character in a unit) or Lone Model. Choose one        D6" in a random direction, stopping within 1" of other
+friendly character with any Chivalrous Vow in your            units or impassable terrain. If the model is still in its
+army. While the spell is active, the chosen Knight will       frog form at the end of the game, it is treated as a
+Hit and Wound that enemy model on a 2+ with the               casualty.
+Ignores Armour Saves special rule.
+                                                              CHIVALRIC ONSLAUGHT
+STEED OF THE LADY                                             Level 4                                       Cast on 12+
+Level 2                                        Cast on 7+     Chivalric Onslaught is an augment spell with a range
+Steed of the Lady is a conveyance spell with a range of       of 18" that targets a unit with a Chivalrous Vow. Until
+18" that targets Cavalry or Monstrous Cavalry with a          the start of the caster's next Magic phase, all models in
+Chivalrous Vow. The target may immediately make a             the unit (excluding mounts) gain +1 To Hit and the
+normal move as if it were the Remaining Moves sub-            Devastating Charge special rule.
+phase.
+
+
+
+
+4
+
+=== PAGE 5 ===
+                   VIRTUES OF THE
+                  CHIVALRIC KNIGHT
+This section contains the rules for different Virtues used by the Bretonnians. More than one character can have
+the same Virtue, but to represent the rarity of this, any character that takes a Virtue another character already
+has must pay double the points listed below. If a third character takes the same Virtue they must pay triple, and
+so on.
+
+VIRTUE OF HEROISM                               35 points    VIRTUE OF THE PENITENT                         20 points
+The Knight has the Heroic Killing Blow special rule.         The Knight has the Stubborn special rule, though he
+                                                             may never join any friendly units.
+VIRTUE OF STOICISM                              35 points
+The Knight (and any unit he has joined) gains the            VIRTUE OF THE JOUST                            20 points
+Cold-Blooded special rule.                                   The Knight may re-roll failed rolls to hit when
+                                                             charging and/or using a lance (including magical
+VIRTUE OF THE IDEAL                            30 points     lances).
+The Knight gains the following bonuses to his profile:
++2 Weapon Skill, +1 Initiative, +1 Attack. He may not        VIRTUE OF DISCIPLINE                            15 points
+be the army's General and any friendly unit (including       Enemies can never claim the Outnumber bonus against
+other Knightly characters, or units using a Knight's         the Knight and any unit he is with.
+Leadership) taking any form of Leadership test within
+6" of this model suffers a -1 penalty to their               VIRTUE OF KNIGHTLY ARDOUR                       15 points
+Leadership.                                                  The Knight and unit he is with may choose to Counter-
+                                                             Charge even if the distance between them and the
+VIRTUE OF THE IMPETUOUS                                      enemy is less than the Movement value of the enemy
+KNIGHT                                          30 points    unit, and even if they failed their charge the previous
+The Knight, and any mounted unit he is with, adds            turn.
++D3" to their charge distance.
+                                                             VIRTUE OF NOBLE DISDAIN                         15 points
+VIRTUE OF AUDACITY                             30 points     The Knight Hates all enemies equipped with missile
+Against enemies with a higher Strength than himself          weapons including war machine crews. In addition, any
+(before modifications from weapons etc), the Knight          unit the Knight has joined never takes Panic tests
+may re-roll any failed rolls to hit and to wound.            caused by suffering 25% casualties from Shooting or
+                                                             Magic.
+VIRTUE OF CONFIDENCE                            25 points
+The Knight must always issue challenges, and will            VIRTUE OF PURITY                                15 points
+always accept them if possible. In challenges, the           The Knight gains a +1 bonus to their Magical Ward
+Knight may re-roll all failed rolls to hit and to wound.     save from the Blessing of the Lady.
+
+VIRTUE OF KNIGHTLY TEMPER                       25 points    VIRTUE OF UTTER SERENTIY                        15 points
+For each attack that the Knight hits and wounds with         All enemy Wizards within 12" of this Knight suffer a
+on the charge (after Saves), he may make an additional       -1 casting penalty.
+attack. Extra attacks are not generated if these
+additional attacks also hit and wound.                       VIRTUE OF EMPATHY                               10 points
+                                                             If the Knight is not the army's General, models with the
+VIRTUE OF DEVOTION                              20 points    Peasant's Duty within 12" of him treat him as having
+The Knight is completely immune to the effects of all        the Inspiring Presence rule. If he is the army’s General,
+enemy spells.                                                his Inspiring Presence rule is instead increased to 18"
+                                                             for models with the Peasant's Duty. In addition, he may
+VIRTUE OF DUTY                                 20 points     join units with the Peasant's Duty.
+For as long as the General is alive, the model with this
+Virtue adds +1 to the combat resolution of any fight of
+which he is a part. May not be taken by the General.
+
+
+
+
+                                                                                                                    5
+
+=== PAGE 6 ===
+                               MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the
+Bretonnians. These may be used in addition to the magic items found in the Warhammer rulebook. Bretonnian
+characters equipped with a normal lance and a magic weapon may use their lance when charging and then use
+the magic weapon in the second and subsequent turns of a close combat.
+
+           MAGIC WEAPONS                                   HEARTWOOD LANCE                                25 points
+                                                           Heavy lance. The Heartwood Lance allows the bearer
+SILVER LANCE OF THE BLESSED                    70 points   to re-roll all failed rolls to wound.
+Heavy lance. If the model has the Blessing of the Lady,    FRONTIER AXE                                   25 points
+then all attacks with the Silver Lance of the Blessed
+                                                           Great weapon. All attacks made with this weapon have
+automatically hit. In addition, all successful enemy
+                                                           the Multiple Wounds (2) special rule.
+armour saves and Magical Wards must be re-rolled.
+However, if the model wielding the lance flees for any
+                                                           THE VIRTUOUS LANCE                             25 points
+reason, he suffers D6 Flaming Strength 4 hits with the
+Ignores Armour Saves special rule.                         Heavy Lance. This lance gives the wielder the Mighty
+                                                           Blow (1) and Multiple Wounds (D3) special rules when
+DRAGON SLAYING SWORD                           45 points   charging. When fighting Monstrous Creatures and
+                                                           Monsters, once you have established how many
+Great weapon. The wielder gains the Multiple Wounds
+                                                           wounds have been inflicted with this weapon, roll a D6
+(D6) special rule against Draconids.
+                                                           and add the number of wounds caused to the score. If
+CRUSADER'S LANCE                               30 points   the total is equal to 6 or more, remove the model as a
+                                                           casualty. Note that the wielder must cause at least one
+Heavy lance. This weapon gives the wielder the
+                                                           unsaved Wound for this rule to take effect.
+Devastating Charge and Hatred special rules.
+                                                           FOEBREAKER                                     20 points
+SWORD OF HEROES                                30 points
+                                                           This weapon gives the wielder +1 Strength. Any enemy
+Against enemies that have Toughness 5 or greater, the
+                                                           Character or Lone Model that suffers one or more
+bearer gets +2 Strength and the Multiple Wounds (D3)
+                                                           unsaved wounds from the Foebreaker suffers a -1
+special rule.
+                                                           penalty to its Weapon Skill and Attacks (to a minimum
+                                                           of 1) until the end of the next round of Close Combat.
+WYRMLANCE                                      30 points
+Heavy lance. The wielder of the Wyrmlance gains a          LANCE OF ARTOIS                                15 points
+Strength 3 Breath Weapon with the Flaming Attacks
+                                                           Heavy lance. The Lance of Artois gives the wielder the
+special rule. In addition, all attacks made with the
+                                                           Killing Blow special rule on turns in which the
+Wyrmlance have the Flaming Attacks special rule.
+                                                           character charges.
+BIRTH-SWORD OF CARCASSONNE                     25 points
+The Birth-sword of Carcassonne gives +1 Strength to
+                                                           SWORD OF THE LADY'S CHAMPION 15 points
+the wielder. Enemies wounded by the sword must re-         Character with the Grail Vow only. The character
+roll successful armour saves.                              always counts their Strength as one higher than their
+                                                           target's Toughness, unless their Strength would
+SWORD OF THE QUEST                             25 points   normally be more than this.
+Questing Vow only. The Sword of the Quest may be
+used as either a hand weapon or a great weapon,
+                                                           SWORD OF THE STOUT HEARTED                     10 points
+decided at the start of each round of close combat. All    Great weapon. This weapon gives the wielder the
+attacks made by the Sword of the Quest have the            Immunity (Psychology) special rule.
+Ignores Armour Saves special rule.
+
+
+
+
+6
+
+=== PAGE 7 ===
+            MAGIC ARMOUR                                                   TALISMANS
+ARMOUR OF THE MIDSUMMER SUN 50 points                      SIRIENNE'S LOCKET                             65 points
+Heavy armour. Opponents suffer a -1 penalty To Hit         Baron only. A model with Sirienne's Locket has
+the wearer of the Armour of the Midsummer Sun with         Immunity (Killing Blow, Multiple Wounds) and can
+both missile and close combat attacks.                     never suffer more than one wound in any one phase.
+                                                           After the first wound in that phase is suffered, all
+ARMOUR OF AGILULF                              40 points   subsequent wounds suffered during that phase are
+Heavy armour and shield. The wearer of the Armour of       ignored. The bearer can still be run down by pursuing
+Agilulf gains Weapon Skill 10, but may not use a           enemies as normal, and may still be affected as normal
+weapon that Requires Two Hands.                            by other "instant kill" attacks.
+
+CUIRASS OF FORTUNE                             40 points   HOLY ICON                                     50 points
+Heavy armour. The Knight may re-roll 1's when rolling      The Holy Icon gives the bearer and any unit they are
+To Hit, To Wound and when making armour saves.             with the Immunity (Psychology) and Magic Resistance
+                                                           (3) special rules.
+ANOINTED ARMOUR                                35 points
+Infantry or Cavalry only. Heavy armour. The wearer of      INSIGNIA OF THE QUEST                         25 points
+this armour may re-roll failed Magical Ward saves as       Questing Vow only. If the bearer of the Insignia of the
+long as they have the Blessing of the Lady.                Quest is ever reduced to 1 Wound, then the Knight
+                                                           instantly gains a Magical Ward Save (3+) as long as
+GROMRIL GREAT HELM                             35 points   they remain at 1 Wound. If the character suffers an
+Infantry or Cavalry only. The Gromril Great Helm           attack that would kill him before he has gained this
+gives the wearer a 6+ armour save and allows them to       Ward save (such as Killing Blow or Multiple Wounds),
+re-roll failed armour saves.                               he will be reduced to 1 Wound, then may attempt his
+                                                           Magical Ward (3+) save to stay alive and nullify any
+GILDED CUIRASS                                 30 points   further wounds caused by the same hit.
+Grail Vow only. Heavy armour. The wearer of the
+Gilded Cuirass gains the Regeneration (6+) special         TOKEN OF THE DAMSEL*                          20 points
+rule.                                                      Baron or Paladin only. One use only. The wearer of the
+                                                           Token of the Damsel ignores the first wounding Hit
+HELM OF THE DRAGON SLAYER                     20 points    (after saves) suffered during the game.
+This armour gives the wearer a 6+ armour save. In
+addition, the Ward Save from the Blessing of the Lady      LUCKY HEIRLOOM*                               15 Points
+is increased to 5+ against close combat attacks and the    Once per Close Combat phase, the bearer of the Lucky
+wearer gains the Immunity (Flaming Attacks) special        Heirloom can re-roll a single failed roll To Hit or To
+rule.                                                      Wound, or re-roll a failed armour save or Magical Ward
+                                                           save roll.
+THE GRAIL SHIELD                               15 points
+Grail Vow only. Shield. The wearer gains +1 to the         MANTLE OF THE DAMSEL ELENA                     10 points
+Magical Ward save gained from the Blessing of the          The wearer of the Mantle of the Damsel Elena gains
+Lady.                                                      the Immunity (Killing Blow, Poisoned Attacks) special
+                                                           rule.
+ORCBANE SHIELD                                 15 points
+Shield. Any Orc or Goblin unit within 12" of the model     GRAIL PENDANT*                                10 points
+with the Orcbane Shield that must take an Animosity        Models with the Grail Vow only. One use only. When
+test fails it on a 1-2 instead of a 1.                     the wearer of the Grail Pendant loses their last Wound,
+                                                           roll a D6. On a roll of 2+, the Wound is not lost.
+IRONSPIKE SHIELD                               10 points
+Shield. Whenever an enemy model rolls a natural 1 To
+Hit against the bearer of this shield, they immediately
+suffer a Strength 3 Hit with the Armour Piercing (1)
+special rule.
+
+
+
+
+                                                                                                                 7
+
+=== PAGE 8 ===
+              ARCANE ITEMS                                              ENCHANTED ITEMS
+SACRAMENT OF THE LADY                             50 points    THE MANE OF THE PUREBREED                       30 points
+Relic. The bearer may use the Sacrament of the Lady at         Model on Warhorse only. The Mane of the Purebreed
+the start of any Bretonnian Magic phase. The model             gives +1 Strength to all Warhorses in the unit the model
+adds 2D3 Power Dice to your power pool, but may not            is with.
+cast any spells that turn.
+                                                               THE RUBY GOBLET                                 25 points
+THE SILVER MIRROR                                 45 points    This magic item will start to take effect at the end of
+Charm. One use only. When used, the bearer of the              the first phase during which the bearer or their unit
+Silver Mirror deflects a spell cast at them or the unit        suffers an unsaved wound. From that moment on, the
+they are with back at the enemy caster. The enemy can          bearer and any unit they are with cannot be wounded
+try to dispel their own spell as normal using any              on better than a 3+ from any non-magical source.
+remaining Power dice or Dispel dice. This item has no
+effect on spells that do not specifically target the bearer    FALCON-HORN OF FREDEMUND                       20 points
+or the unit they are with.                                     One use only. The Horn may be sounded at the start of
+                                                               any Bretonnian turn. Until the start of your next turn,
+PRAYER ICON OF QUENELLES                         45 points     no enemy unit may use the Fly special rule.
+Relic. The bearer of Prayer Icon of Quenelles and the
+unit they are with gain a +1 bonus to the Magical Ward         THE SEAL OF PARRAVON                            20 points
+save from the Blessing of the Lady.                            The bearer of the Seal of Parravon will always Hit on a
+                                                               2+ in close combat.
+THE VERDANT HEART                                 40 points
+Relic. The Verdant Heart gives the bearer a +D3                WYRMBREATH VIAL                                 20 points
+casting bonus when using the Lore of Life. Roll for            One use only. The bearer gains a Breath Weapon attack
+each spell casting attempt.                                    with Strength 4 and Flaming Attacks and Magical
+                                                               Attacks special rules.
+FLAMESTRIKE WAND                                  35 points
+Relic. Bound Spell. This item contains the Fires of            BATTLE STONE OF THE MARQUIS                     15 points
+U'Zhul spell from the Lore of Fire.                            One use only. The Battle Stone may be used at the start
+                                                               of any close combat phase. The bearer (but not any
+HEART OF THE WILDS                                20 points    mount) gains +3 Attacks for this round of close
+Relic. The bearer of this item gains a +2 casting bonus        combat.
+if they are wholly within a forest or water terrain
+feature.                                                       CRUSADER'S CLARION                              15 points
+                                                               Cavalry with the Crusader's Vow only. On a turn in
+CHALICE OF MALFLEUR                               15 points    which the bearer of the Crusader's Clarion charge, their
+Relic. At the start of the opponent's Magic phase, the         mount and all mounts in the unit they have joined may
+bearer may drink from the Chalice. If they do so, on the       re-roll failed rolls To Wound.
+roll of a 1 she suffers a wound with no saves allowed,
+including invulnerable saves. On a roll of 2-6, an extra       ANTLERS OF THE GREAT HUNT*                      10 points
+Dispel dice is added to the player's pool.                     Baron or Paladin only. The model wearing the Antlers
+                                                               of the Great Hunt and any unit they are with roll an
+POTION SACRE*                                     10 points    additional dice when pursuing and discard the lowest
+Charm. One use only. The Potion Sacre can be used              result.
+before rolling the dice to cast or dispel a spell. After the
+dice are rolled, the player may add +1 to the result of        CLAW OF MALGRIMACE                              10 points
+one dice. This may cause Ultimate Power or prevent a           When fighting Monstrous Creatures and Monsters, the
+Miscast.                                                       bearer may deduct D3 Attacks from his opponent (not
+                                                               including any rider), to a minimum of 1.
+DIADEM OF POWER                                   10 points
+Relic. The bearer of this item gains a +1 casting bonus        GAUNTLET OF THE DUEL                            10 points
+when casting magical missiles, direct damage or                Baron or Paladin only. Any challenge issued by the
+magical vortex spells.                                         bearer of the Gauntlet of the Duel cannot be refused.
+
+                                                               TRESS OF ISOULDE                                10 points
+                                                               One use only. Nominate one enemy Character,
+                                                               Monstrous Creature or Monster in base contact at the
+                                                               beginning of any Close Combat phase (after
+                                                               challenges). The bearer automatically hits that model
+                                                               that Close Combat round, regardless of other modifiers.
+
+
+
+
+8
+
+=== PAGE 9 ===
+         MAGIC STANDARDS                                   ERRANTRY BANNER                                25 points
+                                                           Knights Errant only. All Knights Errant in the unit get a
+                                                           +1 Strength bonus on any turn they charge. However, a
+BANNER OF THE LADY'S GRACE                     50 points   unit with this banner suffers -2 to its Ld for any
+The unit carrying the Banner of the Lady’s Grace           Impetuous tests.
+ignores all negative modifiers to its Leadership
+characteristic.                                            TWILIGHT BANNER                                25 points
+                                                           One use only. The Twilight Banner can be used at the
+THE GRAIL BANNER                               50 points   start of any of your Movement phases. For the
+All friendly units within 12" of this standard gain +1     remainder of the Movement phase, the unit gains the
+Leadership.                                                Ethereal special rule.
+BANNER OF THE LADY                             40 points   VALOROUS STANDARD                              25 points
+All enemy units in base contact with the bearer of the     A unit carrying the Valorous Standard gains the Cold-
+Banner of the Lady get no combat resolution bonus for      Blooded special rule.
+ranks.
+                                                           BANNER OF HONOURABLE
+CRUSADER'S TAPESTRY                            40 points   WARFARE                                        15 points
+Crusader's Vow only. The unit carrying the Crusader’s      A unit carrying the Banner of Honourable Warfare may
+Tapestry gains the Frenzy special rule.                    re-roll any failed rolls To Hit during the first round of
+                                                           close combat when engaged with an enemy equipped
+BANNER OF DEFENCE                              25 points   with any missile weapons.
+The unit carrying this standard may re-roll failed
+Magical Ward saves from the Blessing of the Lady           BANNER OF THE ZEALOUS KNIGHT 15 points
+against missile attacks.                                   The unit carrying the Banner of the Zealous Knight
+                                                           gains the Vanguard special rule.
+CONQUEROR'S TAPESTRY                           25 points
+The unit carrying the Conqueror's Tapestry gains +1        BANNERS OF CHALONS                             10 points
+Combat Resolution Bonus for the remainder of the           Enemy units cannot choose Stand & Shoot as a charge
+game for every enemy unit destroyed in close combat        reaction against the unit carrying the Banner of
+or through pursuit.                                        Chalons.
+
+
+
+
+                                                                                                                   9
+
+=== PAGE 10 ===
+                               CHARACTERS
+LORDS
+Profile                                             M     WS     BS      S    T   W    I     A     Ld     Points
+Baron                                               4      6      5      4    4   3    6     4      9      100
+Paladin                                             4      5      5      4    4   2    5     3      8       60
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Blessing of the Lady, The Knight's Vow, Lance Formation
+
+OPTIONS:
+  • May choose one of the following:
+          - Heavy lance                                                                                 +10 points
+          - Polearm (on foot only)                                                                      +10 points
+          - Great weapon                                                                                +15 points
+     •    May take heavy armour                                                                         +18 points
+     •    May take a shield                                                                              +5 points
+     •    May be mounted on one of the following:
+          - Warhorse                                                                                  +15 points
+          - Pegasus                                                                                   +25 points
+          - Royal Pegasus                                                                             +40 points
+          - Royal Hippogryph (Baron only)                                                            +150 points
+     •    May replace the Knights Vow with one of the following:
+          - The Crusader's Vow                                                                           +5 points
+          - The Questing Vow                                                                             +5 points
+          - The Grail Vow                                                                               +45 points
+     •    One Paladin may carry the Battle Standard                                                     +25 points
+     •    A Paladin may take one Virtue and/or Magic Items up to a total of                              50 points
+     •    A Baron may take one Virtue and/or Magic Items up to a total of                               100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+          Items they might have.
+
+
+
+
+10
+
+=== PAGE 11 ===
+                             CHARACTERS
+HANDMAIDENS OF THE LADY
+Profile                                          M     WS      BS    S     T     W      I     A     Ld     Points
+Prophetess                                       4      4       3    3     3     3      4     2      8      170
+Grail Damsel                                     4      3       3    3     3     2      3     1      7       75
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Grail Damsel is a Level 1 Wizard. A Prophetess is a Level 3 Wizard. They use one of the following Lores
+of Magic:
+    • Beasts
+    • Heavens
+    • Lady
+    • Light
+    • Life
+SPECIAL RULES: Blessing of the Lady, Magic Resistance (1)
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                  +35 points
+  • May be mounted on one of the following:
+        - Warhorse                                                                                       +15 points
+        - Pegasus                                                                                        +25 points
+        - Unicorn (Prophetess only)                                                                      +25 points
+    •   A Grail Damsel may take Magic Items up to a total of                                              50 points
+    •   A Prophetess may take Magic Items up to a total of                                               100 points
+
+
+
+
+                                                                                                                11
+
+=== PAGE 12 ===
+                              CHARACTERS
+SERGEANTS-AT-ARMS
+Profile                                      M     WS    BS     S    T     W     I     A    Ld     Points
+Sergeant-at-Arms                             4      4     4     4    4     2     4     2     7      40
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: The Peasant's Duty
+   • Yeomen Guard: You may upgrade one unit of Men-at-Arms with medium armour for +1 point/model for each
+         Sergeant-At-Arms in your army.
+
+OPTIONS:
+  • May choose one of the following:
+         - Light lance                                                                            +5 points
+         - Polearm (on foot only)                                                                 +5 points
+         - Great weapon                                                                          +10 points
+     •   May choose one of the following:
+         - Shortbow                                                                               +3 points
+         - Longbow                                                                                +5 points
+         - Crossbow                                                                               +6 points
+     •   May choose one of the following:
+         - Light armour                                                                           +3 points
+         - Medium armour                                                                          +9 points
+     •   May take a shield                                                                        +5 points
+     •   May be mounted on a Horse                                                               +15 points
+
+NOTES:
+  • A Sergeant-at-Arms may never be the Army General.
+
+
+
+
+12
+
+=== PAGE 13 ===
+                                  CHARACTERS
+FACELESS
+Profile                                                 M     WS      BS      S      T      W      I      A      Ld    Points
+Faceless                                                4      4       4      4      4      2      4      2       7     40
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, longbow
+
+SPECIAL RULES: Independent, Scouts, Sniper
+
+OPTIONS:
+  • May take an additional hand weapon                                                                                +5 points
+  • May take light armour                                                                                             +3 points
+
+NOTES:
+  • A Faceless may never be the Army General.
+
+
+
+PRIESTESSES OF SHALLYA
+Profile                                                 M     WS      BS      S      T      W      I      A      Ld    Points
+Priestess of Shallya                                    4      2       2      3      3      2      3      0       7     70
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+SPECIAL RULES: Magic Resistance (1)
+   • Healing Hands: A Priestess of Shallya may only join units with the Peasant's Duty special rule. She may be
+           placed in the second rank of any Infantry unit she joins, rather than the first. In addition, any unit the Priestess
+           is with (but not herself) gains the Regeneration (6+) special rule, unless they are fleeing.
+    •      Prayers of Shallya: A Priestess of Shallya knows the three Prayers listed below. Unless fleeing, they may
+           attempt to use one at the start of each of your turns by taking a Leadership test on their own unmodified
+           Leadership. If passed, the prayer is answered and takes immediate effect. Each prayer lasts until the start of
+           your next turn. A friendly unit can only be under the effect of one Prayer at a time.
+           - Shallya's Endurance: The Priestess' unit (but not herself) gains +1 to its Toughness.
+           - Compassionate Mind: The Priestess' unit (but not herself) gains the Immunity (Psychology) special rule.
+           - Purify: All Hex spells effecting friendly units within 12" are automatically dispelled. In addition, any
+                units with the Daemonic, Vampiric or Undead special rules in base contact with the Priestess or the unit
+                she is with suffer D6 Strength 4 hits.
+
+OPTIONS:
+  • May take Magic Items up to a total of                                                                             50 points
+
+NOTES:
+  • A Priestess of Shallya may never be the Army General.
+
+
+
+
+                                                                                                                             13
+
+=== PAGE 14 ===
+            CHARACTER MOUNTS
+HORSE
+Profile                                          M     WS     BS     S      T     W      I   A   Ld    Points
+Horse                                            8      3      0     3      3     1      3   1    5      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50
+
+
+
+WARHORSE
+Profile                                          M     WS     BS     S      T     W      I   A   Ld    Points
+Warhorse                                         8      3      0     3      3     1      3   1    5      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Purebred Warhorse
+
+OPTIONS:
+  • May take barding                                                                                  +5 points
+
+
+
+UNICORN
+Profile                                          M     WS     BS     S      T     W      I   A   Ld    Points
+Unicorn                                          10     5      0     4      4     1      5   2    8      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50 or 50x50
+
+SPECIAL RULES: Impale, Magical Attacks, Magic Resistance (2)
+   • Impale: A Unicorn gains the Mighty Blow (1) special rule in any turn that it charges.
+
+
+
+
+14
+
+=== PAGE 15 ===
+            CHARACTER MOUNTS
+PEGASUS
+Profile                                          M    WS     BS     S      T    W        I   A   Ld    Points
+Pegasus                                          8     4      0     4      4    2        4   2    6      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 40x40 or 40x60
+
+SPECIAL RULES: Fly (9)
+
+UPGRADES:
+  • Iron-hard Hooves: A Pegasus with this upgrade re-roils failed To Wound rolls.
+  • Swift as the Wind: A Pegasus with this upgrade gains the Swiftstride special rule.
+OPTIONS:
+  • May take Iron-hard Hooves                                                                         +5 points
+  • May take Swift as the Wind                                                                        +5 points
+  • May take barding                                                                                  +5 points
+
+
+
+ROYAL PEGASUS
+Profile                                          M    WS     BS     S      T    W        I   A   Ld    Points
+Royal Pegasus                                    8     4      0     4      4    3        4   3    7      -
+
+TROOP TYPE: Monstrous Beast (Equine)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Fly (9)
+
+UPGRADES:
+  • Iron-hard Hooves: A Pegasus with this upgrade re-roils failed To Wound rolls.
+  • Swift as the Wind: A Pegasus with this upgrade gains the Swiftstride special rule.
+OPTIONS:
+  • May take Iron-hard Hooves                                                                         +5 points
+  • May take Swift as the Wind                                                                        +5 points
+  • May take barding                                                                                  +5 points
+
+
+
+
+                                                                                                            15
+
+=== PAGE 16 ===
+           CHARACTER MOUNTS
+ROYAL HIPPOGRYPH
+Profile                                       M     WS    BS     S     T    W      I     A    Ld     Points
+Royal Hippogryph                              8      5     0     5     5    4      5     4     8       -
+
+TROOP TYPE: Monstrous Creature (Chimeric)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Fly (8)
+
+UPGRADES:
+  • Bloodrage: The Hippogryph is subject to Frenzy and Hatred.
+  • Serrated Maw: The Hippogryph gains the Multiple Wounds (2) special rule.
+  • Shredding Talons: The Hippogryph gains the Armour Piercing (1) rule.
+  • Swooping Strike: The Hippogryph gains the Devastating Charge and Mighty Blow (1) special rules when
+        charging.
+
+OPTIONS:
+  • May take Shredding Talons                                                                       +5 points
+  • May take Serrated Maw                                                                          +15 points
+  • May take Swooping Strike                                                                       +15 points
+  • May take Bloodrage                                                                             +30 points
+  • May take barding                                                                                +5 points
+
+
+
+
+16
+
+=== PAGE 17 ===
+                                 CORE UNITS
+KNIGHTS ERRANT
+Profile                                            M     WS      BS     S      T     W       I     A     Ld     Points
+Knight Errant                                      4      3       3     3      3     1       3     1      7      19
+Warhorse                                           8      3       0     3      3     1       3     1      5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Heavy lance, heavy armour, shield, barding
+
+SPECIAL RULES: Blessing of the Lady, The Knight's Vow, Lance Formation, Purebred Warhorse
+   • Impetuous: A unit containing one or more models with this special rule follow the rules for Berserk Rage
+        from Frenzy. If the test is passed, it may move normally. In addition, whenever a unit of Knights Errant charge,
+        they have the Swiftstride special rule.
+
+OPTIONS:
+  • May replace the Knight's Vow with the Crusader's Vow                                                +1 point/model
+  • May upgrade one Knight Errant to a Leader                                                                 +5 points
+  • May upgrade one Knight Errant to a Musician                                                               +5 points
+  • May upgrade one Knight Errant to a Standard Bearer                                                      +10 points
+        -   May take a Magic Standard worth up to                                                             25 points
+
+
+
+
+                                                                                                                     17
+
+=== PAGE 18 ===
+                               CORE UNITS
+KNIGHTS OF THE REALM
+Profile                                         M   WS   BS    S   T   W     I     A    Ld    Points
+Knight of the Realm                             4    4    3    3   3   1     3     1     8     23
+Warhorse                                        8    3    0    3   3   1     3     1     5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Heavy lance, heavy armour, shield, barding
+
+SPECIAL RULES: Blessing of the Lady, The Knight's Vow, Lance Formation, Purebred Warhorse
+
+OPTIONS:
+  • May replace the Knight's Vow with the Crusader's Vow                               +1 point/model
+  • May upgrade one Knight of the Realm to a Leader                                          +5 points
+  • May upgrade one Knight of the Realm to a Musician                                        +5 points
+  • May upgrade one Knight of the Realm to a Standard Bearer                               +10 points
+        -   May take a Magic Standard worth up to                                            50 points
+
+
+
+
+18
+
+=== PAGE 19 ===
+                                 CORE UNITS
+MEN-AT-ARMS
+Profile                                            M      WS     BS      S     T      W      I      A      Ld    Points
+Man-at-Arms                                        4       3      3      3     3      1      3      1       6      3
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, light armour
+
+SPECIAL RULES: The Peasant's Duty
+
+UPGRADES:
+  • Grail Monk: A Grail Monk counts as being part of the unit's Command Group. A unit with a Grail Monk
+        counts as having one more rank than they actually do for the purpose of determining if the unit is Steadfast.
+
+OPTIONS:
+  • May choose one of the following:
+        - Spears                                                                                        +0.5 point/model
+        - Polearms                                                                                       +2 points/model
+    •   May take shields                                                                                 +1 point/model
+    •   May upgrade one Man-at-Arms to a Grail Monk                                                             +5 points
+    •   May upgrade one Man-at-Arms to a Leader                                                                 +5 points
+    •   May upgrade one Man-at-Arms to a Musician                                                               +5 points
+    •   May upgrade one Man-at-Arms to a Standard Bearer                                                      +10 points
+
+
+
+
+                                                                                                                        19
+
+=== PAGE 20 ===
+                                 CORE UNITS
+LONGBOWMEN
+Profile                                             M     WS     BS      S      T     W       I     A      Ld    Points
+Longbowman                                          4      2      3      3      3     1       3     1       5      6
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, longbow
+
+SPECIAL RULES: The Peasant's Duty
+
+UPGRADES:
+  • Braziers: A unit with this upgrade gains the Flaming Attack special rule for their longbows.
+  • Defensive Stakes: Set up the stakes at the start of the game when the unit is deployed. Every model in the
+        front rank has a stake base placed in front of it (these stakes must also be set up within the army's deployment
+        zone).
+
+        Defensive Stakes are treated as Defended Obstacles and remain on the table during the game. All Troop Types
+        apart from Infantry and Swarms suffer D6 Strength 4 hits on the turn that they charge a unit behind Defensive
+        stakes. In addition, enemy models in base contact with the Defensive Stakes suffer -1 to Hit in the first round
+        of close combat. These rules only apply when fighting the unit’s front.
+
+OPTIONS:
+  • May take light armour                                                                               +0.5 point/model
+  • May take bucklers                                                                                   +0.5 point/model
+  • May take braziers                                                                                   +0.5 point/model
+  • May take defensive stakes                                                                            +1 point/model
+  • May upgrade one Longbowman to a Leader                                                                      +5 points
+  • May upgrade one Longbowman to a Musician                                                                    +5 points
+  • May upgrade one Longbowman to a Standard Bearer                                                           +10 points
+
+
+
+
+20
+
+=== PAGE 21 ===
+                                 CORE UNITS
+PEASANT MOB
+Profile                                           M      WS   BS   S   T   W   I   A      Ld    Points
+Peasant                                           4       2    2   3   3   1   3   1       4      2
+
+UNIT SIZE: 20-60
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: The Peasant's Duty
+
+OPTIONS:
+  • May choose one of the following:
+          - Spears                                                                     +0.5 point/model
+          - Flails                                                                      +2 points/model
+          - Polearms                                                                    +2 points/model
+    •     May take shields (if armed with spears)                                       +1 point/model
+    •     May upgrade one Peasant to a Leader                                                  +5 points
+    •     May upgrade one Peasant to a Musician                                                +5 points
+    •     May upgrade one Peasant to a Standard Bearer                                       +10 points
+
+
+
+BIDOWERS
+Profile                                           M      WS   BS   S   T   W   I   A      Ld    Points
+Bidower                                           4       2    3   3   3   1   3   1       5      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, javelin
+
+SPECIAL RULES: The Peasant's Duty, Skirmishers
+
+OPTIONS:
+  • May replace javelins with slings                                                               free
+  • May take bucklers                                                                  +0.5 point/model
+  • May upgrade one Bidower to a Leader                                                        +5 points
+  • May upgrade one Bidower to a Musician                                                      +5 points
+
+
+
+
+                                                                                                     21
+
+=== PAGE 22 ===
+                         SPECIAL UNITS
+QUESTING KNIGHTS
+Profile                                         M   WS     BS    S   T   W   I    A    Ld     Points
+Questing Knight                                 4    4      3    4   3   1   4    1     8      23
+Warhorse                                        8    3      0    3   3   1   3    1     5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Great weapon, heavy armour, shield, barding
+
+SPECIAL RULES: Blessing of the Lady, The Questing Vow, Lance Formation, Purebred Warhorse
+
+OPTIONS:
+  • May upgrade one Questing Knight to a Leader                                              +5 points
+  • May upgrade one Questing Knight to a Musician                                            +5 points
+  • May upgrade one Questing Knight to a Standard Bearer                                    +10 points
+        -   May take a Magic Standard worth up to                                            50 points
+
+
+
+PEGASUS KNIGHTS
+Profile                                         M   WS     BS    S   T   W   I    A    Ld     Points
+Pegasus Knight                                  4    4      3    3   3   1   4    1     8      50
+Pegasus                                         8    3      0    4   4   2   4    2     6
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Pegasus (Equine)
+
+BASE SIZE: 40x40 or 40x60
+
+EQUIPMENT: Heavy lance, heavy armour, shield, barding
+
+SPECIAL RULES: Blessing of the Lady, Fly (9), The Knight's Vow
+
+OPTIONS:
+  • May replace the Knight's Vow with the Crusader's Vow                              +2 points/model
+  • May upgrade one Pegasus Knight to a Leader                                              +5 points
+  • May upgrade one Pegasus Knight to a Musician                                            +5 points
+  • May upgrade one Pegasus Knight to a Standard Bearer                                    +10 points
+        -   May take a Magic Standard worth up to                                           50 points
+
+
+
+
+22
+
+=== PAGE 23 ===
+                         SPECIAL UNITS
+FOOT KNIGHTS
+Profile                                         M     WS   BS   S   T   W   I   A      Ld    Points
+Foot Knight                                     4      4    3   3   3   1   3   1       8      9
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, heavy armour
+
+SPECIAL RULES: Blessing of the Lady, The Knight's Vow
+
+OPTIONS:
+  • May replace the Knight's Vow with the Crusader's Vow                             +1 point/model
+  • May choose one of the following:
+        - Spears                                                                    +0.5 point/model
+        - Polearms                                                                   +2 points/model
+        - Great weapons                                                              +3 points/model
+    •   May take shields                                                             +1 point/model
+    •   May upgrade one Foot Knight to a Leader                                             +5 points
+    •   May upgrade one Foot Knight to a Musician                                           +5 points
+    •   May upgrade one Foot Knight to a Standard Bearer                                  +10 points
+        - May take a Magic Standard worth up to                                             50 points
+
+
+
+
+                                                                                                  23
+
+=== PAGE 24 ===
+                          SPECIAL UNITS
+SQUIRES
+Profile                                           M     WS     BS     S      T     W      I     A      Ld    Points
+Squire                                            4      3      3     3      3     1      3     1       6      7
+Hunting Hound                                     8      3      0     3      3     1      3     1       5      7
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25 (Squire), 20x20, 25x25 (Hunting Hound)
+
+EQUIPMENT: Hand weapon, longbow
+
+SPECIAL RULES: The Peasant's Duty, Skirmishers
+   • Hunting Hounds: Hunting Hounds are War Beasts (Canine). A unit of Squires with Hunting Hounds follows
+        the rules for Mixed Units, with the Squires being the handlers. You must take 1-2 Hunting Hounds per Squire
+        in the unit if any are included.
+
+OPTIONS:
+  • May take light armour                                                                           +0.5 point/model
+  • May take bucklers                                                                               +0.5 point/model
+  • May upgrade one Squire to a Leader                                                                      +5 points
+  • May upgrade one Squire to a Musician                                                                    +5 points
+  • May upgrade one Squire to a Standard Bearer                                                           +10 points
+
+
+
+
+24
+
+=== PAGE 25 ===
+                           SPECIAL UNITS
+YEOMEN
+Profile                                          M      WS   BS   S   T   W   I   A      Ld    Points
+Yeoman                                           4       3    3   3   3   1   3   1       6     10
+Horse                                            8       3    0   3   3   1   3   1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Horse (Equine)
+
+BASE SIZE: 25x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Fast Cavalry, The Peasant's Duty
+
+OPTIONS:
+  • May take light lances                                                               +1 point/model
+  • May choose one of the following:
+          - Shortbows                                                                  +1 point/model
+          - Crossbows                                                                  +2 points/model
+   •      May choose one of the following:
+          - Light armour                                                              +0.5 points/model
+          - Medium armour                                                             +1.5 points/model
+   •      May take shields                                                              +1 point/model
+   •      May upgrade one Yeoman to a Leader                                                  +5 points
+   •      May upgrade one Yeoman to a Musician                                                +5 points
+   •      May upgrade one Yeoman to a Standard Bearer                                        +10 points
+
+
+
+
+                                                                                                    25
+
+=== PAGE 26 ===
+                           SPECIAL UNITS
+BATTLE PILGRIMS
+Profile                                           M      WS     BS     S      T     W       I     A      Ld    Points
+Battle Pilgrim                                    4       3      3     3      3     1       3     1       8      7
+Grail Reliquae                                    4       3      3     3      3     6       3     4       8
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Hatred, Independent, The Peasant's Duty, Stubborn
+
+UPGRADES:
+  • Grail Reliquae: Grail Reliquae follow all the rules for Shrines. Only once all the Grail Pilgrims in the unit
+        (except the Command Group) are removed does the Reliquae itself start taking wounds. In addition, the
+        presence of the Grail Reliquae means that the entire unit will be affected by the Blessing of the Lady.
+
+OPTIONS:
+  • May take light armour                                                                             +0.5 point/model
+  • May upgrade one Battle Pilgrim to a Leader                                                                +5 points
+  • May upgrade one Battle Pilgrim to a Musician                                                              +5 points
+  • May upgrade one Battle Pilgrim to a Standard Bearer                                                     +10 points
+  • May upgrade six Battle Pilgrim to a Grail Reliquae                                                      +30 points
+
+
+
+
+26
+
+=== PAGE 27 ===
+                           SPECIAL UNITS
+HERRIMAULTS
+Profile                                           M      WS   BS   S   T   W   I   A      Ld    Points
+Herrimault                                        4       3    3   3   3   1   3   1       6      7
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, longbow
+
+SPECIAL RULES: Independent, Scouts, Skirmishers
+
+OPTIONS:
+  • May take light armour                                                              +0.5 point/model
+  • May upgrade one Herrimault to a Leader                                                     +5 points
+  • May upgrade one Herrimault to a Musician                                                   +5 points
+
+
+
+BRIGANDS
+Profile                                           M      WS   BS   S   T   W   I   A      Ld    Points
+Brigand                                           4       3    3   3   3   1   3   1       6      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Great weapon, light armour
+
+SPECIAL RULES: Independent
+
+OPTIONS:
+  • May be upgraded to Ambushers (unless armed with missile weapons)                    +1 point/model
+  • May replace great weapons with one of the following:
+          - Crossbows                                                                   +2 points/model
+          - Handguns                                                                    +2 points/model
+    •     May take medium armour                                                        +1 point/model
+    •     May upgrade one Brigand to a Leader                                                 +5 points
+    •     May upgrade one Brigand to a Musician                                               +5 points
+    •     May upgrade one Brigand to a Standard Bearer                                       +10 points
+
+
+
+
+                                                                                                     27
+
+=== PAGE 28 ===
+                                   RARE UNITS
+GRAIL KNIGHTS
+Profile                                            M   WS   BS   S   T   W   I     A      Ld     Points
+Grail Knight                                       4    5    3   4   4   1   5     2       9      36
+Warhorse                                           8    3    0   3   3   1   3     1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Heavy lance, heavy armour, shield, barding
+
+SPECIAL RULES: Blessing of the Lady, The Grail Vow, Lance Formation, Purebred Warhorse
+
+OPTIONS:
+  • May upgrade one Grail Knight to a Leader                                                    +5 points
+  • May upgrade one Grail Knight to a Musician                                                  +5 points
+  • May upgrade one Grail Knight to a Standard Bearer                                          +10 points
+        -      May take a Magic Standard worth up to                                            75 points
+
+
+
+HIPPOGRYPH KNIGHTS
+Profile                                            M   WS   BS   S   T   W   I     A      Ld     Points
+Hippogryph Knight                                  4    4    3   4   3   1   4     1       8      75
+Hippogryph                                         8    4    0   5   4   3   4     3       7
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Monstrous Cavalry (Human)
+
+MOUNT: Hippogryph (Chimeric)
+
+BASE SIZE: 50x50 or 50x75
+
+EQUIPMENT: Heavy lance, heavy armour, shield
+
+SPECIAL RULES: Blessing of the Lady, Fly (8), The Knight's Vow
+
+OPTIONS:
+  • May replace the Knight's Vow with the Crusader's Vow                                 +3 points/model
+  • May take barding                                                                     +3 points/model
+  • May upgrade one Hippogryph Knight to a Leader                                              +5 points
+  • May upgrade one Hippogryph Knight to a Musician                                            +5 points
+  • May upgrade one Hippogryph Knight to a Standard Bearer                                    +10 points
+        -      May take a Magic Standard worth up to                                           50 points
+
+
+
+28
+
+=== PAGE 29 ===
+                                RARE UNITS
+BALLISTA
+Profile                                         M    WS     BS     S     T     W      I     A      Ld     Points
+Ballista                                        -     -      -     -     7     -      -     -       -      30
+Peasant Crew                                    4     2      3     3     3     1      3     1       5
+Wall Warden                                     4     3      3     3     3     1      3     1       6
+
+TROOP TYPE: War Machine
+
+CREW: 3 Peasant Crew (Human)
+
+BASE SIZE: 50x50 (Ballista), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, bolt thrower
+
+SPECIAL RULES: The Peasant's Duty
+
+UPGRADES:
+  • Wall Warden: A Ballista with a Wall Warden may re-roll one failed To Hit roll once per game.
+OPTIONS:
+  • May take an additional Peasant Crew                                                                  +5 points
+  • May upgrade one Peasant Crew to a Wall Warden                                                       +10 points
+
+NOTES:
+  • You may take 1-2 Ballistas as a single Rare choice.
+
+
+
+
+                                                                                                               29
+
+=== PAGE 30 ===
+                                 RARE UNITS
+FIELD TREBUCHET
+Profile                                          M     WS     BS     S     T     W      I   A   Ld      Points
+Field Trebuchet                                  -      -      -     -     7     -      -   -    -       100
+Peasant Crew                                     4      2      3     3     3     1      3   1    5
+Wall Warden                                      4      3      3     3     3     1      3   1    6
+
+TROOP TYPE: War Machine
+
+CREW: 3 Peasant Crew (Human)
+
+BASE SIZE: 50x100 (Field Trebuchet), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, field trebuchet
+  • Field Trebuchet: A field trebuchet is a stone thrower with the following profile:
+           Range:      Strength:      Special Rules:
+           12-60"        5(10)        Multiple Wounds (D6)
+
+SPECIAL RULES: The Peasant's Duty
+
+UPGRADES:
+  • Wall Warden: A Field Trebuchet with a Wall Warden may re-roll one Artillery dice once per game.
+OPTIONS:
+  • May take an additional Peasant Crew                                                                +5 points
+  • May upgrade one Peasant Crew to a Wall Warden                                                     +10 points
+
+
+
+
+30
+
+=== PAGE 31 ===
+                                   RARE UNITS
+BOMBARD
+Profile                                             M      WS     BS      S      T     W       I      A     Ld      Points
+Bombard                                             -       -      -      -      7     -       -      -      -       90
+Peasant Crew                                        4       2      3      3      3     1       3      1      5
+Wall Warden                                         4       3      3      3      3     1       3      1      6
+
+TROOP TYPE: War Machine
+
+CREW: 3 Peasant Crew (Human)
+
+BASE SIZE: 50x75 (Bombard), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, bombard
+  • Bombard: A bombard is a cannon with the following profile:
+           Range:       Strength:       Special Rules:
+           12-48"          10           Multiple Wounds (D6)
+
+        If a misfire is rolled, roll on the Black Powder Misfire Chart as normal, but subtract 1 from the result.
+
+SPECIAL RULES: The Peasant's Duty
+
+UPGRADES:
+  • Wall Warden: A Bombard with a Wall Warden may re-roll one Artillery dice once per game.
+OPTIONS:
+  • May take an additional Peasant Crew                                                                           +5 points
+  • May upgrade one Peasant Crew to a Wall Warden                                                                +10 points
+
+
+
+
+                                                                                                                        31
+
+=== PAGE 32 ===
+             SPECIAL CHARACTERS
+LOUEN LEONCOEUR
+King of Bretonnia
+Profile                                            M     WS     BS     S      T     W      I      A     Ld    Points
+Louen Leoncoeur                                    4      7      5     4      4     3      7      5     10     385
+Beaquis (Royal Hippogryph)                         8      5      0     5      5     4      6      4      8
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Sword of Couronne: Magic Weapon. The sword allows Louen to re-roll failed rolls to Hit. In addition, any
+         enemy models in base contact with Louen at the beginning of any Close Combat phase must take an Initiative
+         test. If this is failed, that model may make no attacks this round and will be hit automatically.
+     •   The Lion Lance: Magic Weapon. Lance. Each successful Hit with the Lion Lance is multiplied into 2 Hits.
+         The lance can only be used when charging; in other rounds of combat, Louen will use the Sword of Couronne.
+     •   Armour of Brilliance: Magic Armour. Heavy armour. Opponents suffer a -1 penalty to all rolls To Hit the
+         wearer with missile weapons and in close combat.
+     •   The Lion's Shield: Magic Armour. Shield. The Lion’s Shield gives Louen a Magic Resistance equal to the
+         total number of dice used in the casting of the enemy spell, to a maximum of 3.
+     •   The Tabard of Kings: Talisman. Any enemy spell that targets Louen or the unit he is with and is successfully
+         cast inflicts D3 Strength 4 Hits on the Wizard that cast the spell.
+     •   The Crown of Bretonnia: Enchanted Item. This item gives Louen the Inspiring Presence (6) special rule. In
+         addition, all friendly units that may use Louen’s Leadership have Immunity (Panic).
+
+SPECIAL RULES: Blessing of the Lady, The Grail Vow, Lance Formation
+   • The Virtue of the Lionheart: Roll a D3 in the beginning of each close combat phase and add the score to
+         Louen's Strength for the duration of that phase.
+     •   The Lady’s Champion: Louen gains a Magical Ward (4+) from the Blessing of the Lady. However, if he loses
+         the Blessing, he will immediately lose a Wound with no saves allowed.
+
+OPTIONS:
+  • May be mounted on one of the following:
+         -   Warhorse                                                                                      +18 points
+         -   Pegasus                                                                                       +30 points
+         -   Royal Pegasus                                                                                 +45 points
+         -   Beaquis                                                                                      +155 points
+
+NOTES:
+  • Louen Leoncoeur must be the Army General.
+
+
+
+
+32
+
+=== PAGE 33 ===
+           SPECIAL CHARACTERS
+BOHEMUND THE BEASTSLAYER
+Duke of Bastonne
+Profile                                           M     WS     BS      S     T      W      I     A     Ld    Points
+Bohemond the Beastslayer                          4      7      5      4     4      3      6     5     10     300
+Warhorse                                          8      3      0      3     3      1      3     1      5
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Heavy lance, heavy armour, barding
+
+MAGIC ITEMS:
+  • The Beast Mace of Bastonne: Magic Weapon. The Beast Mace adds +2 to Bohemond’s Strength and has the
+        Multiple Wounds (2) special rule.
+    •   Bohemond's Shield: Magic Armour. Shield. Should an enemy strike Bohemond with a Magic Weapon, roll a
+        D6 for each hit. On a roll of 6, the enemy weapon is destroyed. Resolve enemy hits that are not destroyed by
+        the shield in the normal way but once the weapon is broken all further hits from that weapon are ignored.
+
+SPECIAL RULES: Blessing of the Lady, The Grail Vow, Hatred (Beastmen, Goblins, Orcs, Skaven), Lance
+Formation, Purebred Warhorse, Virtue of Heroism
+   • The Beastslayers of Bastonne: If Bohemond the Beastslayer is included in your army, you may upgrade one
+       unit of Foot Knights to the Beastslayers of Bastonne for a cost of +1 point per model. This unit gains the
+       Multiple Wounds (2) special rule. The unit must be equipped with polearms.
+
+
+
+
+                                                                                                                  33
+
+=== PAGE 34 ===
+             SPECIAL CHARACTERS
+TANCRED II
+Duke of Quenelles
+Profile                                            M     WS     BS     S      T     W      I     A     Ld    Points
+Tancred II                                         4      7      5     4      4     3      6     5     10     250
+Warhorse                                           8      3      0     3      3     1      3     1      5
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Heavy lance, heavy armour, barding
+
+MAGIC ITEMS:
+  • The Blade of Banishment: Magic Weapon. This Sword automatically Wounds and has the Ignores Armour
+         Saves special rule against Undead. In addition, the bearer and any unit he is leading have Immunity (Terror)
+         caused by Undead.
+     •   The Grail Shield: Magic Armour. Shield. Models from the Forces of Destruction in base contact with Tancred
+         suffer a -1 To Hit penalty in close combat.
+     •   Blessed Draught: Enchanted Item. One use only. Tancred may drink the potion at the beginning of any
+         player's turn. For the duration of that turn, the potion increases Tancred's Strength by D6.
+
+SPECIAL RULES: Blessing of the Lady, The Grail Vow, Lance Formation, Purebred Warhorse, Virtue of
+Purity
+     •   The Companions of Quenelles: If Tancred II is included in your army, you may upgrade one unit of Knights
+         of the Realm to the Companions of Quenelles for a cost of +1 point per model. This unit gains the Immunity
+         (Psychology) special rule and a Magical Ward (6+) against Flaming Attacks.
+
+
+
+
+34
+
+=== PAGE 35 ===
+            SPECIAL CHARACTERS
+ALBERIC OF BORDELEAUX
+Duke of Bordeleaux
+Profile                                           M      WS     BS     S     T      W      I     A     Ld    Points
+Alberic of Bordeleaux                             4       6      5     4     4      3      6     4      9     175
+Tempete (Royal Hippogryph)                        8       5      0     5     5      4      5     4      8
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Heavy armour, shield
+
+MAGIC ITEMS:
+  • Trident of Manann: Magic Weapon. Polearm. The Trident of Manann contains a Bound Spell (Level 1, cast
+        on 5+). This is a magic missile with a range of 24" that causes 2D6 Strength 3 hits.
+    •   Braid of Bordeleaux: Enchanted Item. The bearer of the Braid of Bordeleaux and any unit they are with gain
+        the Aquatic special rule.
+
+SPECIAL RULES: Blessing of the Lady, The Knight's Vow, Lance Formation, Purebred Warhorse, Virtue of
+Discipline
+    • Spirit of the Tempest: Alberic, and any models in the same unit, may re-roll 1's to Hit in close combat.
+OPTIONS:
+  • May be mounted on one of the following:
+        - Warhorse                                                                                        +18 points
+        - Tempete                                                                                        +150 points
+    •   May take Magic Items up to a total of                                                              25 points
+
+
+
+
+                                                                                                                 35
+
+=== PAGE 36 ===
+            SPECIAL CHARACTERS
+CECIL GASTONNE
+The Wyrm Slayer
+Profile                                              M      WS      BS     S      T      W      I      A      Ld    Points
+Cecil Gastonne                                       4       7       5     4      4      3      5      4       9     190
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Heavy armour, shield
+
+MAGIC ITEMS:
+  • Sorrow's End: Magic Weapon. This weapon gives the wielder +1 Strength and the Multiple Wounds (2)
+         special rule.
+     •   Dragonhide Cloak: This item gives the wearer the Immunity (Flaming Attacks, Killing Blow/Multiple
+         Wounds) and Natural Armour (5+) special rules.
+
+SPECIAL RULES: Blessing of the Lady, The Knight's Vow
+   • The Wyrm Slayer: If Cecil Gastonne kills an enemy Monstrous Infantry, Monstrous Cavalry, Monstrous Beast,
+         Monstrous Creature or Monster model in close combat, he gains the Terror special rule for the remainder of the
+         game.
+
+
+
+
+36
+
+=== PAGE 37 ===
+           SPECIAL CHARACTERS
+REPANSE OF LYONESSE
+Damsel of War
+Profile                                          M     WS     BS      S     T     W      I      A     Ld       Points
+Repanse of Lyonesse                              4      4      3      3     3     2      4      2      8        185
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Heavy armour
+
+MAGIC ITEMS:
+  • Sword of Lyonesse: Magic Weapon. All magic items belonging to enemy models in base contact with
+        Repanse lose their magical properties and will count as mundane items of their type.
+    •   The Fleur de Lys Banner: Magic Standard. This is the army's Battle Standard. In the magic phase, the
+        Bretonnian player may remove one Power Dice from the enemy and add it to their Dispel Pool.
+
+SPECIAL RULES: Blessing of the Lady, Lance Formation, Magic Resistance (3), The Knight’s Vow, Terror
+
+OPTIONS:
+  • May take a heavy lance                                                                                  +5 points
+  • May take a shield                                                                                       +5 points
+  • May be mounted on a Warhorse                                                                           +15 points
+
+
+
+
+                                                                                                                   37
+
+=== PAGE 38 ===
+            SPECIAL CHARACTERS
+TRISTAN THE TROBADOUR
+Profile                                           M     WS     BS     S      T     W      I     A     Ld    Points
+Tristan the Trobadour                             4      5      5     4      4     2      5     3      8     145
+Jules the Jester                                  4      2      2     3      3     1      4     1      6      30
+Warhorse                                          8      3      0     3      3     1      3     1      5
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60 (Tristan), 20x20 or 25x25 (Jules)
+
+EQUIPMENT: Heavy lance, heavy armour, shield, barding (Tristan)
+
+SPECIAL RULES: Blessing of the Lady, Lance Formation, The Questing Vow, Purebred Warhorse, Virtue of
+Noble Disdain
+   • Jules the Jester: Jules is an Infantry model armed with a hand weapon. Jules must deploy within 6" of Tristan
+       at the start of the game but may move freely after this. He has the Dodge (2+) and The Peasant’s Duty special
+       rules. In addition, all enemy units within 6" of Jules suffer a -1 penalty to Hit rolls in close combat.
+   • Valorous Ballads: Tristan knows the three songs listed below. He may choose to use one of them at the start of
+       each round of close combat.
+       - The Anthem of the Uniter: Tristan and any unit he has joined have the Stubborn special rule this turn.
+       - The Battle-hymn of Quenelles: Tristan gains +D3 Combat Resolution bonus this turn.
+       - The Grail Chorale: The Magical Ward save from the Blessing of the Lady is increased by +1 for Tristan
+            and any unit he has joined this turn.
+
+OPTIONS:
+  • Tristan may take Magic Items up to a total of                                                          25 points
+
+NOTES:
+  • Tristan the Trobadour may use a heavy lance despite having the Questing Vow.
+
+
+
+
+38
+
+=== PAGE 39 ===
+           SPECIAL CHARACTERS
+ODO OF OUTREMER
+Hero of the Crusades
+Profile                                           M     WS      BS     S      T     W      I      A     Ld    Points
+Odo of Outremer                                   4      6       5     4      4     2      5      3      8     120
+Suliman the Saracen                               5      5       3     4      4     2      6      3      8      85
+Warhorse                                          8      3       0     3      3     1      3      1      5
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Heavy armour, shield, barding
+
+MAGIC ITEMS:
+  • Morning Star of Fracasse: Magic Weapon. This morning star gives the bearer the Mighty Blow (2) special
+        rule. For each Hit he scores on an enemy model with a Magic Weapon, roll a D6. On a 4+, the enemy's weapon
+        is destroyed.
+
+SPECIAL RULES: Blessing of the Lady, Lance Formation, The Crusader's Vow, Purebred Warhorse, Virtue of
+Confidence
+   • Warrior of the Sands: If Odo of Outremer is included in your army, then Suliman the Saracen may also be
+       included. Suliman is a Cavalry model and is armed with a great weapon, light armour and shield. Suliman
+       causes Fear in any turn in which he charges. Odo and Suliman always move and fight together as a unit and
+       may join a unit if you wish. Suliman may never be the Army General.
+
+OPTIONS:
+  • Odo may take Magic Items up to a total of                                                                25 points
+
+
+
+THE HERMIT KNIGHT OF MALMONT
+Profile                                           M     WS      BS     S      T     W      I      A     Ld    Points
+The Hermit Knight                                 4      6       5     4      4     2      6      4      9     170
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Heavy armour
+
+MAGIC ITEMS:
+  • Sword of Virtue: Magic Weapon. Great weapon. The Sword of Virtue allows the Hermit Knight to re-roll
+        failed rolls of 1 To Hit and to Wound. In addition, it has the Multiple Wounds (D3) special rule.
+    •   Flask of Sangdragon: Enchanted Item. One use only. The Hermit Knight may use this item at the beginning
+        of any round of Close Combat. When used, his Strength is then increased by D3 for the duration of this turn.
+
+SPECIAL RULES: Blessing of the Lady, The Grail Vow (included in profile), Virtue of the Penitent
+
+
+
+                                                                                                                   39
+
+=== PAGE 40 ===
+            SPECIAL CHARACTERS
+MORGIANA THE FAY
+The Fay Enchantress
+Profile                                           M      WS     BS     S     T      W      I     A     Ld     Points
+Morgiana the Fay                                   5      4      4     3     3      3      5     2      9      420
+Silvaron (Unicorn)                                10      5      0     4     4      1      5     2      8
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC: Morgiana the Fay is a Level 4 Wizard who uses one of the following Lores of Magic:
+  • Beasts
+  • Heavens
+  • Lady
+  • Light
+  • Life
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • The Girdle of Gold: Talisman. The Girdle gives Morgiana the Fay the Magical Ward (6+) special rule.
+  • The Chalice of Potions: Arcane Item. Relic. At the start of your Magic phase, you may roll a D3 (using a D6).
+         The number refers to the number of Power dice you may add to your army pool. However, if a natural 6 is
+         rolled, the Chalice cannot be used again for the remainder of the game.
+     •   Morgiana's Mirror: Arcane Item. Relic. At the start of the enemy Magic phase, Morgiana the Fay may
+         choose one enemy Wizard on the battlefield; against this Wizard, she will get a +2 dispel bonus for the
+         remainder of this turn.
+     •   Toad Familiar: Arcane Item. Relic. The Toad Familiar gives Morgiana the Fay a +1 casting bonus.
+
+SPECIAL RULES: Fear, Magic Resistance (1)
+   • Supreme Aura of the Lady: Any unit joined by Morgiana the Fay gains the Magical Attacks special rule. In
+         addition, she causes Terror against Beastmen, Skaven, Goblins and Orcs.
+     •   Favour of the Fay: One friendly character with a Chivalrous Vow may be given the Favour of the Fay before
+         the game starts but after deployment is finished. This model receives +1 To Hit in close combat. However, if
+         the model loses the Blessing of the Lady, then both the Favoured model and Morgiana the Fay suffer a Wound
+         with no saves allowed.
+     •   Supreme Blessing of the Lady: Morgiana the Fay has the Blessing of the Lady. In addition, the Magical Ward
+         save gained from the Blessing of the Lady is increased by +1 for any unit that is joined by her.
+
+OPTIONS:
+  • May be mounted on Silvaron (Unicorn)                                                                    +25 points
+
+
+
+
+40
+
+=== PAGE 41 ===
+            SPECIAL CHARACTERS
+LADY ELISE DUCHARD
+Prophetess of the Duke of Brionne
+Profile                                              M     WS      BS     S      T     W       I      A     Ld    Points
+Élise Duchard                                         4     4       3     3      3     3       4      2      8     295
+Ariandir (Unicorn)                                   10     5       0     4      4     1       5      2      8
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Ariandir (Equine)
+
+BASE SIZE: 40x60 or 50x50
+
+MAGIC: Élise Duchard is a Level 3 Wizard who uses one of the following Lores of Magic:
+  • Heavens
+  • Life
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • The Staff of the Elements: Arcane Item. Staff. This item allows Élise Duchard to use the Signature Spell from
+         either the Lore of Life or Heavens in addition to her other chosen spells.
+    •    Chalice of Brionne: Enchanted Item. All enemy units within 12" suffer a -2 Leadership penalty when
+         attempting to use Inspiring Presence, Hold Your Ground, Rally, March, Redirecting a Charge, Reforming from
+         Defeat or Restraining from Pursuit.
+
+SPECIAL RULES: Aura of the Lady, Impale (Ariandir only, see Unicorns), Magical Attacks (Ariandir only),
+Magic Resistance (1)
+   • Arcane Backlash: Élise Duchard has a +1 dispel bonus. In addition, if she rolls any natural double when
+       dispelling, treat this has having rolled Ultimate Power. If a spell is dispelled by her rolling two or more natural
+       6's, the casting Wizard also suffer a Wound which Ignores Armour saves.
+
+
+
+
+                                                                                                                       41
+
+=== PAGE 42 ===
+            SPECIAL CHARACTERS
+THE GREEN KNIGHT
+Guardian of the Sacred Sites
+Profile                                              M     WS      BS      S     T      W      I      A     Ld     Points
+The Green Knight                                     4      7       3      4     4      3      6      4     10      240
+The Shadow Steed                                     9      4       0      4     3      1      4      2      6
+
+TROOP TYPE: Cavalry (Special Character, Spirit)
+
+MOUNT: The Shadow Steed (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Heavy armour, shield
+
+MAGIC ITEMS:
+  • The Dolorous Blade: Magic Weapon. The Dolorous Blade may be used in one of two ways. Either the Green
+         Knight can use the Blade to gain +D6 Attacks, or it can be used to add +2 to his Strength. The Green Knight
+         may change which method he is using to attack with in each Close Combat phase if he wishes to.
+
+SPECIAL RULES: Ethereal, Terror, Unstable
+   • Aura of the Fey: If the Green Knight's Wounds value is ever reduced to zero, remove him from play as
+         normal. However, in the Remaining Moves part of the following Bretonnian Movement phase, the Bretonnian
+         player may attempt to reawaken the Green Knight as described in Guardian of the Sacred Sites below,
+         following all the same rules. However, each time the Green Knight is slain, a -1 is suffered on the next dice roll
+         made to awaken him (e.g., after he is slain for the first time, he will awaken the following turn on a 4+ rather
+         than a 3+. After the second time, he awakens on a 5+, etc). If he does not appear, a test may be taken during
+         each following Bretonnian Remaining Moves phase to see if he returns. For calculating Victory Points, the
+         enemy only gets full Victory Points for the Green Knight if he is not on the table at the end of the game.
+     •   Guardian of the Sacred Sites: The Green Knight is not deployed with the rest of the army, but follows the
+         entry rules for Ambushers instead, with the following exception that he may appear in the first turn instead of
+         the second.
+
+         When the Green Knight is awoken, he must be placed in either a forest or a water terrain piece anywhere on
+         the table, but otherwise follows the rules for Ambushers as normal. If no forest of water feature is present, he
+         may enter from any table edge using the normal rules.
+
+         During the game, the Green Knight may disappear at will and reappear in another location completely. If the
+         Green Knight is within (or moves into) a forest or water terrain piece during the Remaining Moves phase, then
+         he may instantly be removed from the table and replaced anywhere on the table within another forest or water
+         terrain piece, facing in any direction. He may not move any further that turn. Note that he still may not end his
+         move within impassable terrain.
+
+NOTES:
+  • The Green Knight may never be the Army General.
+
+
+
+
+42
+
+=== PAGE 43 ===
+           SPECIAL CHARACTERS
+BERTRAND THE BRIGAND
+Leader of the Bowmen of Bergerac
+Profile                                             M      WS     BS      S      T      W      I      A     Ld     Points
+Bertrand                                            4       5      6      4      4      2      6      3      8      90
+Little Hugo                                         4       4      4      5      4      1      4      2      7
+Gui the Great                                       4       2      2      3      3      1      4      1      6
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, longbow
+
+MAGIC ITEMS:
+  • The Black Arrow: Enchanted Item. One use only. The Black Arrow has the following profile:
+           Range:       Strength:       Special Rules:
+           24/36"          10           Killing Blow
+
+SPECIAL RULES: Independent, Scouts, Sniper
+   • The Bowmen of Bergerac: Bertrand must be accompanied by a unit of Herrimaults chosen from the army list
+        at a cost of 9 points per model. This unit has +1 Ballistic Skill. Little Hugo and Gui the Great are part of the
+        unit's Command Group and must be upgraded at no additional cost. Bertrand is the unit's Leader and may
+        never choose to leave this unit.
+    •   Marksman: Bertrand may re-roll failed to Hit rolls with missile weapons.
+    •   Gui the Great: As long as Gui the Great is alive, the unit he is with may re-roll failed Leadership tests.
+
+
+
+
+                                                                                                                           43
+
+=== PAGE 44 ===
+                           CREDITS
+                             Written & Edited by:
+                                   Mathias Eliasson
+
+                 Based on Warhammer Fantasy by Games-Workshop
+
+     Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+44

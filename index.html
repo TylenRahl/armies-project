@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- What this page may load and run: only its own files, the Google Fonts stylesheet and fonts, pictures and sounds
+     made in the page (data: and blob:), and PixiJS's workers (blob:; one of them fetches a data: picture to test
+     the browser, hence data: in connect-src). No script from anywhere else, no inline
+     script, no plugins. Inline styles are allowed: several screens set a colour swatch in a style attribute. (A
+     frame-ancestors rule cannot be given in a meta tag, so it is not here.) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' data:; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'">
+<title>Armies Project — 9th Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Barlow+Condensed:wght@500;600;700&family=Bebas+Neue&family=Barlow:wght@400;500;600&family=Rajdhani:wght@500;600;700&family=Stardos+Stencil:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;500;600&family=Rubik+Dirt&family=Grenze:wght@500;700&family=Barlow+Semi+Condensed:wght@400;500;600&family=Exo+2:wght@400;600;800&family=Saira+Semi+Condensed:wght@400;600;700&family=Philosopher:wght@400;700&family=Marcellus&family=Grenze+Gotisch:wght@500;700&family=Michroma&family=Cormorant+Garamond:wght@500;600;700&family=UnifrakturCook:wght@700&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap">
+<link rel="stylesheet" href="./src/shared/pips.css">
+<link rel="stylesheet" href="./src/ui/ow.css">
+<link rel="stylesheet" href="./src/ui/builder.css">
+<link rel="stylesheet" href="./src/ui/setup.css">
+<link rel="stylesheet" href="./src/ui/online.css">
+<link rel="stylesheet" href="./src/ui/options.css">
+<link rel="stylesheet" href="./src/ui/armySkins.css">
+<link rel="stylesheet" href="./src/ui/skins.css">
+</head>
+<body>
+<!-- WAP: the Warhammer Armies Project, Unofficial 9th Edition (rulebook v2.2), for two players at one keyboard.
+     The rules and army books it follows are in sources/pdfs/, their text in sources/text/. -->
+
+<!-- .ow-intro hides the title and buttons from the first paint: the intro brings them in (main.js takes it off when no intro plays) -->
+<section id="menu" class="screen ow-intro">
+  <div class="title">Armies Project</div>
+  <div class="subtitle">Unofficial 9th Edition &middot; fight a friend, online, or the computer<br>Rules and army books by Mathias Eliasson</div>
+  <nav class="menu-nav">
+    <button id="m-battle" class="big primary">Battle<span>pick two armies and fight, or take on the computer</span></button>
+    <button id="m-online" class="big">Play online<span>against a friend on another computer</span></button>
+    <button id="m-lists" class="big">Army Lists<span>build and save</span></button>
+    <button id="m-load" class="big">Load battle<span>carry on a saved battle</span></button>
+    <button id="m-help" class="big">How to Play<span>the turn, combat, magic, characters, playing online</span></button>
+    <button id="m-maps" class="big">Map builder<span>lay out your own battlefield</span></button>
+    <button id="m-options" class="big">Options<span>screen, sound, opening video, table and style</span></button>
+  </nav>
+</section>
+
+<section id="lists" class="screen" hidden></section>
+<section id="setup" class="screen" hidden></section>
+<section id="help" class="screen" hidden></section>
+<section id="load" class="screen" hidden></section>
+<section id="online" class="screen" hidden></section>
+<section id="options" class="screen" hidden></section>
+
+<!-- THE BATTLE SCREEN (2026-10-13): the 40k game's Notched Bevel arrangement in one Old World look —
+     the table under everything, plates over its edges. Top left the turn card and the phase
+     stepper; bottom left the unit card; right the guide, questions and unit buttons; bottom right
+     the End button; bottom centre the roll log. Ids the harnesses click are unchanged. -->
+<section id="battle" hidden>
+  <div id="table-wrap"><div id="table"></div></div>
+  <!-- whose turn it is, across the top in the side's colour, and the magic dice left in the Magic phase (ui/battle.js renderTop) -->
+  <div id="turn-banner" class="plate" hidden></div>
+  <div id="turn-col">
+    <div id="phase-state" class="plate"><div id="phase-turn"></div><div id="phase-name"></div></div>
+    <ol id="stepper"></ol>
+  </div>
+  <div id="corner">
+    <button id="b-pips" class="icon-toggle" title="Show or hide the action pips over the units (Space)">&#x25C8;</button>
+    <button id="b-names" class="icon-toggle" title="Show or hide the unit names on the table (Ctrl)">Aa</button>
+    <button id="b-sound" class="icon-toggle" title="Music and battle sound loudness">&#x266B;</button>
+    <button id="b-help" title="How to play this screen">?</button>
+    <button id="b-save" title="Keep the battle in this browser (and as a file) to carry on later: Load battle on the menu">Save battle</button>
+    <button id="b-end" hidden>End battle</button>
+    <button id="b-menu" title="Leave the battle">Menu</button>
+  </div>
+  <!-- the tab that folds the "What now?" panel away and back, as the roll log's does (ui/battle.js) -->
+  <button id="side-tab" title="Show or hide the What now? panel">What now?</button>
+  <aside id="side" class="plate">
+    <div id="guide"></div>
+    <div id="prompt"></div>
+    <div id="actions"></div>
+  </aside>
+  <div id="unit-card" class="plate"></div>
+  <button id="card-tab" title="Show or hide the unit card (bottom left)">Unit</button>
+  <footer id="log-wrap" class="plate">
+    <button id="log-toggle" title="Show or hide the roll log">Roll log</button>
+    <div id="log-scroll"><div id="log"></div></div>
+  </footer>
+  <div id="dice-strip" class="plate" hidden></div>
+  <div id="phase-buttons"></div>
+</section>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

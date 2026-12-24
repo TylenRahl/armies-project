@@ -1,0 +1,3157 @@
+SOURCE: Warhammer - Daemons of Chaos 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+DAEMONS OF
+  CHAOS
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                        Daemonettes ...................................................... 35
+THE LORE OF CHAOS ................................................. 5                        Seekers .............................................................. 35
+                                                                                             Pink Horrors ...................................................... 36
+THE LORE OF NURGLE ...............................................6                          Screamers .......................................................... 37
+THE LORE OF SLAANESH .........................................6                              Brimstone Horrors ............................................. 37
+THE LORE OF TZEENTCH ......................................... 7                     SPECIAL UNITS ............................................................. 38
+DAEMONIC GIFTS .......................................................... 9                  Brutes ................................................................ 38
+       Gifts of Khorne ..................................................10                  Bloodcrushers .................................................... 38
+       Gifts of Nurgle ................................................... 11                Blood Chariot .................................................... 39
+       Gifts of Slaanesh ................................................12                  Bloodbeasts ....................................................... 39
+       Gifts of Tzeentch ................................................13                  Pox Riders ......................................................... 40
+                                                                                             Beasts of Nurgle ................................................ 41
+UNDIVIDED MAGIC ITEMS .................................... 14
+                                                                                             Plague Chariot ................................................... 41
+KHORNE MAGIC ITEMS ........................................... 15                            Pleasureseekers .................................................. 42
+NURGLE MAGIC ITEMS ............................................ 16                           Seeker Chariot ................................................... 42
+SLAANESH MAGIC ITEMS .......................................17                               Fiends ................................................................ 43
+                                                                                             Flamers .............................................................. 43
+TZEENTCH MAGIC ITEMS ...................................... 18                               Exalted Flamer .................................................. 44
+CHARACTERS ................................................................. 19              Firewyrms.......................................................... 44
+       Daemon Prince ...................................................19           RARE UNITS ..................................................................... 45
+       Exalted Daemon .................................................20                    Soul Grinder ...................................................... 45
+       Bloodthirster.......................................................21                Skull Cannon ..................................................... 46
+       Bloodmaster .......................................................21                 Plague Drones.................................................... 47
+       Great Unclean One .............................................22                     Exalted Seeker Chariot ...................................... 48
+       Poxbringer ..........................................................22               Hellflayer ........................................................... 48
+       Sloppity Bilepiper ..............................................23                   Contorted Epitome ............................................ 49
+       Spoilpox Scrivener .............................................23                    Changebringers .................................................. 49
+       Keeper of Secrets ...............................................24                   Burning Chariot ................................................. 50
+       Viceleader...........................................................24
+                                                                                     SPECIAL CHARACTERS ............................................ 51
+       Infernal Enrapturess ...........................................25
+       Lord of Change ..................................................26                   Be'lakor.............................................................. 51
+       Gaunt Summoner ...............................................26                      Skarbrand .......................................................... 52
+       Changecaster ......................................................27                 Mazarall the Butcher ......................................... 52
+CHARACTER MOUNTS ............................................. 28                            U'Zhul the Skulltaker......................................... 53
+                                                                                             Karanak ............................................................. 54
+       Juggernaut ..........................................................28               Skaarac the Bloodborn ...................................... 55
+       Blood Throne .....................................................28                  Ku'gath Plaguefather ......................................... 56
+       Palanquin of Nurgle ...........................................29                     Rotigus .............................................................. 57
+       Plague Toad ........................................................29                Epidemus ........................................................... 58
+       Rot Fly ...............................................................29             Horticulous Slimux............................................ 58
+       Steed of Slaanesh ...............................................30                   N'Kari ................................................................ 59
+       Serpent of Slaanesh ............................................30                    Shalaxi Helbane ................................................. 59
+       Disc of Tzeentch ................................................30                   Azazel ................................................................ 60
+CORE UNITS..................................................................... 31           Syll'Esske .......................................................... 61
+       Chaos Furies .......................................................31                Dexcessa ............................................................ 62
+       Imp Swarms .......................................................31                  Synessa .............................................................. 62
+       Bloodletters ........................................................32               The Masque of Slaanesh .................................... 63
+       Flesh Hounds......................................................32                  Kairos Fateweaver ............................................. 64
+       Plaguebearers .....................................................33                 Amon 'Chakai .................................................... 65
+       Plague Toads ......................................................33                 The Blue Scribes ............................................... 66
+       Nurglings ............................................................34              The Changeling ................................................. 66
+                                                                                     CREDITS ............................................................................. 67
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+This section of the book describes the different units in    Daemonic Animosity
+a Daemons of Chaos army, along with their rules.             Daemons with a different Daemonic Alignment treat
+Where a model has a special rule that is explained in        each other as Suspicious Allies. However, Daemons of
+the Warhammer rulebook, only the name of that rule is        Khorne and Slaanesh, or Tzeentch and Nurgle, treat
+given. If a model has a special rule that is unique to it,   each other as Desperate Allies, respectively.
+that rule is detailed alongside its description. However,
+there are a number of commonly recurring 'army               If there is a Daemonic unit within 6" of another
+special rules' that apply to several Daemons of Chaos        Daemonic unit belonging to a different God those units
+units, and these are detailed below.                         suffer a -1 Leadership penalty. However, Daemons of
+                                                             Khorne and Slaanesh, or Tzeentch and Nurgle,
+DAEMONIC                                                     respectively, suffer a -2 penalty to their Leadership if
+Models with this rule have the Fear, Magical Attacks,        within 6" of each other instead.
+Magical Ward (5+) and Unbreakable special rules
+(including mounts).                                          Daemons that do not have a Daemonic Alignment are
+                                                             not subject to Daemonic Animosity, but they may only
+Daemonic Alignment                                           join units that also do not have a Daemonic Alignment.
+In addition to the rules above, a Daemon (including
+any mount they have) can have any of the following           Daemonic Instability
+Daemonic Alignments:                                         If a unit of Daemons loses a round of close combat it
+                                                             must take a Daemonic Instability test. This works like a
+• Daemon of Khorne: A Daemon of Khorne has the               normal Break test, except that for every point they fail
+  Hatred (Daemons of Slaanesh), Magic Resistance (1)         the test by, the unit suffers one additional Wound with
+  and Mighty Blow (1) special rules.                         no saves allowed. Daemonic Instability replaces
+                                                             Unstable where applicable.
+• Daemon of Nurgle: A Daemon of Nurgle has the
+  Hatred (Daemons of Tzeentch) and Poisoned Attacks          If characters are present in the unit, the controlling
+  special rules. Enemy models in base contact suffer -1      player first allocates Wounds to the unit (up to their
+  to their Weapon Skill.                                     current Wounds), then divides remaining Wounds as
+                                                             equally as possible amongst any characters.
+• Daemon of Slaanesh: A Daemon of Slaanesh has
+  the Hatred (Daemons of Khorne) and Armour                  The Daemonic Instability test can use Inspiring
+  Piercing (1) special rules. For every close combat         Presence, Hold Your Ground and/or be tested on
+  Attack that causes an unsaved Wound, the model             unmodified Leadership if the unit is Stubborn or
+  may make an additional Attack (including supporting        Steadfast as normal.
+  attacks). These additional Attacks cannot generate
+  further attacks.
+
+• Daemon of Tzeentch: A Daemon of Tzeentch has
+  the Hatred (Daemons of Nurgle) and Magical Ward
+  (6+) special rules. Wizards with the Daemon of
+  Tzeentch upgrade can also re-roll channelling results
+  of 1.
+
+
+
+
+                                                                                                                      3
+
+=== PAGE 4 ===
+REIGN OF CHAOS                                               SUMMONED FROM BEYOND
+If your Army General has a Daemonic Alignment, then          A unit with the Summoned from Beyond special rule
+one of the following bonuses apply:                          gives them the Ambushers special rule. However,
+                                                             instead of deploying like normal Ambushers, the unit
+• Khorne's Wrath: Khorne only. At the start of each          can arrive anywhere on the battlefield.
+  of your turns, roll a D6 for each enemy unit, and each
+  unit that contains one or more Daemons of Slaanesh,        When the unit emerges, place a marker anywhere on
+  or models with the Mark of Slaanesh, within 12" of         the battlefield and roll 2D6 and the scatter dice. If you
+  your Army General. Do not roll for units that are          roll a hit on the scatter dice, the marker stays in place;
+  engaged in close combat. On the roll of a 6, place a       if you roll an arrow, move the marker the number of
+  small round template centred directly over the centre      inches indicated by the 2D6 in the direction shown by
+  of the unit. This then scatters D6". Resolve damage        the arrow. If the marker is moved off the tabletop, the
+  as you would from a stone thrower shot, with the           unit is considered lost; treat them as casualties.
+  model under the centre of the template suffering a
+  Strength 8 hit with the Magical Attacks and Multiple       Once the final position is established, place the unit so
+  Wounds (D6) special rule, and all other models             it can touch the marker. If the marker is under a unit or
+  wholly or partially under the template suffering a         impassable terrain, place it next to the closest edge of
+  Strength 4 hit with the Magical Attacks special rule.      the unit/terrain. They may face in any direction.
+
+• Rot, Glorious Rot: Nurgle only. At the start of each
+  of your turns, roll a D6 for each enemy unit, and each
+  unit that contains one or more Daemons of Tzeentch,
+  or models with the Mark of Tzeentch, within 12" of
+  your Army General. Do not roll for units engaged in
+  close combat. On the roll of a 6, that unit suffers
+  D6+3 Strength 3 hits with the Ignores Armour saves
+  and Magical Attacks special rules.
+
+• The Dark Prince Thirsts: Slaanesh only. At the start
+  of each of your turns, roll a D6 for each enemy unit,
+  and each unit that contains one or more Daemons of
+  Khorne, or models with the Mark of Khorne, within
+  12" of your Army General. Do not roll for units that
+  are engaged in close combat. On the roll of a 6, that
+  unit must take a Leadership test on 3D6, adding the
+  results together. If the test is passed, nothing
+  happens. Otherwise, for each point by which the unit
+  failed the test, it suffers a Wound, with the Ignores
+  Armour saves and Magical Attacks special rules.
+
+• Storm of Fire: Tzeentch only. At the start of each of
+  your turns, roll a D6 for each enemy unit, and each
+  unit that contains one or more Daemons of Nurgle, or
+  models with the Mark of Nurgle, within 12" of your
+  Army General. Do not roll for units that are engaged
+  in close combat. On the roll of a 6, place a small
+  round template centred directly over the centre of the
+  unit – this then scatters D3". Any models wholly or
+  partially beneath the template's final position suffer a
+  single Strength 4 hit with the Flaming Attacks and
+  Magical Attacks special rules.
+
+
+
+
+4
+
+=== PAGE 5 ===
+               THE LORE OF CHAOS
+SCIONS OF THE DARK GODS                                      BINDING DAMNATION
+Lore Attribute                                               Level 2                                      Cast on 9+
+Roll a D6 for each unsaved Wound caused by a spell           Binding Damnation is a hex spell with a range of 24".
+from this lore; on a 5+, add 1 Wound's worth of models       The target suffers -3 to their Weapon Skill and Ballistic
+to one friendly Daemonic unit within 12" of the caster,      Skill (to a minimum of 1) until the start of the caster's
+just like a summoning spell.                                 next turn.
+
+THE SUMMONING                                                MASK OF DARKNESS
+Signature Spell                               Cast on 6+     Level 3                                      Cast on 9+
+The Summoning is a magic missile with a range of 18"         Mask of Darkness is a conveyance spell with a range
+that causes 2D6 Strength 3 hits with the Armour              of 12". The target is immediately picked up and may be
+Piercing (1) special rule.                                   moved to any point on the battlefield within 12" of its
+                                                             original position, just like a summoning spell.
+DAEMONIC FAMILIARS
+Level 1                                       Cast on 5+     VEIL OF CORRUPTION
+Daemonic Familiars is a direct damage aura spell             Level 3                                      Cast on 9+
+that targets all units in base contact with the Wizard.      Veil of Corruption is a direct damage area spell with a
+The target units suffer 2D6 Strength 2 hits with the         range of 24" that uses the large round template. All
+Ignores Armour saves special rule.                           models hit by the template suffer a Strength 3 hit.
+
+GIFT OF CHAOS                                                RUINOUS VIGOUR
+Level 1                                       Cast on 6+     Level 3                                      Cast on 10+
+Gift of Chaos is a direct damage aura spell with a           Ruinous Vigour is an augment spell with a range of
+range of 12". Each target suffers D6 Strength 3 Hits.        18". The target gains +1 Movement, Toughness and
+                                                             Initiative until the start of the caster’s next Magic
+VEIL OF GLOOM                                                phase.
+Level 1                                       Cast on 6+
+Veil of Gloom is an augment spell with a range of 18".       CHAOTIC CONDUIT
+The target unit gains a Magical Ward (5+) against            Level 4                                      Cast on 10+
+missile attacks until the start of your next Magic phase.    Chaotic Conduit is an augment spell with a range of
+                                                             18". The target gains +1 To Hit and To Wound in close
+VISION OF TORMENT                                            combat until the start of the caster’s next Magic phase.
+Level 2                                       Cast on 7+
+Vision of Torment is a hex spell with a range of 24".        SPITE-TONGUE CURSE
+The target must pass a Leadership test or be unable to       Level 4                                      Cast on 12+
+voluntarily move or shoot until the start of the caster's    Spite-tongue Curse is a direct damage spell with a
+next turn.                                                   range of 12" that causes 3D6 Strength 5 hits. However,
+                                                             if the spell fails to reach its casting value, the caster
+WINDS OF CHAOS                                               suffers 1 Wound which Ignores Armour Saves.
+Level 2                                       Cast on 7+
+Winds of Chaos is a hex spell with a range of 24". The       VORTEX OF CHAOS
+target suffers -2 to their Movement until the start of the   Level 4                                      Cast on 15+
+caster's next turn.                                          Remains in play. Vortex Of Chaos is a magical vortex
+                                                             that uses the large round template. Any model touched
+                                                             by the template at any point during its move suffer a
+                                                             Strength 4 hit.
+
+
+
+
+                                                                                                                     5
+
+=== PAGE 6 ===
+             THE LORE OF NURGLE
+CHILDREN OF NURGLE                                           RANCID VISITATIONS
+Lore Attribute                                               Level 2                                      Cast on 10+
+Roll a D6 for each unsaved Wound caused by a spell           Rancid Visitations is a magic missile with a range of
+from this lore; on a 5+, add 1 Wound's worth of models       18" that inflicts D6 Strength 5 hits. The target unit must
+to one friendly Daemons of Nurgle unit within 12" of         then immediately pass a Toughness test or suffer a
+the caster, just like a summoning spell.                     further D6 hits. The target must keep taking Toughness
+                                                             tests until it passes, or is removed as a casualty.
+STREAM OF CORRUPTION
+Signature Spell                                Cast on 7+    ROTBOMB
+Stream of Corruption is a direct damage spell. The           Level 3                                      Cast on 10+
+caster makes a Breath Weapon Attack. This may be cast        Rotbomb is a hex spell with a range of 24". The target's
+in close combat, following the normal rules for Breath       armour save is lowered by two points for the rest of the
+Weapons. All models Hit must pass a Toughness test or        game. Rotbomb can be repeatedly cast on the same
+suffer a Wound with the Ignores Armour saves special         target, reducing its armour save by a further -2 each
+rule.                                                        time.
+
+MIASMA OF PESTILENCE                                         CLOYING QUAGMIRE
+Level 1                                       Cast on 5+     Level 3                                      Cast on 11+
+Miasma of Pestilence is an augment spell with a range        Cloying Quagmire is a direct damage spell with a
+of 18". Until the start of the caster’s next Magic phase,    range of 24". All models in the unit must take an
+all enemy units in base contact with the target unit         Initiative test. Those that fail must then take an armour
+reduce their Weapon Skill and Initiative by 1 (to a          save (using its combat value). If passed, they are
+minimum of 1).                                               removed as casualties, with no saves allowed. Models
+                                                             without armour count as passing on a 6. This spell has
+BLADES OF PUTREFACTION                                       no effect on models with the Fly, Ethereal or Strider
+Level 1                                       Cast on 5+     special rules.
+Blades of Putrefaction is an augment spell with a
+range of 18". The target unit’s close combat attacks         FLESHY ABUNDANCE
+gain the Poisoned Attacks special rule until the start of    Level 3                                      Cast on 11+
+the caster’s next Magic phase.                               Fleshy Abundance is an augment spell with a range of
+                                                             18". Until the start of the caster’s next Magic phase, the
+MAGNIFICENT BUBOUES                                          target has the Regeneration (5+) special rule (to a
+Level 1                                       Cast on 6+     maximum of a 3+ save for Daemons of Nurgle).
+Magnificent Buboes is a magic missile with a range of
+18" that targets a single enemy model (even a character      GRANDFATHER NURGLE'S CIRCLE OF LIFE
+in a unit). The target suffers one Wound which Ignores       Level 4                     Cast on 11+
+Armour saves.                                                Grandfather Nurgle's Circle of Life is a direct damage
+                                                             spell with a range of 24" that causes D6 hits that wound
+CURSE OF THE LEPER                                           on a 4+ with the Ignores Armour Saves special rule.
+Level 2                                      Cast on 7+      For each unsaved Wound caused, one friendly unit
+Curse of the Leper is an augment/hex spell with a            within 6" of the caster instantly recovers 1 Wounds'
+range of 24". If cast on a friendly unit, it increases the   worth of models slain earlier in the battle, just like a
+target unit’s Toughness by 1 until the start of the          summoning spell.
+caster's next Magic phase. If cast on an enemy unit, it
+reduces the target unit’s Toughness by 1 (to a minimum       PLAGUE WIND
+of 1) until the start of the caster’s next Magic phase.      Level 4                                      Cast on 12+
+                                                             Remains in play. Plague Wind is a magical vortex that
+PLAGUE SQUALL                                                uses the small round template. Any model touched by
+Level 2                                       Cast on 8+     the template at any point during its move must pass a
+Plague Squall is a direct damage area spell with a           Toughness test or suffer a single Wound with the
+range of 24" that uses the large round template; it          Ignores Armour Saves special rule.
+scatters like a stone thrower. If a misfire is rolled, the
+caster suffers 1 Wound which Ignores Armour Saves.           ROT, GLORIOUS ROT
+Any model hit suffers a Strength 1 Hit with the Ignores      Level 4                                      Cast on 13+
+Armour Saves special rule.                                   Rot, Glorious Rot is a direct damage aura spell with a
+                                                             range of 18". Each target suffers D6 Strength 3 Hits
+                                                             with the Ignores Armour Saves special rule.
+
+6
+
+=== PAGE 7 ===
+        THE LORE OF SLAANESH
+BORN OF DAMNATION                                             ACQUIESCENCE
+Lore Attribute                                                Level 2                                       Cast on 9+
+Roll a D6 for each unsaved Wound caused by a spell            Acquiescence is a hex spell with a range of 24". The
+from this lore; on a 5+, add 1 Wound's worth of models        target unit is subject to the Always Strikes Last and
+to one friendly Daemons of Slaanesh unit within 12" of        Random Movement (D6) special rules until the start of
+the caster, just like a summoning spell.                      the caster’s next Magic phase.
+
+LASH OF SLAANESH                                              DELICIOUS EXCRUCIATION
+Signature Spell                                Cast on 6+     Level 3                                       Cast on 9+
+Lash of Slaanesh is a direct damage spell. Extend a           Delicious Excruciation is a hex spell with a range of
+straight line, 24" in length, within the caster’s forward     24". Until the start of the caster's next Magic phase, all
+arc and directly from their base. Each model in the way       models in the target are automatically Hit in close
+(determined using the line template) suffers a Strength       combat and gain the Unbreakable special rule.
+4 hit with the Armour Piercing (1) special rule. Any
+unit that suffers a casualty from this spell may not          SLICING SHARDS
+march in its next Movement phase.                             Level 3                                       Cast on 10+
+                                                              Slicing Shards is a magic missile with a range of 24"
+HYSTERICAL FRENZY                                             that inflicts D6 Strength 4 hits with the Armour
+Level 1                                        Cast on 6+     Piercing (1) special rule. The target must then
+Remains in play. Hysterical Frenzy is an augment/hex          immediately pass a Leadership test or suffer a further
+spell with a range of 24". While the spell is in effect,      D6 hits. The target must keep taking Leadership tests
+the target gains the Frenzy special rule (which is not        until it passes, or is removed as a casualty.
+lost if the unit is defeated in close combat) and suffers
+D6 Strength 3 hits at the end of each of the caster’s         PHANTASMAGORIA
+Magic phases.                                                 Level 3                                       Cast on 10+
+                                                              Phantasmagoria is a hex spell with a range of 24".
+PAVANE OF SLAANESH                                            Until the start of the caster’s next Magic phase, the
+Level 1                                        Cast on 6+     target unit must roll an additional D6 whenever it takes
+Pavane of Slaanesh is a direct damage spell with a            a Leadership test, discarding the lowest result rolled.
+range of 12" that targets a single enemy model (even a
+character in a unit). If successfully cast, the target must   CACOPHONIC CHOIR
+pass a Leadership test on their own unmodified                Level 4                                       Cast on 15+
+Leadership or suffer 1 Wound which Ignores Armour             Cacophonic Choir is a hex spell with a range of 12".
+Saves for every point they failed the test by.                The target takes 3D6 hits that wound on a 4+ which
+                                                              Ignores Armour saves. If at least one unsaved Wound is
+SUCCOUR OF CHAOS                                              caused, the target is subject to the Always Strikes Last
+Level 1                                        Cast on 6+     and Random Movement (D6) special rules until the
+Succour of Chaos is an augment spell with a range of          start of the caster’s next Magic phase.
+18". The target gains the Always Strikes First special
+rule until the start of the caster's next Magic phase.        ECSTATIC SEIZURES
+                                                              Level 4                                       Cast on 15+
+TITILLATING DELUSIONS                                         Ecstatic Seizures is a direct damage spell with a range
+Level 2                                        Cast on 7+     of 12". All models in the target unit must pass a
+Remains in Play. Titillating Delusions is a hex spell         Strength test or suffer 1 Wound which Ignores Armour
+with a range of 24". Place a marker (this has a Line of       Saves.
+Sight value of 1) within 24" of the caster. While the
+spell is in effect, the target must pass a Leadership test    SONG OF SEDUCTION
+at the start of each of their Movement phases or be           Level 4                                       Cast on 15+
+forced to move towards the marker as quickly as               Remains in play. Song of Seduction is a hex spell with
+possible. The spell is automatically dispelled as soon as     a range of 24". While the spell is in effect, this unit is
+the unit reaches the marker or loses Line of Sight to it.     wholly under the caster's control. It may move and
+                                                              shoot (but not charge, cast spells or channel dice)
+SLOTHFUL STUPOR                                               during the enemy's turn as if it were your own unit. At
+Level 2                                       Cast on 8+      the end of each subsequent Magic phase, the unit must
+Slothful Stupor is a hex spell with a range of 24". The       take a Leadership test. If passed, the spell is dispelled.
+target suffers -2 Leadership and gains the Stupidity          The spell is immediately dispelled if the unit becomes
+special rule until the start of the caster’s next Magic       engaged in close combat.
+phase.
+                                                                                                                       7
+
+=== PAGE 8 ===
+        THE LORE OF TZEENTCH
+FIRES OF CHANGE                                            FOLD REALITY
+Lore Attribute                                             Level 3                                      Cast on 8+
+Roll a D6 for each unsaved Wound caused by a spell         Fold Reality is an augment spell with a range of 18".
+from this lore; on a 5+, add 1 Wound's worth of models     The target unit instantly recovers D3+1 Wounds' worth
+to one friendly Daemons of Tzeentch unit within 12" of     of models slain earlier in the battle, just like a
+the caster, just like a summoning spell.                   summoning spell. However, if a 1 is rolled, the target
+                                                           suffers D3+1 Wounds with no saves allowed instead.
+BLUE FIRE OF TZEENTCH
+Signature Spell                              Cast on 6+    GLEAN MAGIC
+Blue Fire of Tzeentch is a magic missile with a range      Level 3                                       Cast on 8+
+of 24" that causes D6 Strength D6+1 hits with the          Glean Magic is a hex spell that targets a single enemy
+Flaming Attacks special rule.                              Wizard within 18". The caster and the target both roll a
+                                                           D6 and add their Wizard level to the score. If the caster
+BALEFUL TRANSMOGRIFICATION                                 rolls higher, the target suffers a Strength 4 hit with the
+Level 1                    Cast on 6+                      Flaming Attacks special rule and loses one Wizard
+Baleful Transmogrification is a direct damage spell        level (along with one spell). The caster gains access to
+with a range of 24". The target suffers D3 Strength D6     this spell (unless it is a summoning spell) and can cast
+Hits which Ignores Armour Saves. If a 3 is rolled for      it themselves for the remainder of the game (using
+the number of Hits, it suffers an additional D3 hits.      Boon of Magic as the Lore Attribute).
+
+BOON OF TZEENTCH                                           TZEENTCH'S FIRESTORM
+Level 1                                      Cast on 6+    Level 3                                       Cast on 11+
+Boon of Tzeentch is an augment spell that is cast on       Tzeentch's Firestorm is a direct damage area with a
+the Wizard itself. The Wizard immediately gains D3+1       range of 30" that uses the small round template. All
+Power dice, that only they may use.                        models hit by the template suffer a Strength D6+1 hit
+                                                           (roll once and apply the result to all models) with the
+PANDEMONIUM                                                Flaming Attacks special rule.
+Level 1                                       Cast on 7+
+Pandemonium is a hex spell with a range of 24". Until      DAEMONFIRE VORTEX
+the start of the caster’s next Magic phase, the target     Level 4                                      Cast on 12+
+unit suffers -1 Leadership and cannot benefit from the     Remains in play. Daemonfire Vortex is a magical
+Inspiring Presence or Hold Your Ground! abilities.         vortex that uses the small round template. Any model
+                                                           touched by the template at any point during its move
+PINK FIRE OF TZEENTCH                                      suffers a Strength D6+1 hit (roll once for each unit and
+Level 2                                      Cast on 8+    apply the result to all models in that unit) with the
+Pink Fire of Tzeentch is a direct damage spell. Place      Flaming Attacks special rule.
+the teardrop-shaped template with its narrow end
+touching the front of the Wizard’s base and the large      TREASON OF TZEENTCH
+end aimed at the target. Roll 2D6 and move the             Level 4                                      Cast on 14+
+template directly forwards the number of inches            Treason of Tzeentch is a hex spell with a range of 24".
+indicated. All models underneath the template suffer a     All models in the unit immediately make a number of
+Strength D6+1 hit (roll once and apply the result to all   close combat attacks equal to the models' Attack
+models) with the Flaming Attacks special rule.             characteristic (in addition to any extra Attacks from
+                                                           weapons) against the unit itself. Roll To Hit, To Wound
+BOLT OF CHANGE                                             and take saves as normal. The caster may choose which
+Level 2                                      Cast on 8+    of the unit's weapons is used for these attacks. Parry or
+Bolt of Change is a magic missile with a range of 24".     Dodge saves do not apply, and neither do any special
+It inflicts a single Strength D6+4 hit with the Multiple   rules that only apply in the first round of close combat.
+Wounds (D3), Ignores Armour Saves and Flaming
+Attacks special rules, and then penetrates ranks in the    INFERNAL GATEWAY
+same manner as a shot from a bolt thrower.                 Level 4                                      Cast on 15+
+                                                           Infernal Gateway is a direct damage spell with a range
+SHIELD OF FATE                                             of 24". The target suffers 2D6 Strength 2D6 hits with
+Level 2                                      Cast on 8+    the Flaming Attacks special rule. Roll for the Strength
+Shield of Fate is an augment spell with a range of 18".    first. If an 11 or 12 is rolled when determining the
+The target may re-roll armour and Ward save rolls of 1     spell’s Strength value, the hits are resolved at Strength
+until the start of the caster’s next Magic phase.          10, and the unit suffers 3D6 hits rather than 2D6.
+
+8
+
+=== PAGE 9 ===
+                       DAEMONIC GIFTS
+Characters may select one or more Gifts from the list       WARD OF CHAOS                                   30 points
+below as described in the army list. Each Gift may only     The Daemon has the Magical Ward (3+) special rule
+be taken once per character, but more than one              against missile attacks.
+character may take the same Gift.
+                                                            RADIANCE OF DARK GLORY                          25 points
+BRINGER OF THE SWARM                            70 points   The Daemon and all friendly units within 12" suffer
+At the end of every Close Combat phase in which the         one less wound than normal when taking Daemonic
+Daemon causes one or more unsaved Wounds, a unit of         Instability tests.
+Chaos Furies with the same Daemonic Alignment as
+the Daemon is created. The unit consists of one Chaos       CLEAVING BLOW                                   20 points
+Fury for every unsaved Wound caused. The unit must          The Daemon's close combat attacks have the Multiple
+be placed wholly within 12" of the Daemon and cannot        Wounds (2) special rule.
+be placed with 1" of another unit or impassable terrain.
+If any model cannot be placed because there isn’t           CRUSHING MASS                                   20 points
+enough room, or you do not have sufficient models, it       The Daemon gains the Impact Hits (D3) special rule.
+is lost. Units created in this way do not award victory
+points.                                                     IMPENETRABLE HIDE                               20 points
+                                                            The Daemon gains +1 Toughness.
+AURA OF DISRUPTION                             60 points
+Any dispel attempt you make while this model is             WITHERING GAZE                                  20 points
+within dispel range receives one extra ‘free’ dispel        This is a missile attack with the following profile:
+dice.
+                                                            Range:        Strength:       Special Rules:
+SORCEROUS LODESTONE                             55 points    12"              6           Quick Shot
+Whenever a spell is successfully cast by any Wizard,
+roll a D6 – this Daemon regains a Wound lost earlier in     AWESOME STRENGTH                                15 points
+the battle on a roll of 5+. Whenever a spell is miscast     The Daemon gains +1 Strength.
+by any Wizard, the Daemon instead suffers a Wound on
+a roll of 4+.                                               CORPULENCE                                      15 points
+                                                            The Daemon gains +1 Wound.
+DAEMONIC ARROGANCE                              30 points
+The Daemon gains the Stubborn special rule.                 DIABOLIC SPLENDOUR                              15 points
+                                                            The Daemon may re-roll 1's when taking Ward saves.
+CHAOS DISRUPTION                                30 points
+Any missile attack targeting the Daemon or the unit it      INCORPOREAL STRIKE                              15 points
+is with suffers an additional -1 to Hit penalty.            Enemies Wounded by this Daemon in close combat
+                                                            must re-roll successful armour saves.
+NOXIOUS BREATH                                  30 points
+The Daemon has a Strength 2 Breath Weapon with the          SKILL SWALLOWER                                 15 points
+Ignores Armour Saves special rule.                          Whenever the Daemon slays an enemy character in
+                                                            close combat, it immediately increases one
+SOULEATER                                       30 points   characteristic, of your choice, by one point.
+At the end of any phase in which the Daemon causes
+one or more unsaved Wounds in close combat, it              UNBREAKABLE SKIN                                15 points
+regains a single lost Wound.                                The Daemon gains the Natural Armour (5+) special
+                                                            rule.
+SOUL HUNGER                                     30 points
+The Daemon may re-roll failed rolls To Hit and To           UNHOLY FLURRY                                   15 points
+Wound in the first round of any combat.                     The Daemon has +1 Attacks.
+UNHOLY SACRIFICE                                30 points   DARK BLESSING                                   10 points
+This Daemon can choose to lose D3 Wounds (with no           The Daemon gains a Magical Ward (2+) against the
+saves allowed) at the start of any of your Magic phases.    first Wound it suffers in the battle.
+If it does so, add D3+1 dice to your power pool.
+
+
+
+
+                                                                                                                    9
+
+=== PAGE 10 ===
+           GIFTS OF KHORNE                                       MASSIVE MIGHT                                20 points
+                                                                 The Daemon may re-roll failed rolls To Wound in close
+The following powers may only be taken by Daemons
+                                                                 combat.
+of Khorne.
+                                                                 BATTLEMASTER                                 20 points
+AURA OF FURY                                       50 points
+                                                                 The Daemon receives +1 To Hit in close combat.
+Bloodthirster only. All friendly Daemons of Khorne
+units within 12" of the Daemon may re-roll 1's To                MIGHT OF KHORNE                              20 points
+Wound and gain the Fight in Extra Ranks (1) special
+                                                                 The Daemon gains the Heroic Killing Blow special
+rule.
+                                                                 rule.
+HELLFIRE                                           35 points
+                                                                 ASPECT OF DEATH                              15 points
+Bloodthirster only. The Daemon gains a Strength 5
+                                                                 Enemy units in base contact with the Daemon suffer an
+Breath Weapon with the Flaming Attacks special rule.
+                                                                 additional -D3 to their Leadership when taking Break
+DARK INSANITY                                      30 points     tests.
+Bloodthirster only. The Daemon replaces its normal               RELENTLESS HUNTER                            15 points
+Attacks with the Random Attacks (2D6+2) special rule.
+                                                                 Bloodthirster only. The Daemon gains the Hatred
+SLAUGHTERBORN                                      30 points     (Characters) special rule and gains 3" to its charge
+                                                                 range when charging a unit containing any characters.
+The Daemon gains +D3 Attacks in close combat.
+                                                                 UNRIVALLED BATTLE-LUST                        15 points
+SPELL DESTROYER                                    25 points
+                                                                 The Daemon may re-roll failed charge distances.
+If an enemy spell is successfully cast on a model with
+this Gift, or the unit it is in, roll a D6. On a 4+, the spell   ARCH-SLAUGHTERER                             10 points
+is destroyed after it has been resolved, and the enemy
+                                                                 The Daemon doubles the amount of combat resolution
+must discard the spell for the rest of the game.
+                                                                 it receives for Wounds caused in a challenge.
+SPELL BREAKER                                      25 points
+                                                                 RAGE UNCHAINED                               10 points
+One use only. When an enemy spell has been cast, a
+                                                                 The Daemon gains the Frenzy special rule.
+Daemon with this Gift can use it instead of attempting
+to dispel the spell by using dispel dice. This gives them
+                                                                 DEVASTATING BLOW                             10 points
+6 free dice to attempt to dispel the spell, which cannot
+be combined with any other dispel dice. This may also            The Daemon may replace its normal Attacks for a
+                                                                 special attack. If this special attack Hits, it
+be used to dispel spells that Remains in Play.
+                                                                 automatically Wounds with the Multiple Wounds (D6)
+IMMORTAL FURY                                      25 points     special rule.
+The Daemon gains the Hatred special rule, which
+applies in all rounds of close combat. However, it must
+always pursue fleeing enemies.
+
+
+
+
+10
+
+=== PAGE 11 ===
+           GIFTS OF NURGLE                                  NURGLING INFESTATION                           25 points
+                                                            Great Unclean One only. At the start of each of your
+The following powers may only be taken by Daemons
+                                                            turns, one unit of Nurglings within 6" of the Daemon
+of Nurgle.
+                                                            automatically regains D6 Wounds lost earlier in the
+EXTREME CONTAGION                               30 points   battle.
+Great Unclean One only. All enemy units within 6" of        PESTILENT BREATH                               25 points
+the Daemon at the start of any close combat phase
+                                                            This is a Breath Weapon. Each model hit suffers a
+suffer D6 Hits that Wound on a 5+ with the Ignores
+                                                            Wound on a 5+ which Ignores Armour saves. It has no
+Armour Saves special rule. This has no effect on
+                                                            effect on Daemons of Nurgle.
+Daemons of Nurgle.
+                                                            PESTILENT MUCUS                                25 points
+THE BOUNTIFUL SWARM                             30 points
+                                                            When this Daemon suffers a wound, all enemy models
+At the start of each close combat phase, all enemy units
+                                                            in base contact must pass a Toughness test for each
+in base contact with the Daemon suffer D6 Hits.
+                                                            Wound inflicted on the Daemon or themselves suffer a
+Models Hit must pass a Toughness test or suffer a
+                                                            Wound with the Ignores Armour Saves special rule.
+Wound which Ignores Armour saves. This has no effect
+                                                            This has no effect on Daemons of Nurgle.
+on Daemons of Nurgle.
+
+STREAM OF BILE                                  30 points   GIFT OF FEBRILE FRENZY                         20 points
+                                                            Once per battle, at the start of any close combat phase,
+This is a Strength 4 Breath Weapon. It has no effect on
+                                                            the Daemon can make the unit they are with subject to
+Daemons of Nurgle.
+                                                            the Frenzy special rule for the remainder of this turn.
+NOXIOUS VAPOURS                                 25 points
+                                                            TRAPPINGS OF NURGLE                            15 points
+All enemy models in base contact with this Daemon
+                                                            The Daemon gains the Natural Armour (5+) special
+are subject to the Always Strikes Last special rule in
+                                                            rule.
+close combat. This has no effect on Daemons of
+Nurgle.
+                                                            THE ENDLESS GIFT                               10 points
+NURGLE'S ROT                                    25 points   The Daemon gains the Regeneration (6+) special rule.
+Enemy models in base contact with the Daemon at the
+                                                            SLIME TRAIL                                    10 points
+start of any close combat phase suffer a Strength 2 Hit
+with the Ignores Armour Saves special rule. This has        Enemy units do not receive combat resolution bonuses
+no effect on Daemons of Nurgle.                             for attacking the flank or rear of a Daemon with this
+                                                            ability, or any unit he has joined.
+
+
+
+
+                                                                                                                   11
+
+=== PAGE 12 ===
+        GIFTS OF SLAANESH                                    SIREN SONG                                        25 points
+                                                             This gift is used during the enemy turn, before charges
+The following powers may only be taken by Daemons
+                                                             are declared. Nominate one enemy unit within their
+of Slaanesh.
+                                                             maximum charging distance and with Line of Sight to
+SENSUAL BARRAGE                                 50 points    the Daemon – this unit must be able to charge
+                                                             according to the normal Warhammer rules. The target
+Keeper of Secrets only. All enemy units within 6" of
+                                                             unit must pass a Psychology test or declare a charge
+the Daemon are subject to the Always Strikes Last
+                                                             against the Daemon (or the unit it is with).
+special rule. This has no effect on Daemons of
+Slaanesh.                                                    SOPORIFIC MUSK                                    25 points
+SPIRIT SWALLOWER                                50 points    Models in base contact with one or more models with
+                                                             this Gift suffer a -1 penalty to both Weapon Skill and
+Roll a D6 for each unsaved wound the Daemon causes
+                                                             Initiative. This has no effect on Daemons of Slaanesh.
+in close combat. On a 4+, the Daemon regains one
+wound lost earlier in the battle.                            UNNATURAL SWIFTNESS                              25 points
+TEMPTATOR                                       30 points    The Daemon has the Always Strikes First special rule.
+At the beginning of a combat, one enemy character in
+                                                             ALLURE OF SLAANESH                                20 points
+base contact with the Daemon must take a Psychology
+test. If the test is failed, the character will direct his   Enemy models in base contact with the Daemon must
+attacks against friendly models or units chosen by the       pass a Psychology test. If the test is failed, the affected
+Daemon's controlling player. These wounds count              model may not strike blows in that round of combat.
+towards the Daemon's combat resolution. If there are
+no suitable targets in base contact with the character, he
+                                                             ENRAPTURING GAZE                                  20 points
+or she does not attack at all this turn.                     Units in base contact with the Daemon cannot use the
+                                                             Inspiring Presence of Hold Your Ground special rules.
+SYMPHONIAC                                      30 points
+At the beginning of each round of close combat, all
+                                                             TORMENTOR                                         20 points
+enemy models in base contact with the Daemon must            Each unsaved Wound inflicted in close combat from
+pass a Toughness test or suffer 1 Wound which Ignores        the Daemon counts as two Wounds for the purposes of
+Armour saves.                                                combat resolution.
+
+INVIGORATED BY PAIN                             25 points
+Keeper of Secrets only. The Daemon gains +1 Attack
+for each unsaved Wound they have lost on their starting
+profile.
+
+
+
+
+12
+
+=== PAGE 13 ===
+        GIFTS OF TZEENTCH                                   BARRAGE OF KNOWLEDGE                           25 points
+The following powers may only be taken by Daemons
+                                                            Lord of Change only. All enemy Wizards within 18" of
+of Tzeentch.
+                                                            the Daemon suffer a -1 casting penalty.
+ASPECT OF TZEENTCH                              40 points
+                                                            DARK MAGISTER                                  25 points
+Every time this Daemon uses a Power or Dispel dice,
+                                                            The Daemon ignores the result of his first Miscast.
+roll a D6. On a 6, they may use this dice again this
+phase. These additional dice cannot generate new dice.
+                                                            WELLSPRING OF ARCANE MIGHT                    25 points
+TWIN HEADS                                      40 points   The Daemon gains a +1 bonus when channelling
+                                                            Power dice.
+The Daemon gains a +2 casting bonus.
+                                                            CURSED ICHOR                                   20 points
+LORD OF FLUX                                    35 points
+                                                            Roll a D6 every time the Daemon suffers an unsaved
+At the beginning of each round of close combat, all
+                                                            Wound; on a 5+, the model that struck the blow suffers
+enemy models in base contact with the Daemon must
+                                                            a Wound which Ignores Armour Saves.
+roll a D6, on a 4+ they suffer 1 Wound which Ignores
+Armour Saves.
+                                                            FLAMES OF TZEENTCH                             20 points
+MASTER OF SORCERY                               30 points   The Daemon gains the Flames of Tzeentch special rule.
+The Daemon gains the Loremaster special rule. In
+                                                            IRIDESCENT CORONA                              20 points
+addition, it can use any of the Winds of Magic from the
+Warhammer Rulebook instead of its normal Lore.              Enemy models in base contact with the Daemon at the
+                                                            start of any close combat phase suffer a Strength 3 Hit
+POWER VORTEX                                    30 points   with the Flaming Attacks special rule. Any wounds
+                                                            caused count towards combat resolution.
+Once per Magic phase, the Daemon may add an
+additional 'free' Power dice to the casting attempt. This
+                                                            ALL-SEEING EYE                                 10 points
+can cause Ultimate Power as normal, and can cause the
+Daemon to roll more dice than normally allowed.             At the start of each of your Magic Phases, you may
+                                                            pick one enemy unit within 24" of the Daemon. That
+TZEENTCH'S WILL                                 30 points   unit must reveal all Magic Items and Hidden units in it.
+The Daemon may re-roll a single D6 once per player
+                                                            MARK OF THE CONJURER                           10 points
+turn. This can be any roll To Hit, To Wound, armour
+save, invulnerable save, channelling, casting,              The Daemon gain a +1 bonus to all Fires of Change
+                                                            rolls (see Lore of Tzeentch).
+dispelling, miscast, charging, pursuing, characteristic
+test or Leadership test.
+
+
+
+
+                                                                                                                  13
+
+=== PAGE 14 ===
+     UNDIVIDED MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Daemons
+of Chaos. These may be used in addition to the magic items found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                               MAGIC STANDARDS
+THE ETERNAL BLADE                                40 points    STANDARD OF CHAOS GLORY                        60 points
+Daemon Prince only. Roll a D3 at the start of each            The Standard of Chaos Glory allows all friendly units
+round of combat – the bearer’s Weapon Skill, Strength,        of Daemons within 12" to roll an additional dice for
+Initiative and Attacks are increased by this amount           their Daemonic Instability tests and discard the highest
+until the end of the phase.                                   result.
+
+              ARCANE ITEMS                                    GREAT STANDARD OF SUNDERING 50 points
+                                                              All enemy Wizards targeting friendly units within 12"
+ABHORRENT LODESTONE                              50 points    of this standard suffer a -1 casting penalty, and will
+                                                              miscast on the roll of both double 1's and 2's.
+Relic. Any enemy Wizard within 12" of the bearer of
+this item that rolls any double counts as having rolled a     GREAT ICON OF DESPAIR                          40 points
+Miscast.
+                                                              All enemy units with Line of Sight to the Great Icon of
+                                                              Despair suffer a -1 penalty to their Leadership. This
+          ENCHANTED ITEMS                                     standard has no effect on models with Immunity
+                                                              (Psychology).
+THE PORTALGLYPH                                  25 points
+All friendly units deploying using the Summoned from          BANNER OF UNHOLY VICTORY                       40 points
+Beyond special rule may choose to automatically arrive        The unit carrying the Banner of Unholy Victory gains a
+if they place the marker within 12" of the bearer of this     +D3 combat resolution bonus.
+item.
+                                                              BANNER OF INFERNAL FIRE                        25 points
+THE ROCK OF INEVITABILITY                        25 points    Bound Spell (Level 2, cast on 8+). The Banner of
+One use only. The bearer of the Rock of Inevitability         Infernal Fire contains a direct damage aura spell with
+can use it at the end of any Movement phase. Place a          a range of 6". The target units suffer D6 Strength 5 Hits
+cursed bulwark (an obstacle that provides hard cover          with the Flaming Attacks special rule.
+up to 8" long) anywhere within 6" of the bearer. It
+cannot be placed on top of a unit, or placed on a terrain
+feature other than a hill. At the end of each of your
+turns, roll a D6. On a score of 1-3 nothing happens. On
+a score of 4-5 place a further cursed bulwark (this does
+not require the character to be within 6"). On a score of
+6 place a cursed tower (a two story-building up to 6" in
+diameter).
+
+Cursed terrain features placed in this way must be
+positioned touching an existing cursed terrain feature,
+and cannot be placed on top of a unit, or a terrain
+feature other than a hill or forest. If the terrain feature
+cannot be placed, or you don’t have the relevant terrain
+feature, then nothing is placed. Any unit from the
+Forces of Order within 6" of a cursed tower or cursed
+bulwark suffers a -2 penalty to their Initiative.
+
+
+
+
+14
+
+=== PAGE 15 ===
+            KHORNE MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Daemons
+of Khorne. These may be used in addition to the magic weapons found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                                      TALISMANS
+AXE OF KHORNE                                   30 points    THE BLOODY SHACKLE                              15 points
+The wielder receives +1 Attack for each enemy model          One use only. The Bloody Shackle may be used at the
+he is in base contact with, to a maximum of +3 Attacks.      start of any phase. Until the end of that turn, the wearer
+                                                             gains the Regeneration (4+) special rule.
+BLADE OF BLOOD                                  25 points
+Attacks made with the Blade of Blood are resolved at         CRIMSON SOULSTONE                                 5 points
++1 Strength and may re-roll failed rolls To Wound.           The bearer regains 1 Wound lost earlier during the
+                                                             game each time they slay an enemy character in close
+FIRESTORM BLADE                                 25 points    combat.
+The Firestorm Blade gives the wielder the Flaming
+Attacks special rule and allows them to re-roll failed                ENCHANTED ITEMS
+rolls To Wound.
+                                                             BLOODSTONE                                      50 points
+HARVESTER OF SKULLS                             20 points
+                                                             One use only. Keep a tally of the number of models
+Bloodthirster or Bloodmaster only. This weapon makes
+                                                             slain by the bearer in close combat during the game. At
+the model's Killing Blow special rule take effect on a
+                                                             the start of any of your Magic phases, you may choose
+4+.
+                                                             to use the Bloodstone. When you do so, you may
+                                                             summon a unit of Bloodletters equal in size to the
+AR'GATH, THE KING OF BLADES                     15 points
+                                                             number of models slain by the bearer anywhere within
+The wielder of this weapon always automatically Hits         12", facing in a direction of your choice. This unit does
+enemy characters.                                            not have any upgrades, and do not award any Victory
+                                                             Points.
+BEHEMOTH'S BANE                                 15 points
+When attacking Monsters, the wielder of Behemoth's           MARK OF THE SLAYER                              30 points
+Bane may re-roll failed To Wound rolls and gains the
+                                                             The bearer and any unit they join may re-roll 1's To Hit
+Multiple Wounds (D3) special rule.                           in close combat. In addition, they may re-roll 1's To
+                                                             Wound in close combat during turns that they charge.
+DEATHDEALER                                     10 points
+Every time a model with this weapon causes an                MARK OF THE BLOODREAPER                         15 points
+unsaved Wound, the enemy model must pass a
+                                                             In each close combat phase that the bearer inflicts 3 or
+Toughness test or suffer an additional Wound with no
+                                                             more unsaved Wounds, they gain +D3 to their close
+saves allowed.                                               combat resolution.
+KHARTOTH THE BLOODHUNGER                         10 points   THE CRIMSON CROWN                               10 points
+If a model suffers an unsaved Wound against this
+                                                             For each To Hit roll of 6 they make in close combat,
+weapon, that model is subject to the Always Strikes
+                                                             the wearer gets to make an additional Attack. These
+Last special rule for the remainder of the close combat      additional attacks do not generate further attacks.
+phase.
+
+            MAGIC ARMOUR                                              MAGIC STANDARDS
+                                                             ICON OF ENDLESS WAR                             25 points
+ARMOUR OF KHORNE                                25 points
+                                                             The unit carrying this standard adds D3" to its charge
+Medium armour. Magic weapons carried by enemy
+                                                             move.
+models lose all their magical abilities whilst the bearer
+remains in contact with the Daemon.                          STANDARD OF ETERNAL WRATH                       25 points
+                                                             The unit carrying this standard gains the Hatred special
+ARMOUR OF SCORN                                 10 points
+                                                             rule.
+Light armour. The wearer gains a Magical Ward (6+).
+                                                             SKULL TOTEM                                     15 points
+                                                             The unit carrying this standard gain +1 to its
+                                                             Movement when they make March moves and do not
+                                                             need to test to be able to March due to nearby enemies.
+
+                                                                                                                    15
+
+=== PAGE 16 ===
+             NURGLE MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Daemons
+of Nurgle. These may be used in addition to the magic weapons found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                             ENCHANTED ITEMS
+BALESWORD                                       25 points   FLESH PEELER                                    30 points
+Attacks made with the Balesword have the Poisoned           The Flesh Peeler may be used at the start of your
+Attacks and Multiple Wounds (D3) special rules.             shooting phase as long as the wearer is not in close
+                                                            combat. When used, all enemy units within 12" take
+NURGLE'S NAIL                                   20 points   D6 Hits, even if engaged in close combat. Each Hit
+The wielder of this weapon will automatically Wound         automatically Wounds on a 5+ which Ignores Armour
+on the To Hit roll of a 5+. In addition, at the end of      Saves.
+each round of close combat, roll 2D6 for each enemy
+model that has suffered one or more unsaved Wounds          THE WITHERSTAVE                                 25 points
+from this weapon. If the result is exactly 7, that model    Enemy units in base contact with the bearer of this item
+is slain with no saves of any kind allowed.                 must re-roll 6's To Hit in close combat.
+
+THE VIRULENT BLADE                              15 points            MAGIC STANDARDS
+If the wielder of this weapon rolls a natural 5 or 6 on
+their To Wound roll, that Attack has the Multiple           STANDARD OF FECUNDITY                           25 points
+Wounds (D6) special rule.
+                                                            The unit carrying this standard gains the Regeneration
+PLAGUE FLAIL                                    10 points   (6+) special rule.
+This weapon gives the wielder the Mighty Blow (1)           STANDARD OF SEEPING DECAY                       25 points
+special rule. Any model that suffers one or more
+                                                            If any model in the unit carrying this standard rolls a
+unsaved Wounds from the Plague Flail must
+                                                            natural 6 To Hit in close combat, the target
+immediately pass a Toughness test or suffer another
+                                                            immediately suffers an additional automatic hit
+Wound with the Ignores Armour Saves special rule.
+                                                            resolved at Strength 4.
+BILEBLADE                                        5 points
+                                                            ICON OF ETERNAL VIRULENCE                       20 points
+Great Unclean One only. At the start of each of your
+                                                            Each unsaved Wound caused by the unit carrying this
+Magic phases, the bearer can choose to suffer one
+                                                            standard when rolling a natural 6 on the To Wound roll
+Wound with no saves allowed. If they do so, they gain
+                                                            add an extra point of Combat Resolution in the first
++1 Power Dice for the remainder of this Magic phase.
+                                                            round of close combat. In the second round of close
+                                                            combat it takes effect on To Wound rolls of 5+, and in
+              ARCANE ITEMS                                  the third round of close combat on To Wounds rolls of
+                                                            4+, and so on. The effect resets if the unit leaves
+DOOMSDAY BELL                                   35 points   combat.
+Relic. Bound Spell (Level 3, cast on 8+). The
+Doomsday Bell contains a summoning spell with a
+range of 18" that can target units of Plague Bearers,
+Nurglings or Plague Toads. The target unit immediately
+gains D6 Wounds worth of models.
+
+STAFF OF NURGLE                                 35 points
+Staff. Bound Spell. The Staff of Nurgle contains the
+Rancid Visitation spell from the Lore of Nurgle.
+
+TOME OF A THOUSAND POXES                        30 points
+Relic. The bearer of this item gains a +1 casting bonus.
+This bonus increases by +1 for each subsequent spell
+successfully cast by the bearer on the same target
+during the current Magic phase.
+
+
+
+
+16
+
+=== PAGE 17 ===
+       SLAANESH MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Daemons
+of Slaanesh. These may be used in addition to the magic weapons found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                               MAGIC STANDARDS
+ETHERBLADE                                       25 points    STANDARD OF BEGUILEMENT                          35 points
+The Etherblade gives the wielder the Ignores Armour           Any enemy unit in base contact with the unit carrying
+Saves special rule. In addition, enemy models                 this standard gains the Always Strikes Last special rule.
+Wounded by it must re-roll successful Magical Ward
+saves.                                                        BANNER OF ECSTASY                                25 points
+                                                              The unit carrying this standard gains the Stubborn
+LASH OF DESPAIR                                  25 points    special rule.
+The Lash of Despair uses the following profile:
+                                                              SIREN STANDARD                                   25 points
+Range:        Strength:       Special Rules:                  Any enemy unit charged by the unit carrying this
+ 12"           As user        Multiple Shots (D6),            standard can only choose Hold as a charge reaction.
+                              Quick Shot                      This standard has no effect on models with the
+                                                              Immunity (Psychology) special rule.
+TORMENT BLADE                                    10 points
+A model that suffers one or more unsaved wound from           STANDARD OF TWISTED GRACE                       25 points
+the Torment Blade must pass a Leadership test. If             The unit carrying this standard gains the Vanguard
+failed, they may not attack that close combat phase.          special rule, and automatically pass Dangerous Terrain
+                                                              tests, "Look Out Sir!" tests and characteristic tests (but
+          ENCHANTED ITEMS                                     not Leadership tests).
+
+ENRAPTURING CIRCLET                              40 points
+All enemy models in base contact with the bearer of
+this item suffer -1 to their Attacks. In addition, any unit
+in base contact with the bearer suffer -2 to any Flee
+rolls they make.
+
+THRENODY VOICEBOX                                35 points
+Any enemy unit in base contact with the bearer of this
+item is subject to the Always Strikes Last special rule.
+
+FALLACIOUS GIFT                                  20 points
+At the start of the game, after deployment, nominate
+one enemy Character on the table. That Character
+suffers a Strength 4 Hit at the end of each close combat
+phase in which they have made one or more Attacks.
+
+MASK OF SPITEFUL BEAUTY                          20 points
+Any enemy unit in base contact with the bearer of this
+item suffer -1 to their Leadership.
+
+GIRDLE OF THE REALM-RACER                        15 points
+Mounted model only. The wearer gains the Fly (10)
+and Strider special rules.
+
+
+
+
+                                                                                                                     17
+
+=== PAGE 18 ===
+       TZEENTCH MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Daemons
+of Tzeentch. These may be used in addition to the magic weapons found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                    WAND OF WHIMSY                                   30 points
+                                                            Staff. Whenever the bearer successfully casts or dispels
+STAFF OF CHANGE                                 25 points   a spell, roll a D6 – the Wand of Whimsy gains a charge
+                                                            token on a roll of 5+. The Wand of Whimsy grants the
+Any model that suffers one or more unsaved Wounds
+                                                            bearer a bonus to both Strength and Attacks equal to
+from the Staff of Change must immediately pass a
+                                                            the number of charge tokens for the remainder of the
+Toughness test or suffer an additional D6 Wounds with
+                                                            game.
+the Ignores Armour Saves special rule. If a multiple-
+Wound model loses its last Wound to the Staff of            THE ETERNAL SHROUD                               15 points
+Change, all enemy models within D6" immediately
+                                                            Relic. Once per turn, the wearer can add or subtract 1
+suffer a single Strength 5 hit.
+                                                            from any dice roll when channelling, casting, dispelling
+PYROFYRE STAVE                                  15 points   or rolling on the miscast table.
+The wielder of this weapon gains the Flaming Attacks        THE CHROMATIC TOME                               10 points
+special rule, and may re-roll any To Wound rolls of 1
+                                                            Relic. You can choose to re-roll the Winds of Magic
+when casting magic missiles. In addition, if a Wizard
+                                                            dice in your turn. However, if you do so, your opponent
+suffers one or more unsaved Wounds against this
+                                                            can also re-roll the Winds of Magic dice in their next
+weapon, they cannot channel Power or Dispel dice for
+                                                            turn if they wish. In either case, all of the Winds of
+the rest of the game.
+                                                            Magic dice must be re-rolled.
+BLADE OF FATE                                   10 points
+For every 6 rolled when rolling To Hit, the wielder may               ENCHANTED ITEMS
+re-roll a failed To Hit, To Wound or invulnerable save
+roll of their choosing this close combat phase.             BEACON OF MUTABILITY                             40 points
+                                                            All friendly Daemon of Tzeentch units within 6" of the
+WARPFIRE BLADE                                  10 points   bearer gain +1 To Wound in close combat.
+If the wielder of this weapon rolls a natural 6 To Hit,
+that Attack automatically Wounds with the Multiple                   MAGIC STANDARDS
+Wounds (2) and Flaming Attacks special rules.
+                                                            STANDARD OF CONJURATION                          35 points
+WARPTONGUE BLADE                                10 points
+                                                            Any spells cast by the unit carrying this standard are
+If the Warptongue Blade causes an unsaved Wound in
+                                                            resolved at +1 Strength.
+close combat, the target must pass a Leadership test or
+be removed as casualty, with no saves allowed.
+                                                            BANNER OF CHANGE                                 25 points
+                                                            Bound Spell (Level 2, cast on 7+). The Banner of
+                 TALISMANS                                  Change contains a direct damage aura spell that
+                                                            targets all enemy units in base contact. The target units
+DAEMONIC ROBES                                  25 points   suffer 2D6 Strength 3 Hits.
+The Daemon can never be wounded on better than a
+4+.                                                         ICON OF SORCERY                                  25 points
+                                                            The unit carrying this standard gains a +1 casting
+              ARCANE ITEMS                                  bonus.
+
+NINE-EYED TOME                                  30 points   STANDARD OF
+                                                            TRANSMOGRIFICATION                               10 points
+Relic. The bearer can re-roll one casting or dispel
+                                                            When a model with the Split special rule in the unit
+attempt each Magic phase.
+                                                            carrying this standard is slain, you may re-roll dice
+                                                            results of 1-3 to see if it turns into two Blue Horrors.
+
+
+
+
+18
+
+=== PAGE 19 ===
+                             CHARACTERS
+DAEMON PRINCE
+Profile                                          M     WS     BS      S    T     W      I     A     Ld      Points
+Daemon Prince                                    8      8      5      6    5     5      8     5      9       250
+
+TROOP TYPE: Monstrous Creature (Character, Daemon)
+
+BASE SIZE: 50x50
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Daemon Prince that is a Wizard uses one of the following Lores of Magic:
+  • Beasts
+  • Chaos
+  • Death
+  • Fire
+  • Heavens
+  • Metal
+  • Shadow
+A Daemon Prince who is a Daemon of Tzeentch, Nurgle or Slaanesh must use the Lore of Tzeentch, Nurgle, or
+Slaanesh, respectively.
+
+SPECIAL RULES: Daemonic
+   • Chaos Armour: Models with this rule cannot have their armour save reduced below a 6+ save from non-
+        magical Attacks.
+
+OPTIONS:
+  • May be upgraded to one of the following (unless they are a Daemon of Khorne):
+        - Level 1 Wizard                                                                               +35 points
+        - Level 2 Wizard                                                                               +70 points
+        - Level 3 Wizard                                                                              +105 points
+        - Level 4 Wizard                                                                              +140 points
+    •   May choose one of the following:
+        - Light armour                                                                                    +5 points
+        - Medium armour                                                                                  +15 points
+    •   May have the Fly (8) special rule                                                                +25 points
+    •   May be upgraded to one of the following:
+        - Daemon of Khorne                                                                               +15 points
+        - Daemon of Nurgle                                                                               +15 points
+        - Daemon of Slaanesh                                                                             +15 points
+        - Daemon of Tzeentch                                                                             +15 points
+    •   May take Daemonic Gifts and/or Magic Items up to a total of                                      100 points
+
+
+
+
+                                                                                                                19
+
+=== PAGE 20 ===
+                              CHARACTERS
+EXALTED DAEMON
+Profile                                           M     WS     BS      S   T     W      I     A    Ld     Points
+Exalted Daemon                                    6      7      5      5   5     4      7     4     8      170
+
+TROOP TYPE: Monstrous Infantry (Character, Daemon)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+MAGIC: An Exalted Daemon that is a Wizard uses one of the following Lores of Magic:
+  • Beasts
+  • Chaos
+  • Death
+  • Fire
+  • Heavens
+  • Metal
+  • Shadow
+An Exalted Daemon who is a Daemon of Tzeentch, Nurgle or Slaanesh must use the Lore of Tzeentch, Nurgle, or
+Slaanesh, respectively.
+
+SPECIAL RULES: Daemonic, Terror
+   • Chaos Armour: Models with this rule cannot have their armour save reduced below a 6+ save from non-
+         magical Attacks.
+
+OPTIONS:
+  • May be upgraded to one of the following (unless they are a Daemon of Khorne):
+         - Level 1 Wizard                                                                               +35 points
+         - Level 2 Wizard                                                                               +70 points
+     •   May choose one of the following:
+         - Light armour                                                                                  +5 points
+         - Medium armour                                                                                +15 points
+     •   May have the Fly (8) special rule                                                              +25 points
+     •   May be upgraded to one of the following:
+         - Daemon of Slaanesh                                                                            +5 points
+         - Daemon of Khorne                                                                             +15 points
+         - Daemon of Nurgle                                                                             +15 points
+         - Daemon of Tzeentch                                                                           +15 points
+     •   One Exalted Daemon may carry the Battle Standard                                               +25 points
+     •   May take Daemonic Gifts and/or Magic Items up to a total of                                     50 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+         Items they might have.
+
+
+
+
+20
+
+=== PAGE 21 ===
+                             CHARACTERS
+BLOODTHIRSTER
+Profile                                          M     WS     BS      S   T     W      I     A     Ld     Points
+Bloodthirster                                    8      9      5      6   6     6      8     6      9      375
+
+TROOP TYPE: Monster (Character, Daemon)
+
+BASE SIZE: 50x50, 100x100 or 100x150
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Khorne, Fly (8), Killing Blow, Magic Resistance (1)
+
+OPTIONS:
+  • May choose one of the following:
+        - Additional hand weapon                                                                        +10 points
+        - Great weapon                                                                                  +10 points
+    •   May choose one of the following:
+        - Light armour                                                                                   +6 points
+        - Medium armour                                                                                 +18 points
+    •   May take Daemonic Gifts and/or Magic Items up to a total of                                     100 points
+
+
+
+
+BLOODMASTER
+Profile                                          M     WS     BS      S   T     W      I     A     Ld     Points
+Bloodmaster                                      5      7      5      5   4     2      6     3      8      110
+
+TROOP TYPE: Infantry (Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Khorne, Killing Blow, Natural Armour (6+)
+
+OPTIONS:
+  • May take a great weapon                                                                              +5 points
+  • May take light armour                                                                                +3 points
+  • May be mounted on one of the following:
+        - Juggernaut                                                                                  +50 points
+        - Blood Throne                                                                               +150 points
+    •   One Bloodmaster may carry the Battle Standard                                                 +25 points
+    •   May take Daemonic Gifts and/or Magic Items up to a total of                                    50 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+        Items they might have.
+
+
+
+
+                                                                                                               21
+
+=== PAGE 22 ===
+                              CHARACTERS
+GREAT UNCLEAN ONE
+Profile                                           M     WS     BS      S   T    W      I     A     Ld     Points
+Great Unclean One                                 6      6      3      6   7    7      4     5      9      400
+
+TROOP TYPE: Monster (Character, Daemon)
+
+BASE SIZE: 50x50, 100x100 or 100x150
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Great Unclean One is a Level 1 Wizard who chooses spells from the Lore of Nurgle.
+
+SPECIAL RULES: Daemon of Nurgle
+
+OPTIONS:
+  • May be upgraded to one of the following:
+         - Level 2 Wizard                                                                             +35 points
+         - Level 3 Wizard                                                                             +70 points
+         - Level 4 Wizard                                                                            +105 points
+     •   May take an additional hand weapon                                                           +20 points
+     •   May take Daemonic Gifts and/or Magic Items up to a total of                                  100 points
+
+
+
+POXBRINGER
+Profile                                           M     WS     BS      S   T    W      I     A     Ld     Points
+Poxbringer                                        4      6      5      5   5    2      4     3      8      110
+
+TROOP TYPE: Infantry (Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Poxbringer who is a Wizard chooses spells from the Lore of Nurgle.
+
+SPECIAL RULES: Daemon of Nurgle
+
+OPTIONS:
+  • May be upgraded to one of the following:
+         - Level 1 Wizard                                                                               +35 points
+         - Level 2 Wizard                                                                               +70 points
+     •   May be mounted on one of the following:
+         - Palanquin                                                                                    +30 points
+         - Plague Toad                                                                                  +35 points
+         - Rot Fly                                                                                      +45 points
+     •   One Poxbringer may carry the Battle Standard                                                   +25 points
+     •   May take Daemonic Gifts and/or Magic Items up to a total of                                     50 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+         Items they might have.
+22
+
+=== PAGE 23 ===
+                              CHARACTERS
+SLOPPITY BILEPIPER
+Profile                                             M     WS      BS      S      T     W       I     A      Ld    Points
+Sloppity Bilepiper                                  4      4       4      4      5     2       4     2       8     95
+
+TROOP TYPE: Infantry (Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Nurgle
+   • Jolly Gutpipes: At the start of each close combat phase the Sloppity Bilepiper can play one of the following
+        tunes which affects the unit they are with. The effect of that tune lasts until the end of that phase. A unit can
+        only benefit from one tune once per phase.
+        - A Stabbing We Will Go!: All models in the unit may re-roll failed rolls To Wound.
+        - Early One Evening My Pustule Was Seeping: All models in the unit gain the Multiple Wounds (2)
+            special rule.
+        - My Love Is Like a Ripe, Ripe Fart: All enemy units in base contact with the Sloppity Bilepiper suffer -1
+            To Hit.
+
+OPTIONS:
+  • May take Daemonic Gifts and/or Magic Items up to a total of                                                  50 points
+
+
+
+
+SPOILPOX SCRIVENER
+Profile                                             M     WS      BS      S      T     W       I     A      Ld    Points
+Spoilpox Scrivener                                  4      4       4      4      5     2       4     2       8     95
+
+TROOP TYPE: Infantry (Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Nurgle
+   • Keep Counting, I'm Watching You: At the start of each close combat phase the Spoilpox Scrivener can use
+        one of the following counts which affects the unit they are with. The effect of each count lasts until the end of
+        that phase. A unit can only benefit from one count once per phase.
+        - Tally of Blows: All models in the unit gain +1 Attack.
+        - Studied Lacerations: All models in the unit gain the Armour Piercing (1) special rule.
+        - Recorded Stamina: Enemies must re-roll To Wound rolls of 6 against all models in the unit.
+
+OPTIONS:
+  • May take Daemonic Gifts and/or Magic Items up to a total of                                                  50 points
+
+
+
+
+                                                                                                                       23
+
+=== PAGE 24 ===
+                              CHARACTERS
+KEEPER OF SECRETS
+Profile                                           M     WS     BS      S   T    W      I       A   Ld     Points
+Keeper of Secrets                                 10     8      5      6   6    6      9       6    9      400
+
+TROOP TYPE: Monster (Character, Daemon)
+
+BASE SIZE: 50x50, 100x100 or 100x150
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Keeper of Secrets is a Level 1 Wizard who chooses spells from the Lore of Slaanesh.
+
+SPECIAL RULES: Daemon of Slaanesh
+
+OPTIONS:
+  • May be upgraded to one of the following:
+         - Level 2 Wizard                                                                             +35 points
+         - Level 3 Wizard                                                                             +70 points
+         - Level 4 Wizard                                                                            +105 points
+     •   May take a buckler                                                                           +10 points
+     •   May take Daemonic Gifts and/or Magic Items up to a total of                                  100 points
+
+
+
+VICELEADER
+Profile                                           M     WS     BS      S   T    W      I       A   Ld     Points
+Viceleader                                        6      7      6      4   3    2      7       4    8      95
+
+TROOP TYPE: Infantry (Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Viceleader who is a Wizard chooses spells from the Lore of Slaanesh.
+
+SPECIAL RULES: Daemon of Slaanesh
+
+OPTIONS:
+  • May be upgraded to one of the following:
+         - Level 1 Wizard                                                                               +35 points
+         - Level 2 Wizard                                                                               +70 points
+     •   May be mounted on one of the following:
+         - Steed of Slaanesh                                                                          +25 points
+         - Serpent of Slaanesh                                                                        +40 points
+         - Exalted Chariot (replacing one of the crew)                                               +190 points
+     •   One Viceleader may carry the Battle Standard                                                 +25 points
+     •   May take Daemonic Gifts and/or Magic Items up to a total of                                   50 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+         Items they might have.
+24
+
+=== PAGE 25 ===
+                              CHARACTERS
+INFERNAL ENRAPTURESS
+Profile                                           M     WS      BS       S   T   W      I     A     Ld    Points
+Infernal Enrapturess                              6      6       6       4   3   2      6     3      8     135
+
+TROOP TYPE: Infantry (Character, Daemon)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Slaanesh
+   • Discordant Disruption: All enemy Wizards within 18" of an Infernal Enrapturess whose casting roll contains
+        any double suffers a Strength 4 Hit for each double rolled.
+    •   Harmonic Alignment: All friendly Daemons of Slaanesh within 6" of an Infernal Enrapturess may re-roll
+        failed Magical Ward saves.
+    •   Versatile Instrument: During the Shooting phase, the Infernal Enrapturess can play either Cacophonous
+        Melody or Euphonic Blast.
+        - Cacophonous Melody: Cacophonous Melody uses the following profile:
+
+                Range:    Strength:      Special Rules:
+                 18"          4          Multiple Shots (2D6)
+        -    Euphonic Blast: Euphonic Blast has the following profile:
+
+                Range:    Strength:      Special Rules:
+                 24"          6          Multiple Wounds (D3)
+
+OPTIONS:
+  • May take Daemonic Gifts and/or Magic Items up to a total of                                          50 points
+
+
+
+
+                                                                                                                25
+
+=== PAGE 26 ===
+                              CHARACTERS
+LORD OF CHANGE
+Profile                                           M     WS     BS      S    T     W      I     A     Ld     Points
+Lord of Change                                    8      6      5      6    6     6      6     5      9      400
+
+TROOP TYPE: Monster (Character, Daemon)
+
+BASE SIZE: 50x50, 100x100 or 100x150
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Lord of Change is a Level 2 Wizard who chooses spells from the Lore of Tzeentch.
+
+SPECIAL RULES: Daemon of Tzeentch, Fly (8)
+
+OPTIONS:
+  • May be upgraded to one of the following:
+         - Level 3 Wizard                                                                                 +35 points
+         - Level 4 Wizard                                                                                 +70 points
+     •   May take Daemonic Gifts and/or Magic Items up to a total of                                      100 points
+
+
+
+
+GAUNT SUMMONER
+Profile                                           M     WS     BS      S    T     W      I     A     Ld     Points
+Gaunt Summoner                                    4      3      4      4    4     3      3     2      8      240
+
+TROOP TYPE: Infantry (Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Gaunt Summoner is a Level 3 Wizard who chooses spells from the Lore of Tzeentch. In addition, they
+know the following spell:
+   • Summon Daemons: Level 3, cast on 8+. Summon Daemons is a summoning spell with a range of 18" that can
+        target units of Pink Horrors, Brimstone Horrors, Screamers or Flamers. The target unit immediately gains D6
+        Wounds worth of models.
+
+SPECIAL RULES: Daemon of Tzeentch
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                   +35 points
+  • May be mounted on a Disc of Tzeentch                                                                  +25 points
+  • May take Daemonic Gifts and/or Magic Items up to a total of                                           100 points
+
+
+
+
+26
+
+=== PAGE 27 ===
+                             CHARACTERS
+CHANGECASTER
+Profile                                          M     WS     BS      S   T     W      I     A     Ld     Points
+Changecaster                                     4      3      4      4   4     2      3     2      8      110
+
+TROOP TYPE: Infantry (Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Changecaster is a Level 1 Wizard who chooses spells from the Lore of Tzeentch.
+
+SPECIAL RULES: Daemon of Tzeentch
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                 +35 points
+  • May be mounted on one of the following:
+        - Disc of Tzeentch                                                                              +25 points
+        - Burning Chariot (replacing one of the crew)                                                   +70 points
+    •   One Changecaster may carry the Battle Standard                                                  +25 points
+    •   May take Daemonic Gifts and/or Magic Items up to a total of                                      50 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+        Items they might have.
+
+
+
+
+                                                                                                               27
+
+=== PAGE 28 ===
+             CHARACTER MOUNTS
+JUGGERNAUT
+Profile                                         M     WS     BS     S     T     W      I     A     Ld    Points
+Juggernaut                                      7      4      0     4     4     3      2     3      7
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Daemon of Khorne, Natural Armour (6+)
+
+
+
+BLOOD THRONE
+Profile                                         M     WS     BS     S     T     W      I     A     Ld    Points
+Blood Throne                                    6      5      -     5     5     4      2     3      -
+Bloodletter                                     -      5      3     4     -     -      4     1      7
+
+TROOP TYPE: Chariot (Armour Save 4+)
+
+CREW: 2 Bloodletters (Daemon)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Hand weapon, scythes
+
+SPECIAL RULES: Daemon of Khorne, Killing Blow (Bloodletter only), Natural Armour (6+)
+   • Gorefeast: If this chariot's Impact Hits cause unsaved Wounds, immediately roll a D6 for each Wound caused.
+         For each score of 4+, the chariot regains a single Wound lost earlier in the game.
+     •   Totem of Endless Bloodletting: Any Daemon of Khorne unit within 6" of a Bloodmaster on a Blood Throne
+         gain the Frenzy special rule.
+
+
+
+
+28
+
+=== PAGE 29 ===
+              CHARACTER MOUNTS
+PALANQUIN OF NURGLE
+Profile                                         M     WS     BS     S     T     W   I   A   Ld   Points
+Palanquin of Nurgle                             4      2      2     2     -     -   3   8    7
+
+TROOP TYPE: Infantry (Daemon)
+
+BASE SIZE: 50x50
+
+SPECIAL RULES: Daemon of Nurgle, Inspiring Presence (6)
+
+NOTES:
+  • A Palanquin of Nurgle has a Line of Sight Value of 2 and Unit Strength 3.
+
+
+
+PLAGUE TOAD
+Profile                                         M     WS     BS     S     T     W   I   A   Ld   Points
+Plague Toad                                     6      3      0     4     4     3   1   3    7
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x50
+
+SPECIAL RULES: Daemon of Nurgle
+
+
+
+ROT FLY
+Profile                                         M     WS     BS     S     T     W   I   A   Ld   Points
+Rot Fly                                         1      3      0     4     5     3   2   3    7
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x75
+
+SPECIAL RULES: Daemon of Nurgle, Fly (6)
+
+
+
+
+                                                                                                     29
+
+=== PAGE 30 ===
+            CHARACTER MOUNTS
+STEED OF SLAANESH
+Profile                                  M    WS      BS   S   T   W   I   A   Ld   Points
+Steed of Slaanesh                        10    3       0   3   3   1   5   1    7
+
+TROOP TYPE: War Beast (Daemon)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Daemon of Slaanesh, Poisoned Attacks
+
+
+
+SERPENT OF SLAANESH
+Profile                                  M    WS      BS   S   T   W   I   A   Ld   Points
+Serpent of Slaanesh                      10    4       0   4   4   3   5   3    7
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Daemon of Slaanesh, Poisoned Attacks
+
+
+
+DISC OF TZEENTCH
+Profile                                  M    WS      BS   S   T   W   I   A   Ld   Points
+Disc of Tzeentch                         0     3       0   4   4   1   4   2    7
+
+TROOP TYPE: War Beast (Daemon)
+
+BASE SIZE: 40x40 or 50x50
+
+SPECIAL RULES: Daemon of Tzeentch, Fly (9)
+
+
+
+
+30
+
+=== PAGE 31 ===
+                              CORE UNITS
+CHAOS FURIES
+Profile                                        M   WS   BS   S   T   W   I   A    Ld    Points
+Chaos Fury                                     4    3    0   3   3   1   4   2     6     14
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemonic, Expendable, Fly (10)
+
+OPTIONS:
+  • May be Summoned from Beyond                                                  +2 points/model
+  • May be upgraded to one of the following:
+       -     Daemon of Slaanesh                                                  +1 points/model
+       -     Daemon of Khorne                                                    +2 points/model
+       -     Daemon of Nurgle                                                    +2 points/model
+       -     Daemon of Tzeentch                                                  +2 points/model
+
+
+
+
+IMP SWARMS
+Profile                                        M   WS   BS   S   T   W   I   A    Ld    Points
+Imp Swarm                                      4    3    0   2   2   6   3   6     5     35
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Swarm (Daemon)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemonic, Fly (5)
+
+OPTIONS:
+  • May be Summoned from Beyond                                                  +5 points/model
+  • May be upgraded to one of the following:
+       -     Daemon of Slaanesh                                                  +3 points/model
+       -     Daemon of Khorne                                                    +6 points/model
+       -     Daemon of Nurgle                                                    +6 points/model
+       -     Daemon of Tzeentch                                                  +6 points/model
+
+
+
+
+                                                                                             31
+
+=== PAGE 32 ===
+                                 CORE UNITS
+BLOODLETTERS
+Profile                                           M   WS   BS   S   T   W     I   A    Ld    Points
+Bloodletter                                       5    5    3   4   3   1     4   1     7     13
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Khorne, Killing Blow, Natural Armour (6+)
+
+OPTIONS:
+  • May take great weapons                                                            +2 points/model
+  • May be Summoned from Beyond                                                       +2 points/model
+  • May upgrade one Bloodletter to a Leader                                                 +5 points
+  • May upgrade one Bloodletter to a Musician                                               +5 points
+  • May upgrade one Bloodletter to a Standard Bearer                                       +10 points
+        -     May take a Magic Standard worth up to                                         50 points
+
+
+
+
+FLESH HOUNDS
+Profile                                           M   WS   BS   S   T   W     I   A    Ld    Points
+Flesh Hound                                       8    4    0   4   4   1     4   2     7     21
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: War Beast (Daemon)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Daemon of Khorne, Magic Resistance (2), Natural Armour (6+),
+
+OPTIONS:
+  • May be Summoned from Beyond                                                       +3 points/model
+  • May upgrade one Flesh Hound to a Leader                                                 +5 points
+
+
+
+
+32
+
+=== PAGE 33 ===
+                                  CORE UNITS
+PLAGUEBEARERS
+Profile                                            M   WS   BS   S   T   W   I   A    Ld    Points
+Plaguebearer                                       4    4    3   4   4   1   2   1     7     13
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Nurgle
+
+OPTIONS:
+  • May be Summoned from Beyond                                                      +2 points/model
+  • May upgrade one Plaguebearer to a Leader                                               +5 points
+  • May upgrade one Plaguebearer to a Musician                                             +5 points
+  • May upgrade one Plaguebearer to a Standard Bearer                                     +10 points
+        -      May take a Magic Standard worth up to                                       50 points
+
+
+
+
+PLAGUE TOADS
+Profile                                            M   WS   BS   S   T   W   I   A    Ld    Points
+Plague Toad                                        6    3    0   4   4   3   1   3     7     31
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x50
+
+SPECIAL RULES: Daemon of Nurgle, Marsh Strider
+
+OPTIONS:
+  • May be Summoned from Beyond                                                      +4 points/model
+
+
+
+
+                                                                                                 33
+
+=== PAGE 34 ===
+                              CORE UNITS
+NURGLINGS
+Profile                                          M   WS   BS   S   T   W   I   A    Ld    Points
+Nurglings                                        4    2    2   2   2   6   3   6     7     50
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Swarm (Daemon)
+
+BASE SIZE: 40x40
+
+SPECIAL RULES: Daemon of Nurgle
+
+OPTIONS:
+  • May be Summoned from Beyond                                                    +5 points/model
+
+NOTES:
+  • Nurglings have a Line of Sight value of 1.
+
+
+
+
+34
+
+=== PAGE 35 ===
+                                CORE UNITS
+DAEMONETTES
+Profile                                          M   WS   BS   S    T     W     I     A      Ld   Points
+Daemonette                                       6    5    4   3    3     1     5     2       7    12
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+SPECIAL RULES: Daemon of Slaanesh
+
+OPTIONS:
+  • May be Summoned from Beyond                                                           +2 points/model
+  • May upgrade one Daemonette to a Leader                                                      +5 points
+  • May upgrade one Daemonette to a Musician                                                    +5 points
+  • May upgrade one Daemonette to a Standard Bearer                                            +10 points
+        -    May take a Magic Standard worth up to                                              50 points
+
+
+
+
+SEEKERS
+Profile                                         M    WS   BS   S    T     W     I     A      Ld   Points
+Daemonette                                       6    5    4   3    3     1     5     2       7    20
+Steed of Slaanesh                               10    3    0   3    3     1     5     1       7
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Daemon)
+
+MOUNT: Steed of Slaanesh (Daemon)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Daemon of Slaanesh, Fast Cavalry, Poisoned Attacks (Steed of Slaanesh only)
+
+OPTIONS:
+  • May be Summoned from Beyond                                                           +3 points/model
+  • May upgrade one Seeker to a Leader                                                          +5 points
+  • May upgrade one Seeker to a Musician                                                        +5 points
+  • May upgrade one Seeker to a Standard Bearer                                                +10 points
+        -    May take a Magic Standard worth up to                                              50 points
+
+
+
+
+                                                                                                      35
+
+=== PAGE 36 ===
+                                  CORE UNITS
+PINK HORRORS
+Profile                                              M      WS      BS     S      T      W      I      A      Ld    Points
+Pink Horror                                          4       3       3     3      3      1      3      1       7     13
+Blue Horror                                          4       3       3     2      3      1      3      1       7
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Lesser Flames of Tzeentch
+  • Lesser Flames of Tzeentch: Lesser Flames of Tzeentch have the following profile:
+              Range:     Strength:       Special Rules:
+              12/18"         3           Flaming Attacks, Multiple Shots (2), Quick Shot
+
+MAGIC: A unit of Pink Horror is a Level 1 Wizard that knows the spell Blue Fire of Tzeentch from the Lore of
+Tzeentch.
+
+SPECIAL RULES: Daemon of Tzeentch
+   • Split: When a Pink Horror is slain in close combat (not removed as a result of Daemonic Instability). Roll a
+         D6; on the result of 1-3, the Pink Horror inflicts an automatic Strength 3 on the unit that inflicted the Wound,
+         distributed as a missile attack. On the roll of a 4-6, the Pink Horror will split into two Blue Horrors instead;
+         replace the slain Pink Horror with two Blue Horror models at the back of the unit. If you do not have access to
+         enough Blue Horrors, treat the result as having rolled a 1-3 instead. When resolving attacks against a unit with
+         both Pink and Blue Horrors present, the Blue Horrors are targeted and removed as casualties first.
+     •   Whirling Destroyers: The unit receives an additional +1 casting bonus for every 5 five Pink Horrors in the
+         unit, to a maximum of +3. If the unit has 15+ Pink Horrors, it counts as a Level 2 Wizard and gains access to
+         the Pink Fire of Tzeentch spell from the Lore of Tzeentch. Each time the unit casts a spell (or is targeted by a
+         special rule that affects a Wizard), you must nominate one Pink Horror as the caster for the purposes of line of
+         sight, range, etc. In the event of a Pink Horror unit rolling a miscast, do not roll on the Miscast table. Instead,
+         the unit suffers D3 Wounds with no saves of any kind allowed.
+
+OPTIONS:
+  • May be Summoned from Beyond                                                                             +2 points/model
+  • May upgrade one Pink Horror to a Leader                                                                       +5 points
+  • May upgrade one Pink Horror to a Musician                                                                     +5 points
+  • May upgrade one Pink Horror to a Standard Bearer                                                             +10 points
+         -     May take a Magic Standard worth up to                                                              50 points
+
+
+
+
+36
+
+=== PAGE 37 ===
+                                 CORE UNITS
+SCREAMERS
+Profile                                            M     WS     BS      S      T     W      I      A     Ld    Points
+Screamer                                           1      3      0      4      4     2      4      2      7     32
+
+UNIT SIZE: 3-9
+
+BASE SIZE: 40x40 or 40x60
+
+TROOP TYPE: War Beast (Daemon)
+
+SPECIAL RULES: Daemon of Tzeentch, Fly (9), Multiple Wounds (2)
+   • Slashing Attack: If a unit of Screamers moves over one or more unengaged enemy units in the Remaining
+        Moves sub-phase, each of those units suffer one Strength 4 Hit per Screamer, distributed as shooting attacks.
+
+OPTIONS:
+  • May be Summoned from Beyond                                                                        +4 points/model
+
+
+
+
+BRIMSTONE HORRORS
+Profile                                            M     WS     BS      S      T     W      I      A     Ld    Points
+Brimstone Horrors                                  4      2      3      2      2     2      3      2      7     10
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Lesser Flames of Tzeentch
+  • Lesser Flames of Tzeentch: Lesser Flames of Tzeentch have the following profile:
+           Range:       Strength:      Special Rules:
+           12/18"           3          Flaming Attacks, Multiple Shots (2), Quick Shot
+
+SPECIAL RULES: Daemon of Tzeentch, Flaming Attacks
+
+OPTIONS:
+  • May be Summoned from Beyond                                                                        +2 points/model
+
+NOTES:
+  • Brimstone Horrors have a Line of Sight value of 0.
+
+
+
+
+                                                                                                                    37
+
+=== PAGE 38 ===
+                            SPECIAL UNITS
+BRUTES
+Profile                                              M   WS   BS   S   T   W   I   A    Ld     Points
+Brute                                                6    4    0   5   4   3   5   3     7      40
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Daemon)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemonic
+
+OPTIONS:
+  • May choose one of the following:
+          - Additional hand weapons                                                    +3 points/model
+          - Great weapons                                                              +6 points/model
+     •    May be upgraded to one of the following:
+          - Daemon of Slaanesh                                                         +3 points/model
+          - Daemon of Khorne                                                           +6 points/model
+          - Daemon of Nurgle                                                           +6 points/model
+          - Daemon of Tzeentch                                                         +6 points/model
+
+
+
+
+BLOODCRUSHERS
+Profile                                              M   WS   BS   S   T   W   I   A    Ld     Points
+Bloodletter                                          5    5    3   4   3   1   4   1     7      55
+Juggernaut                                           7    4    0   4   4   3   2   3     7
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Monstrous Cavalry (Daemon)
+
+MOUNT: Juggernaut (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Khorne, Killing Blow, Natural Armour (5+)
+
+OPTIONS:
+  • May upgrade one Bloodcrusher to a Leader                                                  +5 points
+  • May upgrade one Bloodcrusher to a Musician                                                +5 points
+  • May upgrade one Bloodcrusher to a Standard Bearer                                        +10 points
+          -   May take a Magic Standard worth up to                                           50 points
+
+
+
+
+38
+
+=== PAGE 39 ===
+                       SPECIAL UNITS
+BLOOD CHARIOT
+Profile                                     M    WS    BS     S    T    W      I    A   Ld     Points
+Blood Chariot                               6     -     -     5    5    5      -    -    -      145
+Bloodletter                                 -     5     3     4    -    -      4    1    7
+Juggernaut                                  -     4     0     4    -    -      2    3    7
+
+TROOP TYPE: Chariot (Armour Save 4+)
+
+CREW: 2 Bloodletters (Daemon)
+
+DRAWN BY: 1 Juggernaut (Daemon)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Hand weapon, scythes
+
+SPECIAL RULES: Daemon of Khorne, Killing Blow (Bloodletter only), Natural Armour (5+)
+
+OPTIONS:
+  • May be upgraded to a Standard Bearer                                                     +10 points
+
+
+
+
+BLOODBEASTS
+Profile                                     M    WS    BS     S    T    W      I    A   Ld     Points
+Bloodbeast                                  7     4     0     5    4    3      4    4    7      55
+
+UNIT SIZE: 1-3
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Daemon of Khorne, Natural Armour (6+)
+
+
+
+
+                                                                                                    39
+
+=== PAGE 40 ===
+                            SPECIAL UNITS
+POX RIDERS
+Profile                                            M   WS   BS   S   T   W   I   A   Ld     Points
+Plaguebearer                                       4    4    3   4   4   1   2   1    7      35
+Plague Toad                                        6    3    0   4   4   3   1   3    7
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Monstrous Cavalry (Daemon)
+
+MOUNT: Plague Toad (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Nurgle, Marsh Strider
+
+OPTIONS:
+  • May upgrade one Pox Rider to a Leader                                                  +5 points
+  • May upgrade one Pox Rider to a Musician                                                +5 points
+  • May upgrade one Pox Rider to a Standard Bearer                                        +10 points
+        -      May take a Magic Standard worth up to                                       50 points
+
+
+
+
+40
+
+=== PAGE 41 ===
+                             SPECIAL UNITS
+BEASTS OF NURGLE
+Profile                                           M    WS     BS      S     T     W      I     A     Ld     Points
+Beast of Nurgle                                   6     3      0      4     5     3      2     *      7      55
+
+UNIT SIZE: 1-3
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Daemon of Nurgle, Random Attacks (D6+1), Regeneration (6+)
+   • Attention Seeker: Beasts of Nurgle can issue and accept challenges as if they were Characters.
+   • Slime Trail: Enemy units do not receive combat result bonuses for attacking the flank or rear of models with
+        this special rule.
+
+
+
+
+PLAGUE CHARIOT
+Profile                                           M    WS     BS      S     T     W      I     A     Ld     Points
+Plague Chariot                                    5     -      -      5     5     5      -     -      -      130
+Plaguebearer                                      -     4      3      4     -     -      2     1      7
+Beast of Nurgle                                   -     3      0      4     -     -      2     *      7
+
+TROOP TYPE: Chariot (Armour Save 4+)
+
+CREW: 2 Plaguebearer (Daemon)
+
+DRAWN BY: 1 Beast of Nurgle (Daemon)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Nurgle, Random Attacks (D6+1) (Beast of Nurgle only), Regeneration (6+),
+Slime Trail (see Beast of Nurgle)
+
+OPTIONS:
+  • May be upgraded to a Standard Bearer                                                                  +10 points
+
+
+
+
+                                                                                                                 41
+
+=== PAGE 42 ===
+                         SPECIAL UNITS
+PLEASURESEEKERS
+Profile                                        M    WS    BS   S    T    W       I   A   Ld     Points
+Daemonette                                      6    5     4   3    3    1       5   2    7      60
+Serpent of Slaanesh                            10    4     0   4    4    3       5   3    7
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Monstrous Cavalry (Daemon)
+
+MOUNT: Serpent of Slaanesh (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Slaanesh, Poisoned Attacks (Serpent of Slaanesh only)
+
+OPTIONS:
+  • May upgrade one Pleasureseeker to a Leader                                                 +5 points
+  • May upgrade one Pleasureseeker to a Musician                                               +5 points
+  • May upgrade one Pleasureseeker to a Standard Bearer                                       +10 points
+        -   May take a Magic Standard worth up to                                              50 points
+
+
+
+
+SEEKER CHARIOT
+Profile                                         M   WS    BS   S    T    W       I   A   Ld     Points
+Seeker Chariot                                  9    -     -   4    4    4       -   -    -      80
+Daemonette                                      -    5     4   3    -    -       5   2    7
+Alluress                                        -    5     4   3    -    -       5   3    7
+Steed of Slaanesh                               -    3     0   3    -    -       5   1    -
+
+TROOP TYPE: Chariot (Armour Save 6+)
+
+CREW: 1 Daemonette & 1 Alluress (Daemon)
+
+DRAWN BY: 2 Steeds of Slaanesh (Daemon)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Scythes
+
+SPECIAL RULES: Daemon of Slaanesh, Poisoned Attacks (Steed of Slaanesh only)
+
+
+
+
+42
+
+=== PAGE 43 ===
+                             SPECIAL UNITS
+FIENDS
+Profile                                              M     WS      BS        S   T   W     I      A     Ld    Points
+Fiend                                                10     4       0        4   4   3     6      3      7     55
+
+UNIT SIZE: 1-3
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Daemon of Slaanesh
+   • Soporific Musk: Units in base contact with one or more Fiends of Slaanesh suffer a -1 penalty to both Weapon
+          Skill and Initiative. This has no effect on Daemons of Slaanesh.
+
+OPTIONS:
+  • May upgrade one Fiend to a Leader                                                                        +5 points
+
+
+
+
+FLAMERS
+Profile                                              M     WS      BS        S   T   W     I      A     Ld    Points
+Flamer                                               6      2       4        4   4   2     4      2      7     32
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Infantry (Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Flames of Tzeentch
+  • Flames of Tzeentch: Flames of Tzeentch have the following profile:
+             Range:       Strength:      Special Rules:
+             12/18"           4          Flaming Attacks, Multiple Shots (D6), Quick Shot, Rapid Fire
+
+SPECIAL RULES: Daemon of Tzeentch, Flaming Attacks, Skirmishers, Strider
+
+OPTIONS:
+  • May upgrade one Flamer to a Leader                                                                       +5 points
+
+
+
+
+                                                                                                                   43
+
+=== PAGE 44 ===
+                            SPECIAL UNITS
+EXALTED FLAMER
+Profile                                              M     WS      BS     S      T     W     I      A     Ld    Points
+Exalted Flamer                                       6      4       4     4      4     3     4      3      7     70
+
+TROOP TYPE: Monstrous Infantry (Daemon)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Tzeentch, Flaming Attacks, Strider
+   • Exalted Fire of Tzeentch: During the Shooting phase, the Exalted Flamer can shoot either Pink Fire or Blue
+        Fire below. If a misfire is rolled when resolving Pink Fire or Blue Fire, the Exalted Flamer suffers D6 Strength
+        D6 hits with the Flaming Attacks special rule.
+        - Blue Fire: Blue Fire is an organ gun with the following profile:
+
+                 Range:     Strength:      Special Rules:
+                 12/18"       D3+3         Cumbersome, Flaming Attacks, Multiple Shots (Artillery Dice + D6), Rapid
+                                           Fire
+        -    Pink Fire: Pink Fire is a fire thrower that uses the following profile:
+
+                 Range:     Strength:      Special Rules:
+                  n/a          D6          Cumbersome , Flaming Attacks
+
+
+
+
+FIREWYRMS
+Profile                                              M     WS      BS     S      T     W     I      A     Ld    Points
+Firewyrm                                             *      3       4     4      4     3     4      *      7     55
+
+UNIT SIZE: 1-3
+
+TROOP TYPE: Monstrous Beast (Daemon)
+
+BASE SIZE: 50x50 or 50x75
+
+EQUIPMENT: Exalted Flames of Tzeentch
+  • Exalted Flames of Tzeentch: Exalted Flames of Tzeentch have the following profile:
+            Range:        Strength:      Special Rules:
+            16/24"            4          Flaming Attacks, Multiple Shots (2D6), Quick Shot, Rapid Fire
+
+SPECIAL RULES: Daemon of Tzeentch, Random Movement (3D6), Random Attacks (D6)
+
+
+
+
+44
+
+=== PAGE 45 ===
+                                    RARE UNITS
+SOUL GRINDER
+Profile                                              M      WS      BS     S      T      W      I      A     Ld     Points
+Soul Grinder                                         8       4       4     6      7      6      3      5      7      275
+
+TROOP TYPE: Monster (Daemon)
+
+BASE SIZE: 150x100
+
+EQUIPMENT: Hand weapon, harvester cannon
+
+SPECIAL RULES: Daemonic, Natural Armour (4+)
+   • Caught by the Iron Claw: Immediately before the Soulgrinder makes its Attacks, nominate one model in base
+         contact with the Soulgrinder. That model must pass an Initiative test. If failed, all other attacks the Soulgrinder
+         makes against that model this turn hit automatically.
+    •    Harvester Cannon: This allows the Soulgrinder to fire grapeshot (see Cannons in the Warhammer Rulebook).
+         If a misfire is rolled on the artillery dice, the Soulgrinder suffers a Wound with no saves allowed instead of
+         rolling on the chart.
+
+UPGRADES:
+  • Baleful Torrent: This follows the rules for fire throwers. If a misfire is rolled on the artillery dice, the
+         Soulgrinder suffers a wound with no saves allowed instead of rolling on the chart.
+    •    Daemonbone Claw: If a Soulgrinder has a Daemonbone Claw it can exchange all of its Attacks for a single
+         special Attack – this is declared after the Caught by the Iron Claw rules is resolved. This Attack is resolved at
+         Strength 10 and has the Multiple Wounds (D6) special rule.
+    •    Phlegm Bombardment: Phlegm Bombardment is a stone thrower with the profile below. If a misfire is rolled
+         on the artillery dice, the Soulgrinder suffers a Wound with no saves allowed instead of rolling on the chart.
+
+           Range:    Strength:      Special Rules:
+           12-36"        3          Cumbersome
+    •    Warp Gaze: Warp Gaze follows the rules for bolt throwers.
+
+OPTIONS:
+  • May be upgraded to one of the following:
+         - Daemon of Slaanesh                                                                                      +5 points
+         - Daemon of Khorne                                                                                       +15 points
+         - Daemon of Nurgle                                                                                       +15 points
+         - Daemon of Tzeentch                                                                                     +15 points
+    •    May take a Daemonbone Claw                                                                               +25 points
+    •    May replace the Harvester Cannon with one of the following:
+         - Warp Gaze                                                                                              +15 points
+         - Baleful Torrent                                                                                        +25 points
+         - Phlegm Bombardment                                                                                     +25 points
+
+
+
+
+                                                                                                                         45
+
+=== PAGE 46 ===
+                                   RARE UNITS
+SKULL CANNON
+Profile                                              M     WS     BS      S      T     W      I   A   Ld   Points
+Skull Cannon                                         6      5      -      5      5     4      2   3    -    240
+Bloodletter                                          -      5      3      4      -     -      4   1    7
+
+TROOP TYPE: Chariot (Armour Save 4+)
+
+CREW: 2 Bloodletters (Daemon)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Hand weapon, scythes, skull cannon
+
+SPECIAL RULES: Daemon of Khorne, Killing Blow (Bloodletter only), Natural Armour (6+)
+   • Gorefeast: If this chariot's Impact Hits cause unsaved Wounds, immediately roll a D6 for each Wound caused.
+         For each score of 4+, the chariot regains a single Wound lost earlier in the game.
+     •   Skull Cannon: Skull cannons are cannons with the following profile:
+
+            Range:       Strength:       Special Rules:
+            12-48"          10           Cumbersome, Flaming Attacks, Multiple Wounds (D6/D3)
+
+
+
+
+46
+
+=== PAGE 47 ===
+                                   RARE UNITS
+PLAGUE DRONES
+Profile                                            M     WS      BS   S   T   W   I   A    Ld    Points
+Plaguebearer                                       4      4       3   4   4   1   2   1     7     50
+Rot Fly                                            1      3       0   4   5   3   2   3     7
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Monstrous Cavalry (Daemon)
+
+MOUNT: Rot Fly (Daemon)
+
+BASE SIZE: 50x75
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Nurgle, Fly (6)
+
+UPGRADES:
+  • Death Heads: Death Heads have the following profile:
+            Range:       Strength:      Special Rules:
+             6/9"            4          Quick Shot
+
+        Each Hit from a Death Head is multiplied into D6 Hits.
+
+OPTIONS:
+  • May take Death Heads                                                                  +5 points/model
+  • May upgrade one Plaguebearer to a Leader                                                    +5 points
+  • May upgrade one Plaguebearer to a Musician                                                  +5 points
+  • May upgrade one Plaguebearer to a Standard Bearer                                          +10 points
+        -      May take a Magic Standard worth up to                                            50 points
+
+
+
+
+                                                                                                      47
+
+=== PAGE 48 ===
+                                      RARE UNITS
+EXALTED SEEKER CHARIOT
+Profile                                          M     WS      BS     S     T     W       I     A     Ld    Points
+Exalted Chariot                                  9      -       -     4     4     8       -     -      -     210
+Daemonette                                       -      5       4     3     -     -       5     2      7
+Alluress                                         -      5       4     3     -     -       5     3      7
+Steed of Slaanesh                                -      3       0     3     -     -       5     1      -
+
+TROOP TYPE: Chariot (Armour Save 6+)
+
+CREW: 3 Daemonettes & 1 Alluress (Daemon)
+
+DRAWN BY: 4 Steeds of Slaanesh (Daemon)
+
+BASE SIZE: 100x150
+
+EQUIPMENT: Scythes
+
+SPECIAL RULES: Daemon of Slaanesh, Impact Hits (3D6), Poisoned Attacks (Steed of Slaanesh only)
+   • Totem of Endless Pleasure: Any Daemon of Slaanesh unit within 6" of an Exalted Chariot gains the Always
+        Strikes First special rule.
+
+
+
+
+HELLFLAYER
+Profile                                          M     WS      BS     S     T     W       I     A     Ld    Points
+Exalted Chariot                                  9      -       -     4     4     4       -     -      -     120
+Daemonette                                       -      5       4     3     -     -       5     2      7
+Alluress                                         -      5       4     3     -     -       5     3      7
+Steed of Slaanesh                                -      3       0     3     -     -       5     1      -
+
+TROOP TYPE: Chariot (Armour Save 6+)
+
+CREW: 2 Daemonettes & 1 Alluress (Daemon)
+
+DRAWN BY: 2 Steeds of Slaanesh (Daemon)
+
+BASE SIZE: 100x50 or 100x60
+
+EQUIPMENT: Scythes
+
+SPECIAL RULES: Daemon of Slaanesh, Impact Hits (2D6), Poisoned Attacks (Steed of Slaanesh only)
+   • Soulscent: If a Hellflayer causes one or more unsaved Wounds with its Impact Hits, all crew members receive
+        a number of bonus Attacks equal to the number of unsaved Wounds caused. This bonus lasts until the end of
+        the turn.
+
+NOTES:
+  • You may take 1-2 Hellflayers as a single Rare choice.
+
+
+
+48
+
+=== PAGE 49 ===
+                                  RARE UNITS
+CONTORTED EPITOME
+Profile                                            M     WS      BS     S      T     W      I      A     Ld    Points
+Contorted Epitome                                  6      5       0     4      4     4      5      4      -     165
+Alluress                                           6      5       4     3      -     -      5      3      7
+
+TROOP TYPE: Shrine (Daemon)
+
+CREW: 2 Alluresses (Daemon)
+
+BASE SIZE: 75x50
+
+SPECIAL RULES: Daemon of Slaanesh
+   • Gift of Power: For each friendly Contorted Epitome on the battlefield at the start of your Magic phase, add
+        one dice to your power pool.
+    •   Horrible Fascination: At the start of the enemy's turn, each enemy unit that is within 12" of one or more
+        Contorted Epitomes and has Line of Sight to it must pass a Psychology test. If failed, that unit may not move in
+        the Movement phase this turn.
+    •   Swallow Energy: A Contorted Epitome's Magical Ward save is increased by +1 for every point of Strength
+        above 3 that every attack targeting it has. So, against a Strength 4 Attack it has Magical Ward (4+), against
+        Strength 5 it has a Magical Ward (3+).
+
+
+
+
+CHANGEBRINGERS
+Profile                                            M     WS      BS     S      T     W      I      A     Ld    Points
+Flamer                                             6      2       4     4      4     2      4      2      7     45
+Disc of Tzeentch                                   0      3       0     4      4     1      4      2      7
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Cavalry (Daemon)
+
+BASE SIZE: 40x40
+
+OPTIONS:
+  • May upgrade one Changebringer to a Leader                                                                 +5 points
+
+SPECIAL RULES: Daemon of Tzeentch, Flaming Attacks, Fly (9)
+   • Flames of Tzeentch: Flames of Tzeentch have the following profile:
+           Range:       Strength:      Special Rules:
+           12/18"           4          Flaming Attacks, Multiple Shots (D6), Quick Shot, Rapid Fire
+
+
+
+
+                                                                                                                     49
+
+=== PAGE 50 ===
+                                    RARE UNITS
+BURNING CHARIOT
+Profile                                               M     WS      BS     S      T     W     I      A     Ld       Points
+Burning Chariot                                       -      -       -     4      4     4     -      -      -        120
+Exalted Flamer                                        -      4       4     4      -     -     4      3      7
+Blue Horror                                           -      3       3     2      -     -     3      1      7
+Screamer                                              -      3       0     4      -     -     4      2      -
+
+TROOP TYPE: Chariot
+
+CREW: 1 Exalted Flamer (Daemon)
+
+DRAWN BY: 2 Screamers (Daemon)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Exalted Flames of Tzeentch (Exalted Flamer only), scythes
+  • Exalted Fire of Tzeentch: During the Shooting phase, the Exalted Flamer can shoot either Pink Fire or Blue
+         Fire below. If a misfire is rolled when resolving Pink Fire or Blue Fire, the Burning Chariot suffers D6
+         Strength D6 hits with the Flaming Attacks special rule.
+         - Blue Fire: Blue Fire is an organ gun with the following profile:
+
+                Range:      Strength:       Special Rules:
+                12/18"        D3+3          Cumbersome, Flaming Attacks, Multiple Shots (Artillery Dice + D6), Rapid
+                                            Fire
+         -    Pink Fire: Pink Fire is a fire thrower that uses the following profile:
+
+               Range:     Strength:     Special Rules:
+                  n/a        D6         Cumbersome , Flaming Attacks
+     •   Lesser Flames of Tzeentch (Blue Horrors only): Lesser Flames of Tzeentch have the following profile:
+
+             Range:      Strength:        Special Rules:
+             12/18"          3            Flaming Attacks, Multiple Shots (2), Quick Shot
+
+SPECIAL RULES: Daemon of Tzeentch, Fly (8), Flaming Attacks (Exalted Flamer only), Multiple Wounds (2)
+(Screamers only)
+    • Slashing Attack: If a Burning Chariot moves over one or more unengaged enemy units in the Remaining
+        Moves sub-phase, each of those units suffer two Strength 4 Hits, distributed as shooting attacks.
+
+OPTIONS:
+  • May take 3 Blue Horror crew                                                                                 +12 points
+
+
+
+
+50
+
+=== PAGE 51 ===
+              SPECIAL CHARACTERS
+BE'LAKOR
+The Dark Master
+Profile                                               M     WS      BS      S     T      W      I      A     Ld    Points
+Be'lakor                                               8      9      5      6     5      5      8      5     10     515
+
+TROOP TYPE: Monstrous Creature (Special Character, Daemon)
+
+BASE SIZE: 50x50 or 100x100
+
+MAGIC: Belakor is a Level 4 Wizard who uses spells from the Lore of Shadow.
+
+MAGIC ITEMS:
+  • The Blade of Shadows: Magic Weapon. The Blade of Shadows has the Ignores Armour Saves special rule.
+SPECIAL RULES: Daemonic, Fly (8)
+   • The Dark Master: All enemy units within 12" of Be'lakor suffer -1 to their Leadership.
+   • Lord of Torment: If one or more enemy units failed a Panic or Break test during the previous turn (after any
+           re-rolls for special rules such as a Battle Standard Bearer's Hold Your Ground! rule), Be'lakor receives D3
+           additional power dice in your Magic phases, which only he can make use of. Any unused power dice are
+           discarded at the end of the Magic phase as normal.
+    •      Shadow Form: Be'lakor has a Magical Ward (6+), and any missile attacks targeting him suffer -2 To Hit.
+
+
+
+
+                                                                                                                         51
+
+=== PAGE 52 ===
+            SPECIAL CHARACTERS
+SKARBRAND
+The Exiled One
+Profile                                              M     WS      BS      S      T     W       I     A      Ld    Points
+Skarbrand                                            8     10       5      6      6     6       9     6       9     480
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+BASE SIZE: 100x100 or 100x150
+
+EQIPMENT: Medium armour
+
+MAGIC ITEMS:
+  • Slaughter and Carnage: Magic Weapon. Two hand weapons. Attacks made with these weapons have the
+         Ignores Armour Saves special rule.
+
+SPECIAL RULES: Daemon of Khorne, Frenzy, Hatred, Killing Blow, Magic Resistance (1)
+   • Bellow of Endless Fury: This is a Strength 5 Breath Weapon as described in the Warhammer rulebook.
+   • The Hellforged Host: If Skarbrand is included in your army, you may upgrade one unit of Bloodletters to the
+         Hellforged Host for a cost of +1 point per model. This unit has the Armour Piercing (1) special rule and may
+         re-roll To Wound rolls of 1.
+     •   Rage Embodied: Skarbrand can never lose his Frenzy. In addition, while Skarbrand is alive, all units within
+         12" (friendly and enemy) of him are subject to the rules for Hatred.
+
+
+
+
+MAZARALL THE BUTCHER
+Daemon Prince of Khorne
+Profile                                              M     WS      BS      S      T     W       I     A      Ld    Points
+Mazarall the Butcher                                 8      8       5      7      6     6       8     6       9     430
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+BASE SIZE: 100x100
+
+EQIPMENT: Light armour
+
+MAGIC ITEMS:
+  • Harrow Meat: Magic Weapon. Roll a D6 for each model slain with Harrow Meat at the end of each round of
+         close combat. For each 6 rolled, Mazarall gains +1 Attack for the remainder of the game.
+     •   The Ancyte Shield: Magic Armour. Shield. The Ancyte Shield gives Mazarall the Magic Resistance (3)
+         special rule. In addition, it has a missile attack with the following profile:
+
+            Range:       Strength:       Special Rules:
+             12"             4           Multiple Shots (D6)
+
+SPECIAL RULES: Daemon of Khorne, Impact Hits (D3)
+   • The Butcher's Due: At the start of each of your close combat phases, choose one friendly Daemon of Khorne
+         unit within 12". The target unit may re-roll failed To Wound rolls of 1's until the start of your next close combat
+         phase.
+
+
+52
+
+=== PAGE 53 ===
+            SPECIAL CHARACTERS
+U'ZHUL THE SKULLTAKER
+Khorne's Champion
+Profile                                            M     WS      BS      S     T      W      I      A     Ld    Points
+Skulltaker                                         5      8       5      5     4      2      7      4      8     170
+Khul'tayran (Juggernaut)                           7      4       0      5     4      3      2      3      7
+
+TROOP TYPE: Infantry (Special Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQIPMENT: Light armour
+
+MAGIC ITEMS:
+  • The Slayer Sword: Magic Weapon. Attacks made with the Slayer Sword have the Flaming Attacks and
+        Killing Blow special rules. If Skulltaker is fighting in a challenge, attacks made with the Slayer Sword also
+        gain the Heroic Killing Blow special rule.
+    •   Cloak of Skulls: Magic Armour. The Cloak of Skulls grants Skulltaker the Natural Armour (3+) and Magic
+        Resistance (1) special rules.
+
+SPECIAL RULES: Daemon of Khorne, Natural Armour (6+)
+   • Skulls for the Skull Throne!: Skulltaker must always issue and accept challenges.
+OPTIONS:
+  • May be mounted on one of the following:
+        -    Khul'tayran (Juggernaut)                                                                        +50 points
+        -    Blood Throne                                                                                   +150 points
+
+
+
+
+                                                                                                                        53
+
+=== PAGE 54 ===
+               SPECIAL CHARACTERS
+KARANAK
+Hound of Vengeance
+Profile                                              M     WS      BS     S      T     W   I     A    Ld    Points
+Karanak                                              8      7       0     5      5     2   6     4     8     125
+
+TROOP TYPE: War Beast (Special Character, Daemon)
+
+BASE SIZE: 25x50 or 30x60
+
+MAGIC ITEMS:
+  • Brass Collar of Bloody Vengeance: Talisman. Any enemy Wizard that suffers a miscast within 12" of
+          Karanak takes a Strength 10 hit immediately after the miscast is resolved.
+
+SPECIAL RULES: Daemon of Khorne, Hatred, Independent, Magic Resistance (2), Natural Armour (6+)
+   • Prey of the Blood God: At the start of the game, nominate one enemy character on the battlefield. Karanak re-
+          rolls failed To Hit and To Wound rolls against the chosen character.
+     •    Hounds of the Blood Hunt: If Karanak is included in your army, you may upgrade one unit of Flesh Hounds
+          to the Hounds of the Blood Hunt Host for a cost of +2 points per model. For every unsaved Wound caused by
+          this unit in close combat, they regain 1 Wound's worth of models up to their starting value, just like a
+          summoning spell.
+
+NOTES:
+  • Karanak may never be the Army General.
+
+
+
+
+54
+
+=== PAGE 55 ===
+               SPECIAL CHARACTERS
+SKAARAC THE BLOODBORN
+Great Bloodbeast of Khorne
+Profile                                              M      WS     BS      S     T      W      I      A     Ld    Points
+Skaarac                                              7       5      0      6     6      6      4      6      7     325
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+BASE SIZE: 100x150
+
+EQIPMENT: Light armour
+
+SPECIAL RULES: Daemon of Khorne, Independent, Natural Armour (6+)
+   • Burning Blood: Skaarac has a Breath Weapon Attack with Strength 4 and the Ignores Armour Saves special
+          rule.
+    •     Life Eater: Roll a D6 for each Wound inflicted by Skaarac in close combat. For each result of a 6, he may
+          restore one Wound previously lost during the battle.
+    •     Infernal Iron: All Wizards within 12" of Skaarac suffer a -1 casting penalty.
+    •     Undying Hate: If this model is slain, before removing it, all models in base contact suffers a Strength 5 Hit
+          which Ignores Armour saves.
+    •     Call of the Skull Throne: All friendly Daemons of Khorne within 12" of Skaarac may re-roll failed charge
+          distances.
+
+
+
+
+                                                                                                                          55
+
+=== PAGE 56 ===
+              SPECIAL CHARACTERS
+KU'GATH PLAGUEFATHER
+Fetid Brewmaster
+Profile                                              M       WS   BS    S     T      W      I      A     Ld    Points
+Ku'gath Plaguefather                                 4        6    3    6     7      7      4      6      9     480
+Palanquin of Nurgle                                  4        2    2    2     -      -      3      8      7
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+BASE SIZE: 50x50, 100x100 or 100x150
+
+MAGIC: Ku'gath is a Level 1 Wizard who uses spells from the Lore of Nurgle.
+
+DAEMONIC GIFTS: Nurgling Infestation, Slime Trail
+MAGIC ITEMS:
+  • Necrotic Missiles: Magic Weapon. Necrotic Missiles is a stone thrower with the following profile:
+           Range:        Strength:       Special Rules:
+           12-36"            5           Cumbersome, Ignores Armour Saves
+
+        In the event of a misfire, the shot has no effect.
+
+SPECIAL RULES: Daemon of Nurgle, Hatred (Dwarfs)
+   • Festering Stooges: If Ku'gath Plaguefather is included in your army, you may upgrade one unit of
+        Plaguebearers to the Festering Stooges for a cost of +1 point per model. This unit has the Regeneration (6+)
+        special rule.
+
+
+
+
+56
+
+=== PAGE 57 ===
+             SPECIAL CHARACTERS
+ROTIGUS
+The Generous One
+Profile                                              M     WS     BS      S     T      W      I     A      Ld    Points
+Rotigus                                              6      6      3      6     7      7      4     5       9     570
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+MAGIC: Rotigus is a Level 3 Wizard who use spells from the Lore of Nurgle.
+
+BASE SIZE: 100x100 or 100x150
+
+DAEMONIC GIFTS: The Endless Gift
+
+MAGIC ITEMS:
+  • Gnarlrod of Nurgle: Arcane Item. Staff. Bound Spell (Level 3, cast on 9+). The Gnarlrod of Nurgle contains a
+          direct damage spell with a range of 24". When cast, roll a D6; this is the number of enemy units within range
+          that are affected by the spell, chosen by Rotigus. Each affected unit suffers D6 Strength 3 Hits which Ignores
+          Armour Saves.
+
+SPECIAL RULES: Daemon of Nurgle
+   • Blubber and Bile: Each time Rotigus successfully makes a Regeneration save in close combat, he inflicts a
+          Strength 4 Hit on the model which caused the Wound.
+    •     Streams of Brackish Filth: At the start of each of your Shooting phases, all enemy units within 6" of Rotigus
+          suffer D3 Strength 4 Hits.
+
+
+
+
+                                                                                                                      57
+
+=== PAGE 58 ===
+              SPECIAL CHARACTERS
+EPIDEMUS
+Nurgle's Tallyman
+Profile                                              M      WS      BS     S        T    W      I      A      Ld    Points
+Epidemius                                            4       6       5     5        5    2      4      3       8     190
+Palanquin                                            4       2       2     2        -    -      3      8       7
+
+TROOP TYPE: Infantry (Special Character, Daemon)
+
+MOUNT: Palanquin (Daemon)
+
+BASE SIZE: 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Nurgle, Inspiring Presence (6)
+   • The Tally of Pestilence: Whilst Epidemius is alive, keep a count of all unsaved Wounds caused by any unit he
+         is with in close combat (unless he has refused a challenge that turn). At the start of each of your turns, consult
+         the table below to determine the effect of the Tally of Pestilence. Note that these effects are cumulative. If
+         Epidemius is killed or leaves the unit, these effects are immediately lost.
+
+            Wounds     Effect
+             0-6       No effect.
+              7+       All models in the unit gain +1 Strength.
+             14+       All models in the unit gain +1 Toughness.
+             21+       All models in the unit gain the Killing Blow special rule.
+             28+       All models in the unit re-roll failed Magical Ward saves.
+
+
+
+
+HORTICULOUS SLIMUX
+The Grand Cultivator
+Profile                                              M      WS      BS     S        T    W      I      A      Ld    Points
+Horticulous                                          4       6       5     5        5    2      4      3       8     235
+Mulch                                                4       3       0     5        5    4      1      4       7
+
+TROOP TYPE: Monstrous Cavalry (Special Character)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Great weapon
+
+DAEMONIC GIFTS: Slime Trail
+
+SPECIAL RULES: Daemon of Nurgle
+   • Beast Handler: Friendly Beasts of Nurgle within 12" of Horticulous Slimux re-roll failed charge rolls and To
+         Hit rolls of 1.
+     •   In Death There is Life: All friendly units within 6" of Horticulous Slimux gain the Regeneration (6+) special
+         rule.
+     •   Cultivating the Garden of Nurgle: Once during the battle, at the start of your turns, you can set up a Venom
+         Thicket (see the Warhammer Rulebook) no more than 10" in diameter within 3" of Horticulous Slimux and
+         more than 1" away from any other model or terrain feature.
+58
+
+=== PAGE 59 ===
+               SPECIAL CHARACTERS
+N'KARI
+The Arch-tempter
+Profile                                            M      WS     BS     S     T      W      I     A     Ld    Points
+N'Kari                                             10      8      5     6     6      6      9     6      9     625
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+BASE SIZE: 50x50, 100x100 or 100x150
+
+MAGIC: N'Kari is a level 4 Wizard who use spells from the Lore of Slaanesh.
+
+DAEMONIC GIFTS: Allure of Slaanesh, Spirit Swallower, Siren Song
+
+MAGIC ITEMS:
+  • Witstealer Sword: Magic Weapon. Any model that suffers one or more unsaved Wounds from the Witstealer
+          Sword must immediately pass an Initiative test or suffer another Wound with the Ignores Armour Saves special
+          rule.
+
+SPECIAL RULES: Daemon of Slaanesh, Hatred (High Elves)
+   • Bringers of Beguilement: If N'Kari is included in your army, you may upgrade one unit of Daemonettes to the
+          Bringers of Beguilement for a cost of +1 point per model. All models in this unit have +1 Movement and may
+          re-roll failed charge and pursuit distances.
+    •     Willing Prey: Enemy units in base contact with N'Kari suffer -1 to their Weapon Skill.
+
+
+
+
+SHALAXI HELBANE
+Monarch of the Hunt
+Profile                                            M      WS     BS     S     T      W      I     A     Ld    Points
+Shalaxi Helbane                                    10      9      5     6     6      6     10     6      9     525
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+BASE SIZE: 100x100 or 100x150
+MAGIC: Shalaxi Helbane is a Level 2 Wizard who uses spells from the Lore of Slaanesh
+MAGIC ITEMS:
+  • Soulpiercer: Magic Weapon. Spear. When fighting in a Challenge, Shalaxi Helbane has the Heroic Killing
+          Blow special rule.
+    •     Shining Aegis: Magic Armour. Shield. This shield gives Shalaxi Helbane the Magic Resistance (1) special
+          rule.
+    •     Cloak of Constriction: Talisman. All models attempting to strike Shalaxi Helbane in close combat must pass a
+          Strength test or lose 1 Attack.
+
+SPECIAL RULES: Daemon of Slaanesh
+   • Irresistible Challenge: Enemy characters who refuses a Challenge from Shalaxi Helbane suffer D3 Strength 5
+          Hits which Ignores Armour saves.
+
+
+
+
+                                                                                                                   59
+
+=== PAGE 60 ===
+             SPECIAL CHARACTERS
+AZAZEL
+Prince of Damnation
+Profile                                          M     WS     BS     S      T     W      I     A     Ld    Points
+Azazel                                           8      8      5     6      5     5      9     5     10     425
+
+TROOP TYPE: Monstrous Creature (Special Character, Daemon)
+
+BASE SIZE: 50x50
+
+MAGIC: Azazel is a Level 2 Wizard who uses spells from the Lore of Slaanesh.
+
+DAEMONIC GIFTS: Soporific Musk, Temptator
+
+MAGIC ITEMS:
+  • Daemonblade: Magic Weapon. All attacks made with the Daemonblade have the Ignores Armour Saves
+          special rule.
+
+SPECIAL RULES: Daemon of Slaanesh, Fly (8)
+   • Aura of Slaanesh: Any enemy unit in base contact with Azazel suffers a -1 penalty to its Leadership value.
+   • Dark Halo: Azazel may re-roll failed Magical Ward saves.
+
+
+
+
+60
+
+=== PAGE 61 ===
+             SPECIAL CHARACTERS
+SYLL'ESSKE
+The Vengeful Allegiance
+Profile                                               M      WS      BS     S      T      W      I      A      Ld    Points
+Syll                                                  -       7       6     4      -      -      8      4       8     350
+Esske                                                 8       8       5     6      5      5      8      5       9
+
+TROOP TYPE: Monstrous Creature (Special Character)
+
+BASE SIZE: 50x50
+
+EQUIPMENT: Light armour
+
+MAGIC ITEMS:
+  • Axe of Dominion: Magic Weapon. Great weapon. All attacks made by Esske automatically Wound with the
+          Ignores Armour saves special rule.
+    •     Scourging Whip: Magic Weapon. All models in base contact with Syll'Esske lose 1 Attack.
+
+SPECIAL RULES: Daemon of Slaanesh
+   • Deadly Symbiosis: For each successful To Hit roll by Syll, Esske may re-roll one failed To Hit roll the same
+          phase.
+    •     Lithe and Swift: Syll'Esske may re-roll failed charge and pursuit rolls.
+    •     Subvert: At the start of each of your turns, one enemy Character within 12" and Line of Sight of Syll'Esske
+          must take a Psychology test. If failed, no units can use that model's Leadership until the start of your next turn.
+    •     Regal Authority: All friendly Daemons of Slaanesh within 18" of Syll'Esske may re-roll 1's To Hit in close
+          combat.
+
+NOTES:
+  • Syll'Esske has a Line of Sight value of 4 and a Unit Strength of 5.
+
+
+
+
+                                                                                                                          61
+
+=== PAGE 62 ===
+               SPECIAL CHARACTERS
+DEXCESSA
+The Talon of Slaanesh
+Profile                                               M     WS     BS      S      T     W       I     A     Ld     Points
+Dexcessa                                              8      9      5      6      5     5       8     5      9      390
+
+TROOP TYPE: Monstrous Creature (Special Character, Daemon)
+
+BASE SIZE: 100x50
+
+MAGIC ITEMS:
+  • Sceptre of Slaanesh: Enchanted Item. All friendly Daemons of Slaanesh units within 12" of Dexcessa may re-
+          roll Daemonic Instability tests.
+
+SPECIAL RULES: Daemon of Slaanesh, Fly (8)
+   • Joyous Battle Fury: Dexcessa receives +1 Attack for each round of close combat after the first, for as a long
+          as they remain in close combat (to a maximum of 10 Attacks total).
+     •    Mesmerising Lepidoptera: All enemy attacks targeting Dexcessa suffer a -1 penalty To Hit.
+     •    Redolence of Violence: During any turn in which Dexcessa makes a successful charge, all friendly Daemon of
+          Slaanesh units within 12" gain +1 Attack for the duration of this turn.
+
+
+
+
+SYNESSA
+The Voice of Slaanesh
+Profile                                               M     WS     BS      S      T     W       I     A     Ld     Points
+Synessa                                               8      6      5      5      5     5       7     3      9      480
+
+TROOP TYPE: Monstrous Creature (Special Character, Daemon)
+
+BASE SIZE: 100x50
+
+MAGIC: Synessa are a Level 4 Wizard who uses spells from the Lore of Slaanesh. In addition, she knows the
+following spell:
+     • Whispers of Doubt: Level 1, cast on 5+. Whispers of Doubt is a hex spell with a range of 24". The target unit
+        must take a Leadership test using an additional D6; if failed, all close combat attacks targeting that unit gain +1
+        To Hit until the start of your next Magic phase.
+
+MAGIC ITEMS:
+  • Staff of Slaanesh: Arcane Item. Staff. Bound Spell (Level 3, cast on 10+). This is a direct damage spell with
+          a range of 18". The target unit suffers 2D6 Wounds. Saves are taken as normal.
+
+SPECIAL RULES: Daemon of Slaanesh, Fly (8), Loremaster (Lore of Slaanesh)
+   • Mesmerising Lepidoptera: All enemy attacks targeting Synessa suffer a -1 penalty To Hit.
+   • The Voice of Slaanesh: All friendly models within Line of Sight of Synessa may use their Leadership. In
+          addition, any spells that Synessa casts can be targeted at any enemy unit within Line of Sight, regardless of
+          range.
+
+
+
+
+62
+
+=== PAGE 63 ===
+             SPECIAL CHARACTERS
+THE MASQUE OF SLAANESH
+Eternal Dancer
+Profile                                             M     WS     BS      S      T     W       I     A      Ld    Points
+Masque of Slaanesh                                  10     7      6      4      3     2       7     5       8     160
+
+TROOP TYPE: Infantry (Special Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemon of Slaanesh
+   • The Eternal Dance: At the start of each of the controlling player's Close Combat phases, the Masque must
+        choose one dance to perform from the list given below. These abilities target one enemy unit (which may be in
+        combat). Each dance has a range of 12" and does not require line of sight. Until the end of the phase, the target
+        suffers a penalty to the characteristic stated (to a minimum of 1).
+        - The Fleshspasm Polka: All models in the unit suffer -1 Strength.
+        - The Waltz of Lethargy: All models in the unit suffer -D3 Initiative.
+        - The Dance of Dreaming: All models in the unit suffer -D3 Leadership.
+    •   Unnatural Reflexes: The Masque of Slaanesh has the Dodge (6+) special rule, and may re-roll failed Dodge
+        saves.
+
+
+
+
+                                                                                                                      63
+
+=== PAGE 64 ===
+              SPECIAL CHARACTERS
+KAIROS FATEWEAVER
+Oracle of Tzeentch
+Profile                                              M      WS      BS     S      T      W      I      A     Ld     Points
+Kairos Fateweaver                                    8       1       0     5      5      6      1      1      9      415
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+BASE SIZE: 50x50 or 100x100
+
+MAGIC: Kairos Fateweaver is a Level 4 Wizard who uses spells from the Lore of Tzeentch. In addition, his left head
+may choose a total of four spells from the following Lores of Magic:
+   • Heavens
+   • Life
+   • Light
+   • Metal
+Kairos's right head may then choose a total of four spells from the following Lores of Magic:
+    • Beasts
+    • Death
+    • Fire
+    • Shadow
+At the start of each Magic phase, decide which head Kairos is using this turn. He may only cast spells known to that
+head during this turn, as well as the Lore of Tzeentch.
+
+EQUIPMENT: Hand weapon
+
+DAEMONIC GIFTS: Twin Heads
+
+MAGIC ITEMS:
+  • Staff of Tomorrow: Arcane Item. Staff. Kairos allows you to re-roll a single D6 of your choice once per turn –
+         declare before you make the re-roll. If this is used to re-roll a single dice from a batch of 2D6, 3D6 etc, the
+         other dice in that batch cannot be re-rolled.
+
+SPECIAL RULES: Daemon of Tzeentch, Fly (8), Loremaster (Lore of Tzeentch)
+   • Oracle of Eternity: Kairos Fateweaver has a 6+ invulnerable save.
+   • The Blazing Squealers: If Kairos Fateweaver is included in your army, you may upgrade one unit of Pink
+         Horrors to the Blazing Squealers for a cost of +2 points per model. The Lesser Flames of Tzeentch from this
+         unit are resolved at Strength 4 instead of Strength 3.
+
+
+
+
+64
+
+=== PAGE 65 ===
+           SPECIAL CHARACTERS
+AMON 'CHAKAI
+Lord of Change
+Profile                                          M    WS     BS      S     T     W      I     A     Ld    Points
+Amon 'Chakai                                     8     6      5      6     6     6      6     5      9     570
+
+TROOP TYPE: Monster (Special Character, Daemon)
+
+BASE SIZE: 50x50, 100x100 or 100x150
+
+MAGIC: Amon 'Chakai is a Level 4 Wizard who uses spells from the Lore of Tzeentch.
+
+EQUIPMENT: Hand weapon
+
+DAEMONIC GIFTS: All-Seeing Eye, Master of Sorcery
+
+SPECIAL RULES: Daemon of Tzeentch, Fly (8)
+   • Daemonic Aura: Amon 'Chakai and all friendly units within 6" gain +1 to their Magical Ward saves (to a
+        maximum of 3+) against non-Magical Attacks.
+    •   The Hand of Destiny: At the start of the game, choose one enemy model. All close combat and shooting
+        attacks against this model will automatically Hit for the remainder of the game.
+
+
+
+
+                                                                                                               65
+
+=== PAGE 66 ===
+           SPECIAL CHARACTERS
+THE BLUE SCRIBES
+Azure Arcanologists
+Profile                                              M     WS      BS      S     T      W       I     A      Ld    Points
+The Blue Scribes                                     -      3       3      3     3      2       3     2       7     80
+Disc of Tzeentch                                     0      3       0      4     4      1       4     2       7
+
+TROOP TYPE: Cavalry (Special Character, Daemon)
+
+MOUNT: Disc of Tzeentch (Daemon)
+
+BASE SIZE: 50x50
+
+MAGIC ITEMS:
+  • Scrolls of Sorcery: Arcane Item. Relic. Bound Spell. The Blue Scribes can cast one spell from one of the eight
+        Winds of Magic in the Warhammer rulebook during each of your Magic phases. You can choose which lore the
+        spell is to be cast from, but must roll a D6 and refer to the spell order in their chosen Lore to see which spell is
+        cast (the Blue Scribes can therefore never cast a signature spell). If there is no viable target or you choose not
+        to cast the spell that has been rolled, the Blue Scribes do not cast a spell that turn – instead, add a counter as
+        described in their Spell Syphon special rule.
+
+SPECIAL RULES: Daemon of Tzeentch, Fly (9)
+   • Spell Syphon: Whenever an enemy successfully casts a spell (including Bound Spells), place a counter next to
+        the Blue Scribes. At the start of your next Magic phase, the Blue Scribes can make a channelling attempt for
+        each counter. Once the Blue Scribes have attempted to channel, remove all counters from them.
+
+NOTES:
+  • The Blue Scribes have a Unit Strength of 3.
+
+
+
+THE CHANGELING
+Tzeentch's Trickster
+Profile                                              M     WS      BS      S     T      W       I     A      Ld    Points
+The Changeling                                       4      3       4      3     3      2       3     1       8     130
+
+TROOP TYPE: Infantry (Special Character, Daemon)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+MAGIC: The Changeling is a Level 1 Wizard who uses spells from the Lore of Tzeentch.
+
+SPECIAL RULES: Daemon of Tzeentch
+   • Formless Horror: At the start of each Close Combat phase, choose an enemy model in base contact with the
+        Changeling. The Changeling may increase any or all of his Weapon Skill, Strength, Toughness, Initiative and
+        Attacks characteristics to match those of the chosen enemy model until the end of that phase. If the chosen
+        model has more than one value for a characteristic (as is the case with a mounted model), the Changeling may
+        always choose the higher value. The Changeling cannot match the characteristics of an enemy that is fighting
+        in a challenge, unless the Changeling is fighting in the same challenge.
+
+
+66
+
+=== PAGE 67 ===
+                      CREDITS
+                        Written & Edited by:
+                              Mathias Eliasson
+
+            Based on Warhammer Fantasy by Games-Workshop
+
+Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+                                                                                 67

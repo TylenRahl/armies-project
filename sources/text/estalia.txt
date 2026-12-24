@@ -1,0 +1,1499 @@
+SOURCE: Warhammer - Estalia 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+  ESTALIA
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                        Genitors ............................................................. 17
+MAGIC ITEMS.................................................................... 4            Almogavars ....................................................... 18
+                                                                                             War Dogs ........................................................... 19
+       Magic Weapons ....................................................4
+       Magic Armour ......................................................5          SPECIAL UNITS ..............................................................20
+       Talismans .............................................................5              Royal Guard ...................................................... 20
+       Arcane Items ........................................................5                Sisters of Fury ................................................... 20
+       Enchanted Items ...................................................5                  Knights .............................................................. 21
+       Magic Standards ...................................................6                  Conquistadors .................................................... 22
+CHARACTERS ................................................................... 7             Musketeers......................................................... 23
+                                                                                             Grenadiers ......................................................... 24
+       Commanders ........................................................7                  Mountain Bandits .............................................. 24
+       Magos ...................................................................8            Mercenary Ogres ............................................... 25
+       Priests of Myrmidia ..............................................9                   Falconet ............................................................. 26
+       Maestro ..............................................................10
+                                                                                     RARE UNITS ...................................................................... 27
+CHARACTER MOUNTS .............................................. 11
+                                                                                             Knights of the Raging Bull ................................ 27
+       Warhorse ............................................................ 11              Fire Bulls ........................................................... 28
+       Pegasus ............................................................... 11            Culverin ............................................................. 29
+       Aurochs .............................................................. 11             Lombard ............................................................ 29
+       Griffon ................................................................ 12
+       War Altar of Myrmidia .......................................12               SPECIAL CHARACTERS ........................................... 30
+CORE UNITS..................................................................... 13           Isabella Giovanna Luccelli ................................ 30
+                                                                                             Juan Federico ..................................................... 31
+       Pikemen..............................................................13               Santiago de Vivar .............................................. 32
+       Rodeleros ...........................................................13               Francisco Cortez ................................................ 33
+       Arquebusiers ......................................................14                 Diego Montoya .................................................. 33
+       Crossbowmen .....................................................14                   Don Lomente ..................................................... 34
+       Tercios ................................................................ 15           Maria de Salvo................................................... 34
+       Diestros ..............................................................15
+       Hidalgos .............................................................16      CREDITS ..............................................................................35
+
+
+
+
+2
+
+=== PAGE 3 ===
+               ARMY SPECIAL RULES
+This section of the book describes all the different units
+used in an Estalian army, along with any rules
+necessary to use them in your games of Warhammer.
+Where a model has a special rule that is explained in
+the Warhammer rulebook, only the name of that rule is
+given. If a model has a special rule that is unique to it,
+that rule is detailed alongside its description. However,
+there are a number of commonly recurring ‘army
+special rules’ that apply to several Estalian units, and
+these are detailed here.
+
+COUNTERMARCH FIRE
+Models with this rule in the front rank of a unit ignore
+the Ponderous special rule when moving (or treat Move
+or Fire as Ponderous instead) if they have another
+friendly model with the same special rule in base
+contact behind them.
+                                                                All models in the unit's front rank fight using hand
+                                                                weapons and bucklers. The remaining models fight
+IMPALE                                                          using pikes/polearms. All attacks against the unit's
+A Bovine with this rule gains the Mighty Blow (1)               front are resolved against the models armed with hand
+special rule in any turn that it charges.                       weapon and bucklers.
+TACTICAL SUPREMACY
+All models with this rule have the Disciplined special
+rule.
+
+If the unit is charged during the Movement phase and
+chooses Hold as a charge reaction, it can attempt to
+change formation immediately before your opponent
+has moved any of their charging units, as long as it is
+not already engaged in close combat. To do so, the unit
+must pass a Leadership test – if successful, the unit can
+immediately make a turn as described in the
+Warhammer Rulebook.
+
+TERCIO FORMATION
+A Tercio Formation consists of a mix of models armed
+with pikes/polearms, handguns/crossbows and                     If the unit has not moved in the last turn it counts as
+bucklers. All models are treated as having the same             having no flanks or rear for the purpose of Disruption
+equipment, though you should attempt to model the               and combat resolution. However, for every flank or
+unit with appropriate equipment as much as possible.            rear arc they are engaged in, they suffer -1 to their rank
+                                                                bonus.
+All models in the front rank, both flanks and rear may
+fire in the Shooting phase. This means that models in           Support Fire
+the front arc can fire forward, models in the left flank        Units of Crossbowmen, Arquebusiers and Musketeers
+fire to the left, models in the right flank fire to right and   within 3" of a unit of Tercios may lend them support
+models in the rear rank fire to the rear. Each arc may          fire if the Tercio is charged by passing a Leadership
+choose to fire at different targets if they wish.               test (which may be re-rolled with a Leader). This works
+                                                                out like a normal Stand and Shoot reaction, except that
+                                                                they do not suffer -1 To Hit for shooting at a charging
+                                                                enemy. In addition; if they choose to Flee as a charge
+                                                                reaction this does not cause Panic to friendly Tercios.
+
+
+
+
+                                                                                                                         3
+
+=== PAGE 4 ===
+                                MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Estalians.
+These may be used in addition to the magic items found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                     SWORD OF THE VENDETTA                            25 points
+                                                             After deployment, but before the game starts, the
+SPEAR OF RIGHTEOUSNESS                         55 points     wielder of the Sword of the Vendetta may choose one
+                                                             enemy character on the table. The wielder must always
+Priest of Myrmidia only. Light lance/spear. At the start
+                                                             issue and accept challenges against this character if
+of each round of close combat, roll a D3; the wielder
+                                                             possible. The wielder of the sword Hits and Wounds
+adds this number to their Weapon Skill, Strength,
+                                                             the chosen enemy on a 2+ with the Ignores Armour
+Attacks and Initiative characteristics until the end of
+                                                             saves special rule. If the target is killed by this weapon,
+the turn.
+                                                             the wielder suffers -D3 to their Strength and Toughness
+                                                             and the sword counts as a normal magical hand weapon
+STAFF OF TOMAS THE PURE                        50 points
+                                                             for the remainder of the game.
+Priest of Myrmidia only. The Staff of Tomas the Pure
+has the following profile:                                   FIGUERA'S RAPIER                                 25 points
+                                                             Maestro only. All attacks made with this weapon gain
+ Range:       Strength:       Special Rules:
+                                                             +1 To Hit and the Armour Piercing (1) special rule. In
+  24"             5           Lightning Attacks,             addition, no Parry saves can be taken against it.
+                              Multiple Shots (D3),
+                              Quick to Fire,                 MACE OF SACRIFICE                                20 points
+                              Rapid Fire                     Priest of Myrmidia only. The wielder gains +2
+                                                             Strength. At the end of each close combat phase of
+WOLFSLAYER                                     40 points     which the wielder takes part, roll a D6; on a 6 the
+All attacks made with Wolfslayer have the Heroic             wielder suffers a wound which cannot be saved by any
+Killing Blow special rule. In addition, enemy models         means.
+who are Hit by this sword must pass a Leadership test
+or suffer an additional automatic Wound. However, if         SWORD OF FORTITUDE                               20 points
+the wielder of this sword flees for any reason, they         The character, and any unit they are with, gains the
+suffer one Wound themself instead, with no saves             Immunity (Psychology) special rule.
+allowed.
+                                                             SWORD OF TALABARO                               20 points
+BASILISK BLADE                                 30 points     The wielder of this sword gains +1 to their Leadership
+Hits from this weapon automatically Wound with the           and Attacks characteristics. However, if the wielder
+Armour Piercing (1) special rule. However, if the            ever fails a Leadership test, these bonuses are lost.
+wielder rolls a natural 1 To Hit, they suffer a Wound
+with the Armour Piercing (1) special rule themselves.        PISTOLS OF THE DUEL                              15 points
+                                                             Brace of Pistols. These pistols use the following
+FENCER'S BLADES                                30 points     profile:
+Two hand weapons. The wielder has Weapon Skill 10.
+                                                               Range:       Strength:       Special Rules:
+LANCE OF RECTITUDE                             25 points        6/12"           5           Armour Piercing (1),
+Heavy lance. The wielder of this weapon can re-roll all                                     Multiple Shots (4),
+failed rolls To Hit in close combat.                                                        Quick Shot
+
+                                                             RELIC SWORD                                      10 points
+                                                             The wielder will always wound on a 3+, unless they
+                                                             would normally need a lower result.
+
+
+
+
+4
+
+=== PAGE 5 ===
+             MAGIC ARMOUR                                     AEGIS OF THE MAIDEN                             20 points
+                                                              One use only. Whenever the wielder of this item is
+SHIELD OF HONOUR                                 45 points    removed as a casualty, they are immediately brought
+                                                              back to life in the same location with 1 Wound
+Priest of Myrmidia only. Shield. The bearer of this
+                                                              remaining.
+shield gains the Parry (5+) special rule. In addition, all
+enemy units in base contact suffer -1 Weapon Skill.           CAPE OF VELACRUZ                                20 points
+CUIRASS OF THE BLAZING SUN                       40 points    War Beasts, Monstrous Infantry, Monstrous Beasts,
+                                                              Monstrous Creatures and Monsters must re-roll all
+Heavy armour. All attacks targeting the wearer of this
+                                                              successful rolls To Hit against the wearer of this cape.
+armour suffer -1 to Wound. In addition, the wearer
+                                                              In addition, the wearer gains the Immunity (Impact
+gains the Immunity (Flaming Attacks) special rule.
+                                                              Hits, Stomp) special rule.
+SCINTILLATING SHIELD                             30 points    RAT CATCHER'S CHARM                             15 points
+Shield. All attacks targeted at the bearer suffer -1 To
+                                                              The bearer has the Immunity (Poisoned Attacks) and
+Hit. For every armour or Parry save that the bearer
+                                                              Regeneration (6+) special rules. In addition, the wearer
+saves in close combat, one enemy Character or Lone
+                                                              causes Fear against Skaven.
+Model (chosen by the bearer) in base contact suffers -1
+to their Weapon Skill until the end of the next combat
+phase. This effect is cumulative.                                           ARCANE ITEMS
+MORION OF THE EAGLE                              20 points    LIVING DEADWOOD STAFF                           35 points
+Grand Commander or Captain only. This helmet gives            Staff. Bound spell (Level 2, cast on 8+). This item
+the wielder a 6+ armour. In addition, they gain the           contains a special type of aura spell with a range of
+Always Strikes First and Devastating Charge special           18". Each wood within range may be moved up to 6" in
+rules in any turn that they charge.                           any direction, as long as they stop within 1" of other
+                                                              terrain. In addition, any unit touched by a moving
+SACRED ARMOUR OF PURITY                          20 points    wood suffer D6 Strength 4 Hits.
+Medium armour. This armour cannot be reduced below
+a 5+ save.                                                    STAFF OF ARCANE DRAINING                        30 points
+                                                              Staff. The bearer gains a +1 bonus when channelling
+SHIELD OF THE WOLF RAMPANT                       20 points    Dispel Dice. Additionally, for each natural 6 rolled
+Shield. The wielder has the Fear special rule. In             when channelling Dispel Dice with the bearer, you may
+addition, if the wielder rolls a natural 6 when making a      remove one Power Dice from the enemy’s Power Pool.
+Parry save, they inflict an extra Hit using their Strength
+characteristic back onto the model or unit that struck        TEMPERANCE CRYSTAL                              25 points
+the blow.                                                     Relic. The bearer of this item may re-roll one Power
+                                                              Dice when casting spells once per Magic phase.
+                 TALISMANS                                    RING OF THE SANCTIONED
+AMULET OF DAWN                                   45 points    THAUMATURGE                                     10 points
+                                                              Relic. The Wizard may choose their spells from a
+The bearer gains a Magical Ward save equal to the
+                                                              combination of Lores of Magic available to them, but
+game turn +1. So, in the first turn of the game, they
+                                                              may only choose Level 1 spells.
+have a Magical Ward (2+), in the second turn a Magical
+Ward (3+) and so on. On turn 6, the item has no effect.
+                                                              THE GEM OF TARANTO                              10 points
+CUSTODIA OF SANCTUARY                            35 points    Charm. One use only. The Gem of Taranto can be used
+Priest of Myrmidia only. One use only. This item may          whenever you successfully dispel an enemy spell
+be used at the start of your turn as long as no enemy         (except Summoning Spells). The bearer of the Gem
+units are within 1". Until the start of your next turn,       will be able to cast the spell themselves (limited by
+enemy units cannot move within 1" of the bearer or            their Wizard level as normal) for the remainder of the
+their unit – they are treated as impassable terrain. If the   game, even if it is from a lore not normally available to
+bearer or their unit moves within 1" of an enemy unit,        them.
+the effect is lost.
+
+
+
+
+                                                                                                                         5
+
+=== PAGE 6 ===
+          ENCHANTED ITEMS                                  ROSARY OF THE MAIDEN                            15 points
+                                                           Priest of Myrmidia only. Every unsaved wound
+CORONET OF THE CONQUEROR                       50 points   inflicted by the bearer's normal Attacks in Close
+                                                           Combat counts as two for the purposes of combat
+Grand Commander only. This item gives the wearer the
+                                                           resolution.
+Inspiring Presence (6) special rule. In addition, all
+friendly units within 6" of them gain +1 to their          MISSAL OF MYRMIDIA'S WORD                       10 points
+Combat Resolution.
+                                                           Priest of Myrmidia only. All enemy units attempting to
+TOME OF WISDOM                                 35 points   charge the bearer or their unit must pass a Psychology
+                                                           test. If they fail, they may not charge that turn.
+Priest of Myrmidia only. Bound Spell (Level 3, cast on
+9+). This item contains a direct damage area spell that
+uses the small round template. Place it anywhere in                  MAGIC STANDARDS
+base contact with the bearer, even with enemies
+engaged in combat. All models, covered by the              STANDARD OF MYRMIDIA                            45 points
+template suffer a Strength 4 hit with the Magical          Each time the unit carrying this standard destroys or
+Attacks special rule. Against models with the              breaks an enemy unit, all models in it gain one of the
+Daemonic, Undead and Vampiric special rules, as well       following bonuses for as long as the banner remains in
+as Wizards, the Strength is increased to 5.                the unit. Each bonus is cumulative.
+
+MONSTRANCE OF DIVINE                                        Units:   Result:
+PRONOUNCEMENT                                  35 points      1      +1 Weapon Skill
+Priest of Myrmidia only. Bound Spell (Level 2, cast on        2      +1 Strength
+8+). This item contains a hex spell with a range of 24".      3      +1 Attack
+The target must immediately take a Panic test with a
+negative modifier equal to the difference of the           STANDARD OF SUPERIOR FORM                       25 points
+Leadership between the caster and the target.              The unit carrying this standard may make a Reform at
+                                                           the start of their Movement phase. The unit may then
+BLESSED GRENADE OF AQUILIA                     30 points   move as normal (including declaring charges).
+One use only. This item has the following profile:         However, they have all their movement halved the rest
+                                                           of the Movement phase.
+ Range:       Strength:       Special Rules:
+  6/9"            4           Armour Piercing (1),         BANNER OF SANTIAGO                              20 points
+                              Magical Attacks              One use only. The unit carrying this standard
+                                                           automatically passes its first Break Test.
+Place the small round template with its centre
+anywhere within range. If the attacks hits, resolve the    BANNER OF THE BULL                              15 points
+damage as normal. If the attack misses, the template       All models in the unit carrying this standard gain the
+scatters D6".                                              Impact Hits (1) special rule.
+
+SANCTIFIED RELIQUARY OF                                    COLOURS OF CONQUEST                             15 points
+MYRMIDIA                                       25 points   The unit carrying this standard gains +1 Combat
+The bearer and any unit they are with gain +1 Weapon       Resolution for each subsequent round of close combat
+Skill.                                                     they remain in after the first. This bonus resets once
+                                                           leaving combat.
+SCRIPTURE OF TRUE INSIGHT                      25 points
+This item allows you to reroll the dice when
+                                                           STANDARD OF PROWESS                             15 points
+determining which side to deploy on and who takes the      The unit carrying this standard gains the Fight in Extra
+first turn.                                                Ranks (1) special rule.
+
+AMPULLA OF MYRMIDIA'S WRATH 15 points                      BANNER OF COURAGE                               10 points
+Priest of Myrmidia only. This item may be used at the      The unit carrying this standard may re-roll failed Break
+start of any close combat the bearer is involved in by     tests.
+passing a Leadership test. If successful, the bearer's
+Attacks are doubled until the start of the next close
+combat phase.
+
+
+
+
+6
+
+=== PAGE 7 ===
+                             CHARACTERS
+COMMANDERS
+Profile                                         M     WS     BS     S     T     W      I     A     Ld     Points
+Grand Commander                                 4      6      5     4     4     3      6     4      9      90
+Captain                                         4      5      5     4     4     2      5     3      8      50
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Tactical Supremacy
+
+OPTIONS:
+  • May choose one of the following:
+        - Additional hand weapon                                                                         +5 points
+        - Light lance                                                                                    +5 points
+        - Heavy lance                                                                                   +10 points
+        - Polearm                                                                                       +10 points
+        - Great weapon                                                                                  +15 points
+    •   May choose one of the following:
+        - Pistol                                                                                         +4 points
+        - Brace of pistols                                                                               +5 points
+        - Crossbow                                                                                       +7 points
+        - Handgun                                                                                        +7 points
+    •   May choose one of the following:
+        - Light armour                                                                                   +3 points
+        - Medium armour                                                                                  +9 points
+        - Heavy armour                                                                                  +18 points
+    •   May take a shield                                                                                +5 points
+    •   May be mounted on one of the following:
+        - Warhorse                                                                                    +15 points
+        - Pegasus                                                                                     +25 points
+        - Aurochs                                                                                     +40 points
+        - Griffon (Grand Commander)                                                                  +125 points
+    •   One Captain may carry the Battle Standard                                                     +25 points
+    •   A Captain may take Magic Items up to a total of                                                50 points
+    •   A Grand Commander may take Magic Items up to a total of                                       100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+        Items they might have.
+
+
+
+
+                                                                                                                7
+
+=== PAGE 8 ===
+                             CHARACTERS
+MAGOS
+Profile                                          M     WS     BS   S     T     W      I     A     Ld     Points
+Grand Mago                                       4      4      3   3     3     3      3     2      8      160
+Mago                                             4      3      3   3     3     2      3     1      7       65
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Mago is a Level 1 Wizard. A Grand Mago is a Level 3 Wizard. They use one of the following Lores of
+Magic:
+    •    Beasts
+    •    Death
+    •    Heavens
+    •    Fire
+    •    Light
+    •    Life
+    •    Metal
+    •    Shadow
+
+SPECIAL RULES: Tactical Supremacy
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                +35 points
+  • May be mounted on one of the following:
+         - Warhorse                                                                                    +15 points
+         - Pegasus                                                                                     +25 points
+    •    A Mago may take Magic Items up to a total of                                                   50 points
+    •    A Grand Mago may take Magic Items up to a total of                                            100 points
+
+
+
+
+8
+
+=== PAGE 9 ===
+                             CHARACTERS
+PRIESTS OF MYRMIDIA
+Profile                                           M     WS      BS     S      T     W      I     A      Ld     Points
+High Priest of Myrmidia                           4      5       3     4      4     3      5     3       9      130
+Priest of Myrmidia                                4      4       3     4      4     2      4     2       8       90
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Magical Attacks, Magic Resistance (1), Tactical Supremacy
+   • Blessing of Myrmidia: The model and any unit they are currently in have the Always Strikes First special
+        rule.
+    •   Battle Prayers of Myrmidia: A model with this special rule knows the three Battle Prayers listed below.
+        Unless fleeing, they may attempt to use one at the start of each of your turns by taking a Leadership test on
+        their own unmodified Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit
+        can only be under the effect of one Battle Prayer at a time.
+        - Skill of Combat: The model and any unit they are with gain +1 To Hit in close combat until the start of
+             your next turn.
+        - Shield of Myrmidia: The model and any unit they are with gain a 6+ armour save until the start of your
+             next turn.
+        - Spear of Myrmidia: The model and any unit they are with gain the Armour Piercing (1) and Magical
+             Attacks special rules until the start of your next turn.
+
+OPTIONS:
+  • May choose one of the following:
+        - Spear                                                                                               +5 points
+        - Light lance                                                                                         +5 points
+    •   May choose one of the following:
+        - Light armour                                                                                        +3 points
+        - Medium armour                                                                                       +9 points
+        - Heavy armour                                                                                       +18 points
+    •   May take a shield                                                                                     +5 points
+    •   May be mounted on one of the following:
+        - Warhorse                                                                                         +15 points
+        - Altar of Myrmidia (High Priest of Myrmidia only)                                                +100 points
+    •   A Priest of Myrmidia may take Magic Items up to a total of                                          50 points
+    •   A High Priest of Myrmidia may take Magic Items up to a total of                                    100 points
+
+
+
+
+                                                                                                                     9
+
+=== PAGE 10 ===
+                                CHARACTERS
+MAESTRO
+Profile                                              M     WS     BS      S      T     W      I      A     Ld    Points
+Maestro                                              4      6      5      4      4     2      6      3      8     100
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Tactical Supremacy
+   • Face Me, You Coward! A Maestro must always issue and accept Challenges. If your opponent refuses to
+          answer the challenge, you may force the one enemy character in the unit to take a Psychology test. If failed,
+          that model must accept the challenge. While in a challenge, the Maestro may re-roll failed rolls To Hit and To
+          Wound.
+     •    Duelling Techniques: At the start of each round of close combat, a Maestro may choose to utilize one of the
+          following Duelling Techniques. He may not use the same technique two rounds in a row.
+          - Quick Strikes: The Maestro gains +D3 Attacks.
+          - Defence: The Maestro gains the Parry (5+) rule.
+          - Perforation: The Maestro gains the Killing Blow special rule.
+
+OPTIONS:
+  • May choose one of the following:
+          - Buckler                                                                                             +5 points
+          - Additional hand weapon                                                                              +5 points
+     •    May choose one of the following:
+          - Pistol                                                                                              +5 points
+          - Brace of pistols                                                                                    +6 points
+     •    May take throwing weapons                                                                             +5 points
+     •    May take light armour                                                                                 +3 points
+     •    May take Magic Items up to a total of                                                                 50 points
+
+
+
+
+10
+
+=== PAGE 11 ===
+             CHARACTER MOUNTS
+WARHORSE
+Profile                                          M     WS     BS     S     T     W      I     A     Ld    Points
+Warhorse                                         8      3      0     3     3     1      3     1      5      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+OPTIONS:
+  • May take barding                                                                                     +5 points
+
+
+
+
+PEGASUS
+Profile                                          M     WS     BS     S     T     W      I     A     Ld    Points
+Pegasus                                          8      4      0     4     4     2      4     2      6      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Fly (9)
+
+UPGRADES:
+  • Iron-hard Hooves: A Pegasus with this upgrade re-roils failed To Wound rolls.
+  • Swift as the Wind: A Pegasus with this upgrade re-rolls any dice results of a 1 when determining its charge
+          range.
+
+OPTIONS:
+  • May take Iron-hard Hooves                                                                            +5 points
+  • May take Swift as the Wind                                                                           +5 points
+
+
+
+
+AUROCHS
+Profile                                          M     WS     BS     S     T     W      I     A     Ld    Points
+Aurochs                                          7      3      0     5     4     3      3     3      6      -
+
+TROOP TYPE: Monstrous Beast (Bovine)
+
+BASE SIZE: 50x75 or 50x100
+
+SPECIAL RULES: Impale
+
+
+
+
+                                                                                                                  11
+
+=== PAGE 12 ===
+              CHARACTER MOUNTS
+GRIFFON
+Profile                                              M     WS     BS      S     T     W       I     A     Ld       Points
+Griffon                                              6      5      0      5     5     4       4     4      7         -
+
+TROOP TYPE: Monstrous Creature (Chimeric)
+
+BASE SIZE: 50x50
+
+SPECIAL RULES: Fly (8), Natural Armour (6+)
+
+UPGRADES:
+  • Shredding Talons: The model gains the Armour Piercing (1) special rule.
+  • Swooping Strike: The model gains the Devastating Charge special rule.
+OPTIONS:
+  • May take Shredding Talons                                                                                     +5 points
+  • May take Swooping Strike                                                                                      +5 points
+
+
+
+
+WAR ALTAR OF MYRMIDIA
+Profile                                              M     WS     BS      S     T     W       I     A     Ld       Points
+War Altar of Myrmidia                                -      -      -      5     5     5       -     -      -         -
+Bull                                                 6      3      0      4     -     -       3     1      -
+Aurochs                                              6      3      0      4     -     -       3     3      -
+
+TROOP TYPE: Shrine (Armour save 6+)
+
+BASE SIZE: 50x100 or 60x100
+
+SPECIAL RULES: Magical Ward (4+)
+   • Holy Fervour: All friendly Human units benefit from the rider's Blessing of Myrmidia special rule whilst
+          within 6" of a War Altar of Myrmidia.
+     •    The Power of Myrmidia: Any Battle Prayers of Myrmidia cast by a model who is mounted on a War Altar of
+          Myrmidia also target all friendly units within 6".
+
+OPTIONS:
+  • May be drawn by one of the following:
+          -   Two Bulls                                                                                          +10 points
+          -   Four Bulls                                                                                         +20 points
+          -   Aurochs                                                                                            +25 points
+
+NOTES:
+  • A War Altar of Myrmidia has a Line of Sight value of 4.
+  • A War Altar of Myrmidia drawn by an Aurochs (Bovine) or Bulls (Bovine) is a Chariot. The Aurochs has the
+          Fear and Impale special rules. Each Bull increases the model's Unit Strength by 1, the Aurochs by 2.
+
+
+
+
+12
+
+=== PAGE 13 ===
+                                 CORE UNITS
+PIKEMEN
+Profile                                           M       WS   BS   S   T   W   I   A      Ld    Points
+Pikeman                                           4        3    3   3   3   1   3   1       7      6
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Pike, light armour
+
+SPECIAL RULES: Tactical Supremacy
+
+OPTIONS:
+  • May replace pikes with polearms                                                                  free
+  • May take bucklers                                                                   +0.5 point/model
+  • May take medium armour                                                               +1 point/model
+  • May upgrade one Pikeman to a Leader                                                         +5 points
+  • May upgrade one Pikeman to a Musician                                                       +5 points
+  • May upgrade one Pikeman to a Standard Bearer                                              +10 points
+          -   May take a Magic Standard worth up to                                             25 points
+
+
+
+
+RODELEROS
+Profile                                           M       WS   BS   S   T   W   I   A      Ld    Points
+Rodelero                                          4        4    3   3   3   1   4   1       7      5
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, light armour, buckler
+
+SPECIAL RULES: Tactical Supremacy
+
+OPTIONS:
+  • May replace bucklers with one of the following:
+          - Additional hand weapons                                                     +0.5 point/model
+          - Shields                                                                     +0.5 point/model
+    •     May take medium armour                                                         +1 point/model
+    •     May upgrade one Rodelero to a Leader                                                  +5 points
+    •     May upgrade one Rodelero to a Musician                                                +5 points
+    •     May upgrade one Rodelero to a Standard Bearer                                       +10 points
+          - May take a Magic Standard worth up to                                               25 points
+
+
+
+                                                                                                      13
+
+=== PAGE 14 ===
+                                 CORE UNITS
+ARQUEBUSIERS
+Profile                                           M   WS   BS   S   T   W   I   A      Ld    Points
+Arquebusier                                       4    3    3   3   3   1   3   1       7      8
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, handgun
+
+SPECIAL RULES: Countermarch Fire, Tactical Supremacy
+
+OPTIONS:
+  • May take light armour                                                           +0.5 point/model
+  • May upgrade one Arquebusier to a Leader                                                 +5 points
+  • May upgrade one Arquebusier to a Musician                                               +5 points
+  • May upgrade one Arquebusier to a Standard Bearer                                      +10 points
+        -     May take a Magic Standard worth up to                                         25 points
+
+
+
+
+CROSSBOWMEN
+Profile                                           M   WS   BS   S   T   W   I   A      Ld    Points
+Crossbowman                                       4    3    3   3   3   1   3   1       7      8
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, crossbow
+
+SPECIAL RULES: Countermarch Fire, Tactical Supremacy
+
+OPTIONS:
+  • May take light armour                                                           +0.5 point/model
+  • May upgrade one Crossbowman to a Leader                                                 +5 points
+  • May upgrade one Crossbowman to a Musician                                               +5 points
+  • May upgrade one Crossbowman to a Standard Bearer                                      +10 points
+        -     May take a Magic Standard worth up to                                         25 points
+
+
+
+
+14
+
+=== PAGE 15 ===
+                                 CORE UNITS
+TERCIOS
+Profile                                           M   WS   BS   S   T   W   I   A      Ld     Points
+Tercio                                            4    4    3   3   3   1   4   1       7       9
+
+UNIT SIZE: 20-60
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Pike, handgun, light armour, buckler
+
+SPECIAL RULES: Tactical Supremacy, Tercio Formation
+
+OPTIONS:
+  • May replace pikes with polearms                                                               free
+  • May replace handguns with crossbows                                                           free
+  • May upgrade one Tercio to a Leader                                                       +5 points
+  • May upgrade one Tercio to a Musician                                                     +5 points
+  • May upgrade one Tercio to a Standard Bearer                                             +10 points
+          -   May take a Magic Standard worth up to                                          25 points
+
+
+
+
+DIESTROS
+Profile                                           M   WS   BS   S   T   W   I   A      Ld     Points
+Diestro                                           4    4    3   3   3   1   4   1       7       5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Tactical Supremacy, Skirmishers
+
+OPTIONS:
+  • May choose one of the following:
+          - Bucklers                                                                +0.5 point/model
+          - Additional hand weapons                                                  +1 point/model
+          - Pistols                                                                  +3 points/model
+    •     May take throwing weapons                                                  +1 point/model
+    •     May upgrade one Diestro to a Leader                                               +5 points
+
+
+
+
+                                                                                                   15
+
+=== PAGE 16 ===
+                              CORE UNITS
+HIDALGOS
+Profile                                        M   WS   BS   S   T   W   I   A    Ld    Points
+Hidalgo                                        4    3    3   3   3   1   3   1     7     13
+Warhorse                                       8    3    0   3   3   1   3   1     5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, medium armour, shield
+
+SPECIAL RULES: Fast Cavalry, Tactical Supremacy
+
+OPTIONS:
+  • May take light lances                                                        +1 point/model
+  • May take pistols                                                             +3 points/model
+  • May upgrade one Hidalgo to a Leader                                                +5 points
+  • May upgrade one Hidalgo to a Musician                                              +5 points
+  • May upgrade one Hidalgo to a Standard Bearer                                      +10 points
+       -   May take a Magic Standard worth up to                                       25 points
+
+
+
+
+16
+
+=== PAGE 17 ===
+                              CORE UNITS
+GENITORS
+Profile                                        M   WS   BS   S   T   W   I   A    Ld    Points
+Genitor                                        4    3    3   3   3   1   3   1     7     12
+Warhorse                                       8    3    0   3   3   1   3   1     5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, light armour, shield
+
+SPECIAL RULES: Fast Cavalry, Tactical Supremacy
+
+OPTIONS:
+  • May take light lances                                                        +1 point/model
+  • May take javelins                                                            +2 points/model
+  • May upgrade one Genitor to a Leader                                                +5 points
+  • May upgrade one Genitor to a Musician                                              +5 points
+  • May upgrade one Genitor to a Standard Bearer                                      +10 points
+       -   May take a Magic Standard worth up to                                       25 points
+
+
+
+
+                                                                                             17
+
+=== PAGE 18 ===
+                                CORE UNITS
+ALMOGAVARS
+Profile                                           M     WS     BS     S      T     W      I   A      Ld    Points
+Almogavar                                         4      3      3     3      3     1      3   1       7      4
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Skirmishers, Tactical Supremacy
+   • Close Formation: Almogavars can choose to deploy in either a regular or skirmish formation. Whenever they
+        make a Reform, they may choose to adopt either a regular or skirmish formation.
+
+OPTIONS:
+  • May be upgraded to Ambushers                                                                   +1 point/model
+  • May take spears                                                                               +0.5 point/model
+  • May take javelins                                                                              +2 points/model
+  • May take shields                                                                               +1 point/model
+  • May take light armour                                                                         +0.5 point/model
+  • May upgrade one Almogavar to a Leader                                                                 +5 points
+  • May upgrade one Almogavar to a Musician                                                               +5 points
+  • May upgrade one Almogavar to a Standard Bearer                                                      +10 points
+        -   May take a Magic Standard worth up to                                                         25 points
+
+
+
+
+18
+
+=== PAGE 19 ===
+                              CORE UNITS
+WAR DOGS
+Profile                                        M    WS     BS     S    T   W   I   A      Ld    Points
+War Dog                                        8     3      0     3    3   1   3   1       5      5
+Handler                                        4     3      3     3    3   1   3   1       7     10
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: War Beast (Canine)
+
+HANDLER: 1 Handler (Human)
+
+BASE SIZE: 25x25, 20x40 or 25x50 (War Dog), 20x20 or 25x25 (Handler)
+
+SPECIAL RULES: Mixed Unit, Tactical Supremacy
+
+OPTIONS:
+  • May be upgraded to Skirmishers                                                      +1 point/model
+  • May take light armour                                                              +0.5 point/model
+  • May upgrade one Handler to a Musician                                                      +5 points
+
+NOTES:
+  • One Handler must be included for every 10 War Dogs in the unit.
+
+
+
+
+                                                                                                     19
+
+=== PAGE 20 ===
+                           SPECIAL UNITS
+ROYAL GUARD
+Profile                                           M   WS   BS   S   T   W   I   A      Ld     Points
+Royal Guard                                       4    4    3   3   3   1   4   1       8      10
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Polearm, medium armour
+
+SPECIAL RULES: Stubborn, Tactical Supremacy
+
+OPTIONS:
+  • May replace polearms with great weapons                                           +1 point/model
+  • May take heavy armour                                                           +1.5 points/model
+  • May upgrade one Royal Guard to a Leader                                                 +5 points
+  • May upgrade one Royal Guard to a Musician                                               +5 points
+  • May upgrade one Royal Guard to a Standard Bearer                                       +10 points
+         -    May take a Magic Standard worth up to                                         50 points
+
+
+
+
+SISTERS OF FURY
+Profile                                           M   WS   BS   S   T   W   I   A      Ld     Points
+Sister of Fury                                    4    4    3   3   3   1   4   1       8      11
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Spear, heavy armour, shield
+
+SPECIAL RULES: Hatred, Tactical Supremacy
+
+OPTIONS:
+  • May upgrade one Sister of Fury to a Leader                                               +5 points
+  • May upgrade one Sister of Fury to a Musician                                             +5 points
+  • May upgrade one Sister of Fury to a Standard Bearer                                     +10 points
+         -    May take a Magic Standard worth up to                                          50 points
+
+
+
+
+20
+
+=== PAGE 21 ===
+                          SPECIAL UNITS
+KNIGHTS
+Profile                                           M     WS      BS     S     T      W      I     A     Ld     Points
+Knight                                            4      4       3     3     3      1      3     1      8      15
+Warhorse                                          8      3       0     3     3      1      3     1      5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, heavy armour
+
+SPECIAL RULES: Tactical Supremacy
+
+UPGRADES:
+  • Knights of the Blazing Sun: The model must be armed with heavy lance, shield and barding. Whenever a unit
+        where the majority of models have this special rule declares a charge, the target suffers -1 Weapon Skill and
+        Ballistic Skill for the duration of the turn.
+    •   Knights of the Righteous Spear: The model must be armed with heavy lance, shield and barding. All models
+        with this special rule may re-roll failed To Wound rolls in turns that they successfully charge a unit.
+
+OPTIONS:
+  • May be upgraded to one of the following:
+        - Knights of the Blazing Sun                                                                  +1 point/model
+        - Knights of the Righteous Spear                                                              +1 point/model
+    •   May choose one of the following:
+        - Light lances                                                                               +1 point/model
+        - Heavy lances                                                                               +2 points/model
+    •   May take shields                                                                             +2 points/model
+    •   May take barding                                                                             +1 point/model
+    •   May upgrade one Knight to a Leader                                                                 +5 points
+    •   May upgrade one Knight to a Musician                                                               +5 points
+    •   May upgrade one Knight to a Standard Bearer                                                       +10 points
+        - May take a Magic Standard worth up to                                                            50 points
+
+
+
+
+                                                                                                                   21
+
+=== PAGE 22 ===
+                            SPECIAL UNITS
+CONQUISTADORS
+Profile                                               M     WS      BS      S      T      W       I   A    Ld    Points
+Conquistador                                          4      4       4      3      3      1       3   1     8     19
+Warhorse                                              8      3       0      3      3      1       3   1     5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, handgun, light armour
+
+SPECIAL RULES: Fast Cavalry, Tactical Supremacy
+   • Caracole: Models with this special rule ignore the Ponderous special rule when moving and may fire their
+        missile weapons to their flanks (in up to two files to either side) as well as their front.
+
+OPTIONS:
+  • May take medium armour                                                                                +1 point/model
+  • May upgrade one Conquistador to a Leader                                                                    +5 points
+  • May upgrade one Conquistador to a Musician                                                                  +5 points
+  • May upgrade one Conquistador to a Standard Bearer                                                         +10 points
+        -      May take a Magic Standard worth up to                                                            50 points
+
+
+
+
+22
+
+=== PAGE 23 ===
+                          SPECIAL UNITS
+MUSKETEERS
+Profile                                          M    WS        BS   S   T   W   I   A      Ld    Points
+Musketeer                                        4     3         4   3   3   1   3   1       7     10
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, musket
+  • Musket: Muskets have the following profile:
+            Range:     Strength:      Special Rules:
+            15/30"         5          Move or Fire, Ponderous
+
+SPECIAL RULES: Countermarch Fire, Tactical Supremacy
+
+OPTIONS:
+  • May take light armour                                                                +0.5 point/model
+  • May upgrade one Musketeer to a Leader                                                        +5 points
+  • May upgrade one Musketeer to a Musician                                                      +5 points
+  • May upgrade one Musketeer to a Standard Bearer                                             +10 points
+       -     May take a Magic Standard worth up to                                               25 points
+
+
+
+
+                                                                                                       23
+
+=== PAGE 24 ===
+                            SPECIAL UNITS
+GRENADIERS
+Profile                                             M     WS      BS     S      T     W       I     A     Ld     Points
+Grenadier                                           4      3       3     3      3     1       3     1      7      12
+
+UNIT SIZE: 10+
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, grenades, light armour
+
+SPECIAL RULES: Skirmishers, Tactical Supremacy
+
+OPTIONS:
+  • May choose one of the following:
+         - Pistols                                                                                      +1 point/model
+         - Blunderbusses                                                                                +2 points/model
+     •   May take medium armour                                                                         +1 point/model
+     •   May upgrade one Grenadier to a Leader                                                                +5 points
+
+
+
+
+MOUNTAIN BANDITS
+Profile                                             M     WS      BS     S      T     W       I     A     Ld     Points
+Mountain Bandit                                     4      3       3     3      3     1       3     1      6       8
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shortbow
+
+SPECIAL RULES: Expendable, Scouts, Skirmishers
+   • Guerrilla Fighters: Unless it charged, marched or fled during the Movement phase of its turn, a unit with this
+         special rule may move up to its Movement value directly backwards after resolving its missile attacks in its
+         Shooting phase.
+
+OPTIONS:
+  • May upgrade one Mountain Bandit to a Leader                                                                +5 points
+  • May upgrade one Mountain Bandit to a Musician                                                              +5 points
+
+
+
+
+24
+
+=== PAGE 25 ===
+                             SPECIAL UNITS
+MERCENARY OGRES
+Profile                                               M     WS      BS      S      T     W       I     A      Ld    Points
+Ogre                                                  6      3       3      4      4     3       2     3       7     27
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Ogre)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapons, light armour
+  • Ogre Pistol: Ogre pistols use the following profile:
+            Range:    Strength:     Special Rules:
+            12/24"        5         Quick Shot
+    •     Ogre Handgun: Ogre handguns use the following profile:
+
+             Range:       Strength:       Special Rules:
+             18/36"           6           Ponderous
+
+SPECIAL RULES: Independent, Natural Armour (6+)
+   • Ogre Charge: Each model with this special rule that successfully charges an enemy has the Impact Hits (1)
+          special rule. Models with this special rule that are part of a unit with ranks add their current Rank Bonus to the
+          Strength of the Impact Hits they inflict. In addition, they count as having one more rank than their actual
+          number for the purpose of determining Steadfast in any turn that they charge.
+
+OPTIONS:
+  • May choose one of the following:
+          - Bucklers                                                                                        +3 points/model
+          - Addditional hand weapons                                                                        +3 points/model
+          - Polearms                                                                                        +6 points/model
+          - Ogre handguns                                                                                   +6 points/model
+          - Ogre pistols                                                                                    +6 points/model
+          - Great weapons                                                                                   +9 points/model
+    •     May take medium armour                                                                            +6 points/model
+    •     May upgrade one Ogre to a Leader                                                                        +5 points
+    •     May upgrade one Ogre to a Musician                                                                      +5 points
+    •     May upgrade one Ogre to a Standard Bearer                                                              +10 points
+          - May take a Magic Standard worth up to                                                                 25 points
+
+
+
+
+                                                                                                                         25
+
+=== PAGE 26 ===
+                              SPECIAL UNITS
+FALCONET
+Profile                                                M     WS     BS      S      T        W   I   A   Ld    Points
+Falconet                                               -      -      -      -      7        -   -   -    -     60
+Crew                                                   4      3      3      3      3        1   3   1    7
+
+TROOP TYPE: War Machine
+
+CREW: 2 Crew (Human)
+
+BASE SIZE: 40x60 (Falconet), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, falconet
+  • Falconet: A falconet is a cannon that uses the following profile:
+              Range:       Strength:       Special Rules:
+              12-48"           7           Multiple Wounds (D3)
+
+           When firing grapeshot, hits are resolved at Strength 4 rather than Strength 5.
+
+OPTIONS:
+  • May take an additional crew                                                                              +5 points
+
+
+
+
+26
+
+=== PAGE 27 ===
+                                  RARE UNITS
+KNIGHTS OF THE RAGING BULL
+Profile                                           M   WS   BS   S   T   W   I   A    Ld    Points
+Knight                                            4    4    3   4   3   1   3   1     8     55
+Aurochs                                           7    3    0   4   4   3   3   3     6
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Monstrous Cavalry (Human)
+
+MOUNT: Aurochs (Bovine)
+
+BASE SIZE: 50x75
+
+EQUIPMENT: Heavy lance, heavy armour, shield
+
+SPECIAL RULES: Impale, Tactical Supremacy
+
+OPTIONS:
+  • May take barding                                                                +3 points/model
+  • May upgrade one Knight to a Leader                                                    +5 points
+  • May upgrade one Knight to a Musician                                                  +5 points
+  • May upgrade one Knight to a Standard Bearer                                          +10 points
+          -   May take a Magic Standard worth up to                                       50 points
+
+
+
+
+                                                                                                27
+
+=== PAGE 28 ===
+                                   RARE UNITS
+FIRE BULLS
+Profile                                              M      WS     BS      S      T      W       I      A     Ld     Points
+Fire Bull                                            7       3      0      4      4      1       3      1      5      10
+Picador                                              4       3      3      3      3      1       3      1      7      11
+Warhorse                                             8       3      0      3      3      1       3      1      5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: War Beast (Bovine)
+
+HANDLER: 1 Picador (Human)
+
+MOUNT: 1 Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Light lance (Picador only)
+
+SPECIAL RULES: Impale, Mixed Unit
+   • Bull Run: The Picadors may light up the horns of the Bulls at the start of any of your Movement phases. They
+        then gain the Flaming Attacks, Immunity (Psychology) and Random Movement (3D6) special rule for the
+        remainder of the game. The unit must always choose to pursue and overrun, and may never attempt any type of
+        manoeuvre or combat reform.
+
+        If the Picador(s) are killed before they have lit the bulls, the bulls are removed as casualties. If the Picadors are
+        slain after they have lit the bulls, the Fire Bulls will move in a random direction every turn.
+
+NOTES:
+  • One Picador must be included for every 5 Fire Bulls in the unit.
+
+
+
+
+28
+
+=== PAGE 29 ===
+                                RARE UNITS
+CULVERIN
+Profile                                         M     WS     BS     S     T     W     I     A      Ld    Points
+Culverin                                        -      -      -     -     7     -     -     -       -     85
+Crew                                            4      3      3     3     3     1     3     1       7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x75 (Culverin), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, cannon
+
+OPTIONS:
+  • May take an additional crew                                                                         +5 points
+
+
+
+
+LOMBARD
+Profile                                         M     WS     BS     S     T     W     I     A      Ld    Points
+Lombard                                         -      -      -     -     7     -     -     -       -     80
+Crew                                            4      3      3     3     3     1     3     1       7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x50 (Lombard), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, lombard
+  • Lombard: A lombard is a mortar that uses the small round template and the following profile:
+           Range:      Strength:     Special Rules:
+           12-48"         4(8)       Multiple Wounds (D3)
+
+OPTIONS:
+  • May take an additional crew                                                                         +5 points
+
+
+
+
+                                                                                                              29
+
+=== PAGE 30 ===
+            SPECIAL CHARACTERS
+ISABELLA GIOVANNA LUCCELLI
+La Aguila Ultima, Head of the Order of the Eagle
+Profile                                              M     WS     BS      S      T     W       I     A     Ld     Points
+Isabella Giovanna Luccelli                           4      5      4      4      4     3       5     3      9      295
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Sacred Sword of Vengeance: Magic Weapon. Enemies in base contact with the wielder suffer -1 To Hit. In
+         addition, attacks with this blade have the Ignores Armour Saves special rule.
+     •   Blessed Cuirass: Magic Armour. Heavy armour. The wearer gains the Fly (10) special rule and a Magical
+         Ward (4+), which may be re-rolled.
+     •   Light of Myrmidia: Talisman. Enemies must re-roll successful To Hit rolls with missile weapons against
+         Isabella.
+
+SPECIAL RULES: Battle Prayers of Myrmidia (see High Priest of Myrmidia), Blessing of Myrmidia (see High
+Priest of Myrmidia), Magical Attacks, Magic Resistance (1), Tactical Supremacy
+     • Living Saint: Isabella and all friendly units within 12" may re-roll failed Psychology tests. In addition,
+          Isabella may re-roll failed Leadership tests when using her Battle Prayers. Any Battle Prayers can target any
+          friendly unit within 12" rather than just the unit she is with.
+
+
+
+
+30
+
+=== PAGE 31 ===
+           SPECIAL CHARACTERS
+JUAN FEDERICO
+El Lider Glorioso, Grand Master of the Order of the Righteous Spear
+Profile                                           M     WS      BS     S      T     W      I      A     Ld    Points
+Juan Federico                                     4      6       5     4      4     3      6      4      9     205
+Warhorse                                          8      3       0     3      3     1      3      1      5
+
+TROOP TYPE: Cavalry (Special Character, Human).
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Shield, barding
+
+MAGIC ITEMS:
+  • Sword of Retribution: Magic Weapon. All attacks made with this sword gain +1 Strength as well as the
+        Flaming Attacks and the Multiple Wounds (D3) special rules.
+    •   Armour of Virtue: Magic Armour. Heavy armour. The wearer and any unit they join have the Cold-Blooded
+        special rule when taking Break tests.
+    •   Eagle of Myrmidia: Talisman. The Eagle of Myrmidia gives the wearer the Immunity (Multiple Wounds,
+        Killing Blow) special rule.
+
+SPECIAL RULES: Righteous Charge, Tactical Supremacy
+   • Grand Master: Juan Federico and any unit of Knights of the Righteous Spear that he joins gains the Immunity
+        (Psychology) special rule for as long as he remains in the unit.
+    •   Knights of the Inner Circle: If Juan Federico is in your army, you may upgrade one unit of Knights of the
+        Righteous Spear to be Inner Circle for +2 points per model. These models gain +1 Strength and +1 Initiative.
+
+
+
+
+                                                                                                                   31
+
+=== PAGE 32 ===
+            SPECIAL CHARACTERS
+SANTIAGO DE VIVAR
+Champion of Estalia, Scourge of Araby
+Profile                                           M     WS      BS     S     T     W      I      A     Ld    Points
+Santiago de Vivar                                 4      7       5     4     4     3      6      5      9     275
+Babieca (Warhorse)                                8      3       0     3     3     1      3      1      5
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Babieca (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Barding
+
+MAGIC ITEMS:
+  • Tizona & Colada: Magic Weapon. Two hand weapons. All attacks made with these swords may re-roll failed
+         rolls To Hit and To Wound. In addition, the wielder gains the Fear special rule against enemy units with a
+         lower Leadership value than them.
+     •   Armour of the Champion: Magic Armour. Heavy Armour. All successful To Wound rolls against the wearer
+         must be re-rolled.
+
+SPECIAL RULES: Tactical Supremacy
+   • Champion of Estalia: Each Wound caused by Santiago in close combat counts as D3 Wounds for the purposes
+         of combat resolution.
+
+
+
+
+32
+
+=== PAGE 33 ===
+           SPECIAL CHARACTERS
+FRANCISCO CORTEZ
+Conqueror of the New World
+Profile                                          M     WS     BS        S   T     W      I      A    Ld     Points
+Francisco Cortez                                 4      5      5        4   4     2      5      3     8      115
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Pistol, medium armour
+
+MAGIC ITEMS:
+  • Rapier of Quietude: Magic Weapon. All attacks made by this weapon have the Armour Piercing (3) and Parry
+        (6+) special rules.
+    •   Amulet of Pahuax: Talisman. This item gives the wearer the Regeneration (4+) special rule.
+
+OPTIONS:
+  • May be mounted on a Warhorse                                                                          +15 points
+
+SPECIAL RULES: Tactical Supremacy
+   • Conquistador Commander: If Cortez is in your army, units of Conquistadors count as Core Units instead of
+        Special Units.
+
+
+
+
+DIEGO MONTOYA
+Profile                                          M     WS     BS        S   T     W      I      A    Ld     Points
+Diego Montoya                                    4      6      5        4   4     2      6      3     8      130
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Pistol
+
+MAGIC ITEMS:
+  • Blades of the Duellist: Magic Weapon. Two hand weapons. For every attack that misses Diego in close
+        combat, he may immediately make an attack back at that model.
+
+SPECIAL RULES: Duelling Techniques (see Maestro), Face Me, You Coward! (see Maestro), Tactical
+Supremacy
+   • Avenger: At the start of the game, choose one enemy character. Against this model, Diego Montoya has the
+      Hatred special rule. In addition, the target must re-roll all successful To Wound rolls against him.
+
+
+
+
+                                                                                                                 33
+
+=== PAGE 34 ===
+            SPECIAL CHARACTERS
+DON LOMENTE
+Profile                                              M     WS      BS     S    T      W      I      A     Ld    Points
+Don Lomente                                          4      3       3     3    4      2      3      2     10     100
+Rocinante (Warhorse)                                 7      2       0     2    2      1      2      1      4
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Rocinante (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Heavy lance, medium armour, shield
+
+SPECIAL RULES: Unbreakable
+   • Tilting at Windmills: Don Lomente may never be the Army General. If he has Line of Sight to a Monster or
+         building, he must always move directly towards the nearest one whenever possible (charging if possible, even
+         if the building is empty or garrisoned by a friendly unit). If he moves into contact with an empty or friendly
+         building, he may move normally in his next turn.
+     •   Insane Luck: Don Lomente has a 3+ invulnerable save.
+
+
+
+
+MARIA DE SALVO
+Sister Assassin of the Order of the Eagle
+Profile                                              M     WS      BS     S    T      W      I      A     Ld    Points
+Maria de Salvo                                       4      7       5     4    4      2      7      3      9     150
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Throwing weapons
+
+MAGIC ITEMS:
+  • The Eradicators: Magic Weapon. Two hand weapons. All attacks made with the Eradicators have the Always
+         Strikes First, Poisoned Attacks and Armour Piercing (1) special rules.
+     •   Seal of Myrmidia: Talisman. The Seal of Myrmidia gives Maria a 2+ invulnerable save against Magical
+         Attacks.
+
+SPECIAL RULES: Dodge (5+), Hidden, Immunity (Psychology), Tactical Supremacy
+   • Mark of Death: At the start of the game, secretly nominate one enemy character to be Maria's chosen target.
+         Against this character, she has the Killing Blow special rule.
+
+
+
+
+34
+
+=== PAGE 35 ===
+                      CREDITS
+                        Written & Edited by:
+                              Mathias Eliasson
+
+            Based on Warhammer Fantasy by Games-Workshop
+
+                        Additional Material:
+                               Antti Sinivuori
+
+Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+                                                                                 35

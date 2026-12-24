@@ -1,0 +1,220 @@
+/* THE STYLES AND COLOURS OF Options > Table (shared/skins.js puts the classes on <html>), after Void Wars'
+   hud-bevel.css, chrome.css and tokens.css, redrawn for this game's own battle screen. Every id stays where the
+   harnesses click it. Order matters: styles, then accent colours, then light mode, then what they derive. */
+
+/* ---- the two colours everything else is mixed from ------------------------ */
+html { --c: #d2a94b; --c2: #ecc466; }
+html.sk-bevel, html.sk-glass, html.sk-throne { --c: #4a90e2; --c2: #78b4ff; }
+
+/* ================= STYLES ================================================ */
+
+/* ---- NOTCHED BEVEL: blue-slate plates ----------------------------------- */
+html.sk-bevel { --bg: #0c0f13; --panel: #171d25; --panel-2: #212a35; --line: #43546a; --bg2: #171d25; --bg3: #212a35; --border2: #43546a; --ink: #eef3f8; --ink-dim: #9db0c2; }
+html.sk-bevel #battle { --plate: linear-gradient(165deg, #283240, #1b222c 55%, #151a22); --steel: #8fa6bc; background: #0c0f13; }
+html.sk-bevel #stepper li { background: rgba(23, 29, 37, .92); }
+html.sk-bevel :is(#side button, #deploy-tray .dt-card, #deploy-tray .dt-bar button, .ro-choice button) { background: #212a35; border-color: #43546a; }
+html.sk-bevel .plate { scrollbar-color: #43546a #151a22; }
+
+/* ---- GLASS: see-through blurred panels, no cut corners ------------------- */
+html.sk-glass { --panel: #141418; --panel-2: #1c1c22; --line: #3e3e50; --bg2: #141418; --bg3: #1c1c22; --border2: #3e3e50; --ink: #e8e6df; --ink-dim: #b4b4ac; }
+html.sk-glass #battle { --plate: color-mix(in srgb, #0d1014 74%, transparent); --steel: #c3c8cf; --cut: 0px; }
+/* (#side keeps its clip and takes no blur: either would move or show the folded panel's waiting question) */
+html.sk-glass :is(.plate:not(#side), #stepper li, #corner button, #deploy-tray) { backdrop-filter: blur(9px); clip-path: none; border-radius: 4px; }
+html.sk-glass #stepper li { background: color-mix(in srgb, #0d1014 74%, transparent); }
+html.sk-glass #stepper li[data-state="current"] { background: linear-gradient(90deg, var(--lit-2), var(--lit)); }
+html.sk-glass #log-wrap { clip-path: none; backdrop-filter: none; }
+html.sk-glass #log-wrap::before { clip-path: none; backdrop-filter: blur(9px); }
+html.sk-glass #phase-buttons button { clip-path: none; border-radius: 4px; }
+html.sk-glass .plate { box-shadow: 0 6px 24px rgba(0, 0, 0, .38); }
+html.sk-glass.edge-own #battle .plate::after {
+  background:
+    linear-gradient(to right,  var(--c) 9px, transparent 9px) top left / 100% 1px no-repeat,
+    linear-gradient(to bottom, var(--c) 9px, transparent 9px) top left / 1px 100% no-repeat,
+    linear-gradient(to left,   var(--c) 9px, transparent 9px) bottom right / 100% 1px no-repeat,
+    linear-gradient(to top,    var(--c) 9px, transparent 9px) bottom right / 1px 100% no-repeat;
+}
+
+/* ---- the three dioramas share grey iron, brass and red lacquer ----------- */
+html:is(.sk-lectern, .sk-banner, .sk-spotlight) { --panel: #3d3833; --panel-2: #47413a; --line: #7a6638; --bg2: #3d3833; --bg3: #2c2f28; --border2: #b08d45; --ink: #f4e6c2; --ink-dim: #c9b78e; }
+html:is(.sk-lectern, .sk-banner, .sk-spotlight) #battle { --plate: linear-gradient(160deg, #5c564d, #3d3833 70%); --steel: #c9b78e; --cut: 0px; background: linear-gradient(#3a3e36, #1c1e1a); }
+html:is(.sk-lectern, .sk-banner, .sk-spotlight) :is(.plate:not(#side), #corner button) { clip-path: none; border-radius: 4px; box-shadow: 0 18px 30px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 255, 255, .12); }
+html:is(.sk-lectern, .sk-banner, .sk-spotlight) #log-wrap { clip-path: none; box-shadow: none; }
+html:is(.sk-lectern, .sk-banner, .sk-spotlight) #log-wrap::before { clip-path: none; box-shadow: 0 18px 30px rgba(0, 0, 0, .55); }
+html:is(.sk-lectern, .sk-banner, .sk-spotlight).edge-own #battle .plate::after { display: none; }
+
+/* BANNER: whose turn on a red standard hung from the top; the turn card hangs the same way */
+html.sk-banner #turn-banner { top: 0; padding: 12px 40px 30px; background: linear-gradient(#a8261a, #5e120c); border-top: 6px solid #c8a040;
+  border-radius: 0; box-shadow: none; color: #f4e6c2; clip-path: polygon(0 0, 100% 0, 100% 68%, 50% 100%, 0 68%); }
+html.sk-banner #turn-banner b { color: #fff; font-family: var(--display); font-size: 24px; }
+html.sk-banner #battle #phase-state { background: linear-gradient(#a8261a, #5e120c); border-top: 5px solid #c8a040; padding: 10px 24px 24px 18px;
+  border-radius: 0; box-shadow: none; clip-path: polygon(0 0, 100% 0, 100% 74%, 50% 100%, 0 74%); }
+html.sk-banner #battle #phase-turn { color: #f2d27a; }
+html.sk-banner #battle.cur-blue #phase-state { border-top-color: var(--side-blue); }
+html.sk-banner #battle.cur-red #phase-state { border-top-color: var(--side-red); }
+
+/* SPOTLIGHT: a warm light over the middle of the table, the edges falling to dark */
+html.sk-spotlight #table-wrap::after { content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 60% 62% at 50% 50%, rgba(255, 230, 170, .1), transparent 60%, rgba(0, 0, 0, .68) 100%); }
+html.sk-spotlight :is(.plate) { box-shadow: 0 18px 30px rgba(0, 0, 0, .6), inset 0 1px 0 rgba(255, 240, 200, .25), inset 0 30px 40px -30px rgba(255, 220, 150, .18); }
+
+/* LECTERN and THRONE move the furniture: only where there is the width for it */
+@media (min-width: 900px) {
+  /* LECTERN: a reading desk down the left, the table to its right */
+  html.sk-lectern #battle { --rail: clamp(19rem, 27vw, 25rem); }
+  html.sk-lectern #table-wrap { left: var(--rail); --fit-left: 16px; }
+  html.sk-lectern #battle:not(.panels-hidden) #turn-col { top: 0; width: var(--rail); bottom: 0; padding: 12px 10px; gap: 8px;
+    background: linear-gradient(#6b4a2a, #4a3018); box-shadow: inset -3px 0 0 #b08d45, 12px 0 20px rgba(0, 0, 0, .55); }
+  html.sk-lectern #turn-col #phase-state { max-width: none; width: 100%; }
+  html.sk-lectern #stepper { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; width: 100%; }
+  html.sk-lectern #stepper li { width: auto; padding: 5px 10px; font-size: 14px; letter-spacing: 1px; clip-path: none; }
+  html.sk-lectern #stepper li .step { margin-left: 0; }
+  html.sk-lectern #log-wrap { right: auto; left: 10px; top: 248px; width: calc(var(--rail) - 20px); height: calc(52vh - 260px); min-height: 110px; }
+  html.sk-lectern #log-wrap.folded { transform: translateX(calc(-100% - 40px)); }
+  html.sk-lectern #log-toggle { left: auto; right: -30px; }
+  html.sk-lectern #unit-card { left: 10px; bottom: 10px; width: calc(var(--rail) - 20px); max-height: calc(48vh - 10px); }
+  html.sk-lectern #battle #dice-strip { left: calc(var(--rail) + 20px); }
+  html.sk-lectern #battle #magic-pool { left: calc(var(--rail) + 20px) !important; }
+  html.sk-lectern #battle:has(#magic-pool:not([hidden])) #dice-strip { left: calc(var(--rail) + 320px); }
+  html.sk-lectern #battle:has(#magic-pool:not([hidden])) #unit-card { bottom: 10px; max-height: calc(48vh - 10px); }
+  html.sk-lectern #battle:has(#deploy-tray:not([hidden]):not(.collapsed)) #deploy-tray { left: 10px; top: 248px; width: calc(var(--rail) - 20px); z-index: 7; }
+  /* parchment for the two pages of the desk */
+  html.sk-lectern #battle #log-wrap::before,
+  html.sk-lectern #battle #unit-card { background: radial-gradient(ellipse at 50% 30%, #f7eed4, #e6d4a6 95%); box-shadow: inset 0 0 40px rgba(120, 80, 30, .25), 0 18px 30px rgba(0, 0, 0, .55); }
+  html.sk-lectern #battle :is(#log-scroll, #unit-card) { --ink: #2a1c10; --ink-dim: #5a4630; --steel: #5a4630; --gold: #7a1a10; --accent2: #a8261a; --line: #8a6a40; --light: #7a1a10; --ok: #2f7a2a; --bad: #a82e22; color: #2a1c10; }
+  html.sk-lectern #battle #unit-card .side-blue { color: #24498a; }
+  html.sk-lectern #battle #unit-card .side-red { color: #8e2418; }
+
+  /* THRONE: flat dark slate; the turn and steps in a column on the left, the log a strip under the table */
+  html.sk-throne #battle { --rail: 15rem; --strip: clamp(130px, 22vh, 240px); }
+  html.sk-throne #table-wrap { left: var(--rail); bottom: var(--strip); --fit-left: 16px; --fit-right: 16px; }
+  html.sk-throne #battle:not(.panels-hidden) #turn-col { top: 0; bottom: 0; width: var(--rail); padding: 14px 10px; background: #1b1f26; border-right: 1px solid #2e3440; }
+  html.sk-throne #turn-col #phase-state { max-width: none; width: 100%; }
+  html.sk-throne #stepper, html.sk-throne #stepper li, html.sk-throne #stepper li[data-state="current"] { width: 100%; }
+  html.sk-throne #stepper li { clip-path: none; border-radius: 8px; }
+  html.sk-throne #log-wrap { top: auto; bottom: 0; left: var(--rail); right: calc(var(--drawer-w) + 40px); width: auto; height: var(--strip); }
+  html.sk-throne #log-wrap.folded { transform: translateY(100%); }
+  html.sk-throne #log-toggle { left: 0; top: -30px; width: 130px; height: 30px; writing-mode: horizontal-tb; transform: none; }
+  html.sk-throne #log-wrap.folded #log-toggle { top: -30px; }
+  html.sk-throne #unit-card { left: auto; right: 20px; top: 58px; bottom: auto; max-height: 38vh; width: var(--drawer-w); }
+  html.sk-throne #battle.card-folded #unit-card { transform: translateX(calc(100% + 40px)); }
+  html.sk-throne #side { max-height: calc(62vh - 170px); }
+  html.sk-throne #battle #dice-strip { left: calc(var(--rail) + 20px); bottom: calc(var(--strip) + 36px); }
+  html.sk-throne #battle #magic-pool { left: calc(var(--rail) + 20px) !important; bottom: calc(var(--strip) + 36px); }
+  html.sk-throne #battle:has(#magic-pool:not([hidden])) #dice-strip { left: calc(var(--rail) + 320px); }
+  html.sk-throne #battle:has(#magic-pool:not([hidden])) #unit-card { bottom: auto; max-height: 38vh; }
+  html.sk-throne #battle:has(#deploy-tray:not([hidden]):not(.collapsed)) #deploy-tray { left: calc(var(--rail) + 10px); top: 16px; bottom: calc(var(--strip) + 40px); }
+}
+html.sk-throne { --panel: #1b1f26; --panel-2: #232833; --line: #3b4352; --bg2: #1b1f26; --bg3: #232833; --border2: #3b4352; --ink: #e6e9ef; --ink-dim: #98a1b0; }
+html.sk-throne #battle { --plate: #1b1f26; --steel: #98a1b0; --cut: 0px; background: #11141a; }
+html.sk-throne :is(.plate:not(#side), #corner button, #phase-buttons button) { clip-path: none; border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, .45); }
+html.sk-throne #log-wrap { clip-path: none; box-shadow: none; }
+html.sk-throne #log-wrap::before { clip-path: none; border-radius: 12px 12px 0 0; }
+html.sk-throne #stepper li { background: #232833; }
+html.sk-throne #stepper li[data-state="current"] { background: linear-gradient(90deg, var(--lit-2), var(--lit)); }
+html.sk-throne.edge-own #battle .plate::after { display: none; }
+
+/* ================= ACCENT COLOURS ======================================== */
+html.acc-gold    { --c: #c8a84b; --c2: #e8c96b; }
+html.acc-blue    { --c: #4a90e2; --c2: #78b4ff; }
+html.acc-green   { --c: #48b26a; --c2: #7cde9e; }
+html.acc-pink    { --c: #e064a5; --c2: #fa96cd; }
+html.acc-crimson { --c: #de5858; --c2: #f68a8a; }
+html.acc-amber   { --c: #e2922e; --c2: #faba60; }
+html.acc-teal    { --c: #30b2b2; --c2: #68d8d8; }
+html.acc-violet  { --c: #966ee6; --c2: #bea0fa; }
+html.acc-steel   { --c: #7a96b4; --c2: #a8c0d8; }
+/* one for each WAP army: its main colour and its highlight (shared/armySkinTable.js) */
+html.acc-empire            { --c: #a31621; --c2: #e0b84a; }
+html.acc-orcs-goblins      { --c: #5a9a28; --c2: #d0b060; }
+html.acc-high-elves        { --c: #2b5aa8; --c2: #b8902a; }
+html.acc-dark-elves        { --c: #7a2fa8; --c2: #b08ad8; }
+html.acc-wood-elves        { --c: #3f8a4a; --c2: #d8a640; }
+html.acc-dwarfs            { --c: #a52a1c; --c2: #d09a48; }
+html.acc-chaos-dwarfs      { --c: #c4521a; --c2: #e8a040; }
+html.acc-skaven            { --c: #6a8a1e; --c2: #a8d02a; }
+html.acc-lizardmen         { --c: #14908a; --c2: #e0b840; }
+html.acc-tomb-kings        { --c: #1a8a82; --c2: #b8902a; }
+html.acc-bretonnia         { --c: #2a4aa0; --c2: #e8d890; }
+html.acc-kislev            { --c: #b01e2a; --c2: #9ad0f0; }
+html.acc-norsca            { --c: #5a7a90; --c2: #a8d8f0; }
+html.acc-ogre-kingdoms     { --c: #8a2a1c; --c2: #d8b890; }
+html.acc-beastmen          { --c: #7a3a1a; --c2: #c8b090; }
+html.acc-daemons-of-chaos  { --c: #b01828; --c2: #d08a38; }
+html.acc-halflings         { --c: #5a8a2a; --c2: #e0c070; }
+html.acc-hobgoblins        { --c: #c8a410; --c2: #f0d030; }
+html.acc-estalia           { --c: #b0281c; --c2: #e8c060; }
+html.acc-araby             { --c: #1a60b0; --c2: #e8c050; }
+html.acc-albion            { --c: #3a6a4a; --c2: #8ab0d8; }
+html.acc-amazons           { --c: #1a8a5a; --c2: #e0a838; }
+html.acc-dogs-of-war       { --c: #8a2a2a; --c2: #d0a040; }
+html.acc-grand-cathay      { --c: #b81c28; --c2: #e8c050; }
+html.acc-kingdoms-of-ind   { --c: #d07a10; --c2: #30b0a8; }
+html.acc-nippon            { --c: #b81824; --c2: #f0e6dc; }
+
+/* everything that wears the accent, mixed from --c and --c2 */
+html.tinted { --gold: var(--c); --accent: var(--c); --accent2: var(--c2); --brass-2: color-mix(in srgb, var(--c) 55%, #000); }
+html.tinted #battle {
+  --lit: var(--c); --lit-2: color-mix(in srgb, var(--c) 45%, #000);
+  --light: color-mix(in srgb, var(--c2) 72%, #fff); --glow: color-mix(in srgb, var(--c2) 32%, transparent);
+}
+html.tinted :is(button.primary, .opt-choice.chosen, .opt-table.chosen) { background: linear-gradient(160deg, color-mix(in srgb, var(--c) 50%, #000), color-mix(in srgb, var(--c) 28%, #000)); border-color: var(--c); color: #fff; }
+html.tinted #battle :is(#stepper li[data-state="current"], #phase-buttons button:not(.undo)) { color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, .8); }
+html.tinted #battle #phase-buttons button:not(.undo):hover:not(:disabled) { background: linear-gradient(160deg, var(--c2), color-mix(in srgb, var(--c) 45%, #000)); }
+
+/* ================= LIGHT MODE =============================================
+   Parchment-white screens with dark writing. Glass and Throne keep their dark panels, as in Void Wars (they float over
+   the table); the army builder and the battle setup screen keep their own colours. */
+html.mode-light { color-scheme: light; }
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) {
+  --bg: #f2efe6; --panel: #e8e2d0; --panel-2: #f6f1e2; --line: #b3a785; --bg2: #e8e2d0; --bg3: #ded6c0; --border2: #9c8f6c;
+  --ink: #1f1a10; --ink-dim: #5c5442; --gold: color-mix(in srgb, var(--c) 58%, #000); --accent: var(--gold); --accent2: color-mix(in srgb, var(--c2) 45%, #000);
+  --ok: #2c7a2a; --bad: #a8281c; --side-blue: #24508f; --side-red: #9e2c20;
+}
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) :is(button.primary, .opt-choice.chosen, .opt-table.chosen) { color: #fff; }
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle { --plate: linear-gradient(165deg, #f7f3e6, #ebe4d0 55%, #dfd6bd); --steel: #5c5442; --light: var(--gold); background: #cfc8b4; }
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle :is(#log-scroll, #phase-name, #corner button, #dice-strip .note b, #magic-pool .mp-n, .ro-verdict, #deploy-tray .dt-card, #phase-buttons button.undo, #unit-card h3) { color: var(--ink); }
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle :is(#side button, #deploy-tray .dt-card, #deploy-tray .dt-bar, #deploy-tray .dt-bar button, #deploy-tray .dt-reserve, .ro-choice button, #stepper li:not([data-state="current"])) { background: var(--panel-2); border-color: var(--line); color: var(--ink); }
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle :is(#roll-off, #question-card, #deploy-tray, #magic-pool) .side-blue :is(.ro-who, .mp-who),
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle :is(#deploy-tray .dt-side.side-blue) { color: var(--side-blue); }
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle :is(#roll-off, #question-card, #deploy-tray, #magic-pool) .side-red :is(.ro-who, .mp-who),
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle :is(#deploy-tray .dt-side.side-red) { color: var(--side-red); }
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle #prompt .q { color: var(--accent2); }
+html.mode-light.tinted:not(.sk-glass, .sk-throne, .army) #battle .plate { scrollbar-color: #9c8f6c #e8e2d0; }
+
+/* ================= PANEL EDGES ('own' leaves the style's) ================= */
+html:is(.edge-corners, .edge-all, .edge-hairline, .edge-double, .edge-glow, .edge-rule) #battle .plate:not(#phase-state)::after { content: ''; display: block; position: absolute; inset: 3px; pointer-events: none; background: none; }
+html.edge-corners #battle .plate:not(#phase-state)::after {
+  background:
+    linear-gradient(to right,  var(--c) 12px, transparent 12px) top left / 100% 1px no-repeat,
+    linear-gradient(to bottom, var(--c) 12px, transparent 12px) top left / 1px 100% no-repeat,
+    linear-gradient(to left,   var(--c) 12px, transparent 12px) bottom right / 100% 1px no-repeat,
+    linear-gradient(to top,    var(--c) 12px, transparent 12px) bottom right / 1px 100% no-repeat;
+}
+html.edge-all #battle .plate:not(#phase-state)::after {
+  background:
+    linear-gradient(to right,  var(--c) 12px, transparent 12px) top left / 100% 1px no-repeat,
+    linear-gradient(to bottom, var(--c) 12px, transparent 12px) top left / 1px 100% no-repeat,
+    linear-gradient(to left,   var(--c) 12px, transparent 12px) top right / 100% 1px no-repeat,
+    linear-gradient(to bottom, var(--c) 12px, transparent 12px) top right / 1px 100% no-repeat,
+    linear-gradient(to right,  var(--c) 12px, transparent 12px) bottom left / 100% 1px no-repeat,
+    linear-gradient(to top,    var(--c) 12px, transparent 12px) bottom left / 1px 100% no-repeat,
+    linear-gradient(to left,   var(--c) 12px, transparent 12px) bottom right / 100% 1px no-repeat,
+    linear-gradient(to top,    var(--c) 12px, transparent 12px) bottom right / 1px 100% no-repeat;
+}
+/* the whole-rim edges: the cut corners go square so the line is not clipped away */
+html:is(.edge-hairline, .edge-double, .edge-glow) #battle .plate:not(#phase-state, #log-wrap, #side) { clip-path: none; }
+html.edge-hairline #battle .plate:not(#phase-state)::after { border: 1px solid color-mix(in srgb, var(--c) 55%, transparent); }
+html.edge-double #battle .plate:not(#phase-state)::after { inset: 4px; border: 1px solid color-mix(in srgb, var(--c) 65%, transparent); outline: 1px solid color-mix(in srgb, var(--c) 45%, transparent); outline-offset: 2px; }
+html.edge-glow #battle .plate:not(#phase-state)::after { inset: 0; box-shadow: inset 0 0 16px 2px color-mix(in srgb, var(--c) 40%, transparent); }
+html.edge-rule #battle .plate:not(#phase-state)::after { inset: 0; background: linear-gradient(to right, var(--c), color-mix(in srgb, var(--c) 15%, transparent)) top left / 100% 2px no-repeat; }
+html.edge-none #battle .plate::after { display: none; }
+
+/* ================= TYPE ('oldworld' is the game's own) ==================== */
+html.font-armybook { --display: 'Bebas Neue', 'Arial Narrow', system-ui, sans-serif; --label: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif; }
+html.font-armybook body { font-family: 'Barlow', system-ui, sans-serif; }
+html.font-system { --display: system-ui, 'Segoe UI', Roboto, sans-serif; --label: system-ui, 'Segoe UI', Roboto, sans-serif; }
+html.font-system body { font-family: system-ui, 'Segoe UI', Roboto, sans-serif; }
+html.font-mono { --display: ui-monospace, Menlo, Consolas, monospace; --label: ui-monospace, Menlo, Consolas, monospace; }
+html.font-mono body { font-family: ui-monospace, Menlo, Consolas, monospace; }
+html.font-serif { --display: 'Bebas Neue', 'Arial Narrow', system-ui, sans-serif; --label: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif; }
+html.font-serif #log-scroll { font: 15px/1.5 Georgia, 'Times New Roman', serif; }

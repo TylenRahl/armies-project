@@ -1,0 +1,1484 @@
+SOURCE: Warhammer - Albion 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+  ALBION
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                      CONTENTS
+ARMY SPECIAL RULES ................................................ 3                  SPECIAL UNITS .............................................................. 15
+MAGIC ITEMS.................................................................... 4              Hearthguard ....................................................... 15
+       Magic Weapons ....................................................4                     Swordmaidens ................................................... 15
+       Magic Armour ......................................................4                    Hunters .............................................................. 16
+       Talismans .............................................................5                Warriors of Danu ............................................... 16
+       Arcane Items ........................................................5                  Viridian Lords.................................................... 17
+       Enchanted Items ...................................................5                    Fenbeasts ........................................................... 17
+       Magic Standards ...................................................6                    Centaurs ............................................................. 18
+CHARACTERS ................................................................... 7               Half Giants ........................................................ 19
+                                                                                               Pixie Swarms ..................................................... 19
+       Warleaders ............................................................7
+       Druid Elders .........................................................8         RARE UNITS ......................................................................20
+CHARACTER MOUNTS ............................................... 9                             Druid Neophytes................................................ 20
+                                                                                               Stone Thrower ................................................... 21
+       Shieldbearers ........................................................9                 Mastodon ........................................................... 21
+       Warhorse ..............................................................9                Fenhulk .............................................................. 22
+       Elk ........................................................................9           Giant .................................................................. 23
+CORE UNITS..................................................................... 10             Bonegrinder Giant ............................................. 25
+       Warriors ..............................................................10       SPECIAL CHARACTERS ........................................... 28
+       Woad Raiders ..................................................... 11                   Gwenlaen ........................................................... 28
+       Youngbloods ...................................................... 11                   Cormac Chath .................................................... 29
+       War Hounds........................................................12                    Conor Mac Feud ................................................ 29
+       Aonbarr Horse Warriors .....................................13                          Roth Mac Lyr..................................................... 30
+       Chariots ..............................................................14               Amanthas ........................................................... 30
+                                                                                               Dural Durak ....................................................... 31
+                                                                                               Morrigan ............................................................ 32
+                                                                                               King Brood ........................................................ 33
+                                                                                               Ma Maegran ...................................................... 33
+                                                                                       CREDITS ............................................................................. 34
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+This section of the book describes all the different units   TRIBAL AFFILIATION
+used in an Albion army, along with any rules necessary       Your army may be associated with one of the Tribes
+to use them in your games of Warhammer. Where a              below. Having a Tribal Affiliation will allow your army
+model has a special rule that is explained in the            to use special abilities on the battlefield that reflects
+Warhammer rulebook, only the name of that rule is            their famous Tribe. Certain units in your army may
+given. If a model has a special rule that is unique to it,   have a Tribal Affiliation, as detailed in the army list.
+that rule is detailed alongside its description. However,    However, you may not have multiple Tribal Affiliations
+there are a number of commonly recurring ‘army               in the same army.
+special rules’ that apply to several Albion units, and
+these are detailed here.                                     • Falian: Infantry models with this special rule may
+                                                               deploy as Ambushers, and get +1 To Hit in close
+BATTLE CRY                                                     combat when attacking enemies in their flank or rear.
+All friendly units joined by a model with this special
+rule may add D3" to their charge distance.                   • Finian: Models with this special rule have the Cold-
+                                                               Blooded special rule when taking Panic and Break
+WAR FURY                                                       tests.
+All models with this special rule re-roll 1's on their
+charge distances. In addition, whenever they declare a       • Fir Domain: Models with this special rule gain +1
+charge or pursue a fleeing enemy, the models gain the          armour save when using shields.
+Hatred special rule for the duration of the turn.
+                                                             • Sessair: Models with this special rule re-roll 1's
+                                                               when rolling To Wound in close combat.
+
+
+
+
+                                                                                                                    3
+
+=== PAGE 4 ===
+                                MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Albionites.
+These may be used in addition to the magic items found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                                 MAGIC ARMOUR
+THE LIGHTNING SPEAR                            80 points     OGHAM ARMOUR                                   35 points
+Light lance/spear/javelins. All close combat and missile     Light Armour. The wearer gains a Magical Ward (5+)
+attacks with this weapon automatically Hit and have          and may re-roll Ward save results of 1.
+the Lightning Attacks special rule. Any Hits from
+Shooting penetrates ranks as if it were a Bolt Thrower.      THE EAR OF BEAUTY                              35 points
+                                                             Shield. The wielder gains the Parry (5+) special rule.
+THE BARBED SPEAR                               50 points     For every successful Parry save the wielder makes in
+Light lance/spear. This weapon gives the wielder +1          close combat, he may make an extra attack back
+Strength and the Multiple Wounds (D6) special rule.          immediately against the model/unit that struck the
+                                                             blow.
+THE GREAT STAFF                                35 points
+Great weapon. For every unsaved Wound caused by              MOOR ARMOUR                                    25 points
+this weapon in close combat, you may restore 1               Light armour. All attacks made against the bearer are
+Wounds worth of models in the same unit previously           resolved at -1 Strength.
+slain during the battle just like a summoning spell.
+                                                             SWIFT TO HAND                                  20 points
+THE ANSWERER                                   30 points     Shield. The bearer gains +1 Attack.
+This sword has the Ignore Armour Saves special rule,
+and for every Wound caused, the enemy model must             HELM OF PRIDWEN                                15 points
+pass a Toughness test or suffer an additional Wound.         This item gives the wearer a 6+ armour save. In
+                                                             addition, the wearer gains the Mighty Blow (1) special
+THE SINGING SWORD                              30 points     rule in any turn in which they make a successful
+In any turn in which the wielder causes one or more          charge.
+unsaved Wound with this sword, all enemy units within
+12" must immediately take and resolve a Panic Test.          RED-BACKED                                     15 points
+                                                             Shield. This shield (but not any other armour the
+SPEAR OF FIACHA                                25 points     wearer might have) ignores all negative modifiers
+Light lance/spear. The wielder gains Magic Resistance        when taking armour saves.
+(2). If a spell targeting the bearer or their unit is
+dispelled, roll a D6; on the roll of a 4+, the Wizard who    FIMIR-SKIN CLOAK*                               5 points
+cast it cannot use it for the remainder of the game.         The wearer of this item gains the Natural Armour (6+)
+                                                             special rule. However, all Fimir models gain the Hatred
+WHITE HILT                                     25 points     special rule against the wearer.
+Great weapon. The wielder of this sword gains Flaming
+Attacks. Against models with Toughness 5 or more, he
+may re-roll failed rolls To Wound.
+
+YSBADDADAN'S JAVELINS                           15 points
+Javelins. These weapons have the Multiple Wounds
+(D3) and Poisoned Attacks special rules.
+
+SICKLE SWORDS OF HORDEK                        10 points
+Wizard only. Two hand weapons. On any to hit roll of
+5+, the weapon automatically wounds.
+
+
+
+
+4
+
+=== PAGE 5 ===
+                 TALISMANS                                            ENCHANTED ITEMS
+THE TRISKELE*                                    35 points   CAULDRON OF REBIRTH                              75 points
+Wizard only. The wearer of the Triskele gains the            At the start of each of your Magic phases, you may
+Magical Ward (5+) and Magic Resistance (2) special           restore up to D3 Wounds worth of models in the same
+rules.                                                       unit previously slain during the battle, just like a
+                                                             summoning spell. Any friendly character slain in this
+RING OF ELUNED THE FORTUNATE 30 points                       unit may also be resurrected once in this manner.
+Model on foot only. The character cannot be targeted         However, a resurrected character does not bestow his
+by any missile attack.                                       Leadership onto the unit, nor can the unit benefit from
+                                                             his War Cry ability. Resurrected Wizards can no longer
+BRACELET OF PURITY                             25 points     cast spells.
+The wearer can take a Leadership test at the start of
+each turn. If passed, they are immediately granted a         WHETSTONE OF TUDWAL
+Magical Ward (4+) for the duration of the turn.              TUDGLYD                                          40 points
+                                                             The bearer will automatically Wound with their Close
+HONOUR BELT OF CONSTITUTION 25 points                        Combat attacks.
+The wearer gains +1 to their Toughness.
+                                                             HORN OF BORABU                                   25 points
+              ARCANE ITEMS                                   One Infantry unit in your army may be given the
+                                                             Ambushers special rule. In addition, that unit may
+                                                             automatically enter the battlefield within 24" of the
+STAFF OF LIGHT                                  40 points
+                                                             bearer of this item, instead of rolling to see if they
+Staff. The bearer gains +1 dispel bonus and +1 to all
+                                                             arrive.
+channelling rolls for dispel dice.
+                                                             ARDAGH CHALICE                                 20 points
+STAFF OF SUMMONING                               40 points
+                                                             One use only. This item may be used at the start of any
+Staff. The bearer gains a casting bonus equal to the
+                                                             of your turns. When used, the bearer gains +1 Strength,
+rank bonus of any unit they are in.
+                                                             Toughness and Attacks until the start of your next turn.
+MAGIC CATCHER                                    25 points   CHARIOT OF MORGAN
+Relic. Whenever an enemy spell (except summoning             MWYNFAWR                                         20 points
+spells) is successfully cast within 12" of the bearer of
+                                                             Model on Chariot only. The model's Chariot gains the
+this item, roll a D6. On a 4+, that spell can then be cast
+                                                             Fly (7) special rule.
+once as a Bound Spell as a power level equal to the
+spell's normal casting value in your next Magic phase.       CRANE-SKIN BAG OF CUMHAIL                        20 points
+                                                             The wearer may choose between any one Magic
+POTION OF KNOWLEDGE*                             15 points
+                                                             Weapon from the Main Rulebook worth up to 15 points
+Charm. One use only. The potion can be used at the
+                                                             each turn. They may not take any other Magic Weapon.
+start of any of your Magic phases. Once used, the
+Wizard gains the Loremaster special rule from any one        HARP OF DAGDA                                    15 points
+lore normally available to them for the duration of this
+                                                             Bound Spell (Level 1, cast on 5+). This item contains
+Magic phase.
+                                                             an augment aura spell with a range of 12". All fleeing
+                                                             units within range automatically Rally.
+OGHAM SHARD*                                     15 points
+Charm. One use only. Any spell that is cast this turn        RORY MOR'S HORN                                  15 points
+will count the roll of any double (except 1's) as 6's for
+                                                             One use only. At the start of the battle, the bearer may
+the purpose of rolling Ultimate Power.
+                                                             attempt to drink from the Horn by taking a Strength
+                                                             test. If passed, they gain +1 to their Leadership for the
+                                                             remainder of the battle.
+
+                                                             MAD MARSH WADERS*                                10 points
+                                                             The wearer of these magical boots and any unit he
+                                                             joins gain the Swamp Strider special rule, and are
+                                                             always Steadfast when in a marsh.
+
+
+
+
+                                                                                                                         5
+
+=== PAGE 6 ===
+         MAGIC STANDARDS                                   BANNER OF THE MISTS                              30 points
+                                                           Any missile fire directed against the unit carrying this
+BANNER OF THE SUN KING                        60 points    standard suffer -1 To Hit.
+All models in the unit will always Wound enemies on        THE BOG STANDARD                                 25 points
+at least a 3+ in close combat. Armour saves are affected
+                                                           All models in any unit charging the unit carrying this
+by the unit's normal Strength. In addition, the unit
+                                                           standard must take a dangerous terrain test as though
+receives +D3 to its Combat Resolution bonus in any
+                                                           charging through a marsh.
+turn that they charge.
+
+BANNER OF THE ANCIENTS                        50 points    THE FAIRY FLAG OF DUNVEGAN                       25 points
+                                                           All enemy units within 12" and with line of sight to the
+All friendly units of Half Giants, Giants, Bonegrinder
+                                                           unit carrying this standard at the start of their turn must
+Giants, Centaurs and Pixies gain a Magical Ward (6+)
+                                                           take a Psychology test. If failed, the unit must move
+if they are within 12" of this banner.
+                                                           straight towards them, following all the rules for
+VIRIDIAN STANDARD                             30 points    Stupidity.
+The unit carrying this standard gains the Flammable        STANDARD OF FIONN MAC
+and Natural Armour (6+) special rules.
+                                                           CUMHAILL                                         25 points
+                                                           The unit may re-roll failed rolls to Wound in the first
+                                                           round of Close Combat.
+
+
+
+
+6
+
+=== PAGE 7 ===
+                             CHARACTERS
+WARLEADERS
+Profile                                         M     WS     BS     S     T     W      I     A     Ld     Points
+Chieftain                                       4      6      5     4     4     3      6     4      9      95
+Champion                                        4      5      5     4     4     3      5     3      8      55
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Battle Cry, War Fury
+
+OPTIONS:
+  • May choose one of the following:
+        - Additional hand weapon                                                                         +5 points
+        - Spear                                                                                          +5 points
+        - Light lance                                                                                    +5 points
+        - Great weapon                                                                                  +15 points
+    •   May choose one of the following:
+        - Shortbow                                                                                       +4 points
+        - Javelins                                                                                       +6 points
+    •   May take light armour                                                                            +3 points
+    •   May take a shield                                                                                +5 points
+    •   May have a Magical Ward (6+)                                                                    +10 points
+    •   May take one Tribal Affiliation                                                                  +5 points
+    •   May be mounted on one of the following:
+        - Warhorse                                                                                    +15 points
+        - Elk                                                                                         +20 points
+        - Shieldbearers (Chieftain only)                                                              +25 points
+        - Chariot (replacing one of the crew)                                                         +50 points
+        - Mastodon (Chieftain only, replacing one of the crew)                                       +200 points
+    •   One Champion may carry the Battle Standard                                                    +25 points
+    •   A Champion may take Magic Items up to a total of                                               50 points
+    •   A Chieftain may take Magic Items up to a total of                                             100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+        Items they might have.
+
+
+
+
+                                                                                                                7
+
+=== PAGE 8 ===
+                               CHARACTERS
+DRUID ELDERS
+Profile                                             M      WS     BS      S     T      W      I      A     Ld     Points
+Truthsayer                                          4       4      3      3     3      3      3      2      8      170
+Wyrd Druid                                          4       3      3      3     3      2      3      1      7       75
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Wyrd Druid is a Level 1 Wizard. A Truthsayer is a Level 3 Wizard. They use one of the following Lores of
+Magic:
+    •    Beasts
+    •    Heavens
+    •    Life
+    •    Light
+
+In addition, they know the following spell:
+     • Elemental Power: Level 1, cast on 5+. Elemental Power is an augment/conveyance spell with a range of 24"
+         that targets Fenbeasts, Fenhulks and Viridian Lords. The target immediately regains D3 Wounds worth of
+         models lost earlier during the battle up to their starting value. Alternatively, the target may choose to make a
+         normal move as if it were the Remaining Moves sub-phase.
+
+SPECIAL RULES: Magical Ward (6+), War Fury
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                         +35 points
+  • May choose one of the following:
+         - Additional hand weapon                                                                                +3 points
+         - Polearm                                                                                               +4 points
+    •    May be mounted on one of the following:
+         - Warhorse                                                                                             +15 points
+         - Elk                                                                                                  +20 points
+         - Chariot (replacing one of the crew)                                                                  +50 points
+    •    A Wyrd Druid may take Magic Items up to a total of                                                      50 points
+    •    A Truthsayer may take Magic Items up to a total of                                                     100 points
+
+
+
+
+8
+
+=== PAGE 9 ===
+            CHARACTER MOUNTS
+SHIELDBEARERS
+Profile                                         M     WS     BS        S   T   W   I   A   Ld   Points
+Shieldbearers                                   4      4      3        4   -   -   4   2    -     -
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x40, 25x50, 40x40 or 50x50
+
+SPECIAL RULES: Inspiring Presence (6), War Fury
+
+NOTES:
+  • Shieldbearers have a Unit Strength and Line of Sight value of 2.
+
+
+
+WARHORSE
+Profile                                         M     WS     BS        S   T   W   I   A   Ld   Points
+Warhorse                                        8      3      0        3   3   1   3   1    5     -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+
+
+ELK
+Profile                                         M     WS     BS        S   T   W   I   A   Ld   Points
+Elk                                             8      3      0        4   3   1   3   1    5     -
+
+TROOP TYPE: War Beast (Cervine)
+
+BASE SIZE: 25x50 or 30x60
+
+
+
+
+                                                                                                     9
+
+=== PAGE 10 ===
+                                 CORE UNITS
+WARRIORS
+Profile                                           M      WS   BS   S   T   W   I   A      Ld    Points
+Warrior                                           4       3    3   3   3   1   3   1       7      4
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: War Fury
+
+OPTIONS:
+  • May take one Tribal Affiliation                                                     +1 point/model
+  • May choose one of the following:
+          - Spears                                                                     +0.5 point/model
+          - Replace shields with great weapons                                          +2 points/model
+     •    May take light armour                                                        +0.5 point/model
+     •    May take javelins                                                             +1 point/model
+     •    May upgrade one Warrior to a Leader                                                  +5 points
+     •    May upgrade one Warrior to a Musician                                                +5 points
+     •    May upgrade one Warrior to a Standard Bearer                                       +10 points
+          - May take a Magic Standard worth up to                                              25 points
+
+
+
+
+10
+
+=== PAGE 11 ===
+                             CORE UNITS
+WOAD RAIDERS
+Profile                                       M     WS    BS   S   T   W   I   A      Ld    Points
+Woad Raider                                   4      3     3   3   3   1   3   1       7      6
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Frenzy, Magical Ward (6+), War Fury
+
+OPTIONS:
+  • May choose one of the following:
+       - Replace shields with additional hand weapons                                           free
+       - Spears                                                                    +0.5 point/model
+   •   May take javelins                                                            +1 point/model
+   •   May take one Tribal Affiliation                                              +1 point/model
+   •   May upgrade one Woad Raider to a Leader                                             +5 points
+   •   May upgrade one Woad Raider to a Musician                                           +5 points
+   •   May upgrade one Woad Raider to a Standard Bearer                                  +10 points
+       - May take a Magic Standard worth up to                                             25 points
+
+
+
+
+YOUNGBLOODS
+Profile                                       M     WS    BS   S   T   W   I   A      Ld    Points
+Youngblood                                    4      3     3   3   3   1   3   1       6      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, javelins
+
+SPECIAL RULES: Skirmishers, War Fury
+
+OPTIONS:
+  • May replace javelins with slings                                                +1 point/model
+  • May take shields                                                                +1 point/model
+  • May take one Tribal Affiliation                                                 +1 point/model
+  • May upgrade one Youngblood to a Leader                                                +5 points
+  • May upgrade one Youngblood to a Musician                                              +5 points
+
+
+
+
+                                                                                                 11
+
+=== PAGE 12 ===
+                              CORE UNITS
+WAR HOUNDS
+Profile                                       M     WS     BS    S     T   W   I   A   Ld   Points
+War Hound                                     8      3      0    3     3   1   3   1    5     5
+Handler                                       4      3      3    3     3   1   3   1    7    10
+
+UNIT SIZE: 10-30
+v
+TROOP TYPE: War Beast (Dog)
+
+HANDLER: 1 Handler (Human)
+
+BASE SIZE: 25x25 or 25x50
+
+EQUIPMENT: Hand weapon (Handler only)
+
+SPECIAL RULES: Mixed Unit, War Fury (Handler only)
+
+NOTES:
+  • One Handler must be included for every 5 War Hounds in the unit.
+
+
+
+
+12
+
+=== PAGE 13 ===
+                               CORE UNITS
+AONBARR HORSE WARRIORS
+Profile                                         M   WS   BS      S   T   W   I   A      Ld    Points
+Aonbarr Horse Warrior                           4    4    3      3   3   1   3   1       8     13
+Warhorse                                        8    3    0      3   3   1   3   1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Fast Cavalry, War Fury
+
+OPTIONS:
+  • May take light lances                                                              +1 point/model
+  • May take javelins                                                                 +2 points/model
+  • May take light armour                                                              +1 point/model
+  • May have a Magical Ward (6+)                                                     +1.5 points/model
+  • May take one Tribal Affiliation                                                    +1 point/model
+  • May upgrade one Aonbarr Horse Warrior to a Leader                                        +5 points
+  • May upgrade one Aonbarr Horse Warrior to a Musician                                      +5 points
+  • May upgrade one Aonbarr Horse Warrior to a Standard Bearer                              +10 points
+        -   May take a Magic Standard worth up to                                            25 points
+
+
+
+
+                                                                                                   13
+
+=== PAGE 14 ===
+                                CORE UNITS
+CHARIOTS
+Profile                                          M   WS   BS   S   T   W   I   A    Ld    Points
+Chariot                                          7    -    -   4   4   4   -   -     -     55
+Charioteer                                       -    4    3   3   -   -   3   1     8
+Warhorse                                         -    3    0   3   3   1   3   1     5
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Chariot (Armour Save 6+)
+
+CREW: 2 Charioteers (Human)
+
+DRAWN BY: 2 Warhorses (Equine)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Light lance, javelins
+
+SPECIAL RULES: War Fury
+
+OPTIONS:
+  • May take light armour                                                          +4 points/model
+  • May take shields                                                               +4 points/model
+  • May take scythes                                                               +5 points/model
+  • May have a Magical Ward (6+)                                                   +5 points/model
+  • May take one Tribal Affiliation                                                +5 points/model
+  • May upgrade one Chariot to a Leader                                                  +5 points
+  • May upgrade one Chariot to a Musician                                                +5 points
+  • May upgrade one Chariot to a Standard Bearer                                        +10 points
+        -    May take a Magic Standard worth up to                                       25 points
+
+
+
+
+14
+
+=== PAGE 15 ===
+                           SPECIAL UNITS
+HEARTHGUARD
+Profile                                           M   WS   BS   S   T   W   I   A    Ld    Points
+Hearthguard                                       4    4    3   4   3   1   4   1     8     10
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, light armour, shield
+
+SPECIAL RULES: Stubborn, War Fury
+
+OPTIONS:
+  • May replace shields with great weapons                                          +2 points/model
+  • May take javelins                                                               +2 points/model
+  • May have a Magical Ward (6+)                                                    +1 point/model
+  • May take one Tribal Affiliation                                                 +1 point/model
+  • May upgrade one Hearthguard to a Leader                                               +5 points
+  • May upgrade one Hearthguard to a Musician                                             +5 points
+  • May upgrade one Hearthguard to a Standard Bearer                                     +10 points
+       -      May take a Magic Standard worth up to                                       50 points
+
+
+
+
+SWORDMAIDENS
+Profile                                           M   WS   BS   S   T   W   I   A    Ld    Points
+Swordmaiden                                       4    4    3   3   3   1   4   1     8      9
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Great weapon
+
+SPECIAL RULES: Devastating Charge, Magical Ward (6+), War Fury
+
+OPTIONS:
+  • May take one Tribal Affiliation                                                 +1 point/model
+  • May upgrade one Swordmaiden to a Leader                                               +5 points
+  • May upgrade one Swordmaiden to a Musician                                             +5 points
+  • May upgrade one Swordmaiden to a Standard Bearer                                    +10 points
+       -      May take a Magic Standard worth up to                                       50 points
+
+
+
+
+                                                                                                15
+
+=== PAGE 16 ===
+                             SPECIAL UNITS
+HUNTERS
+Profile                                               M      WS      BS     S      T      W      I      A     Ld     Points
+Hunter                                                4       3       4     3      3      1      3      1      7       8
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, javelin
+
+SPECIAL RULES: Scouts, Skirmishers, War Fury
+
+UPGRADES:
+  ● War Hawks: Models with this upgrade may use their War Hawk in addition to another missile weapon during
+          the Shooting phase. War hawks use the following profile:
+
+             Range:       Strength:       Special Rules:
+              24"             3           -
+
+          Rather than rolling to Hit using Ballistic Skill, the target must pass a Weapon Skill test to avoid being Hit.
+
+OPTIONS:
+  • May replace javelins with shortbows                                                                                free
+  • May take War Hawks                                                                                       +1 point/model
+  • May have a Magical Ward (6+)                                                                             +1 point/model
+  • May take one Tribal Affiliation                                                                          +1 point/model
+  • May upgrade one Hunter to a Leader                                                                             +5 points
+  • May upgrade one Hunter to a Musician                                                                           +5 points
+
+
+
+
+WARRIORS OF DANU
+Profile                                               M      WS      BS     S      T      W      I      A     Ld     Points
+Warrior of Danu                                       4       4       3     5      4      2      4      2      8      22
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Great weapon
+
+SPECIAL RULES: Frenzy, Magical Ward (6+), Skirmishers, War Fury
+
+OPTIONS:
+  • May take one Tribal Affiliation                                                                          +1 point/model
+  • May upgrade one Warrior of Danu to a Leader                                                                    +5 points
+
+16
+
+=== PAGE 17 ===
+                             SPECIAL UNITS
+VIRIDIAN LORDS
+Profile                                              M     WS      BS     S      T   W   I    A     Ld    Points
+Viridian Lord                                        4      5       3     4      4   1   4    2      9     16
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Animated Construct)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Animated Construct, Flammable, Regeneration (4+), Skirmishers, Unstable, War Fury
+
+OPTIONS:
+  • May replace hand weapons with great weapons                                                   +2 points/model
+  • May upgrade one Viridian Lord to a Leader                                                           +5 points
+
+
+
+
+FENBEASTS
+Profile                                              M     WS      BS     S      T   W   I    A     Ld    Points
+Fenbeast                                             5      3       0     5      5   4   1    3      8     38
+
+UNIT SIZE: 1-6
+
+TROOP TYPE: Monstrous Infantry (Animated Construct)
+
+BASE SIZE: 40x40 or 50x50
+
+SPECIAL RULES: Animated Construct, Marsh Strider, Regeneration (4+), Stupidity, Unstable
+
+UPGRADES:
+  • Born of Bloodmarsh: The model gains +1 Attack.
+  • Fly-Infested Rotweed: All enemy units in base contact with the model suffer -1 to their Weapon Skill.
+  • Leechloam: During any turn in which one or more spells from the Lore of Life is successfully cast within 12",
+           the model gains +1 Strength.
+    •      Lifebloom Silt: The model may re-roll failed Regeneration results of 1.
+
+OPTIONS:
+  • May choose one of the following:
+           -   Born of Bloodmarsh                                                                 +3 points/model
+           -   Leechloam                                                                          +3 points/model
+           -   Lifebloom Silt                                                                     +3 points/model
+           -   Fly-Infested Rotweed                                                               +3 points/model
+
+
+
+
+                                                                                                              17
+
+=== PAGE 18 ===
+                           SPECIAL UNITS
+CENTAURS
+Profile                                          M    WS   BS   S   T   W   I   A      Ld    Points
+Centaur                                          8     4    3   4   4   1   4   2       8     19
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Centaur)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Fast Cavalry, Independent, War Fury
+
+OPTIONS:
+  • May take one Tribal Affiliation                                                   +1 point/model
+  • May choose one of the following:
+          - Replace shields with additional hand weapons                                        free
+          - Light lances                                                             +1 point/model
+          - Replace shields with bows                                                +1 point/model
+          - Replace shields with great weapons                                       +2 points/model
+     •    May choose one of the following:
+          - Javelins                                                                 +2 points/model
+          - Throwing axes                                                            +2 points/model
+     •    May take light armour                                                       +1 point/model
+     •    May have a Magical Ward (6+)                                              +1.5 points/model
+     •    May upgrade one Centaur to a Leader                                               +5 points
+     •    May upgrade one Centaur to a Musician                                             +5 points
+     •    May upgrade one Centaur to a Standard Bearer                                     +10 points
+          - May take a Magic Standard worth up to                                           25 points
+
+
+
+
+18
+
+=== PAGE 19 ===
+                           SPECIAL UNITS
+HALF GIANTS
+Profile                                             M      WS     BS      S      T      W      I      A       Ld    Points
+Half Giant                                          6       3      2      5      5      3      3      3        7     35
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Half Giant)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Independent, War Fury
+
+OPTIONS:
+  • May choose one of the following:
+        - Additional hand weapons                                                                           +3 points/model
+        - Shields                                                                                           +3 points/model
+        - Polearms                                                                                          +6 points/model
+        - Great weapons                                                                                     +6 points/model
+    •   May take javelins                                                                                   +4 points/model
+    •   May take light armour                                                                              +1.5 points/model
+    •   May have a Magical Ward (6+)                                                                        +3 points/model
+    •   May upgrade one Half Giant to a Leader                                                                     +5 points
+    •   May upgrade one Half Giant to a Musician                                                                   +5 points
+    •   May upgrade one Half Giant to a Standard Bearer                                                           +10 points
+        - May take a Magic Standard worth up to                                                                    25 points
+
+
+
+
+PIXIE SWARMS
+Profile                                             M      WS     BS      S      T      W      I      A       Ld    Points
+Pixie Swarm                                         1       3      3      1      1      8      5      10       8     40
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Swarm (Forest Spirit)
+
+BASE SIZE: 40x40
+
+SPECIAL RULES: Fear, Fly (6), Forest Strider, Immunity (Psychology), Magical Attacks, Magical Ward (5+)
+   • Befuddling Glamour: All enemy units within 12" and with line of sight to one or more units of Pixie Swarms
+        at the start of their turn must take a Psychology test. If failed, the unit must move straight towards them,
+        following all the rules for Stupidity.
+
+
+
+
+                                                                                                                         19
+
+=== PAGE 20 ===
+                                   RARE UNITS
+DRUID NEOPHYTES
+Profile                                              M     WS      BS      S     T      W      I      A     Ld     Points
+Druid Neophyte                                       4      3       3      3     3      1      3      1      7       9
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A unit of Druid Neophytes is a Level 1 Wizard that uses one of the following Lores of Magic:
+  • Beasts
+  • Life
+SPECIAL RULES: Skirmishers, War Fury
+   • Druid Circle: The unit receives an additional +1 casting bonus for every 5 five models in the unit with this
+         special rule. Each time the unit casts a spell (or is targeted by a special rule that affects a Wizard), you must
+         nominate one Druid Neophyte as the caster (or target) for the purposes of line of sight, range, etc. In the event
+         of a Druid Neophyte unit rolling a miscast, do not roll on the Miscast table. Instead, the unit suffers D3
+         Wounds with no saves of any kind allowed.
+
+OPTIONS:
+  • May choose one of the following:
+         - Additional hand weapons                                                                        +1 point/model
+         - Polearms                                                                                       +2 points/model
+     •   May have a Magical Ward (6+)                                                                     +1 point/model
+     •   May upgrade one Druid Neophyte to a Leader                                                             +5 points
+
+
+
+
+20
+
+=== PAGE 21 ===
+                                   RARE UNITS
+STONE THROWER
+Profile                                                 M   WS   BS   S     T    W    I     A     Ld     Points
+Stone Thrower                                           -    -    -   -     7    -    -     -      -      85
+Crew                                                    4    3    3   3     3    1    3     1      7
+
+TROOP TYPE: War Machine (Stone Thrower)
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: War Fury
+
+UPGRADE:
+  • Fire Pots: A Stone Thrower with Fire Pots may choose to use the large round template with the following
+        profile (this replaces their normal profile):
+
+              Range:     Strength:       Special Rules:
+              12-48"        3(6)         Flaming Attacks, Multiple Wounds (D3)
+
+OPTIONS:
+  • May take Fire Pots                                                                                 +10 points
+
+
+
+
+MASTODON
+Profile                                                 M   WS   BS   S     T    W    I     A     Ld     Points
+Mastodon                                                6    3    0   5     6    6    1     4      6      200
+Crew                                                    -    3    3   3     -    -    3     1      7
+
+TROOP TYPE: Monster (Mastodon)
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x100 or 100x150
+
+EQUIPMENT: Light lance, javelins (Crew only)
+
+SPECIAL RULES: Immunity (Psychology), Impact Hits (D6+1), Natural Armour (4+), Stubborn, War Fury
+(Crew only)
+
+
+
+
+                                                                                                              21
+
+=== PAGE 22 ===
+                                   RARE UNITS
+FENHULK
+Profile                                             M     WS      BS     S      T   W       I     A     Ld     Points
+Fenhulk                                             5      3       0     6      6   6       1     5      8      250
+
+TROOP TYPE: Monster (Animated Construct)
+
+BASE SIZE: 50x50 or 100x100
+
+SPECIAL RULES: Animated Construct, Magic Resistance (1), Marsh Strider, Regeneration (4+), Stupidity,
+Unstable
+   • Conduit of Power: Friendly Wizards within 6" receive a +1 modifier to their channelling rolls.
+   • Embodiment of Albion: Every model in base contact with a Fenhulk must take a Dangerous Terrain test as if
+        they are moving through Marsh Terrain at the start of the first round of close combat, before Impact Hits are
+        resolved.
+
+UPGRADES:
+  • Born of Bloodmarsh: The model gains +1 Attack.
+  • Fly-Infested Rotweed: All enemy units in base contact with the model suffer -1 to their Weapon Skill.
+  • Leechloam: During any turn in which one or more spells from the Lore of Life is successfully cast within 12",
+          the model gains +1 Strength.
+     •    Lifebloom Silt: The model may re-roll failed Regeneration results of 1.
+
+OPTIONS:
+  • May choose one of the following:
+          -   Lifebloom Silt                                                                                 +10 points
+          -   Born of Bloodmarsh                                                                             +15 points
+          -   Leechloam                                                                                      +15 points
+          -   Fly-Infested Rotweed                                                                           +15 points
+
+
+
+
+22
+
+=== PAGE 23 ===
+                                       RARE UNITS
+GIANT
+Profile                                                  M      WS     BS      S      T      W       I     A      Ld   Points
+Giant                                                     6      3      3      6      6       6      3      *     10    180
+
+TROOP TYPE: Monster (Giant)
+
+BASE SIZE: 50x50 or 50x75
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Immunity (Psychology), Natural Armour (6+), Stubborn
+   • Fall Over: A Giant must test to see whether it falls over if any of the following apply:
+          -      If it is beaten in close combat. Test once results are established but before taking a Break test.
+          -      If it is fleeing at the start of the Movement phase.
+          -      When it crosses an obstacle. Test when the obstacle is reached.
+          -      If the Giant decides to Jump Up and Down on an enemy. Test immediately beforehand.
+
+          To see if a Giant falls over roll a D6. On a roll of 1, the Giant falls over. A slain Giant falls over automatically.
+          To determine in which direction the Giant falls, roll a scatter dice. Place the small round template in base
+          contact with the Giant in the direction of the scatter dice, measured from the centre of the Giant's base. A
+          model hit by a falling Giant suffers a Strength 6 Hit with the Multiple Wounds (D3) special rule. If the unit is
+          in combat and the Giant has fallen over whilst attempting to Jump Up and Down, wounds inflicted by a falling
+          Giant count towards the combat result. A Giant that falls over automatically suffers 1 wound. If the Giant is in
+          combat then this Wound counts towards combat resolution.
+
+          Once on the ground, a Giant may get up in his following Movement phase, but may not move in the Movement
+          phase that turn. Whilst on the ground a Giant may not attack, but he can still defend himself after a fashion so
+          the enemy must still roll to score hits on him. If forced to flee whilst on the ground the Giant is slain. If the
+          Giant gets the opportunity to pursue his foes whilst he's on the ground he stands up instead. A Giant may attack
+          in close combat as usual on the turn he stands up.
+    •     Giant Special Attacks: To determine what a Giant does in each Close Combat phase, pick a unit in base
+          contact with the Giant and roll a D6 on one of the following tables. Which table you use depends on the size of
+          the Giant's victim. If no suitable target is in base contact, roll again on the chart until you get another result.
+
+              MAN-SIZED THINGS CHART
+              Use this chart when fighting Infantry, Large Infantry, Cavalry, War Beasts or Swarms.
+              D6 Result
+               1     Yell and Bawl
+               2     Jump Up and Down
+               3     Pick Up and...
+              4-6 Swing with Club
+
+              BIG THINGS CHART
+              Use this chart when fighting Monsters, Monstrous Creatures, Monstrous Beasts, Monstrous Infantry,
+              Monstrous Cavalry, Chariots, War Machines, and Shrines.
+              D6 Result
+               1     Yell and Bawl
+              2-4 Thump with Club
+              5-6 'Eadbutt
+
+
+
+
+                                                                                                                            23
+
+=== PAGE 24 ===
+        -    'Eadbutt: The Giant automatically inflicts D3 Wounds which Ignores Armour Saves. If the victim suffers
+             one or more unsaved Wounds, then it loses all of its following attacks. If the target has not yet attacked in
+             that combat round, it loses those attacks; if it has already attacked, then it loses the next round's attacks.
+        -    Jump Up and Down: The Giant must test to determine if it falls over (see previous page). If it falls over,
+             work out where it falls and calculate damage as already described. Otherwise, it will attack using the
+             Stomp (2D6) special rule this turn instead of its normal Stomp. A Giant that starts to Jump Up and Down
+             will continue to do so on the same target until it falls over, the target is destroyed, or the combat ends.
+        -    Swing with Club: The Giant fights using the Random Attacks (2D6) special rule this round.
+        -    Thump with Club: The Giant chooses a single model from the target unit that is in base contact. The
+             target may attempt to avoid the blow by passing an Initiative test (use the lowest if the model has several
+             different values). If the test is failed, the model takes 2D3 Wounds which Ignores Armour Saves. If a
+             double is rolled the Giant cannot attack at all in the following round of the same combat.
+        -    Yell and Bawl: Neither the Giant nor models in contact with it fight if they have not already done so this
+             round. The Giant automatically wins the combat by 2 points.
+        -    Pick Up and...: The Giant stoops down and grabs a single Character in base contact from the target unit
+             (Giant player's choice). The Giant grabs the model and the player rolls a D6 to see what happens next:
+
+               D6     Result
+                1     Stuff into Bag: The model is effectively removed as a casualty and can do nothing whilst in the
+                      bag, but if the Giant should be slain, any enemy trapped in its bag are freed at the end of the
+                      battle, and no longer counts as casualties.
+                2     Throw Back into Combat: The victim suffers D3 Strength 6 Hits which Ignores Armour saves,
+                      and D6 Strength 3 hits are inflicted on their unit (save as normal).
+                3     Hurl: The victim is hurled into an enemy unit within 12" of the Giant – randomly determine
+                      which. The victim is removed as a casualty, and the unit takes D6 Strength 3 hits. Unsaved
+                      Wounds from these hits count towards the Giant's combat result.
+               4-5    Squash or Eat: The model is removed as a casualty.
+                6     Pick Another: Treat the attack as if the Giant had rolled the Stuff into Bag result, above, and
+                      then choose another victim. Roll again on this table to see what the Giant does with it.
+
+UPGRADES:
+        Throw Rocks: A Giant with this upgrade gains a stone thrower with the following profile. If a misfire is
+        rolled, the Giant suffers 1 Wound which Ignores Armour Saves.
+
+            Range:      Strength:        Special Rules:
+             6-18"         4(8)          Multiple Wounds (D3), Slow to Fire
+
+OPTIONS:
+  • May have a Magical Ward (6+)                                                                                +20 points
+  • May be upgraded to Throw Rocks                                                                              +30 points
+
+NOTES:
+  • You may take 1-2 Giants as a single Rare choice.
+
+
+
+
+24
+
+=== PAGE 25 ===
+                                  RARE UNITS
+BONEGRINDER GIANT
+Profile                                             M      WS     BS      S      T     W       I      A     Ld    Points
+Bonegrinder Giant                                   10      3      3      8      8     10      1      *     10     380
+
+TROOP TYPE: Monster (Giant)
+
+BASE SIZE: 50x100, 60x100 or 100x150
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Immunity (Psychology), Natural Armour (6+), Stubborn
+   • Fall Over: A Bonegrinder Giant must test to see whether it falls over if any of the following apply:
+        -    If it is beaten in close combat. Test once results are established but before taking a Break test.
+        -    If it is fleeing at the start of the Movement phase.
+        -    When it crosses an obstacle. Test when the obstacle is reached.
+        -    If the Bonegrinder Giant decides to Jump Up and Down on an enemy. Test immediately beforehand.
+
+        To see if a Bonegrinder Giant falls over roll a D6. On a roll of 1, the Bonegrinder Giant falls over. A slain
+        Bonegrinder Giant falls over automatically. To determine in which direction the Bonegrinder Giant falls, roll a
+        scatter dice. Place the large round template in base contact with the Bonegrinder Giant in the direction of the
+        scatter dice, measured from the centre of the Bonegrinder Giant's base. A model hit by a falling Bonegrinder
+        Giant suffers a Strength 8 Hit with the Multiple Wounds (D6) special rule. If the unit is in combat and the
+        Bonegrinder Giant has fallen over whilst attempting to Jump Up and Down, wounds inflicted by a falling
+        Bonegrinder Giant count towards the combat result. A Bonegrinder Giant that falls over automatically suffers 1
+        wound. If the Bonegrinder Giant is in combat then this Wound counts towards combat resolution.
+
+        Once on the ground, a Bonegrinder Giant may get up in his following Movement phase, but may not move in
+        the Movement phase that turn. Whilst on the ground a Bonegrinder Giant may not attack, but he can still
+        defend himself after a fashion so the enemy must still roll to score hits on him. If forced to flee whilst on the
+        ground the Bonegrinder Giant is slain. If the Bonegrinder Giant gets the opportunity to pursue his foes whilst
+        he's on the ground he stands up instead. A Bonegrinder Giant may attack in close combat as usual on the turn
+        he stands up.
+
+
+
+
+                                                                                                                        25
+
+=== PAGE 26 ===
+     •   Bonegrinder Giant Special Attacks: To determine what a Bonegrinder Giant does in each Close Combat
+         phase, pick a unit in base contact with the Giant and roll a D6 on one of the following tables. Which table you
+         use depends on the size of the Bonegrinder Giant's victim. If no suitable target is in base contact, roll again on
+         the chart until you get another result.
+
+             MAN-SIZED THINGS CHART
+             Use this chart when fighting Infantry, Large Infantry, Cavalry, War Beasts or Swarms.
+             D6 Result
+              1     Yell and Bawl
+              2     Jump Up and Down
+              3     Pick Up and...
+              4     Vomit
+              5     Kick
+              6     Crush
+
+             BIG THINGS CHART
+             Use this chart when fighting Monstrous Beasts, Monstrous Infantry, Monstrous Cavalry, Chariots, War
+             Machines, and Shrines.
+             D6 Result
+              1     Yell and Bawl
+              2     Jump Up and Down
+              3     Pick Up and...
+             4-6 Swing with Club
+
+             BIGGER THINGS CHART
+             Use this chart when fighting Monsters and Monstrous Creatures.
+             D6 Result
+              1     Yell and Bawl
+             2-3 Thump with Club
+             4-5 'Eadbutt
+              6     Grapple and...
+
+         -      'Eadbutt: The Bonegrinder Giant automatically inflicts D6 Wounds which Ignores Armour Saves. If the
+                victim suffers one or more unsaved Wounds, then it loses all of its following attacks. If the target has not
+                yet attacked in that combat round, it loses those attacks; if it has already attacked, then it loses the next
+                round's attacks.
+         -      Jump Up and Down: The Bonegrinder Giant must test to determine if it falls over (see previous page). If
+                it falls over, work out where it falls and calculate damage as already described. Otherwise, it will attack
+                using the Stomp (3D6) special rule this turn instead of its normal Stomp. A Bonegrinder Giant that starts
+                to Jump Up and Down will continue to do so on the same target until it falls over, the target is destroyed,
+                or the combat ends.
+         -      Swing with Club: The Bonegrinder Giant fights using the Random Attacks (3D6) special rule this round.
+         -      Thump with Club: The Bonegrinder Giant chooses a single model from the target unit that is in base
+                contact. The target may attempt to avoid the blow by passing an Initiative test (use the lowest if the model
+                has several different values). If the test is failed, the model takes 2D6 Wounds which Ignores Armour
+                Saves. If a double is rolled the Bonegrinder Giant cannot attack at all in the following round of the same
+                combat.
+         -      Yell and Bawl: Neither the Bonegrinder Giant nor models in contact with it fight if they have not already
+                done so this round. The Bonegrinder Giant automatically wins the combat by 3 points.
+         -      Vomit: Place the flame template so that the narrow end is in base contact with the Bonegrinder Giant and
+                the body of the template is over at least one other unit (even if engaged in close combat). All models
+                (friendly and enemy) under the template suffer an automatic Strength 5 hit which Ignores Armour Saves.
+                All unsaved Wounds from these hits count towards the combat result (unsaved Wounds on friendly models
+                count to your opponent's combat result). Once damage has been resolved, roll a D6. On a roll of 1-3, the
+                Bonegrinder Giant falls over.
+         -      Kick: Choose a model in base contact with the Bonegrinder Giant That model is immediately removed as
+                a casualty. The model behind the victim suffer a Strength 8 hit with the Multiple Wounds (D3) special rule
+                that continues to pierce ranks like a bolt thrower. If he is slain, the model behind him suffers a Strength 7
+                hit with the Multiple Wounds (D3) special rule, and so on, until the unit runs out of ranks/files.
+
+
+
+
+26
+
+=== PAGE 27 ===
+        -   Crush!: Place the small round template so that it is at least partially covering one or more models in base
+            contact with the Giant (even if engaged in close combat), but not the Giant himself. The model under the
+            centre of the template suffers an automatic Strength 10 hit with the Multiple Wounds (D6) special rule.
+            Roll an artillery dice and halve the result – all other models (friendly and enemy) under the template suffer
+            an automatic hit of this Strength. If the roll is a: misfire, the Giant manages to miss the rest of the unit.
+        -   Grapple and...: Roll a D6 and consult the table below:
+
+              D6     Result
+              1-2    Knobbly Knee: The victim immediately suffers D3 Wounds which Ignores Armour Saves and
+                     has their Weapon Skill and Initiative reduced to 1 until the end of the next player turn.
+               3     Slam: The victim immediately suffers 2D3 Wounds which Ignores Armour Saves. If there is
+                     another enemy unit in base contact with the Bonegrinder Giant, that unit also suffers 2D3
+                     Wounds which Ignores Armour Saves. If there are two or more other enemy units in base
+                     contact with the Bonegrinder Giant, randomise to see which is slammed.
+               4     Bear Hug: Roll 2D6 and add the Bonegrinder Giant's Strength. Your opponent rolls 2D6 and
+                     adds the victim's Toughness. If the Bonegrinder Giant's score is higher, the victim is removed as
+                     a casualty with no saves of any kind allowed.
+               5     Fall Over: Roll 2D6 and add the Bonegrinder Giant's Strength. Your opponent rolls 2D6 and
+                     adds the victim's Toughness. If the Bonegrinder Giant's score is higher, the victim is removed as
+                     a casualty with no saves of any kind allowed. Then continue to resolve the Bonegrinder Giant
+                     falling over, in the direction of the target.
+               6     Punch, and...: The victim suffers D3 Wounds which Ignores Armour Saves, then roll again on
+                     this table.
+
+        -   Pick Up and...: The Bonegrinder Giant stoops down and grabs a single Character in base contact from the
+            target unit (Bonegrinder Giant player's choice). The Bonegrinder Giant grabs the model and the player
+            rolls a D6 to see what happens next:
+
+              D6     Result
+               1     Stuff into Bag: The model is effectively removed as a casualty and can do nothing whilst in the
+                     bag, but if the Bonegrinder Giant should be slain, any enemy trapped in its bag are freed at the
+                     end of the battle, and no longer counts as casualties.
+               2     Throw Back into Combat: The victim suffers D3 Strength 8 Hits which Ignores Armour saves,
+                     and D6 Strength 5 hits are inflicted on their unit (save as normal).
+               3     Hurl: The victim is hurled into an enemy unit within 12" of the Bonegrinder Giant – randomly
+                     determine which. The victim is removed as a casualty, and the unit takes D6 Strength 5 hits.
+                     Unsaved Wounds from these hits count towards the Bonegrinder Giant's combat result.
+              4-5    Squash or Eat: The model is removed as a casualty.
+               6     Pick Another: Treat the attack as if the Bonegrinder Giant had rolled the Stuff into Bag result,
+                     above, and then choose another victim. Roll again on this table to see what the Giant does with
+                     it.
+
+OPTIONS:
+  • May have a Magical Ward (6+)                                                                              +35 points
+
+NOTES:
+  • A Bonegrinder Giant has a Line of Sight value of 10.
+
+
+
+
+                                                                                                                      27
+
+=== PAGE 28 ===
+             SPECIAL CHARACTERS
+GWENLAEN
+The Warrior Queen
+Profile                                              M     WS      BS     S      T     W       I      A     Ld     Points
+Gwenlaen                                             4      6       5     4      4     3       6      5      9      250
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Blade of Ogma: Magic Weapon. The Blade of Ogma gives Gwenlaen +1 Strength as well as the Mighty Blow
+         (1) and Devastating Charge special rules.
+     •   The Black Shield: Magic Armour. Shield. Enemies must re-roll all successful rolls To Hit against the wearer
+         (both shooting and close combat).
+     •   Torc of Protection: Talisman. One use only. Declare if you want to use the Torc at the start of any phase.
+         When used, the wearer cannot be harmed by any Spell, Missile or Close Combat attack for the duration of the
+         turn.
+
+SPECIAL RULES: Magical Ward (6+), Sessair, War Fury
+   • Warrior Queen: Gwenlaen, and all friendly units within 12" of her, may re-roll failed Psychology tests,
+         automatically pass Rally tests and may add D3" to their charge distance. In addition, the restriction on Tribal
+         Affiliation is lifted – you may field units from any of the four tribes in the same army if you wish.
+
+OPTIONS:
+  • May take javelins                                                                                             +6 points
+  • May take light armour                                                                                         +3 points
+  • May be mounted on one of the following:
+         -   Warhorse                                                                                            +15 points
+         -   Elk                                                                                                 +20 points
+         -   Shieldbearers                                                                                       +25 points
+         -   Chariot (replacing one of the crew)                                                                 +50 points
+
+
+
+
+28
+
+=== PAGE 29 ===
+           SPECIAL CHARACTERS
+CORMAC CHATH
+Hero of Albion
+Profile                                            M     WS     BS      S     T      W      I     A      Ld    Points
+Cormac Chath                                       4      6      5      4     4      2      6     3       8     150
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Light armour
+
+MAGIC ITEMS:
+  • Caladbolg Claymore: Magic Weapon. Great Weapon. All hits with this sword are multiplied by D3.
+  • Seal of Chath: Talisman. Enemies suffer -1 on all To Wound rolls against Cormac Chath.
+SPECIAL RULES: Battle Cry, Fir Domain, Magical Ward (6+), War Fury
+  • Hero of Albion: For every unsaved wound caused by Cormac Chath in Close Combat, all friendly units in
+        combat within 6" receive +1 to their combat resolution bonus (to a maximum of +3).
+
+
+
+
+CONOR MAC FEUD
+The Highlander
+Profile                                            M     WS     BS      S     T      W      I     A      Ld    Points
+Conor Mac Feud                                     4      6      5      4     4      2      6     3       8     175
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Great Fury: Magic Weapon. This sword allows Conor to re-roll all failed rolls To Hit and To Wound.
+SPECIAL RULES: Battle Cry, Finian, Hatred (Fimir), War Fury
+  • Fateful Destiny: Conor has the Ward save (3+) special rule against all attacks except successful Killing
+        Blows.
+    •   'There Can Be Only One!' Conor must always issue and accept challenges when possible. In addition, he
+        may nominate one enemy character at the start of the game. If Conor slays this character in a challenge, you
+        receive +100 Victory Points. While in a challenge, Conor has the Heroic Killing Blow special rule.
+
+
+
+
+                                                                                                                       29
+
+=== PAGE 30 ===
+            SPECIAL CHARACTERS
+ROTH MAC LYR
+Champion of Danu
+Profile                                             M     WS      BS       S   T   W      I     A     Ld     Points
+Roth Mac Lyr                                        4      6       5       5   4   3      6     4      8      185
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 25x25 or 30x30
+
+MAGIC ITEMS:
+  • Brainbiter: Magic Weapon. Great weapon. All Attacks made with this weapon have the Ignores Armour Saves
+         and Killing Blow special rules.
+     •   Pelt of Chogor: Magic Armour. The pelt grants Roth the Natural Armour (4+) special rule. In addition, enemy
+         units within 6" of him must re-roll successful Psychology tests.
+     •   Vambraces of Danu: Talisman. The Vambraces of Danu give Roth Regeneration (6+).
+
+SPECIAL RULES: Frenzy, Magical Ward (6+), Sessair, War Fury
+
+
+
+AMANTHAS
+The Huntress
+Profile                                             M     WS      BS       S   T   W      I     A     Ld     Points
+Amanthas                                            4      4       6       4   4   2      5     2      8      115
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • Bow of the Sidhe: Magic Weapon. The Bow of the Sidhe is a missile weapon with the following profile:
+            Range:       Strength:      Special Rules:
+            20/30"           5          Killing Blow, Multiple Shots (2)
+
+SPECIAL RULES: Falian, Hatred (Dark Elves), Magical Ward (6+), Scouts, Sniper, War Fury
+  • Master of the Hunt: Amanthas may deploy within 6" of the enemy instead of the normal 12" and is at an
+         additional -1 to hit with missile weapons when in Forests.
+
+
+
+
+30
+
+=== PAGE 31 ===
+           SPECIAL CHARACTERS
+DURAL DURAK
+Leader of the Council of Druids
+Profile                                               M   WS     BS      S        T   W   I    A     Ld     Points
+Dural Durak                                           4    4      3      3        3   3   3    2      9      285
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: Dural Durak is a Level 4 Wizard who uses one of the following Lores of Magic:
+  • Beasts
+  • Heavens
+  • Life
+  • Light
+In addition, he knows the Elemental Power spell (see Druid Elders) and the following spell:
+     • Voice of Command: Level 4, cast on 12+. Voice of Command is a hex spell with a range of 24". The target
+         cannot voluntarily move in its next Movement phase or shoot in its next Shooting phase.
+
+MAGIC ITEMS:
+  • The Heartwood Staff: Arcane Item. The Heartwood Staff gives Dural Durak +1 casting bonus, which is
+        increased to +2 if he is within 6" of a forest.
+
+SPECIAL RULES: Magical Ward (6+), War Fury
+   • High Druid: Dural Durak may reroll all Power Dice when casting a spell once per turn, as long as it was not a
+        Miscast result. This is done after resolving any Unlimited Power rolls.
+
+OPTIONS:
+  • May be mounted on one of the following:
+        - Warhorse                                                                                        +15 points
+        - Elk                                                                                             +20 points
+        - Chariot (replacing one of the crew)                                                             +50 points
+    •   May take Magic Items up to a total of                                                              50 points
+
+
+
+
+                                                                                                                 31
+
+=== PAGE 32 ===
+            SPECIAL CHARACTERS
+MORRIGAN
+The Phantom Queen
+Profile                                            M     WS     BS      S     T     W      I        A   Ld   Points
+Morrigan                                           4      4      4      3     3     3      4        2    9    295
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: Morrigan is a Level 3 Wizard who uses one of the following Lores of Magic:
+  • Beasts
+  • Death
+  • Shadows
+She always knows The Flock of Doom spell from the Lore of Beasts in addition to her other spells.
+
+SPECIAL RULES: Fear, Fly (10), Impact Hits (2D6), Independent
+   • Omen of War: All friendly units with the War Fury special rule within 8" of Morrigan gain +1 To Hit in Close
+         Combat, and enemy units suffer -1 to their Leadership. However, Morrigan may never be the army's General.
+     •   The Phantom Queen: Morrigan has a Magical Ward (4+).
+
+NOTES:
+  • Morrigan may never be the Army General.
+
+
+
+
+32
+
+=== PAGE 33 ===
+             SPECIAL CHARACTERS
+KING BROOD
+Lord of the Giants
+Profile                                           M     WS     BS      S     T     W      I   A    Ld    Points
+King Brodd                                        10     3      3      8     8     10     1   *    10     420
+
+TROOP TYPE: Monster (Special Character, Giant)
+
+BASE SIZE: 100x150
+
+MAGIC ITEMS:
+  • Obelisk of Tor Crania: Magic Weapon. Great weapon. This weapon is used by King Brodd whenever he rolls
+        Swing with Club or Thump with Club. It allows him to re-roll failed To Wound rolls.
+
+SPECIAL RULES: Fall Over (see Giants), Giant Special Attacks (see Giants), Immunity (Psychology), Natural
+Armour (6+), Stubborn
+   • Lord of the Giants: All friendly units of Giants and Bonegrinder Giants within 18" of King Brodd may re-roll
+      failed Leadership tests.
+
+NOTES:
+  • King Brodd may never be the Army General.
+
+
+
+MA MAEGRAN
+Chooser of the Mighty
+Profile                                           M     WS     BS      S     T     W      I   A    Ld    Points
+Ma Maegran                                        6      3      3      6     6     6      3   4    10     295
+
+TROOP TYPE: Monster (Special Character, Giant)
+
+BASE SIZE: 75x75 or 100x100
+
+MAGIC: Ma Maegran is a Level 2 Wizard who uses the Lore of Life.
+
+MAGIC ITEMS:
+  • Spear of Krum Kalda: Magic Weapon. Spear. This weapon gives the wielder the Armour Piercing (1) and
+        Multiple Wounds (D3) special rules.
+
+SPECIAL RULES: Fall Over (see Giants), Immunity (Psychology), Natural Armour (6+), Stubborn
+  • Chooser of the Mighty: At the start of the game, choose one friendly Giant within 12". That model gains the
+        Killing Blow and Regeneration (6+) special rules for the remainder of the game.
+
+NOTES:
+  • Ma Maegran may never be the Army General.
+
+
+
+
+                                                                                                              33
+
+=== PAGE 34 ===
+                           CREDITS
+                             Written & Edited by:
+                                   Mathias Eliasson
+
+                 Based on Warhammer Fantasy by Games-Workshop
+
+                             Additional Material:
+                                     Stefan Wolf
+
+     Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+34

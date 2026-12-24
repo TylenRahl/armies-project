@@ -1,0 +1,1527 @@
+SOURCE: Warhammer - Araby 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+   ARABY
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                        Silent Guard ....................................................... 19
+MAGIC ITEMS.................................................................... 4            Bladedancers ..................................................... 20
+                                                                                             Whirling Dervishes ............................................ 20
+CHARACTERS ................................................................... 7             Naffatun ............................................................. 21
+       Commanders ........................................................7                  Nomad Scouts.................................................... 22
+       Sorcerers ..............................................................8             Flying Carpet Riders.......................................... 22
+       Cleric of the One ..................................................9         RARE UNITS ......................................................................23
+       Hashishin ..............................................................9
+                                                                                             Pegasus Guard ................................................... 23
+CHARACTER MOUNTS ............................................. 10                            War Elephant ..................................................... 24
+       Arabyan Steed ....................................................10                  Cannon .............................................................. 25
+       Camel .................................................................10             Monster Bombard .............................................. 25
+       Flying Carpet......................................................10                 Qamar Sandglass ............................................... 26
+       Radiant Pegasus ................................................. 11                  Roc .................................................................... 26
+       Genies ................................................................ 11    SPECIAL CHARACTERS ............................................ 27
+CORE UNITS......................................................................12           Khalil al-Zahir ................................................... 27
+       Warriors ..............................................................12             Salah ad-Din ...................................................... 28
+       Bowmen .............................................................12                Layla bint Suraya............................................... 29
+       Tribal Skirmishers ..............................................13                   Mehmed Agha ................................................... 29
+       Corsairs ..............................................................13             Sindabad ............................................................ 30
+       Slave Levies .......................................................14                Sultan Jaffar ....................................................... 31
+       Sipahis ................................................................ 15           The Golden Magus ............................................ 32
+       Desert Riders ......................................................16                Abdul Alhazred.................................................. 33
+       Camel Riders ......................................................17                 Malik ibn La'Ahad ............................................. 34
+SPECIAL UNITS .............................................................. 18              Kassim ............................................................... 34
+                                                                                             Khar-mel ............................................................ 35
+       Palace Guard ......................................................18
+       Janissaries...........................................................18      CREDITS ............................................................................. 36
+       Mamelukes .........................................................19
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+This section of the book describes all the different units   TACTICAL WITHDRAWAL
+used in an Araby army, along with any rules necessary        Units with this special rule use the Swiftstride special
+to use them in your games of Warhammer. Where a              rule when choosing Flee as a charge reaction.
+model has a special rule that is explained in the
+Warhammer rulebook, only the name of that rule is            ZEALOTRY
+given. If a model has a special rule that is unique to it,   Units with this rule count as having one rank more than
+that rule is detailed alongside its description. However,    they actually have when determining if they are
+there are a number of commonly recurring ‘army               Steadfast. In addition, they have the Cold-blooded
+special rules' that apply to several Araby units, and        special rule for any Break tests taken in the first round
+these are detailed here.                                     of combat.
+
+
+
+
+                                                                                                                        3
+
+=== PAGE 4 ===
+                               MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Arabyans.
+These may be used in addition to the magic items found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                    THE DAGGER OF THE
+                                                            GRAND MASTER                                   20 points
+                                                            Hashishin only. Additional hand weapon. Nominate
+MARTYR'S SHARD                                50 points
+                                                            one enemy character at the start of the battle. The
+If the wielder of this weapon causes an unsaved wound       wielder of the Dagger will wound that model on a 2+.
+on an enemy model, they may choose to lose D3 of            In addition, that model must re-roll successful armour
+their own Wounds to instantly kill the opponent. No         saves against Wounds caused by this weapon.
+kind of saves may be taken by either side.
+                                                            THE THIRSTING BLADE                            20 points
+BEDAYAH                                       40 points
+                                                            The wielder gains the Frenzy special rule. For every 6
+The wielder of this weapon gains +3 Weapon Skill and        rolled To Hit, they gain +1 Attack. These additional
+the Always Strikes First special rule.                      Attacks can also generate additional Attacks. However,
+                                                            every time the wielder rolls a 1 To Hit, they must
+DHAMI, THE BLACK SWORD OF                                   resolve a Hit against themselves instead.
+ANTAR                                         40 points
+The wielder gains +1 To Wound and the Lightning
+Attacks special rule.                                                   MAGIC ARMOUR
+SUNSPEAR                                      40 points     SHIELD OF FAITH                                45 points
+Light lance/spear. The wielder of this weapon gains +1      Shield. The bearer gains a Magical Ward (5+). If the
+To Hit and may re-roll failed rolls To Wound.               bearer is wounded by an enemy with a magical weapon
+                                                            but passes their Magical Ward save, the enemy's
+BLADE OF HOLY WRATH                           30 points     weapon is destroyed.
+The wielder gains a Strength bonus equal to the Wound
+characteristics of any enemy model he Hits in close         SCALES OF AL-TINNIN                            40 points
+combat.                                                     Medium armour. The wearer gains the Natural Armour
+                                                            (6+) and Terror special rules.
+FIRE EATER                                    30 points
+The wielder of this item gains a Breath Weapon with         ARMOUR OF DEFLECTION                           25 points
+Strength 4 and the Flaming Attack special rule. In          Medium armour. For every successful armour save the
+addition, they gain the Immunity (Flaming Attacks)          wearer of this item makes in close combat, the
+special rule.                                               attacking model suffers back a Hit using the same
+                                                            Strength and special rules as they used to attack.
+BOW OF SEEKING                                25 points
+Shortbow. Shots fired with this weapon are resolved at      HELM OF THE SUN'S WRATH                        25 points
+Strength 4 and have the Sniper special rule.                This item adds a 6+ armour save. This item gives the
+                                                            wearer the Immunity (Flaming Attacks) and Hatred
+EBONY BOW                                     25 points     special rules.
+Shortbow. Shots fired with this weapon are resolved at
+Strength 5 and have the Multiple Wounds (D3) special        BRACERS OF THE SNAKE                           20 points
+rule.                                                       This item adds a 6+ armour save. One enemy model in
+                                                            base contact, chosen by the bearer, suffer -1 penalty to
+EFREET'S BLADE                                25 points     their Attack characteristic.
+One use only. The power of this weapon can be
+activated at the start of any round of Close Combat. For    SCORPION ARMOUR                                20 points
+the remainder of the round, the model gains +3              Light armour. The wearer has the Natural Armour (5+)
+Strength and Attacks as well as the Flaming Attacks         and Poisoned Attacks special rules.
+and Multiple Wounds (D3) special rules.
+
+HORN OF THE AL-MIRAJ                          25 points
+Light lance/spear. The wielder of this weapon gains the
+Killing Blow and Terror special rules against War
+Beasts, Monstrous Beasts, Cavalry, Monstrous Cavalry
+and Chariots.
+
+
+
+4
+
+=== PAGE 5 ===
+                 TALISMANS                                                  ARCANE ITEMS
+RING OF DIVINE HEALING                           40 points    THE SUN OF KNOWLEDGE                           50 points
+At the start of each player’s turn, the ring will restore     Relic. The bearer of this item gain a +D3 casting bonus
+one lost Wound suffered earlier in the game, up to the        to each of their spell casting attempts and the
+model's starting value.                                       Loremaster special rule. However, if they roll a
+                                                              Miscast, they must add their casting bonus from this
+ORB OF ILLUSION                                  40 points    item to the result on the Miscast table.
+Hashishin only. Roll a D6 for every Hit the bearer
+suffers in close combat. On a 1-3, the Hit is ignored.        BOOK OF HIDDEN THINGS                          40 points
+                                                              Relic. The bearer of this item may re-roll any failed
+TALISMANIC TUNIC OF THE ONE                      40 points    Dispel attempts.
+This item gives the wearer a Magical Ward (5+). In
+addition, the wearer may re-roll armour save rolls of 1.      THE AIM OF THE SAGE                            35 points
+                                                              Relic. The bearer of this item may roll an additional
+HABOOB CLOAK                                     35 points    free dice when casting spells from the Lore of the
+All close combat attacks against the wearer suffer -1 To      Heavens, and discard one dice of their choice.
+Hit. In addition, the wearer and any unit they join
+always counts as being in soft cover.                         ENCHANTED PUZZLEBOX                            25 points
+                                                              Relic. The Puzzlebox has an effect based on the Winds
+HAND OF FATIMA                                   20 points    of Magic roll. If the total rolled for the Winds of Magic
+This item gives the bearer the Magic Resistance (1)           is an odd number, add 1 dice to your power pool. If it is
+special rule. In addition, they may re-roll one roll To       an even number, the bearer gains a +1 casting bonus
+Hit, To Wound or when taking armour or invulnerable           this Magic phase.
+saves per turn.
+                                                              ABODE OF DJINN                                 20 points
+NAZAR AMULET                                     20 points    Relic. The bearer of this item may re-roll one Power
+One use only. The first time the wielder or their unit is     Dice each spellcasting attempt. However, they also
+targeted by an enemy spell that is successfully cast, it is   suffer a
+automatically dispelled.                                      -1 casting penalty.
+
+                                                              TOME OF OMENS                                  20 points
+                                                              Relic. The wielder of this item may re-roll 1's when
+                                                              channelling power and dispel dice.
+
+                                                              BOOK OF IDOLS                                  15 points
+                                                              Relic. The bearer may reroll failed attempts of Genie
+                                                              Binding, and may summon them up to 12" away
+                                                              instead of 6".
+
+                                                              ARCANE WINDGLASS                               10 points
+                                                              Charm. One use only. The bearer can use the Windglass
+                                                              immediately after your opponent has rolled the dice for
+                                                              the Winds of Magic. If they do so, your opponent must
+                                                              re-roll the result.
+
+
+
+
+                                                                                                                      5
+
+=== PAGE 6 ===
+          ENCHANTED ITEMS                                              MAGIC STANDARDS
+SCROLLS OF RUQYAH                                35 points    STANDARD OF AL-HAIKK                             75 points
+Bound Spell. This item contains the spell Healing             The unit carrying this standard gains the Fear special
+Energy from the Lore of Light.                                rule. In addition, all friendly units within 12" gains +1
+                                                              to their Combat Resolution bonus.
+CROWN OF SULTAN SHADDAD                          25 points
+Army General only. The wearer of this item gains the          BANNER OF THE DESERT                             50 points
+Inspiring Presence (6) special rule.                          Enemies firing at the unit must re-roll successful To
+                                                              Hit rolls with their missile weapons. In addition,
+THE GOLDEN CARAFE                                25 points    enemy units in base contact with the unit carrying this
+Enemy armours lose all magical bonuses against any            standard suffer -1 to their Weapon Skill.
+close combat attacks made by the bearer; they count as
+mundane armours of their type. In addition, any               BANNER OF THE JEWELLED OASIS                     35 points
+successful enemy Magical Ward saves must be re-               The unit carrying this standard gains the Vanguard
+rolled.                                                       special rule. In addition, they may re-roll failed rolls To
+                                                              Hit in close combat on any turn that they charge.
+LAMP OF ALA UD-DIN                               25 points
+One use only. At the start of any of his turns, the bearer    BANNER OF THE DJINN                              35 points
+of this item may choose to summon a Genie of any              The unit carrying this standard counts as being Ethereal
+type. The Genie must be placed within 6" of the bearer,       for the purposes of Movement.
+at least 1" away from any units or impassable terrain.
+This Genie lasts until the start of the bearer's next turn.   ICON OF THE BLESSED WALI                         25 points
+                                                              The unit carrying this standard gains a Magical Ward
+CHALICE OF PAIN                                  20 points    (6+) against non-Magical Attacks.
+If the bearer of this item rolls a 5 or 6 To Hit with
+either close combat or missile weapons that Attack            STANDARD OF BEL-ALIAD                            25 points
+automatically Wounds.                                         At the start of each close combat phase, all enemy units
+                                                              in base contact with the unit carrying this standard
+CLOAK OF SHADOWS                                 20 points    suffer D6 Strength 3 Hits.
+Hashishin only. Enemy missile attacks suffer -2 To Hit
+against the wearer of this item.                              BANNER OF HOLY FERVOUR                           20 points
+                                                              The unit carrying this standard gains +1 to their
+ECHO OF THE HATIF                                20 points    Movement and Initiative characteristics.
+At the beginning of each of your turns, choose one
+friendly unit with the Zealotry special rule within 24"       STANDARD OF THE STEED                            15 points
+of the bearer. Until the start of your next turn, the         Cavalry only. The unit carrying this standard gains +D3
+chosen unit has the same Leadership characteristic as         to their charge and pursuit distances.
+the bearer of this item.
+
+HORN OF SHADHAVAR                                20 points
+One use only. This item can be used at the start of any
+of your turns. Until the start of your next turn, all
+friendly units within 12" gain +1 Leadership.
+
+RING OF ALI AL-MAWLA                             20 points
+The wearer and any unit they have joined gain the
+Immunity (Fear, Panic) special rule.
+
+ROPE OF KADIZAR                                  20 points
+Model on foot only. The bearer may use this item at the
+start of their Remaining Moves sub-phase instead of
+moving normally, as long as they are not in base
+contact with an enemy model or have moved
+previously this turn. The model can move to any
+location on the battlefield, but must be placed at least
+1" away from enemy units and impassable terrain.
+
+
+
+
+6
+
+=== PAGE 7 ===
+                               CHARACTERS
+COMMANDERS
+Profile                                           M    WS     BS    S     T     W      I     A     Ld     Points
+Emir                                              4     6      5    4     4     3      6     4      9      90
+Sheikh                                            4     5      5    4     4     2      5     3      8      50
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May choose one of the following:
+          - Additional hand weapon                                                                       +5 points
+          - Spear                                                                                        +5 points
+          - Light lance                                                                                  +5 points
+          - Great weapon                                                                                +15 points
+    •     May choose one of the following:
+          - Shortbow                                                                                     +4 points
+          - Handgun                                                                                      +7 points
+    •     May choose one of the following:
+          - Light armour                                                                                 +3 points
+          - Medium armour                                                                                +9 points
+          - Heavy armour                                                                                +18 points
+    •     May take a shield                                                                              +5 points
+    •     May be mounted on one of the following:
+          - Camel                                                                                     +10 points
+          - Flying Carpet                                                                             +15 points
+          - Arabyan Steed                                                                             +20 points
+          - Radiant Pegasus                                                                           +40 points
+          - War Elephant (Emir only, replacing two of the crew)                                      +120 points
+    •     One Sheikh may carry the Battle Standard                                                    +25 points
+    •     A Sheikh may take Magic Items up to a total of                                               50 points
+    •     An Emir may take Magic Items up to a total of                                               100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+          Items they might have.
+
+
+
+
+                                                                                                                7
+
+=== PAGE 8 ===
+                             CHARACTERS
+SORCERERS
+Profile                                          M    WS     BS      S     T     W      I     A     Ld     Points
+Magus                                            4     4      3      3     3     3      4     2      8      160
+Sahir                                            4     3      3      3     3     2      3     1      7       65
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Sahir is a Level 1 Wizard. A Magus is a Level 3 Wizard. They use one of the following Lores of Magic:
+  • Death
+  • Heavens
+  • Fire
+  • Light
+  • Metal
+  • Shadow
+SPECIAL RULES: Zealotry
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                  +35 points
+  • May be mounted on one of the following:
+          - Camel                                                                                       +10 points
+          - Flying Carpet                                                                               +15 points
+          - Arabyan Steed                                                                               +20 points
+          - Radiant Pegasus                                                                             +40 points
+    •     A Sahir may be accompanied by one Genie                                                       +85 points
+    •     A Magus may be accompanied by up to two Genies                                          +85 points/Genie
+    •     A Sahir may take Magic Items up to a total of                                                  50 points
+    •     A Magus may take Magic Items up to a total of                                                 100 points
+
+
+
+
+8
+
+=== PAGE 9 ===
+                                CHARACTERS
+CLERIC OF THE ONE
+Profile                                               M     WS      BS     S      T     W       I     A      Ld     Points
+Cleric                                                4      4       3     4      4     2       4     2       8      90
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+OPTIONS:
+  • May take light armour                                                                                          +3 points
+  • May be mounted on one of the following:
+          - Camel                                                                                                 +15 points
+          - Arabyan Steed                                                                                         +20 points
+    •     May take Magic Items up to a total of                                                                    50 points
+
+SPECIAL RULES: Magical Attacks, Magic Resistance (1), Zealotry
+   • Battle Prayers of The One: A model with this special rule knows the three Battle Prayers listed below. Unless
+          fleeing, they may attempt to use one at the start of each of your turns by taking a Leadership test on their own
+          unmodified Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit can only
+          be under the effect of one Battle Prayer at a time.
+          - Invocation of the Blade: The unit gains the Hatred special rule until the start of your next turn.
+          - Resolve of the Devout: The unit gains the Stubborn special rule until the start of your next turn.
+          - Shield of the Crescent Moon: The unit gains a Magical Ward (6+) until the start of your next turn.
+    •     Holy Fury: The model and any unit they are currently in have the Frenzy special rule.
+
+
+
+
+HASHISHIN
+Profile                                               M     WS      BS     S      T     W       I     A      Ld     Points
+Hashishin                                             5      6       6     4      4     2       7     3       9      95
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Dodge (5+), Hidden, Immunity (Psychology), Scouts, Zealotry
+
+OPTIONS:
+  • May take an additional hand weapon                                                                             +5 points
+  • May have the Killing Blow special rule                                                                        +15 points
+  • May have the Poisoned Attacks special rule                                                                    +10 points
+  • May take Magic Items up to a total of                                                                          50 points
+
+
+
+
+                                                                                                                             9
+
+=== PAGE 10 ===
+            CHARACTER MOUNTS
+ARABYAN STEED
+Profile                                          M     WS     BS     S     T     W      I     A      Ld    Points
+Arabyan Steed                                    9      3      0     3     3     1      3     1       5      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+OPTIONS:
+  • May take barding                                                                                      +5 points
+
+
+
+
+CAMEL
+Profile                                          M     WS     BS     S     T     W      I     A      Ld    Points
+Camel                                            7      3      0     3     4     1      3     1       5      -
+
+TROOP TYPE: War Beast (Camelid)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES:
+   • Scare Horses: Models with this special rule have the Fear special rule when fighting Equines.
+
+
+
+FLYING CARPET
+Profile                                          M     WS     BS     S     T     W      I     A      Ld    Points
+Flying Carpet                                    -      -      -     -     -     -      -     -       -
+
+TROOP TYPE: Infantry (Animated Construct)
+
+BASE SIZE: 40x40
+
+SPECIAL RULES: Fly (10)
+
+
+
+
+10
+
+=== PAGE 11 ===
+              CHARACTER MOUNTS
+RADIANT PEGASUS
+Profile                                              M     WS     BS      S     T      W      I     A     Ld     Points
+Radiant Pegasus                                      8      3      0      4     4      2      4     2      6       -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 40x40 or 40x60
+
+SPECIAL RULES: Fly (9)
+   • Radiant Aura: Any unit in base contact with a model with this special rule at the start of each round of close
+          combat suffers D6 Strength 2 Hits with the Magical Attacks special rule.
+
+
+
+
+GENIES
+Profile                                              M     WS     BS      S     T      W      I     A     Ld     Points
+Dao                                                  6      5      3      4     5      3      4     3      7       -
+Marid                                                6      5      3      4     4      3      5     4      7       -
+Djinn                                                6      5      3      4     4      3      6     3      7       -
+Efreet                                               6      5      3      5     4      3      5     3      7       -
+
+TROOP TYPE: Monstrous Infantry (Daemon)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Magical Attacks, Unstable, Ward save (5+)
+   • Genie Binding: A Genie is not deployed on the table at the start of the battle, but may instead be summoned at
+          the start of any of your turns (as long as they are not already summoned and alive) by the Magus who controls
+          the Genie by passing a Leadership test (using their own Leadership characteristics). Place the Genie within 6"
+          of the Magus, at least 1" away from other units or impassable terrain. It may act normally in the turn it is
+          summoned. If the Genie is slain, it can be summoned back in a later turn, but the Magus will suffer a
+          cumulative -1 penalty to the Leadership test required every time they try to do so. However, if the Magus is
+          slain, the Genie is immediately removed as a casualty.
+
+UPGRADES:
+  • Dao: A Dao has the Natural Armour (4+) special rule.
+  • Djinn: A Djinn has the Fly (10) special rule.
+  • Efreet: An Efreet has the Hatred, Flaming Attacks, and Immunity (Flaming Attacks) special rules.
+  • Marid: A Marid has the Magic Resistance (2) special rule.
+NOTES:
+  • A Genie must be given one of the upgrades above at no additional cost.
+
+
+
+
+                                                                                                                      11
+
+=== PAGE 12 ===
+                                 CORE UNITS
+WARRIORS
+Profile                                           M   WS   BS   S   T   W   I   A      Ld    Points
+Warrior                                           4    3    3   3   3   1   3   1       7      4
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May take spears                                                                 +0.5 point/model
+  • May take light armour                                                           +0.5 point/model
+  • May upgrade one Warrior to a Leader                                                     +5 points
+  • May upgrade one Warrior to a Musician                                                   +5 points
+  • May upgrade one Warrior to a Standard Bearer                                          +10 points
+          -   May take a Magic Standard worth up to                                         25 points
+
+
+
+
+BOWMEN
+Profile                                           M   WS   BS   S   T   W   I   A      Ld    Points
+Bowman                                            4    3    3   3   3   1   3   1       7      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shortbow
+
+SPECIAL RULES: Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May replace shortbows with crossbows                                             +3 points/model
+  • May take light armour                                                           +0.5 point/model
+  • May take bucklers                                                               +0.5 point/model
+  • May upgrade one Bowman to a Leader                                                      +5 points
+  • May upgrade one Bowman to a Musician                                                    +5 points
+  • May upgrade one Bowman to a Standard Bearer                                           +10 points
+          -   May take a Magic Standard worth up to                                         25 points
+
+
+
+
+12
+
+=== PAGE 13 ===
+                                 CORE UNITS
+TRIBAL SKIRMISHERS
+Profile                                           M   WS   BS   S   T   W   I   A      Ld    Points
+Tribal Skirmisher                                 4    3    3   3   3   1   3   1       6      6
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, javelins
+
+SPECIAL RULES: Skirmishers, Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May replace javelins with slings                                                 +1 point/model
+  • May take shields                                                                 +1 point/model
+  • May upgrade one Tribal Skirmisher to a Leader                                          +5 points
+  • May upgrade one Tribal Skirmisher to a Musician                                        +5 points
+  • May upgrade one Tribal Skirmisher to a Standard Bearer                               +10 points
+
+
+
+
+CORSAIRS
+Profile                                           M   WS   BS   S   T   W   I   A      Ld    Points
+Corsair                                           4    4    3   3   3   1   4   1       7      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, buckler
+
+SPECIAL RULES: Skirmishers, Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May be upgraded to Ambushers                                                     +1 point/model
+  • May replace bucklers with additional hand weapons                               +0.5 point/model
+  • May take throwing weapons                                                        +1 point/model
+  • May upgrade one Corsair to a Leader                                                     +5 points
+  • May upgrade one Corsair to a Musician                                                   +5 points
+  • May upgrade one Corsair to a Standard Bearer                                          +10 points
+          -   May take a Magic Standard worth up to                                         25 points
+
+
+
+
+                                                                                                  13
+
+=== PAGE 14 ===
+                                  CORE UNITS
+SLAVE LEVIES
+Profile                                             M      WS     BS      S     T      W      I      A     Ld    Points
+Slave                                               4       2      2      3     3      1      3      1      3      2
+Slavemaster                                         4       3      3      3     3      1      3      1      7     20
+
+UNIT SIZE: 20-60
+
+TROOP TYPE: Infantry (Human)
+
+HANDLER: Slavemaster (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Mixed Unit
+   • Slavemaster: Each unit of Slaves must take a leadership test at the start of each of their turns. If failed, the unit
+         will suffer D6 Strength 3 Hits for each Slavemaster.
+
+OPTIONS:
+  • May take spears                                                                                      +0.5 point/model
+  • May take shields                                                                                      +1 point/model
+
+NOTES:
+  • You must include one Slavemaster for every 20 Slaves in the unit.
+
+
+
+
+14
+
+=== PAGE 15 ===
+                              CORE UNITS
+SIPAHIS
+Profile                                        M   WS   BS   S   T   W   I   A      Ld    Points
+Sipahi                                         4    4    4   3   3   1   3   1       8     16
+Arabyan Steed                                  9    3    0   3   3   1   3   1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Arabyan Steed (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, light armour, shield
+
+SPECIAL RULES: Fast Cavalry, Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May take light lances                                                          +1 point/model
+  • May take shortbows                                                             +1 point/model
+  • May take medium armour                                                       +1.5 points/model
+  • May upgrade one Sipahi to a Leader                                                   +5 points
+  • May upgrade one Sipahi to a Musician                                                 +5 points
+  • May upgrade one Sipahi to a Standard Bearer                                         +10 points
+       -   May take a Magic Standard worth up to                                         50 points
+
+
+
+
+                                                                                               15
+
+=== PAGE 16 ===
+                              CORE UNITS
+DESERT RIDERS
+Profile                                        M   WS   BS   S     T     W   I   A    Ld    Points
+Desert Rider                                   4    3    3   3     3     1   3   1     7     11
+Arabyan Steed                                  9    3    0   3     3     1   3   1     5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Arabyan Steed (Equine)
+
+BASE SIZE: 25x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Fast Cavalry, Quick Shot, Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May take light lances                                                            +1 point/model
+  • May take shortbows                                                               +1 point/model
+  • May take light armour                                                            +1 point/model
+  • May take shields                                                                 +1 point/model
+  • May upgrade one Desert Rider to a Leader                                               +5 points
+  • May upgrade one Desert Rider to a Musician                                             +5 points
+  • May upgrade one Desert Rider to a Standard Bearer                                    +10 points
+       -   May take a Magic Standard worth up to                                           25 points
+
+
+
+
+16
+
+=== PAGE 17 ===
+                                 CORE UNITS
+CAMEL RIDERS
+Profile                                           M    WS     BS     S     T     W      I     A       Ld    Points
+Camel Rider                                       4     3      3     3     3     1      3     1        7     11
+Camel                                             7     3      0     3     4     1      3     1        5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Camel (Camelid)
+
+BASE SIZE: 25x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Fast Cavalry, Tactical Withdrawal, Zealotry
+   • Scare Horses: Models with this special rule have the Fear special rule when fighting Equines.
+OPTIONS:
+  • May take light lances                                                                            +1 point/model
+  • May take shortbows                                                                               +1 point/model
+  • May take light armour                                                                            +1 point/model
+  • May take shields                                                                                 +1 point/model
+  • May upgrade one Camel Rider to a Leader                                                                +5 points
+  • May upgrade one Camel Rider to a Musician                                                              +5 points
+  • May upgrade one Camel Rider to a Standard Bearer                                                     +10 points
+        -     May take a Magic Standard worth up to                                                        25 points
+
+
+
+
+                                                                                                                 17
+
+=== PAGE 18 ===
+                            SPECIAL UNITS
+PALACE GUARD
+Profile                                            M      WS   BS   S   T   W   I   A      Ld     Points
+Palace Guard                                       4       4    3   4   3   1   3   1       8      12
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Great weapon, medium armour
+
+SPECIAL RULES: Stubborn, Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May upgrade one Palace Guard to a Leader                                                     +5 points
+  • May upgrade one Palace Guard to a Musician                                                   +5 points
+  • May upgrade one Palace Guard to a Standard Bearer                                           +10 points
+         -     May take a Magic Standard worth up to                                             50 points
+
+
+
+
+JANISSARIES
+Profile                                            M      WS   BS   S   T   W   I   A      Ld     Points
+Janissary                                          4       4    4   3   3   1   4   1       8       7
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, buckler
+
+SPECIAL RULES: Disciplined, Immunity (Panic), Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May replace bucklers with one of the following:
+         - Shields                                                                      +0.5 point/model
+         - Polearms                                                                     +1.5 points/model
+         - Shortbows                                                                    +2.5 points/model
+         - Handguns                                                                     +5.5 points/model
+     •   May choose one of the following:
+         - Light armour                                                                 +0.5 point/model
+         - Medium armour                                                                +1.5 points/model
+     •   May upgrade one Janissary to a Leader                                                  +5 points
+     •   May upgrade one Janissary to a Musician                                                +5 points
+     •   May upgrade one Janissary to a Standard Bearer                                        +10 points
+         - May take a Magic Standard worth up to                                                50 points
+
+
+
+18
+
+=== PAGE 19 ===
+                            SPECIAL UNITS
+MAMELUKES
+Profile                                            M   WS   BS   S   T   W       I   A    Ld     Points
+Mameluke                                           4    4    4   4   3   1       4   1     8      22
+Arabyan Steed                                      9    3    0   3   3   1       3   1     5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Arabyan Steed (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Light lance, medium armour, shield
+
+SPECIAL RULES: Devastating Charge, Fast Cavalry, Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May take shortbows                                                                   +2 points/model
+  • May take heavy armour                                                                +2 points/model
+  • May take barding                                                                     +1 point/model
+  • May upgrade one Mameluke to a Leader                                                       +5 points
+  • May upgrade one Mameluke to a Musician                                                     +5 points
+  • May upgrade one Mameluke to a Standard Bearer                                             +10 points
+        -      May take a Magic Standard worth up to                                           50 points
+
+
+
+
+SILENT GUARD
+Profile                                            M   WS   BS   S   T   W       I   A    Ld     Points
+Silent Guard                                       4    4    3   3   3   1       4   1     9      11
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human).
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Spear, light armour, shield
+
+SPECIAL RULES: Unbreakable
+
+OPTIONS:
+  • May upgrade one Silent Guard to a Leader                                                    +5 points
+  • May upgrade one Silent Guard to a Musician                                                  +5 points
+  • May upgrade one Silent Guard to a Standard Bearer                                          +10 points
+        -      May take a Magic Standard worth up to                                            50 points
+
+
+
+
+                                                                                                      19
+
+=== PAGE 20 ===
+                             SPECIAL UNITS
+BLADEDANCERS
+Profile                                              M     WS      BS     S      T     W       I     A     Ld     Points
+Bladedancer                                          4      5       5     3      3     1       5     1      8       9
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Dodge (6+), Tactical Withdrawal, Zealotry
+   • Bladedances: At the start of each round of combat, the unit must choose one of the following dances whose
+          effect lasts for the duration of the turn. They may not use the same dance in two consecutive turns of the same
+          combat engagement.
+          - Kiss of the Scorpion: The Bladedancers gain the Killing Blow special rule.
+          - Serpent's Embrace: The Bladedancers gain +1 To Hit.
+          - Veil of Seduction: Enemies suffer -1 To Hit the Bladedancers in close combat.
+
+OPTIONS:
+  • May have Poisoned Attacks                                                                             +1 point/model
+  • May be upgraded to Skirmishers                                                                        +1 point/model
+  • May upgrade one Bladedancer to a Leader                                                                     +5 points
+  • May upgrade one Bladedancer to a Musician                                                                   +5 points
+  • May upgrade one Bladedancer to a Standard Bearer                                                          +10 points
+          -   May take a Magic Standard worth up to                                                             50 points
+
+
+
+
+WHIRLING DERVISHES
+Profile                                              M     WS      BS     S      T     W       I     A     Ld     Points
+Dervish                                              5      5       3     3      3     1       5     1      8      12
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Frenzy, Impact Hits (1), Independent, Skirmishers, Swiftstride, Zealotry
+
+OPTIONS:
+  • May upgrade one Dervish to a Leader                                                                         +5 points
+
+
+
+
+20
+
+=== PAGE 21 ===
+                              SPECIAL UNITS
+NAFFATUN
+Profile                                               M     WS      BS     S      T     W      I      A     Ld     Points
+Naffatah                                              4      3       3     3      3     1      3      1      7      10
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, naphtha bombs
+  • Naphtha Bombs: Naphtha bombs have the following profile:
+              Range:       Strength:      Special Rules:
+               6/9"            4          Flaming Attacks (non-physical), Ignore Armour Saves, March & Shoot,
+                                          Quick Shot
+
+    •      Naphtha Siphon: Naphtha siphons are fire throwers with the following profile:
+
+              Range:       Strength:      Special Rules:
+               n/a             3          Flaming Attacks, Ignore Armour Saves
+
+           Unlike normal fire throwers, naphtha siphons do not roll any artillery dice. An enemy unit taking a casualty
+           from naphtha siphons must take a Panic test.
+
+SPECIAL RULES: Skirmishers, Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • One model may replace their naphtha bombs with a naphtha siphon                                              +20 points
+
+
+
+
+                                                                                                                          21
+
+=== PAGE 22 ===
+                           SPECIAL UNITS
+NOMAD SCOUTS
+Profile                                            M     WS      BS     S      T     W       I     A     Ld     Points
+Nomad Scout                                        4      3       4     3      3     1       3     1      7      11
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, handgun
+
+SPECIAL RULES: Scouts, Skirmishers, Tactical Withdrawal, Zealotry
+
+OPTIONS:
+  • May upgrade one Nomad Scout to a Leader                                                                   +5 points
+
+
+
+
+FLYING CARPET RIDERS
+Profile                                            M     WS      BS     S      T     W       I     A     Ld     Points
+Carpet Rider                                       0      3       3     3      3     1       3     1      7      12
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapon, shortbow
+
+SPECIAL RULES: Fly (10), Tactical Withdrawal, Zealotry
+   • Carpet Bombing: Once per turn, during the Remaining Moves segment of the Movement phase, a unit of Carpet
+        Riders may carpet bomb an enemy unit at least one of its models has moved over during that phase. Each Flying
+        Carpet Rider inflicts D3 Strength 2 Hits with the Poisoned Attacks special rule, resolved as Shooting attacks
+        against the rear.
+
+
+
+
+22
+
+=== PAGE 23 ===
+                                  RARE UNITS
+PEGASUS GUARD
+Profile                                           M     WS      BS     S      T    W       I     A     Ld    Points
+Pegasus Guard                                     4      4       4     4      3    1       4     1      8     38
+Radiant Pegasus                                   8      3       0     4      4    2       4     2      6
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Radiant Pegasus (Equine)
+
+BASE SIZE: 40x40 or 40x60
+
+EQUIPMENT: Light lance, medium armour, shield
+
+SPECIAL RULES: Fly (9), Tactical Withdrawal, Zealotry
+   • Radiant Aura: Any unit in base contact with a model with this special rule at the start of each round of close
+        combat suffer D6 Strength 2 Hits with the Magical Attacks special rule.
+
+OPTIONS:
+  • May take shortbows                                                                               +2 points/model
+  • May upgrade one Pegasus Guard to a Leader                                                              +5 points
+  • May upgrade one Pegasus Guard to a Musician                                                            +5 points
+  • May upgrade one Pegasus Guard to a Standard Bearer                                                    +10 points
+        -    May take a Magic Standard worth up to                                                         50 points
+
+
+
+
+                                                                                                                  23
+
+=== PAGE 24 ===
+                                  RARE UNITS
+WAR ELEPHANT
+Profile                                             M     WS     BS      S      T     W       I     A      Ld    Points
+War Elephant                                        6      3      0      5      5     5       2     4       6     100
+Crew                                                -      3      3      3      3     -       3     1       7
+
+UNIT SIZE: 1-3
+
+TROOP TYPE: Monstrous Creature (Elephantine)
+
+CREW: 3 (Human)
+
+BASE SIZE: 50x75 or 50x100
+
+EQUIPMENT: Hand weapon, shortbow (Crew only)
+
+SPECIAL RULES: Natural Armour (5+), Zealotry (Crew only)
+   • Stampede: If a War Elephant suffers a wound from a missile attack, it must immediately take a Panic test. Any
+        time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the Scatter
+        dice. If it flees through any unit, it inflicts D3 Strength 5 hits.
+
+UPGRADES:
+  • Mahout Expert: The War Elephant may re-roll failed Panic tests.
+  • Spike Chain: The War Elephant gains the Impact Hits (D3) special rule.
+  • Spiked Tusks: The War Elephant gains +1 Strength to its Attacks.
+OPTIONS:
+  • May take up to two extra Crew                                                                        +5 points/Crew
+  • May take light armour                                                                               +10 points/model
+  • May take barding                                                                                     +5 points/model
+  • May take Mahout Expert                                                                              +10 points/model
+  • May take Spike Chains                                                                               +15 points/model
+  • May take Spiked Tusks                                                                               +15 points/model
+
+
+
+
+24
+
+=== PAGE 25 ===
+                                   RARE UNITS
+CANNON
+Profile                                             M     WS     BS     S      T     W      I     A     Ld     Points
+Cannon                                              -      -      -     -      7     -      -     -      -      85
+Crew                                                4      3      3     3      3     1      3     1      7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x75 (Cannon), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, cannon
+
+SPECIAL RULES: Zealotry
+
+OPTIONS:
+  • May take an additional Crew                                                                              +5 points
+
+
+
+
+MONSTER BOMBARD
+Profile                                             M     WS     BS     S     T      W      I     A     Ld     Points
+Monster Bombard                                     -      -      -     -     10     -      -     -      -      140
+Crew                                                4      3      3     3     3      1      3     1      7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x100 (Monster Bombard), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, monster bombard
+  • Monster Bombard: A monster bombard is a great cannon with the following profile:
+             Range:      Strength:      Special Rules:
+              12-72         10          Multiple Wounds (D6+1)
+
+          A monster bombard may re-roll the distance bounced by the cannon ball and failed rolls To Wound. If a Misfire
+          is rolled, add -1 to the result on the Blackpowder Misfire Chart.
+
+SPECIAL RULES: Zealotry
+
+OPTIONS:
+  • May take up to two additional Crew                                                                 +5 points/Crew
+
+
+
+
+                                                                                                                    25
+
+=== PAGE 26 ===
+                                   RARE UNITS
+QAMAR SANDGLASS
+Profile                                              M     WS      BS     S      T      W      I      A     Ld    Points
+Qamar Sandglass                                      -      -       -     -      7      -      -      -      -     125
+Crew                                                 4      3       3     3      3      1      3      1      8
+
+TROOP TYPE: War Machine (Human)
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x50 or 50x75 (Qamar Sandglass), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • Well of Endless Dunes: Arcane Item. Relic. This contains the following three Bound Spells:
+          -   Mirage: Level 2, cast on 8+. Remains in Play. Mirage is a hex spell with a range of 24". Place a marker
+              within 24" and Line of Sight of the target. While the spell is in effect, the target must wheel and move
+              directly towards the marker using the Random Movement (2D6) special rule. The spell is immediately
+              dispelled if the target reaches the marker, has lost Line of Sight to it at the start of their Movement phase
+              or becomes engaged in close combat.
+          -   Sandstorm: Level 2, cast on 8+. Sandstorm is an hex aura spell with a range of 12" Until the start of your
+              next Magic phase, all units (friend and foe) within range cannot use missile weapons or the Fly special
+              rule, and no Line of Sight can be drawn to or from units within range. In addition, enemy units within
+              range cannot March.
+          -   Shifting Sands: Level 2, cast on 8+. Shifting Sands is a hex spell with a range of 24". Until the start of
+              your next Magic phase, all models in the target unit halve all their movement and must take a Dangerous
+              Terrain test whenever they move.
+
+SPECIAL RULES: Zealotry
+
+
+
+ROC
+Profile                                              M     WS      BS     S      T      W      I      A     Ld    Points
+Roc                                                  4      5       0     6      6      6      5      5      7     230
+
+TROOP TYPE: Monster (Avian)
+
+BASE SIZE: 50x100, 60x100 or 100x150
+
+SPECIAL RULES: Fly (8)
+   • Drop Attack: Once per turn, during the Remaining Moves sub-phase, a Roc using their Fly move may pick up
+          one enemy model with maximum Unit Strength of 3 (except Swarms or models with the Ethereal special rules)
+          chosen by the Araby player ("Look Out Sir!" still applies) that it has moved over during that phase. The model
+          can avoid the Drop Attack by passing an Initiative test.
+
+          If the model is successfully picked up, it is then either dropped to the ground, or it may be dropped over
+          another unengaged enemy unit that the Roc moves over afterwards during their Fly move. That target unit
+          immediately suffers D6 hits with a Strength equal to the Unit Strength of the picked-up model plus 2, resolved
+          as Shooting attacks against the rear. The dropped model is automatically removed as a casualty with no saves
+          allowed.
+
+
+26
+
+=== PAGE 27 ===
+            SPECIAL CHARACTERS
+KHALIL AL-ZAHIR
+Great Sultan of Araby
+Profile                                             M      WS     BS      S     T      W      I      A     Ld    Points
+Khalil al-Zahir                                     4       4      3      4     4      3      4      2     10     290
+Thronebearers                                       4       4      3      4     -      -      3      4      8
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+MOUNT: Thronebearers (Human)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon, medium armour
+
+MAGIC ITEMS:
+  • Jewel of Mullah Aklan'd: Talisman. This item gives the bearer the Magical Ward (5+) and Magic Resistance
+         (2) special rules.
+    •    Scriptures of the Prophet: Enchanted Item. This item gives the bearer the Battle Prayers of The One (see
+         Clerics of the One) special rule. However, each Battle Prayer can target any friendly unit with the Zealotry
+         special rule within 12" rather than just the bearer's unit.
+
+SPECIAL RULES: Inspiring Presence (6), Tactical Withdrawal, Zealotry
+   • Bodyguard: When Khalil al-Zahir joins a unit of Palace Guard whose front rank contains five or more models,
+         he must be placed in the second rank, rather than the first. If the unit's front rank is ever reduced to four or
+         fewer Palace Guards, Khalil al-Zahir must immediately move to the front rank (displacing rank and file models
+         if necessary). As long as the Khalil al-Zahir is alive, the Palace Guard have the Immunity (Psychology) special
+         rule.
+    •    Great Sultan of Araby: Khalil al-Zahir must be the Army General. In addition, he has the Hold Your Ground
+         (12) and Inspiring Presence (6) special rules. Furthermore, any friendly unit within 12" add +1 to their Combat
+         Resolution bonus.
+
+NOTES:
+  • Khalil al-Zahir has a Unit Strength of 5 and a Line of Sight value of 2.
+
+
+
+
+                                                                                                                        27
+
+=== PAGE 28 ===
+            SPECIAL CHARACTERS
+SALAH AD-DIN
+The Sword of The One
+Profile                                          M     WS     BS      S     T     W      I     A     Ld     Points
+Salâh ad-Dîn                                     4      7      5      4     4     3      6     4     10      265
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Zulfiqar: Magic Weapon. This weapon gives the wielder the Always Strikes First and Ignores Armour Saves
+         special rules.
+     •   Armour of the Sun: Magic Armour. Medium armour. Enemies attempting to strike the wearer must re-roll all
+         successful rolls to hit in close combat.
+
+OPTIONS:
+  • May be mounted on an Arabyan Steed                                                                    +20 points
+
+SPECIAL RULES: Tactical Withdrawal, Zealotry
+   • Righteousness of Faith: Salâh ad-Dîn has the Inspiring Presence (6) special rule, and any unit joined by him
+         may re-roll failed Psychology tests and add +1 to their combat resolution.
+     •   Strategic Genius: If Salâh ad-Dîn is the Army General, Core Units may deploy as Ambushers per the normal
+         rules.
+
+
+
+
+28
+
+=== PAGE 29 ===
+           SPECIAL CHARACTERS
+LAYLA BINT SURAYA
+Princess of Araby
+Profile                                             M     WS      BS     S      T     W       I      A     Ld    Points
+Layla bint Suraya                                   4      5       3     4      3     2       5      3      8     130
+Silvermane (Arabyan Steed)                          9      3       0     3      3     1       3      1      5
+
+TROOP TYPE: Cavalry (Special Character, Human)
+
+MOUNT: Silvermane (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+MAGIC ITEMS:
+  • Sword of Light: Magic Weapon. The Sword of Light gives the wielder the Mighty Blow (2) special rule when
+        charging and +1 Attack.
+    •   Anklet of The One: Talisman. The Anklet of The One gives the bearer a Magical Ward (4+).
+
+SPECIAL RULES: Tactical Withdrawal, Zealotry
+   • Enchanting Beauty: Any fleeing friendly Human Arabyan unit within 12" of Layla will rally automatically. If
+        she is killed, all friendly Human Arabyan units will get the Hatred special rule against the model or unit
+        responsible for her death.
+
+
+
+
+MEHMED AGHA
+Commander of the First Division
+Profile                                             M     WS      BS     S      T     W       I      A     Ld    Points
+Mehmed Agha                                         4      6       5     4      4     2       6      3      8     120
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Pistol, medium armour
+
+MAGIC ITEMS:
+  • Commander's Yatagan: Magic Weapon. This weapon gives Mehmed Agha +1 To Hit in close combat and the
+        Parry (6+) special rule.
+    •   Blessed Ketche of the Crescent Moon: Talisman. This item gives Mehmed Agha a Magical Ward (5+). In
+        addition, any Janissary unit he joins gains the Stubborn special rule.
+
+SPECIAL RULES: Disciplined, Immunity (Panic), Tactical Withdrawal, Zealotry
+   • The First Division: Mehmed Agha must be accompanied by a unit of Janissaries. This unit may be armed with
+        both a special close combat weapon and a missile weapon, chosen among the normal weapon options for
+        Janissaries in the army list. Mehmed Agha may never choose to leave this unit.
+
+
+
+
+                                                                                                                     29
+
+=== PAGE 30 ===
+            SPECIAL CHARACTERS
+SINDABAD
+Corsair Captain of Lashiek
+Profile                                              M     WS      BS      S     T      W      I      A     Ld     Points
+Sindabad                                             4      6       5      4     4      2      6      3      8      150
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Blades of the Great Seas: Magic Weapon. Two hand weapons. These weapons allow the wielder to re-roll 1's
+         To Hit. In addition, they gain 1 additional Attack for every enemy model in base contact.
+     •   The Ruby Eye: Talisman. This item gives the bearer a a Magical Ward (5+). In addition, enemies attempting
+         to strike them in close combat must first pass a Leadership test; if failed, they can only Hit the bearer on the
+         roll of a natural 6.
+
+SPECIAL RULES: Tactical Withdrawal, Zealotry
+   • Corsair Captain: All friendly Corsair units always treat Sindabad as the Army General for all purposes,
+         regardless of what character is the Army General.
+
+
+
+
+30
+
+=== PAGE 31 ===
+             SPECIAL CHARACTERS
+SULTAN JAFFAR
+Despot of Araby
+Profile                                                M     WS      BS      S      T     W       I      A     Ld     Points
+Jaffar                                                 4      4       3      3      3     3       3      2      9      320
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC: Jaffar is a Level 4 Wizard who uses one of the following Lores of Magic:
+  • Death
+  • Shadow
+MAGIC ITEMS:
+  • Serpent Staff: Enchanted Item. At the start of the close combat phase, one enemy model in base contact must
+          pass a Leadership test or it will come under the bearer's control for the duration of the combat phase, and will
+          attack any friendly models in base contact (chosen by the Araby player), even if in a challenge.
+    •     Black Book of Ibn Naggazar: Arcane Item. Relic. The Black Book gives the bearer the Loremaster special
+          rule. In addition, whenever the bearer attempt to casts a spell, they must roll a D3 – remove this number of
+          models from the caster's unit as casualties, and add this many dice to the casting attempt. If there are
+          insufficient models for this, the caster and their unit are removed as casualties and the spell automatically fails.
+          No saves of any kind can be taken by models slain this way. If the bearer has not managed to successfully cast
+          at least one spell at the end of each of their Magic phases, they suffer 1 Wound with no saves allowed.
+
+SPECIAL RULES: Tactical Withdrawal, Zealotry
+   • Despot of Araby: Jaffar must be the Army General. All friendly units within 12" of Jaffar may re-roll failed
+          Psychology tests. However, units that are outside his Inspiring Presence range suffer -1 to their Leadership.
+
+OPTIONS:
+  • Jaffar may be accompanied by up to two Genies                                                            +85 points/Genie
+
+
+
+
+                                                                                                                           31
+
+=== PAGE 32 ===
+            SPECIAL CHARACTERS
+THE GOLDEN MAGUS
+Sultan of the Seas
+Profile                                            M     WS      BS     S      T     W      I      A     Ld    Points
+The Golden Magus                                   4      4       2     4      4     3      4      2      9     365
+
+TROOP TYPE: Infantry (Special Character, Human).
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC: The Golden Magus is a Level 3 Wizard who uses one of the following Lores of Magic:
+  • Death
+  • Heavens
+  • Fire
+  • Light
+  • Metal
+  • Shadow
+MAGIC ITEMS:
+  • The Sword of Fiery Curses: Magic Weapon. This sword gives the Golden Magus +1 Strength and the
+         Flaming Attacks special rule. Any Flammable model that suffers an unsaved wound from this weapon is slain
+         outright.
+     •   Golden Robe of Protection: Talisman. The Golden Robe grants the Golden Magus a Magical Ward (5+). In
+         addition, any attacks allocated towards him in close combat suffer -1 To Hit.
+
+SPECIAL RULES: Tactical Withdrawal, Zealotry
+   • Conjure Genies: At the beginning of the Araby player's turn, the Golden Magus may summon either a Djinn,
+         Efreet or Marid to do his bidding following the normal rules for Genie Binding. This model acts like a normal
+         Genie in all respects. He may have a maximum of 3 Genies summoned at any one time, and every summoned
+         Genie must be of a different type.
+
+
+
+
+32
+
+=== PAGE 33 ===
+           SPECIAL CHARACTERS
+ABDUL ALHAZRED
+The Mad Sorcerer
+Profile                                            M      WS     BS      S      T     W      I      A     Ld     Points
+Abdul Alhazred                                     4       3      3      3      3     2      3      1      8      160
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC: Abdul Alhazred is a Level 2 Wizard who uses the Lore of Death.
+
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • The Eye Pendant: Talisman. The Eye Pendant gives Abdul a Magical Ward (4+). In addition, any model with
+        the Undead special rule wishing to attack Abdul must first pass a Leadership test. If failed, that model may not
+        attack this round.
+    •   The Necronomicon: Arcane Item. This item gives the bearer the Loremaster (Lore of Death) special rule, and
+        gives them knowledge of all spells in their chosen Lore regardless of Wizard Level. In addition, the bearer may
+        re-roll any 1's when casting spells. However, every time he successfully casts a spell, he must pass a
+        Leadership test. If he fails the test and the result is an even number, Abdul counts as having failed a Stupidity
+        test. If he fails the test and the result is an odd number, Abdul suffers a Wound with no saves allowed. In
+        addition, any unit joined by Abdul suffers -1 to its Leadership value.
+
+SPECIAL RULES: Immunity (Psychology), Tactical Withdrawal, Zealotry
+   • Genie Master: Abdul may re-roll failed Leadership tests when trying to summon Genies.
+   • Mad Magus: Before Abdul attempts to cast any spell besides the Lore's Signature spell, you must first roll
+        2D6 and refer to the spell order in the Lore of Death to determine which spell he may cast at this time. This can
+        allow him to cast the same spell several times in the same Magic phase. The resulting spell is otherwise cast as
+        normal. In addition, Abdul may never be the Army General, nor may any unit he joins use his Leadership.
+
+OPTIONS:
+  • May be accompanied by a Genie                                                                              +85 points
+
+
+
+
+                                                                                                                      33
+
+=== PAGE 34 ===
+             SPECIAL CHARACTERS
+MALIK IBN LA'AHAD
+Master Assassin
+Profile                                               M     WS      BS     S      T      W      I      A     Ld    Points
+Malik Ibn La'Ahad                                     5      7       6     4      4      2      7      3      9     185
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Throwing weapons
+
+MAGIC ITEMS:
+  • Dimashquine Blade: Magic Weapon. This weapon adds +1 Strength. In addition, if Malik is fighting an
+          enemy with a magic weapon, roll a D6 for every attack that Malik Hit with. On a 5+, the enemy’s magic
+          weapon is destroyed.
+
+SPECIAL RULES: Dodge (4+), Immunity (Psychology), Hidden, Killing Blow, Scouts, Tactical Withdrawal,
+Zealotry
+    • Counterattack: For every Close Combat Attack that fails To Hit against Malik, he may make an additional
+        Attack back at that model.
+
+
+
+
+KASSIM
+The Prince of Thieves
+Profile                                               M     WS      BS     S      T      W      I      A     Ld    Points
+Kassim                                                5      5       5     4      4      2      6      3      8     165
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Dagger of Truth: Magic Weapon. Attacks made with this weapon always Wound on a 2+, and any enemy
+          wounded must re-roll all successful armour saves.
+
+SPECIAL RULES: Hidden, Tactical Withdrawal
+   • Acrobat: Kassim has the Obstacle Strider special rule and can move over solid impassable terrain such as
+          walls, rock formations or buildings, but not water and the like. In close combat, all successful hits against him
+          must be re-rolled. At the end of each combat he is in, before break tests are taken, he may choose to leave his
+          unit and move out of combat. Place him anywhere within 1" his unit. He may move as normal in his next turn.
+     •    Master Thief: If Kassim is in base contact with an enemy character or champion with magic items, he may
+          attempt to steal them. Roll a D6 at the start of each combat phase: on a 4+, Kassim successfully steals one
+          random Talisman, Enchanted or Arcane item from the character. The item is then removed from play.
+
+
+
+
+34
+
+=== PAGE 35 ===
+           SPECIAL CHARACTERS
+KHAR-MEL
+The Desert Wind
+Profile                                           M     WS     BS     S     T     W      I      A     Ld    Points
+Khar-mel                                          6      6      3     4     4     3      6      3      7     145
+
+TROOP TYPE: Monstrous Infantry (Special Character, Daemon)
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Fly (10), Genie Binding (see Genies), Magical Attacks, Magical Ward (5+), Unstable
+   • Khar-mel's Curse: All enemy units within 6" of Khar-mel suffer a -1 modifier to their To Hit rolls for both
+        close combat and missile attacks, as well as -1 to any armour or invulnerable saves they might have.
+    •   Khar-mel's Luck: Khar-mel may re-roll failed Magical Ward saves.
+    •   Wind Forms: Khar-mel can turn into one of the following Wind Forms at the start of each of your turns
+        (including after being summoned). The effect lasts until the start of your next turn.
+        - Heat Haze: All missile fire targeting Khar-mel suffer -1 To Hit.
+        - Dust Devil: All units that Khar-mel moves over during the Remaining Moves sub-phase suffer D6
+             Strength 2 Hits, resolved as Shooting attacks against the rear.
+        - Pillar of Fire: All enemy models in base contact with Khar-mel at the start of each round of close combat
+             suffer a Strength 4 Hit with the Flaming Attacks special rule.
+
+NOTES:
+  • Khar-mel must be taken in addition to a Magus or Sahir as one of their normal Genie choices.
+
+
+
+
+                                                                                                                   35
+
+=== PAGE 36 ===
+                           CREDITS
+                             Written & Edited by:
+                                   Mathias Eliasson
+
+                 Based on Warhammer Fantasy by Games-Workshop
+
+                             Additional Material:
+                                    Antti Sinivuori
+                                     Stefan Wolf
+
+     Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+36

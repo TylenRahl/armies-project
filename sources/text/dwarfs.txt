@@ -1,0 +1,2166 @@
+SOURCE: Warhammer - Dwarfs 3.11.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+  DWARFS
+
+
+
+
+     By Mathias Eliasson
+           v.3.11
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                        Rangers .............................................................. 27
+MAGIC ITEMS.................................................................... 4            Deathroller ......................................................... 28
+                                                                                             Fire Thrower ...................................................... 29
+RUNIC ITEMS..................................................................... 5           Bolt Thrower ..................................................... 29
+       Creating a Runic Item ..........................................5                     Grudge Thrower ................................................ 30
+       Rules of the Runes ...............................................5                   Cannon .............................................................. 30
+       Weapon Runes......................................................6                   Gyrocopter ......................................................... 31
+       Armour Runes ......................................................7          RARE UNITS ......................................................................32
+       Talismanic Runes .................................................8
+       Banner Runes .......................................................9                 Hammerers ........................................................ 32
+       Engineering Runes .............................................10                     Irondrakes .......................................................... 33
+       Runic Tattoos ..................................................... 11                Giant Slayers ..................................................... 34
+                                                                                             Doomseekers ..................................................... 34
+CHARACTERS ..................................................................12              Rune Guardians ................................................. 35
+       Lords ..................................................................12            Organ Gun ......................................................... 36
+       Runesmiths .........................................................13                Flame Cannon.................................................... 36
+       Slayers of Legend...............................................14                    Gyrobomber....................................................... 37
+       Brewmaster ........................................................15                 Thunderbarge..................................................... 38
+       Master Engineer .................................................16                   Grudgebreaker ................................................... 39
+CHARACTER MOUNTS ..............................................17                    SPECIAL CHARACTERS ........................................... 40
+       Shieldbearers ......................................................17                Thorgrim Grudgebearer ..................................... 40
+       Beer Cart ............................................................17              Alrik Ranulfsson................................................ 41
+       Anvil of Doom ...................................................18                   Kazador Thunderhorn ........................................ 42
+CORE UNITS..................................................................... 19           Belegar Ironhammer .......................................... 42
+                                                                                             Thorek Ironbrow................................................ 43
+       Warriors ..............................................................19
+                                                                                             Grombrindal ...................................................... 44
+       Quarrellers..........................................................20
+                                                                                             Ungrim Ironfist .................................................. 45
+       Thunderers .........................................................21
+                                                                                             Garagrim Ironfist ............................................... 45
+       Miners ................................................................22
+                                                                                             Josef Bugman .................................................... 46
+SPECIAL UNITS .............................................................. 24              Burlok Damminson ........................................... 47
+       Longbeards .........................................................24                Grimm Burloksson ............................................ 48
+       Ironbreakers .......................................................25        CREDITS ............................................................................. 49
+       Troll Slayers .......................................................26
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+ANCESTRAL GRUDGE                                           RELENTLESS
+Dwarfs have the Hatred special rule against Orcs,          Units entirely composed of models with this special
+Goblins and Skaven.                                        rule do not need to pass a Leadership test in order to
+                                                           march, regardless of the proximity of enemy units.
+DEATHBLOW
+If a model with this special rule is killed by normal      RESOLUTE
+Close Combat Attacks, it will immediately make a           When taking Break tests, models with this special rule
+single Attack back against the unit or model that killed   count as having lost the combat with 1 point fewer than
+it before it is removed as a casualty.                     they actually have.
+
+DWARFEN CROSSBOW                                           SLAYER
+ Range:       Strength:       Special Rules:               Models with this special rule always Wound on a To
+ 30/36"           4           Ponderous                    Wound roll of 4+ in close combat, unless they would
+                                                           need a lower result. Use the model's Strength to
+DWARFEN HANDGUN                                            determine the armour save modifier for any successful
+                                                           Wounds. In addition, there are three forms of Slayers
+ Range:       Strength:       Special Rules:
+                                                           with the following additional rules:
+ 18/24"           5           Ponderous
+                                                           • Giant Slayer: The model has the Multiple Wounds
+DWARFEN PISTOL                                               (D3) special rule when attacking Monstrous Infantry,
+ Range:       Strength:       Special Rules:                 Monstrous Beasts or Monstrous Cavalry.
+  9/12"           5           Multiple Shots (2)*,         • Dragon Slayer: The model has the Giant Slayer
+                              Quick Shot                     special rule. The model has the Multiple Wounds
+                                                             (D3) special rule when attacking Monstrous
+*Requires a brace of Dwarfen pistols.                        Creatures and Monsters.
+                                                           • Daemon Slayer: The model has the Dragon Slayer
+GROMRIL ARMOUR                                               special rule. In addition, any successful Magical
+Models with this special rule add +1 to their armour         Ward saves against Attacks made by the model must
+saves if they wear light, medium or heavy armour.            be re-rolled.
+
+OATH STONES                                                WARDS OF GRIMNIR
+A model with an Oathstone gains the Magic Resistance       A model with Wards of Grimnir has the Magical Ward
+(2) special rule. A unit that contains one or more         (6+) special rule against missile attacks and the Magic
+models with an Oath Stone can never choose to flee as      Resistance (2) special rule.
+a charge reaction, cannot be disrupted and can make
+Parry saves against attacks made to their flanks and
+rear. In addition, a character with an Oath Stone must
+always accept a challenge. However, if a model on an
+Oathstone fails a Break Test, they are removed as a
+casualty.
+
+
+
+
+                                                                                                                    3
+
+=== PAGE 4 ===
+                               MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Dwarfs.
+Dwarfs may not use magic items found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                    This item allows the wielder to re-roll failed armour
+                                                            saves and invulnerable saves rolls of 1 in any turn they
+                                                            have not moved.
+HAMMER OF SMEDNIR                              45 points
+Each Hit with this weapon is multiplied into D3 Hits.                ENCHANTED ITEMS
+RED AXE OF KARAK EIGHT PEAKS                  40 points     FOCAL LENS OF MORGRIM                          40 points
+Against all Orcs, Goblins and Skaven, this weapon           The bearer and any unit they join gain +1 To Hit with
+allows its wielder to re-roll To Hit and To Wound rolls     missile weapons.
+as well as cause Terror.
+                                                            FIERY RING OF THORI                             35 points
+KRAGGIS' ANCESTRAL PICKAXE                     25 points    The Fiery Ring of Thori gives its bearer a Strength 4
+Great weapon. The wielder of this weapon has the            Breath Weapon with the Flaming Attacks special rule.
+Armour Piercing (1) and Underground Advance (see
+Miners) special rules.                                      GOLDEN SCEPTRE OF NORGRIM                       30 points
+                                                            The bearer and any unit they are with may re-roll 1's To
+HAMMER OF KARAK DRAZH                          20 points    Hit and To Wound in close combat.
+Attacks with the Hammer of Karak Drazh are resolved
+at +3 Initiative, and any enemy models that suffer one      RUNIC TABLET OF THUNGNI                         30 points
+or more unsaved Wounds from it are subject to the           The bearer and any unit they join gain the Armour
+Always Strikes Last special rule until the end of the       Piercing (1) special rule.
+next Close Combat phase.
+                                                            SILVER HORN OF VENGEANCE                        30 points
+            MAGIC ARMOUR                                    One use only. The Silver Horn of Vengeance can be
+                                                            used at the start of any friendly turn. Its wielder, and
+MAGNIFICENT ARMOUR OF                                       any friendly units within 6", have the Devastating
+BOREK BEETLEBROW                               35 points    Charge special rule until the start of their following
+                                                            turn. Additionally, once used, the blower of the Silver
+Heavy armour. This armour gives the wearer a Magical
+                                                            Horn of Vengeance, and any unit he joins, cause Fear in
+Ward (3+) against all attacks of Strength 6 or higher.
+                                                            all Elves for the rest of the game.
+EVER-BURNING HELMET
+                                                            TEARDROP OF GRUNGNI                             20 points
+OF GRUNGNI                                     30 points
+                                                            One use only. This item is a missile attack with a 6"
+This armour gives the wearer a 6+ armour save. All
+                                                            range. The target automatically suffers D3 Strength 6
+close combat attacks directed against the wearer must
+                                                            Hits. In addition, if the target is a lone model, it must
+re-roll To Hit.
+                                                            halve all its Movement until the start of your next turn.
+RUNIC BRACERS OF SKAVOR                        25 points
+                                                            HEALING SALVE OF VALAYA                         15 points
+This armour gives the wearer a 6+ armour save. The
+                                                            One use only. This item can be used at the start of the
+wearer gains the Regeneration (5+) special rule.
+                                                            controlling player's turn. The model immediately
+                                                            recovers D3 Wounds up to their starting value.
+HELMET OF THE ANVIL                            10 points
+This armour gives the wearer a 6+ armour save. In           RESOUNDING GROMRIL HORN                         10 points
+addition, their armour save cannot be worse than a 6+.
+                                                            One use only. This item may be used at the start of any
+                                                            of your turns. Once used, all friendly units within 12"
+                TALISMANS                                   gain +1 to their Leadership for the duration of the turn.
+
+GOLDEN BANDS OF GRIMNIR                       45 points              MAGIC STANDARDS
+This item gives the wearer +1 Wound and the Magic
+Resistance (3) special rule.                                BANNER OF LOST HOLDS                           60 points
+                                                            All models in a unit that carries the Banner of Lost
+HEAVY METAL INGOT                              30 points    Holds can re-roll failed To Wound rolls in close
+                                                            combat.
+
+
+
+
+4
+
+=== PAGE 5 ===
+                                 RUNIC ITEMS
+Runic items are effectively magic items tailored to your   RULES OF THE RUNES
+own requirements by combining abilities. A Dwarf
+                                                           You may inscribe up to three runes onto an item, which
+character can carry runic items, and the total points
+                                                           will henceforth be considered magical. Runic magic
+values of those runic items is limited as mentioned in
+                                                           items are subject to the following restrictions:
+the army list.
+                                                           1) No single item can have more than three runes.
+It is important to remember that a runic item is no
+different from a magic item, and all the usual rules for
+                                                           2) No more than one item may carry the exact same
+magic items still apply. All the rules that apply to the
+                                                              combination of runes. This restriction also applies
+possession and use of magic items also apply to runic
+                                                              to the use of single runes.
+items.
+                                                           3) No master rune may be used more than once per
+CREATING A RUNIC ITEM                                         army, and no more than one master rune can be
+Unless otherwise noted, runes can be inscribed onto the       inscribed on an item.
+following things: weapons, armour, talismans,
+standards, and war machines. Each of these has its own     4) Apart from the master runes other runes can be
+types of runes.                                               combined as you wish, to produce varied or
+                                                              cumulative effects. With the exception of master
+If a model is permitted to take a Magic Weapon, they          runes, runes can be used in multiples when
+may choose Weapon Runes and apply them to their               specified, although whether their effects are simply
+hand weapon.                                                  added together or combine into a new power will
+                                                              be stated within the rune's rules. The point costs for
+If a model is permitted to take Magic Armour, they            cumulative runes can be stated as 5/10/20 for
+may choose Armour Runes and apply them to their               example, where the higher numbers are the cost for
+armour.                                                       the second and/or third cumulative rune.
+
+Every character is assumed to have a Talisman which
+can have Talismanic Runes.
+
+If a model is permitted to take a Magic Standard, they
+may choose Banner Runes.
+
+Dwarf war machines can be inscribed with engineering
+runes.
+
+Characters with the Slayer special rule may take Runic
+Tattoos.
+
+
+
+
+                                                                                                                    5
+
+=== PAGE 6 ===
+             WEAPON RUNES                                    MASTER RUNE OF SKALF
+                                                             BLACKHAMMER                                    20 points
+MASTER RUNE OF SMITING                          35 points    A weapon engraved with the Master Rune of Skalf
+                                                             Blackhammer will Wound any model not in magic
+A weapon engraved with the Master Rune of Smiting
+                                                             armour on a To Wound roll of 2+, regardless of the
+has the Multiple Wounds (D6) special rule.
+                                                             target's Toughness. Against models in magic armour, a
+MASTER RUNE OF DEATH                            30 points    roll of 3+ is required.
+A weapon engraved with the Master Rune of Death              MASTER RUNE OF KRAGG
+grants its wielder the Heroic Killing Blow special rule.
+                                                             THE GRIM                                        5 points
+MASTER RUNE OF DRAGON                                        This rune can only be placed on great weapons. It
+SLAYING                                          30 points   allows the great weapon to be inscribed with runes.
+Against Dragons and Drakes, a weapon engraved with           RUNE OF DAEMON SLAYING 25/50/100 points
+the Master Rune of Dragon Slaying will always wound
+                                                             Against any model with the Daemonic special rule, a
+on a To Wound roll of 2+ and has the Multiple Wounds
+                                                             weapon engraved with a Rune of Daemon Slaying
+(2) special rule.
+                                                             receives a +1 bonus To Hit and To Wound.
+MASTER RUNE OF ALARIC
+                                                             Against any model with the Daemonic special rule, a
+THE MAD                                          25 points
+                                                             weapon engraved with two Runes of Daemon Slaying
+A weapon engraved with the Master Rune of Alaric the
+                                                             receives a +1 bonus To Hit and To Wound and gains the
+Mad has the Ignores Armour Saves special rule.
+                                                             Multiple Wounds (D3) special rule.
+MASTER RUNE OF BREAKING                          25 points
+                                                             Against any model with the Daemonic special rule, a
+If a model with a weapon engraved with the Master            weapon engraved with three Runes of Daemon Slaying
+Rune of Breaking scores one or more successful hits          hits and Wounds on a roll of 2+, has the Multiple
+against a model, the foe's weapon or armour is               Wounds (D3) special rule and cannot take Magical
+destroyed on a D6 roll of 2+ (roll once, regardless of       Ward saves against it.
+the number of successful hits). If the foe has more than
+one weapon or armour piece (note that two hand               RUNE OF FIRE                            5/35/55 points
+weapons count as one), roll a D6 to randomly
+                                                             A weapon engraved with a Rune of Fire has the
+determine which one is destroyed.
+                                                             Flaming Attacks special rule.
+MASTER RUNE OF SNORRI
+                                                             A weapon engraved with two Runes of Fire has the
+SPANGELHELM                                      25 points   Flaming Attacks special rule, and grants its wielder a
+A weapon engraved with the Master Rune of Snorri             Strength 4 Breath Weapon with the Flaming Attacks
+Spangelhelm always hits on a To Hit roll of 2+.              special rule.
+MASTER RUNE OF SWIFTNESS                         25 points   A weapon engraved with three Runes of Fire has the
+A weapon engraved with the Master Rune of Swiftness          Flaming Attacks special rule, and grants its wielder a
+has the Always Strikes First special rule.                   Strength 4 Breath Weapon that has the Flaming Attacks
+                                                             and Multiple Wounds (D3) special rules.
+MASTER RUNE OF BANISHMENT                        20 points
+A weapon engraved with the Master Rune of                    RUNE OF FURY                            15/25/50 points
+Banishment may re-roll failed To Wound rolls against         A weapon engraved with a Rune of Fury grants its
+models with the Ethereal, Undead or Vampiric special         wielder +1 Attack.
+rule.
+                                                             A weapon engraved with two Runes of Fury grants its
+MASTER RUNE OF FLIGHT                            20 points   wielder +1 Attack and the Frenzy special rule.
+A weapon engraved with the Master Rune of Flight can
+be thrown like a missile weapon with a range of up to        A weapon engraved with three Runes of Fury grants its
+12" which always hits on a roll of 2+. Roll To Wound         wielder +1 Attack and the Frenzy special rule and, after
+as if the target had suffered a hit from the weapon in       each successful roll To Hit and to Wound, it grants its
+close combat.                                                user another Attack; roll To Hit and To Wound as
+                                                             normal. Attacks generated in this way do not generate
+Any additional runes on the weapon will also take            further Attacks.
+effect. After this, the weapon flies back to the wielder.
+A weapon with the Master Rune of Flight can also be
+used in close combat as normal.
+
+
+
+
+6
+
+=== PAGE 7 ===
+RUNE OF STRIKING                       10/30/40 points                 ARMOUR RUNES
+A weapon engraved with a Rune of Striking grants its
+wielder +1 Weapon Skill.                                   MASTER RUNE OF ADAMANT                          50 points
+                                                           A model wearing armour engraved with the Master
+A weapon engraved with two Runes of Striking grants
+                                                           Rune of Adamant can only be wounded on natural To
+its wielder +1 Weapon Skill and allows its wielder to
+                                                           Wound rolls of 6.
+re-roll failed To Hit rolls in close combat.
+                                                           MASTER RUNE OF GROMRIL                          30 points
+A weapon engraved with three Runes of Striking grants
+                                                           Armour engraved with the Master Rune of Gromril
+its wielder Weapon Skill 10 and allows him to re-roll
+                                                           ignores negative modifiers to its armour save. This
+failed To Hit rolls in close combat.
+                                                           rune cannot be combined with any other armour runes.
+RUNE OF CLEAVING                        5/20/35 points
+                                                           MASTER RUNE OF STEEL                            30 points
+A weapon engraved with a Rune of Cleaving has the
+                                                           Enemies must re-roll successful To Wound rolls against
+Armour Piercing (1) special rule.
+                                                           a model wearing armour engraved with the Master
+                                                           Rune of Steel.
+A weapon engraved with two Runes of Cleaving has
+the Armour Piercing (1) special rule, and additionally
+                                                           RUNE OF FORTITUDE                       20/45/55 points
+grants its wielder +1 Strength.
+                                                           Armour engraved with a Rune of Fortitude grants its
+A weapon engraved with three Runes of Cleaving has         wearer +1 Toughness.
+the Armour Piercing (1) special rule, and additionally
+grants its wielder +1 Strength and the Killing Blow        Armour engraved with two Runes of Fortitude grants
+special rule.                                              its wearer +1 Toughness and the Magical Ward (5+)
+                                                           special rule.
+RUNE OF MIGHT                             25/35 points
+                                                           Armour engraved with three Runes of Fortitude grants
+A weapon engraved with a Rune of Might doubles its
+                                                           its wearer +1 Toughness, as well the Immunity
+wielder's Strength against foes of Toughness 5 or
+                                                           (Multiple Wounds) and Magical Ward (5+) special
+higher in close combat.
+                                                           rules.
+A weapon engraved with two Runes of Might
+                                                           RUNE OF IRON                            15/35/45 points
+maintains the previous effect, and grants the Multiple
+Wounds (D3) special rule against foes of Toughness 5       Armour engraved with a Rune of Iron grants its wearer
+or higher in close combat.                                 +1 Wound.
+
+RUNE OF DISMAY                             15/25 points    Armour engraved with two Runes of Iron grants its
+                                                           wearer +1 Wound and +1 Toughness.
+A weapon engraved with a Rune of Dismay grants its
+wielder the Fear special rule.
+                                                           Armour engraved with three Runes of Iron grants its
+                                                           wearer +1 Wound, +1 Toughness and the Regeneration
+A weapon engraved with two Runes of Dismay grants
+                                                           (5+) special rule.
+its wielder the Terror special rule.
+
+RUNE OF PARRYING                               20 points   RUNE OF RESISTANCE                              25 points
+                                                           This rune allows the character to re-roll any failed
+A weapon engraved with a Rune of Parrying causes all
+                                                           armour saving throws.
+enemy models attempting to attack its wielder in close
+combat to suffer a -1 penalty to their To Hit rolls.
+                                                           RUNE OF IMPACT                                  15 points
+GRUDGE RUNE                                    20 points   Armour engraved with a Rune of Impact grants its
+                                                           wearer the Impact Hits (1) and Mighty Blow (1) special
+For each Grudge Rune in your army, nominate one
+                                                           rules.
+enemy character or monster at the beginning of the
+game. The wielder of a weapon engraved with a
+                                                           RUNE OF SHIELDING                               15 points
+Grudge Rune gains +1 To Hit and can re-roll failed To
+Wound rolls in close combat when attacking the             Armour engraved with a Rune of Shielding grants its
+nominated model.                                           wearer the Magical Ward (2+) special rule against
+                                                           Wounds caused by missile attacks.
+RUNE OF SPEED                                   5 points
+                                                           RUNE OF PRESERVATION                            10 points
+A weapon engraved with a Rune of Speed grants its
+wielder +1 Initiative.                                     Armour engraved with a Rune of Preservation grants
+                                                           the wearer the Immunity (Killing Blow) special rule.
+
+                                                           RUNE OF STONE                                   10 points
+                                                           Armour engraved with a Rune of Stone adds +1 to its
+                                                           wearer's armour save.
+                                                                                                                  7
+
+=== PAGE 8 ===
+         TALISMANIC RUNES                                    RUNE OF WARDING                          10/25/40 points
+                                                             A model with a Rune of Warding has the Magical Ward
+MASTER RUNE OF BALANCE                          50 points    (6+) special rule.
+Runesmiths/Runelords only. During the enemy's Magic
+                                                             A model with two Runes of Warding has the Magical
+phase, this rune allows the owning player to remove
+                                                             Ward (5+) special rule.
+one power dice from his opponent's pool and add it to
+his own dispel pool.
+                                                             A model with three Runes of Warding has the Magical
+                                                             Ward (4+) special rule.
+MASTER RUNE OF KINGSHIP                         40 points
+Dwarf Lord only. The Master Rune of Kingship gives           RUNE OF SPELLBREAKING                        25/35 points
+the Lord and the unit he is with the Stubborn and
+                                                             Runesmiths/Runelords only. One use only. When an
+Immunity (Fear/Terror) special rules for as long as he
+                                                             enemy spell has been cast, the bearer can use it instead
+remains with the unit. If the model is not in a unit, it
+                                                             of attempting to dispel the spell by using dispel dice.
+has no effect.
+                                                             This gives them 6 free dispel dice to attempt to dispel
+                                                             the spell, which cannot be combined with any other
+MASTER RUNE OF SPITE                            30 points
+                                                             dispel dice (Ultimate Power applies as normal). This
+Every time a model with the Master Rune of Spite is
+                                                             may also be used to dispel spells that Remains in Play.
+Hit in close combat, the model that struck the blow
+suffers a Strength 4 hit.
+                                                             A second Rune of Spell breaking maintains the
+                                                             previous effect and, after the spell is dispelled, roll a
+MASTER RUNE OF PASSAGE                          20 points
+                                                             D6; on a 4+, the enemy spell is lost to the Wizard
+A model with the Master Rune of Passage, and any unit        casting it and cannot be cast by him for the rest of the
+he joins gains the Strider special rule.                     game.
+MASTER RUNE OF SPELLBINDING                     20 points    RUNE OF FATE                                     15 points
+A model with the Master Rune of Spellbinding gets a
+                                                             One use only. The model has the Magical Ward (2+)
++1 bonus to all attempts to channel dispel dice.
+                                                             special rule against the first unsaved Wound suffered.
+MASTER RUNE OF CHALLENGE                         15 points   RUNE OF BROTHERHOOD                               5 points
+One use only. The rune is used during the enemy turn
+                                                             May not be used by a character with an Oath stone or
+before they declare charges. Nominate one enemy unit
+                                                             Shieldbearers. A character with this rune may either be
+within 12" of the rune user. The unit must be able to
+                                                             deployed with a unit of Rangers utilising the Scouts
+charge and reach the rune user or the unit he is with
+                                                             special rule or join a unit of Miners utilising the
+according to the normal rules. The enemy unit must
+                                                             Ambushers special rule.
+either declare a charge against the rune user (and any
+unit he is with) or must flee in the Compulsory              RUNE OF THE FURNACE                               5 points
+Movement phase as if it had failed a Panic test. The
+                                                             A model with the Rune of the Furnace has the
+rune user (and any unit he is with) can only elect to
+                                                             Immunity (Flaming Attacks) special rule.
+Hold or Stand and Shoot. Any Terror tests are taken as
+normal. This rune has no effect on units that have           RUNE OF LUCK                                      5 points
+Immunity (Psychology).
+                                                             One use only. A model with a Rune of Luck can re-roll
+                                                             a single To Hit roll, To Wound roll, armour save,
+                                                             invulnerable save or characteristic test during the game.
+
+
+
+
+8
+
+=== PAGE 9 ===
+             BANNER RUNES                                   RUNE OF SLOWNESS                        20/30/50 points
+                                                            Any foes charging a unit including a standard bearing a
+MASTER RUNE OF GROTH ONE-EYE 75 points                      Rune of Slowness subtract D3" from their charge
+                                                            distance (roll after their charge distance has been
+A standard bearing the Master Rune of Groth One-Eye
+                                                            determined). If the enemy fails to make contact, all the
+confers the Stubborn special rule to the bearer's unit
+                                                            rules for failed charges apply.
+and all friendly Dwarf units within 12" of the bearer.
+                                                            A second Rune of Slowness means a foe rolls 2D3 and
+MASTER RUNE OF STROMNI
+                                                            must choose the highest dice when subtracting from his
+REDBEARD                                       60 points
+                                                            charge distance.
+A standard bearing the Master Rune of Stromni
+Redbeard confers a further +1 bonus to the bearer's         A third Rune of Slowness maintains the previous
+unit's combat result score, and the combat result score     effects and, should a foe contact the bearing unit, they
+of all other friendly Dwarf units within 12" of the         have the Always Strikes Last special rule in the first
+bearer.                                                     round of combat.
+MASTER RUNE OF GRUNGNI                         60 points    RUNE OF STOICISM                                40 points
+A standard bearing the Master Rune of Grungni confers       A standard bearing the Rune of Stoicism confers the
+the Magical Ward (5+) special rule against Wounds           Stubborn special rule to the bearer's unit.
+caused by missile attacks to any friendly units within
+12" of the bearer.                                          RUNE OF GUARDING                                30 points
+                                                            Battle Standard Bearer only. The bearer of a standard
+MASTER RUNE OF GRIMNIR                         50 points
+                                                            with the Rune of Guarding has the Magical Ward (5+)
+Slayers only. Any friendly Slayer unit within 12" of the    special rule.
+standard gains the Magical Ward (5+) special rule
+against all missile attacks.                                RUNE OF COURAGE                                 20 points
+                                                            A standard bearing the Rune of Courage confers the
+MASTER RUNE OF VALAYA                          25 points
+                                                            Immunity (Psychology) special rule to the bearer's unit.
+A standard bearing the Master Rune of Valaya confers
+a +1 bonus upon all attempts to dispel magic by the         RUNE OF KADRIN                                  20 points
+owning player. Additionally, all Remains in Play spells
+                                                            A standard bearing the Rune of Kadrin allow all
+are immediately dispelled on a D6 roll of 3+ at the start
+                                                            models in the unit to re-roll all To Wound rolls of 1
+of each friendly Magic phase (roll separately for each
+                                                            with close combat and missile attacks.
+Remains in Play spell).
+                                                            RUNE OF SANCTUARY                           10/20 points
+MASTER RUNE OF FEAR                             25 points
+                                                            A standard bearing a Rune of Sanctuary confers the
+A standard bearing the Master Rune of Fear confers the
+                                                            Magic Resistance (2) special rule to the bearer's unit.
+Fear special rule to the bearer's unit.
+                                                            A standard bearing two Runes of Sanctuary confers the
+RUNE OF BATTLE                         20/40/60 points
+                                                            Magic Resistance (3) special rule to the bearer's unit.
+A standard bearing a Rune of Battle confers a further
++1 bonus to the bearer's unit's combat result score.        RUNE OF DETERMINATION                           15 points
+                                                            One use only. The unit may take a Break test on a
+A standard bearing two Runes of Battle confers a
+                                                            single D6 rather than 2D6.
+further +2 bonus to the bearer's unit's combat result
+score.                                                      STROLLAZ' RUNE                                  10 points
+                                                            A standard bearing Strollaz' Rune confers the Vanguard
+A standard bearing three Runes of Battle confers a
+                                                            special rule to the bearer's unit.
+further +2 bonus to the bearer's unit's combat result
+score, and additionally confers the Fight in Extra Ranks    ANCESTOR RUNE                                   10 points
+(1) special rule to the bearer's unit.
+                                                            One use only. If the unit carrying a banner with this
+                                                            rune has to take a Break test, the rune is expended. The
+                                                            unit tests as if it were Stubborn.
+
+
+
+
+                                                                                                                       9
+
+=== PAGE 10 ===
+        ENGINEERING RUNES                                   RUNE OF RAPID FIRE                              30 points
+                                                            Bolt Thrower only. A war machine engraved with a
+MASTER RUNE OF BURSTING                                     Rune of Rapid Fire gains the Multiple Shots (2) special
+                                                            rule.
+FLAME                                          40 points
+Grudge Thrower only. A war machine engraved with a          RUNE OF FORGING                                 25 points
+Master Rune of Bursting Flame uses the large round
+                                                            A war machine engraved with a Rune of Forging can
+template.
+                                                            re-roll the artillery dice whenever a misfire result is
+                                                            rolled.
+MASTER RUNE OF IMMOLATION                      20 points
+One use only. A Dwarf player can cause a war machine        RUNE OF ACCURACY                                20 points
+engraved with the Master Rune of Immolation to
+                                                            A war machine with engraved with a Rune of Accuracy
+explode at the end of any round of combat before
+                                                            may re-roll 1's To Hit. If it does not use Ballistic Skill
+determining the combat results. Both the war machine
+                                                            To Hit, it can instead re-roll the scatter dice.
+and all its remaining crew are instantly removed from
+play, and each enemy unit in combat with the war            RUNE OF RELOADING                               20 points
+machine suffers 2D6 magical Strength 4 hits with the
+                                                            A war machine engraved with a Rune of Reloading can
+Flaming Attacks special rule, allocated as for shooting.
+                                                            shoot every turn, even if it has moved or rolled a
+Any surviving enemy units who charged that turn may
+                                                            misfire the previous turn.
+make an overrun move as normal. This rune will also
+be triggered automatically when the war machine loses
+                                                            FLAKKSON'S RUNE OF SEEKING                      15 points
+its last Wound in close combat.
+                                                            Bolt Throwers only. A war machine engraved with
+MASTER RUNE OF DEFENCE                         20 points    Flakkson's Rune of Seeking gains +1 To Hit against
+                                                            any units with the Fly special rule.
+A war machine engraved with a Master Rune of
+Defence gains the Magical Ward (3+) special rule
+                                                            RUNE OF CONCUSSIVE FORCE                        15 points
+against all missile attacks.
+                                                            Bolt Thrower, Grudge Thrower and Cannon only. A
+MASTER RUNE OF SLAYING                         20 points    unit directly hit with an attack made by a war machine
+                                                            engraved with a Rune of Concussive Force gains the
+A war machine engraved with a Master Rune of
+                                                            Stupidity special rule until your next Shooting phase.
+Slaying always Wound on a 3+ or better against enemy
+Monstrous Creatures and Monsters.
+                                                            RUNE OF FORTUNE                                 10 points
+MASTER RUNE OF SKEWERING                       20 points    If a machine has the Rune of Fortune the player may
+                                                            re-roll the result on the machine's Misfire chart.
+Bolt Thrower only. A war machine engraved with a
+Master Rune of Skewering always hits on a 3+ with no
+                                                            STALWART RUNE                                 5/10 points
+modifiers.
+                                                            A war machine engraved with a Stalwart Rune confers
+MASTER RUNE OF DISGUISE                         15 points   a +1 bonus to its crew's combat result score.
+A war machine engraved with the Master Rune of
+                                                            A war machine engraved with two Stalwart Runes
+Disguise always counts as being in hard cover.
+                                                            confers a +1 bonus to its crew's combat result score,
+RUNE OF PENETRATING                        30/50 points     and its crew also gain the Stubborn special rule.
+A war machine engraved with a Rune of Penetration           RUNE OF BURNING                                  5 points
+increases the Strength of its shots by +1. Note that in
+                                                            All shooting attacks from a war machine engraved with
+the case of a Grudge Thrower, this bonus increases the
+                                                            a Rune of Burning have the Flaming Attacks special
+Strength of both Strength values in its profile.
+                                                            rule.
+A war machine engraved with two Runes of
+                                                            ENCHANTED RUNE                                   5 points
+Penetration increases the Strength of its shots by +1,
+and allows the user to re-roll failed To Wound rolls.       All shooting attacks from a war machine engraved with
+                                                            an Enchanted Rune have the Magical Attacks special
+                                                            rule.
+
+
+
+
+10
+
+=== PAGE 11 ===
+            RUNIC TATTOOS                                    RUNE OF THE RECKLESS                           20 points
+                                                             A model with this runic tattoo gains +1 To Hit and the
+RUNE OF THE DISHONOURED                         30 points    Frenzy special rule. However, enemy models that target
+                                                             this model in close combat also gain +1 To Hit.
+Once a model with this runic tattoo is reduced to their
+last Wound, they gain the Magical Ward (3+) special          RUNE OF THE HATEFUL                            15 points
+rule against any further wounds suffered. However, at
+                                                             A model with this runic tattoo gains the Hatred special
+the end of the battle, a model with this runic tattoo that
+                                                             rule.
+has been slain is worth no Victory Points. If it is still
+alive, the enemy player wins a bonus number of
+                                                             RUNE OF WRATH                                  15 points
+Victory Points equal to 100% of its points cost.
+                                                             A model with this runic tattoo gains +1 Attack.
+RUNE OF ENDLESS BATTLE                           25 points
+                                                             RUNE OF THE DAUNTLESS                           10 points
+During a turn in which a model with this runic tattoo
+charged, every attack it makes that causes an unsaved        A model with this runic tattoo must always issue and
+Wound allows it to immediately make one additional           accept challenges (if possible). During a challenge, this
+attack. This does not generate additional attacks.           model may re-roll any failed rolls To Hit.
+
+RUNE OF GRIT                                     20 points   WARRIOR'S RUNE                                 10 points
+A model with this runic tattoo gains +1 Toughness.           A model with this runic tattoo gains +1 Weapon Skill.
+
+                                                             RUNE OF BLAZING FURY                              5 points
+                                                             A model with this runic tattoo has the Flaming Attacks
+                                                             special rule.
+
+
+
+
+                                                                                                                    11
+
+=== PAGE 12 ===
+                               CHARACTERS
+LORDS
+Profile                                            M     WS     BS     S     T   W   I    A    Ld     Points
+King                                               3      7      4     4     5   3   4    4    10      125
+Thane                                              3      6      4     4     5   2   3    3     9       65
+
+TROOP TYPE: Infantry (Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Gromril Armour, Magic Resistance (1), Relentless, Resolute
+   • Royal Clansmen: You may upgrade one unit of Dwarf Warriors with heavy armour for +1.5 points/model for
+          each King in your army.
+
+OPTIONS:
+  • May choose one of the following:
+          - Additional hand weapon                                                                   +5 points
+          - Great weapon                                                                            +15 points
+     •    May choose one of the following:
+          - Dwarfen pistol                                                                           +5 points
+          - Dwarfen crossbow                                                                         +7 points
+          - Dwarfen handgun                                                                          +7 points
+     •    May choose one of the following:
+          - Medium armour                                                                           +18 points
+          - Heavy armour                                                                            +27 points
+     •    May take a shield                                                                          +5 points
+     •    May be mounted on one of the following:
+          - Oathstone                                                                               +25 points
+          - Shieldbearers (King only)                                                               +25 points
+     •    One Thane may carry the Battle Standard                                                   +25 points
+     •    A Thane may take Magic Items and/or Runic Items up to a total of                           50 points
+     •    A King may take Magic Items and/or Runic Items up to a total of                           100 points
+
+
+
+
+12
+
+=== PAGE 13 ===
+                              CHARACTERS
+RUNESMITHS
+Profile                                            M      WS     BS      S     T      W      I      A     Ld     Points
+Runelord                                           3       6      4      4     5      3      3      3      9      150
+Runesmith                                          3       5      4      4     4      2      2      2      9       90
+
+TROOP TYPE: Infantry (Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Gromril Armour, Magic Resistance (2), Relentless, Resolute
+   • Forgefire: Models with this special rule and any unit they join gain the Armour Piercing (1) special rule.
+   • Rune Lore: Runelords follow the rules for Level 4 Wizards for the purposes of channelling dispel dice and
+        dispelling. Runesmiths follow the rules for Level 2 Wizards for the purposes of channelling dispel dice and
+        dispelling.
+
+        In addition, a model with this special rule has the four Runes listed below. Unless fleeing, they may attempt to
+        use one at the start of each of your turns by taking a Leadership test on their own unmodified Leadership. If
+        passed, the Rune is struck and takes immediate effect. A unit can only be under the effect of one Rune at a
+        time.
+        - Rune of Haste & Urgency: The model and their unit gain +1 Movement and the Swiftstride special rule
+             until the start of your next turn.
+        - Rune of Hearth & Hold: The model and their unit gain the Stubborn special rule until the start of your
+             next turn.
+        - Rune of Stone & Steel: The model and their unit gain a 6+ armour until the start of your next turn.
+        - Rune of Wrath & Ruin: All enemy units in base contact with the model suffer 2D6 Strength 4 hits.
+
+OPTIONS:
+  • May take a great weapon                                                                                    +10 points
+  • May choose one of the following:
+        - Light armour                                                                                         +9 points
+        - Medium armour                                                                                       +18 points
+        - Heavy armour                                                                                        +27 points
+    •   May take a shield                                                                                      +5 points
+    •   May be mounted on an Anvil of Doom (Runelord only)                                                   +120 points
+    •   A Runesmith may take Magic Items and/or Runic Items up to a total of                                   50 points
+    •   A Runelord may take Magic Items and/or Runic Items up to a total of                                   100 points
+
+
+
+
+                                                                                                                      13
+
+=== PAGE 14 ===
+                              CHARACTERS
+SLAYERS OF LEGEND
+Profile                                           M     WS     BS     S     T       W    I     A     Ld     Points
+Daemon Slayer                                     3      7      4     4     5       3    5     4     10      140
+Dragon Slayer                                     3      6      4     4     5       2    4     3     10       70
+
+TROOP TYPE: Infantry (Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Daemon Slayer (Daemon Slayer only), Deathblow, Dragon Slayer, Magic
+Resistance (1), Relentless, Unbreakable
+
+UPGRADES:
+  • Beast Slayer: Each wound inflicted by the model counts double towards that round's Combat Resolution
+         (excluding Wounds from Overkill in a challenge).
+     •   Killing Blow: The model gains the Killing Blow special rule.
+     •   Skaven Slayer: The model gains a number of Attacks equal to the number of enemy models in base contact
+         with him.
+     •   Vampire Slayer: The model may re-roll failed rolls To Wound against enemies with Toughness 5 or higher.
+
+OPTIONS:
+  • May choose one of the following:
+         - Additional hand weapon                                                                          +5 points
+         - Great weapon                                                                                   +15 points
+     •   May choose one of the following:
+         - Killing Blow                                                                                   +15 points
+         - Vampire Slayer                                                                                 +15 points
+         - Beast Slayer                                                                                   +25 points
+         - Skaven Slayer                                                                                  +25 points
+     •   May have Wards of Grimnir                                                                        +20 points
+     •   A Dragon Slayer may take Magic Items and/or Runic Items up to a total of                          50 points
+     •   A Daemon Slayer may take Magic Items and/or Runic Items up to a total of                         100 points
+
+NOTES:
+  • For each Daemon Slayer in your army, you may take one unit of Troll Slayers as a Core Unit.
+
+
+
+
+14
+
+=== PAGE 15 ===
+                               CHARACTERS
+BREWMASTER
+Profile                                               M     WS      BS      S      T      W       I      A     Ld     Points
+Brewmaster                                            3      4       4      4      5      2       1      2      9      70
+
+TROOP TYPE: Infantry (Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Relentless, Resolute
+   • Beer Casks: At the start of each of your turns, the Brewmaster can bestow one of the following beers to
+        himself and the unit they are with. Roll a D6; on a 1, the Brewmaster and their unit suffer -1 to their Weapon
+        Skill, Ballistic Skill and Initiative in addition to the effect of the chosen beer. Each beer effect lasts until the
+        start of your next turn. A unit can only be under the effect of one beer type at a time.
+        - Bugman's XXXXXX: The unit gains the Mighty Blow (1) special rule.
+        - Dwarf Special Reserve: The unit gains the Immunity (Psychology) special rule.
+        - Troll Brew: The unit gains the Regeneration (6+) special rule.
+
+OPTIONS:
+  • May take a great weapon                                                                                         +10 points
+  • May choose one of the following:
+        - Light armour                                                                                               +3 points
+        - Medium armour                                                                                              +9 points
+    •   May be mounted on a Beer Cart                                                                               +25 points
+    •   May take Magic Items and/or Runic Items up to a total of                                                     50 points
+
+
+
+
+                                                                                                                           15
+
+=== PAGE 16 ===
+                               CHARACTERS
+MASTER ENGINEER
+Profile                                             M     WS      BS     S      T     W      I      A     Ld     Points
+Master Engineer                                     3      4       4     4      4     2      2      2      9      60
+
+TROOP TYPE: Infantry (Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Relentless, Resolute
+   • Artillery Master: One war machine that is within 3" of a Master Engineer can use his Ballistic Skill or re-roll
+         one artillery dice or scatter dice during each Shooting phase. This cannot be the artillery dice that determines
+         the distance a cannonball bounces. You must nominate which weapon, if any, will be using this special rule at
+         the start of each Shooting phase, before any such weapons within 3" of the Master Engineer are fired.
+     •   Entrenchment: Up to one unit with the troop type war machine can be entrenched for each Master Engineer in
+         the army. An entrenched war machine is treated as being in hard cover when shot at and any charging models
+         suffer a -1 To Hit modifier in close combat. An entrenched war machine can be pivoted to fire, but if it moves
+         in any other way, the entrenchment is lost. If the war machine is destroyed, the entrenchment is considered
+         destroyed as well. A war machine can only be entrenched once.
+     •   "Stand Back Sir!": A model with this special rule that is within 3" of a war machine is allowed to take a
+         "Look Out Sir!" roll just as if he was within 3" of a unit of five or more models of the same troop type as
+         himself. If the roll is successful, the hit is resolved instead against the nearest friendly war machine.
+
+OPTIONS:
+  • May take a great weapon                                                                                    +10 points
+  • May choose any of the following:
+         - Dwarfen pistol                                                                                       +5 points
+         - Dwarfen brace of pistols                                                                             +7 points
+         - Dwarfen handgun                                                                                      +7 points
+     •   May choose one of the following:
+         - Light armour                                                                                         +3 points
+         - Medium armour                                                                                        +9 points
+     •   May take Magic Items and/or Runic Items up to a total of                                               50 points
+
+
+
+
+16
+
+=== PAGE 17 ===
+             CHARACTER MOUNTS
+SHIELDBEARERS
+Profile                                           M     WS     BS      S     T     W      I     A     Ld     Points
+Shieldbearers                                     3      5      3      4     -     -      2     2      9       -
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x40, 25x50, 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Inspiring Presence (6), Relentless, Resolute
+
+OPTIONS:
+  • May take an additional shieldbearer                                                                    +3 points
+
+NOTES:
+  • Shieldbearers have a Unit Strength and Line of Sight value of 2. An additional shieldbearer adds +1 Attack and
+        +1 Unit Strength.
+
+
+
+
+BEER CART
+Profile                                           M     WS     BS      S     T     W      I     A     Ld     Points
+Beer Cart                                         6      -      -      4     4     3      -     -      -       -
+Draft Pony                                        -      3      0      3     -     -      3     1      5
+
+TROOP TYPE: Chariot (Dwarf)
+
+DRAWN BY: Draft Pony (Equine)
+
+BASE SIZE: 40x60 or 50x75
+
+SPECIAL RULES: Relentless, Resolute
+   • Beer Cart: A Beer Cart allows the Brewmaster's Beer Casks special rule to affect all friendly units within 6".
+
+
+
+
+                                                                                                                 17
+
+=== PAGE 18 ===
+             CHARACTER MOUNTS
+ANVIL OF DOOM
+Profile                                              M      WS     BS      S     T      W       I      A     Ld    Points
+Anvil of Doom                                        -       -      -      -     10     -       -      -      -      -
+Anvil Guard                                          3       5      3      4     4      1       2      1      9
+
+TROOP TYPE: War Machine
+
+CREW: 2 Anvil Guards (Dwarf)
+
+BASE SIZE: 75x75 (Anvil of Doom) 20x20 or 25x25 (Anvil Guard)
+
+EQUIPMENT: Hand weapon, heavy armour, shield
+
+SPECIAL RULES: Ancestral Grudge, Relentless, Resolute
+   • Anvil of Doom: A Runelord with an Anvil of Doom gains the Magical Ward (4+) and Unbreakable special
+         rules. In addition, his troop type changes to War Machine and he counts as being part of the crew. The
+         Runelord can never choose to leave the Anvil during the game. If the Runelord is killed, the whole Anvil is
+         also removed as a casualty.
+     •   Locus of Power: For each friendly Anvil of Doom on the battlefield at the start of any Magic phase, add one
+         dice to your dispel pool.
+     •   Strike the Runes: Instead of using the Runes from their Rune Lore special rule, a model mounted on an Anvil
+         of Doom can use the following Ancestor Runes once each at the start of each of your turns:
+         - Ancestor Rune of Grungni: Choose one friendly Dwarf unit within 24". Until the start of your next turn,
+              the target gains the Fight in Extra Ranks (1) special rule and may re-roll failed rolls To Hit in close combat
+              and with missile weapons.
+         - Ancestor Rune of Valaya: Choose one friendly Dwarf unit within 24". The target regains D3+1 Wounds'
+              worth of models slain earlier in the battle, just like a summoning spell.
+         - Ancestor Rune of Grimnir: Choose one unengaged enemy unit within 24"; that unit suffer 2D6 Strength
+              4 hits.
+
+         Choose which rune you wish the model to strike. Then the model needs to take a Leadership test on their own
+         unmodified Leadership. If passed, the Rune is struck and take immediate effect. If the Leadership test is failed,
+         roll a D6 and consult the Failed Rune table below:
+
+          FAILED RUNE TABLE
+          D6     Result
+           1     Remove the Anvil of Doom, the Runelord and the Anvil Guards as casualties immediately.
+          2-3    The rune does not take effect and the Anvil of Doom may not attempt to strike any further runes this
+                 turn.
+          4-6    The rune does not take effect.
+
+
+
+
+18
+
+=== PAGE 19 ===
+                                 CORE UNITS
+WARRIORS
+Profile                                           M      WS   BS   S   T   W   I   A    Ld    Points
+Warrior                                           3       4    3   3   4   1   2   1     9      7
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, medium armour
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Relentless, Resolute
+
+OPTIONS:
+  • Must choose at least one of the following:
+          - Shields                                                                    +1 point/model
+          - Great weapons                                                              +3 points/model
+    •     May upgrade one Warrior to a Leader                                                +5 points
+    •     May upgrade one Warrior to a Musician                                              +5 points
+    •     May upgrade one Warrior to a Standard Bearer                                      +10 points
+          - May take a Magic Standard worth up to                                            25 points
+
+
+
+
+                                                                                                   19
+
+=== PAGE 20 ===
+                                CORE UNITS
+QUARRELLERS
+Profile                                           M    WS   BS   S   T   W    I   A      Ld    Points
+Quarreller                                        3     4    3   3   4   1    2   1       9     12
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, Dwarfen crossbow, light armour
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Relentless, Resolute
+
+OPTIONS:
+  • May take great weapons                                                             +3 points/model
+  • May choose one of the following:
+         - Bucklers                                                                   +0.5 point/model
+         - Shields                                                                     +1 point/model
+     •   May take medium armour                                                        +1 point/model
+     •   May upgrade one Quarreller to a Leader                                               +5 points
+     •   May upgrade one Quarreller to a Musician                                             +5 points
+     •   May upgrade one Quarreller to a Standard Bearer                                    +10 points
+         - May take a Magic Standard worth up to                                              25 points
+
+
+
+
+20
+
+=== PAGE 21 ===
+                             CORE UNITS
+THUNDERERS
+Profile                                      M     WS    BS     S    T   W    I   A      Ld    Points
+Thunderer                                    3      4     3     3    4   1    2   1       9     12
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, Dwarfen handgun, light armour
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Relentless, Resolute
+
+OPTIONS:
+  • May choose one of the following:
+       - Bucklers                                                                     +0.5 point/model
+       - Shields                                                                       +1 point/model
+   •   May take medium armour                                                          +1 point/model
+   •   May upgrade one Thunderer to a Leader                                                  +5 points
+       - May replace Dwarfen handgun with brace of Dwarfen pistols                                 free
+   •   May upgrade one Thunderer to a Musician                                                +5 points
+   •   May upgrade one Thunderer to a Standard Bearer                                       +10 points
+       - May take a Magic Standard worth up to                                                25 points
+
+
+
+
+                                                                                                    21
+
+=== PAGE 22 ===
+                                   CORE UNITS
+MINERS
+Profile                                               M     WS      BS      S      T      W      I      A      Ld    Points
+Miner                                                 3      4       3      3      4      1      2      1       9     11
+Miner's Cart                                          6      -       -      4      4      3      -      -       -
+Draft Pony                                            -      3       0      3      -      -      3      1       5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25 (Miner), 40x60 or 50x75 (Miner's Cart)
+
+EQUIPMENT: Great weapon, medium armour
+  • Blasting Charges: One use only. Blasting charges have the following profile:
+             Range:        Strength:      Special Rules:
+               6/9"             4         Armour Piercing (1), Flaming Attacks, Quick Shot
+     •   Steam Drill: Great weapon. Steam drills add +1 Strength. A Miner unit equipped with a steam drill can re-roll
+         a failed arrival for its Ambushers special rule.
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Relentless, Resolute
+   • Underground Advance: Miners have the Ambushers special rule, with the following exceptions.
+         When they enter the battle in the Remaining Moves sub-phase, they do not move onto the board as
+         reinforcements in the normal way. Instead, when a unit of Miners enters the battle, place a small marker (no
+         more than 1" in diameter) anywhere on the battlefield, but not in impassable terrain or within 1" of a deployed
+         unit.
+
+         Roll a scatter dice and an artillery dice. If you roll a Hit on the scatter dice, the marker stays in place. If you
+         roll an arrow, move the marker the number, in inches, indicated by the artillery dice in the direction shown. If
+         the marker is under a friendly unit, impassable terrain or a building, place it 1" away from the closest edge of
+         the unit/terrain.
+
+         Once the final position of the marker is established, place the emerging unit in a legal formation such that it
+         touches the marker, facing any direction. If the marker is under an enemy unit, you may place your unit into
+         base contact with the enemy unit in their front arc; your unit will counts as charging this turn.
+
+         If you roll a misfire, or if for any reason some of the models in the unit cannot be placed, then the unit does not
+         emerge. Instead, remove the marker and roll on the Underground Mishap table. If a unit emerges successfully,
+         it may act normally this turn.
+
+         If you have several units of Miners, then repeat this process, one unit at a time.
+
+          UNDERGROUND MISHAP CHART
+          D6     Result
+          1-2    Cave-in! The Miners are instantly killed.
+          3-5    Partial Collapse. All models in the unit must pass a Strength test or be removed as casualties. Any
+                 models that survive may not move or charge on the turn they emerge after a Partial Collapse. If the
+                 models emerge into close combat they have the Always Strikes Last special rule for the remainder of
+                 the turn.
+           6     Should Have Taken That Left Turn. Your opponent places the marker anywhere within 18" of the
+                 original position on the table and this is where the Miners emerge. They cannot move or charge on
+                 the turn they emerge.
+
+
+22
+
+=== PAGE 23 ===
+UPGRADES:
+  • Miner's Cart: A Miner's Cart is a Shrine drawn by a Draft Pony. It may not choose to leave the unit. A unit
+        with a Miner's Cart can use Blasting Charges every turn rather than just once. However, if the Miner's Cart is
+        destroyed from a close combat or missile attack, place the centre of the large round template on top of it before
+        removing it. All models under the template suffer a Strength 4 Hit with the Armour Piercing (1) and Flaming
+        Attacks special rules.
+
+OPTIONS:
+  • May take blasting charges                                                                                 +15 points
+        - May take a Miner's Cart                                                                             +20 points
+    •   May upgrade one Miner to a Leader                                                                      +5 points
+        - May replace great weapon with steam drill                                                           +10 points
+    •   May upgrade one Miner to a Musician                                                                    +5 points
+    •   May upgrade one Miner to a Standard Bearer                                                            +10 points
+        - May take a Magic Standard worth up to                                                                25 points
+
+
+
+
+                                                                                                                      23
+
+=== PAGE 24 ===
+                             SPECIAL UNITS
+LONGBEARDS
+Profile                                               M      WS      BS       S   T   W   I   A      Ld    Points
+Longbeard                                             3       5       3       4   4   1   2   1       9     14
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, heavy armour
+
+SPECIAL RULES: Ancestral Grudge, Hatred, Magic Resistance (1), Relentless, Resolute
+   • Old Grumblers: Longbeards have the Immunity (Panic) special rule. In addition, any friendly Dwarf units
+         within 6'' of a unit of Longbeards can re-roll failed Panic tests.
+
+OPTIONS:
+  • Must choose at least one of the following:
+         - Shields                                                                                +1.5 point/model
+         - Great weapons                                                                           +3 points/model
+     •   May upgrade one Longbeard to a Leader                                                            +5 points
+     •   May upgrade one Longbeard to a Musician                                                          +5 points
+     •   May upgrade one Longbeard to a Standard Bearer                                                 +10 points
+         - May take a Magic Standard worth up to                                                          50 points
+
+
+
+
+24
+
+=== PAGE 25 ===
+                          SPECIAL UNITS
+IRONBREAKERS
+Profile                                           M     WS      BS     S   T     W      I      A   Ld     Points
+Ironbreaker                                       3      5       3     4   4     1      2      1    9      14
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, heavy armour, shield
+  • Cinderblast bombs: Cinderblast bombs have the following profile:
+              Range:   Strength:       Special Rules:
+               6/9"        5           Armour Piercing (1), Multiple Wounds (D3), Quick Shot
+
+        Each Hit from a cinderblast bomb is multiplied into D3 Hits.
+
+SPECIAL RULES: Ancestral Grudge, Gromril Armour, Magic Resistance (1), Relentless, Resolute
+   • Shieldwall: Models with this special rule may re-roll failed Parry saves.
+OPTIONS:
+  • May upgrade one Ironbreaker to a Leader                                                              +5 points
+        - May take cinderblast bombs                                                                     +5 points
+    •   May upgrade one Ironbreaker to a Musician                                                        +5 points
+    •   May upgrade one Ironbreaker to a Standard Bearer                                                +10 points
+        - May take a Magic Standard worth up to                                                          50 points
+
+
+
+
+                                                                                                               25
+
+=== PAGE 26 ===
+                           SPECIAL UNITS
+TROLL SLAYERS
+Profile                                           M     WS   BS   S   T   W     I     A    Ld    Points
+Troll Slayer                                      3      4    3   3   4   1     3     1    10      8
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Deathblow, Slayer, Magic Resistance (1), Relentless, Unbreakable,
+Vanguard
+
+OPTIONS:
+  • May choose any of the following:
+         - Additional hand weapons                                                        +1 point/model
+         - Great weapons                                                                  +3 points/model
+     •   May be upgraded to Skirmishers                                                   +1 point/model
+     •   May upgrade one Troll Slayer to a Leader                                               +5 points
+     •   May upgrade one Troll Slayer to a Musician                                             +5 points
+     •   May upgrade one Troll Slayer to a Standard Bearer                                     +10 points
+         - May take a Magic Standard worth up to                                                25 points
+
+
+
+
+26
+
+=== PAGE 27 ===
+                           SPECIAL UNITS
+RANGERS
+Profile                                           M     WS   BS   S   T     W     I     A     Ld    Points
+Ranger                                            3      4    3   3   4     1     2     1      9      7
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, light armour
+
+SPECIAL RULES: Ancestral Grudge, Hill Strider, Magic Resistance (1), Relentless, Resolute, Scouts
+
+OPTIONS:
+  • May choose any of the following:
+          - Throwing axes                                                                   +2 points/model
+          - Dwarfen crossbows                                                               +3 points/model
+          - Great weapons                                                                   +3 points/model
+    •     May take shields                                                                  +1 point/model
+    •     May take medium armour                                                            +1 point/model
+    •     May be upgraded to Skirmishers                                                    +1 point/model
+    •     May upgrade one Ranger to a Leader                                                      +5 points
+    •     May upgrade one Ranger to a Musician                                                    +5 points
+    •     May upgrade one Ranger to a Standard Bearer                                            +10 points
+          - May take a Magic Standard worth up to                                                 25 points
+
+
+
+
+                                                                                                        27
+
+=== PAGE 28 ===
+                            SPECIAL UNITS
+DEATHROLLER
+Profile                                             M     WS     BS      S     T      W      I      A     Ld    Points
+Deathroller                                         *      -      -      5     4      3      -      -      -     80
+Driver                                              -      4      3      3     -      -      2      1      9
+
+TROOP TYPE: Chariot (Armour Save 5+)
+
+CREW: 1 Driver (Dwarf)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Random Movement (2D6), Resolute
+   • The Best Defence: The Deathroller has an armour save of 3+ against all models attacking from the front.
+   • Grinding Attack: A Deathroller is moved during combat to crush the enemies trying to dodge the heavy
+         machine. In addition to its normal Impact Hits when charging, the Deathroller inflicts D6 Impact Hits at the
+         start of each close combat round. If you roll a 6 when determining the number of Impact Hits, the driver has
+         pushed the boiler beyond his limits. Roll a D6 and consult the Boiler Incident Table.
+     •   Over-Pressured Boiler: If two or more l's are rolled when rolling for its movement, you need to roll another
+         D6 and consult the Boiler Incident Table. The driver can take the risk and increase the pressure of the steam
+         boiler before choosing to move the Deathroller. This gives the Deathroller the Random Movement (3D6)
+         special rule for the rest of this turn.
+
+          BOILER INCIDENT TABLE
+          D6     Result:
+           1     Remove the Deathroller as a casualty. All units in base contact with the Deathroller suffer D6
+                 Strength 4 Hits with the Armour Piercing special rule.
+          2-4    The Deathroller may not move this turn or use its Grinding Attack. If it breaks from combat this
+                 round, it is automatically destroyed.
+          5-6    The Deathroller may only roll one D6 for each of its Movements this turn (including fleeing and
+                 pursuit).
+
+
+
+
+28
+
+=== PAGE 29 ===
+                         SPECIAL UNITS
+FIRE THROWER
+Profile                                           M    WS    BS       S       T       W       I       A        Ld    Points
+Fire Thrower                                      3     4     3       3       4       2       2       2         9     45
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x40 or 25x50
+
+EQUIPMENT: Hand weapon, fire thrower, light armour
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Relentless, Resolute, Weapon Team
+
+OPTIONS:
+  • May take medium armour                                                                                          +2 points
+
+NOTES:
+  • Firethrowers have a Unit Strength of 2.
+
+
+
+BOLT THROWER
+Profile                                       M       WS    BS    S       T       W       I       A       Ld     Points
+Bolt Thrower                                  -        -     -    -       7       3       -       -        -      45
+Crew                                          3        4     3    3       4       1       2       1        9
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Dwarf)
+
+BASE SIZE: 50x50 (Bolt Thrower), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, bolt thrower
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Resolute
+
+OPTIONS:
+  • May take light armour                                                                                      +1 point/crew
+  • May take engineering runes up to                                                                               50 points
+
+
+
+
+                                                                                                                          29
+
+=== PAGE 30 ===
+                        SPECIAL UNITS
+GRUDGE THROWER
+Profile                                   M    WS     BS   S      T   W   I   A   Ld     Points
+Grudge Thrower                            -     -      -   -      7   3   -   -    -      90
+Crew                                      3     4      3   3      4   1   2   1    9
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Dwarf)
+
+BASE SIZE: 50x75 (Grudge Thrower), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, stone thrower
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Resolute
+
+OPTIONS:
+  • May take light armour                                                              +1 point/crew
+  • May take engineering runes up to                                                       50 points
+
+
+
+
+CANNON
+Profile                                   M    WS     BS   S      T   W   I   A   Ld     Points
+Cannon                                    -     -      -   -      7   3   -   -    -      90
+Crew                                      3     4      3   3      4   1   2   1    9
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Dwarf)
+
+BASE SIZE: 50x50 (Cannon), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, cannon
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Resolute
+
+OPTIONS:
+  • May take light armour                                                              +1 point/crew
+  • May take engineering runes up to                                                       50 points
+
+
+
+
+30
+
+=== PAGE 31 ===
+                           SPECIAL UNITS
+GYROCOPTER
+Profile                                             M     WS      BS      S     T      W       I     A      Ld    Points
+Gyrocopter                                          -      -       -      4     5      3       -     -       -     85
+Pilot                                               -      4       3      3     -      -       2     1       9
+
+TROOP TYPE: Chariot (Armour Save 4+)
+
+CREW: 1 Pilot (Dwarf)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon, steam gun
+  • Steam Gun: Steam guns are Breath Weapon attacks with Strength 2 and the Armour Piercing (1) special rule.
+        It cannot be used in close combat, but it can always be used in the shooting phase.
+    •   Brimstone Gun: Brimstone guns have the following profile. These are non-physical attacks.
+
+           Range:     Strength:       Special Rules:
+            9/18"          5          Flaming Attacks, March & Shoot, Multiple Shots (3), Quick Shot, Rapid Fire
+    •   Clattergun: Clatterguns have the following profile:
+
+             Range:     Strength:        Special Rules:
+             12/24"         4            March & Shoot, Multiple Shots (5), Quick Shot, Rapid Fire
+
+SPECIAL RULES: Ancestral Grudge, Fly (9), Magic Resistance (1), Relentless, Resolute
+   • Dive Bomb: Once per game, during the Remaining Moves sub-phase, models with this special rule may drop
+        bombs unless they are fleeing.
+
+        To Dive Bomb, select one unengaged enemy unit that the Gyrocopter moved over in that turn. To determine
+        the damage caused by the bombs, roll an artillery dice; this is the number of hits inflicted as missile attacks
+        from the rear. If a misfire is rolled, the Gyrocopter takes a single Wound with no armour save allowed. The
+        Gyrocopter's bombs have the following profile:
+
+             Range:     Strength:        Special Rules:
+              n/a           3            Armour Piercing (1)
+
+        If a Gyrocopter Dive Bombs, it cannot make any other shooting attacks in that turn.
+    •   Quick Turn: A model with this special rule may pivot on the spot like a Lone Model despite being a chariot.
+
+OPTIONS:
+  • May replace steam gun with one of the following:
+        -     Brimstone gun                                                                                           free
+        -     Clattergun                                                                                              free
+
+
+
+
+                                                                                                                          31
+
+=== PAGE 32 ===
+                                  RARE UNITS
+HAMMERERS
+Profile                                           M     WS      BS     S     T     W       I     A      Ld    Points
+Hammerer                                          3      5       3     4     4     1       2     2       9     18
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Great weapon, heavy armour
+
+SPECIAL RULES: Ancestral Grudge, Armour Piercing (1), Magic Resistance (1), Relentless, Resolute,
+Stubborn
+    • King's Guard: If the unit is joined by the Army General, it gains the Immunity (Fear/Terror) special rule.
+OPTIONS:
+  • May take shields                                                                                 +1.5 points/model
+  • May upgrade one Hammerer to a Leader                                                                     +5 points
+  • May upgrade one Hammerer to a Musician                                                                   +5 points
+  • May upgrade one Hammerer to a Standard Bearer                                                           +10 points
+        -    May take a Magic Standard worth up to                                                           75 points
+
+
+
+
+32
+
+=== PAGE 33 ===
+                                  RARE UNITS
+IRONDRAKES
+Profile                                            M     WS     BS      S     T      W      I     A      Ld     Points
+Irondrake                                          3      5      3      4     4      1      2     1       9      15
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, drakegun, heavy armour
+  • Drakegun: Drakeguns have the following profile. These are non-physical attacks.
+          Range:      Strength:       Special Rules:
+           9/18"           5          Armour Piercing (1), Flaming Attacks, Multiple Shots (2), Quick Shot
+    •   Brace of Drakefire Pistols: Drakefire pistols have the following profile. These are non-physical attacks.
+
+           Range:    Strength:     Special Rules:
+            6/12"        5         Armour Piercing (1), Flaming Attacks, Quick Shot
+    •   Trollhammer Torpedo: Trollhammer Torpedoes have the following profile:
+
+            Range:      Strength:      Special Rules:
+            12/24"          8          Flaming Attacks, Multiple Wounds (D3), Slow to Fire
+
+SPECIAL RULES: Ancestral Grudge, Immunity (Flaming Attacks), Gromril Armour, Magic Resistance (1),
+Relentless, Resolute
+
+OPTIONS:
+  • May upgrade one Irondrake to a Leader                                                                      +5 points
+        -  May take cinderblast bombs (see Ironbreakers)                                                       +5 points
+        -  May replace drakegun with one of the following:
+           • Brace of drakefire pistols                                                                             free
+           • Trollhammer torpedo                                                                              +15 points
+    •   May upgrade one Irondrake to a Musician                                                                +5 points
+    •   May upgrade one Irondrake to a Standard Bearer                                                        +10 points
+        - May take a Magic Standard worth up to                                                                50 points
+
+
+
+
+                                                                                                                     33
+
+=== PAGE 34 ===
+                                  RARE UNITS
+GIANT SLAYERS
+Profile                                             M      WS    BS      S     T     W       I     A     Ld    Points
+Giant Slayer                                        3       5     3      4     4     1       3     2     10     13
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Ancestral Grudge, Deathblow, Giant Slayer, Magic Resistance (1), Relentless, Unbreakable,
+Vanguard
+
+OPTIONS:
+  • May choose any of the following:
+         - Additional hand weapons                                                                     +1 point/model
+         - Great weapons                                                                               +3 points/model
+     •   May be upgraded to Skirmishers                                                                +1 point/model
+     •   May upgrade one Giant Slayer to a Leader                                                            +5 points
+     •   May upgrade one Giant Slayer to a Musician                                                          +5 points
+     •   May upgrade one Giant Slayer to a Standard Bearer                                                  +10 points
+         - May take a Magic Standard worth up to                                                             50 points
+
+
+
+
+DOOMSEEKERS
+Profile                                             M      WS    BS      S     T     W       I     A     Ld    Points
+Doomseeker                                          3       5     3      4     4     2       3     *     10     35
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Infantry (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Doomseeker axes
+  • Doomseeker axes: Doomseeker axes have the following profile:
+            Range:      Strength:       Special Rules:
+            Combat       As user        Impact Hits (D6)
+
+         Doomseeker axes inflicts Impact Hits (D6) at the start of each round of close combat, not just when charging.
+         In addition, any close combat attacks directed against a Doomseeker suffer -1 To Hit.
+
+SPECIAL RULES: Ancestral Grudge, Deathblow, Magic Resistance (1), Slayer, Relentless, Skirmishers,
+Unbreakable, Wards of Grimnir
+
+
+
+
+34
+
+=== PAGE 35 ===
+                                RARE UNITS
+RUNE GUARDIANS
+Profile                                          M   WS    BS     S     T     W      I     A    Ld    Points
+Rune Guardian                                    6    3     0     5     5     3      1     3    10     50
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Animated Construct)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapon, heavy armour
+
+SPECIAL RULES: Animated Construct, Immunity (Poisoned Attacks)
+
+UPGRADES:
+  • Rune of Cleaving: The Rune Guardian gains the Armour Piercing (1) and Magical Attacks special rule.
+  • Rune of Fury: The Rune Guardian gains +1 Attack and the Magical Attacks special rule.
+  • Rune of Striking: The Rune Guardian gains +1 Weapon Skill and the Magical Attacks special rule.
+  • Rune of Stone: The Rune Guardian gains +1 to its armour save.
+  • Rune of Warding: The Rune Guardian gains the Magical Ward (6+) special rule.
+OPTIONS:
+  • Must choose one of the following:
+        - Additional hand weapons                                                              +3 points/model
+        - Great weapons                                                                        +9 points/model
+    •   May choose up to two of the following:
+        - Rune of Cleaving                                                                     +3 points/model
+        - Rune of Warding                                                                      +3 points/model
+        - Rune of Fury                                                                         +5 points/model
+        - Rune of Striking                                                                     +5 points/model
+        - Rune of Stone                                                                        +6 points/model
+
+
+
+
+                                                                                                           35
+
+=== PAGE 36 ===
+                               RARE UNITS
+ORGAN GUN
+Profile                                      M    WS     BS     S    T      W    I   A   Ld     Points
+Organ Gun                                    -     -      -     -    7      3    -   -    -      100
+Crew                                         3     4      3     3    4      1    2   1    9
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Dwarf)
+
+BASE SIZE: 50x50 (Organ Gun), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, organ gun
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Resolute
+
+OPTIONS:
+  • May take light armour                                                                     +1 point/crew
+  • May take engineering runes up to                                                              50 points
+
+
+
+
+FLAME CANNON
+Profile                                      M    WS     BS     S    T      W    I   A   Ld     Points
+Flame Cannon                                 -     -      -     -    7      3    -   -    -      100
+Crew                                         3     4      3     3    4      1    2   1    9
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Dwarf)
+
+BASE SIZE: 50x75 (Flame Cannon), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, flame cannon
+  • Flame Cannon: Flame Cannons are fire throwers that uses the following profile:
+            Range:    Strength:     Special Rules:
+              6"          5         Flaming Attacks, Multiple Wounds (D3)
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Resolute
+
+OPTIONS:
+  • May take light armour                                                                     +1 point/crew
+  • May take engineering runes up to                                                              50 points
+
+
+
+
+36
+
+=== PAGE 37 ===
+                                  RARE UNITS
+GYROBOMBER
+Profile                                             M     WS      BS      S     T      W       I     A     Ld     Points
+Gyrocopter                                          -      -       -      4     5      3       -     -      -      140
+Pilot                                               -      4       3      3     -      -       2     1      9
+
+TROOP TYPE: Chariot (Armour Save 4+)
+
+CREW: 1 Pilot (Dwarf)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon, steam gun (see Gyrocopters)
+
+SPECIAL RULES: Ancestral Grudge, Fly (9), Magic Resistance (1), Relentless, Resolute
+   • Bombing Run: During the Remaining Moves sub-phase, models with this special rule may drop a bomb
+        unless they are fleeing or have declared a charge that turn. To make a Bombing Run, select one unengaged
+        enemy unit that the Gyrobomber moved over in that turn and place the large 5" template anywhere over the
+        target unit (but note that it cannot cover friendly models) and roll for scatter and damage as for a stone thrower
+        from the Warhammer rulebook. If a misfire is rolled, use the Bomb Misfire chart below. Grudgebuster bombs
+        have the following profile:
+
+             Range:     Strength:       Special Rules:
+              n/a          3(6)         Armour Piercing (1), Multiple Wounds (D3)
+
+        After resolving the damage caused by a Grudgebuster bomb, roll a D6. On a 4+, the bomb scatters D6" from
+        where it first landed (a Hit! result remains in place). Place the small round (3") template on the new location
+        and resolve damage using the profile above. It cannot bounce a third time.
+
+            BOMB MISFIRE TABLE
+            D6 Result
+             1 Premature Detonation: The Gyrobomber suffers a Strength 6 hit with the Multiple Wounds (D3)
+               special rule.
+         2-3 Jammed Release: Centre the 3" template over the Gyrobomber before scattering it and resolving
+               damage as normal. This bomb does not bounce.
+         4-6 Dud: Only the model under the template's central hole is hit, suffering a single Strength 4 hit.
+    •   Quick Turn: A model with this special rule may pivot on the spot like a Lone Model despite being a chariot.
+
+OPTIONS:
+  • May replace steam gun with one of the following:
+        -     Brimstone gun (see Gyrocopters)                                                                         free
+        -     Clattergun (see Gyrocopters)                                                                            free
+
+
+
+
+                                                                                                                          37
+
+=== PAGE 38 ===
+                                  RARE UNITS
+THUNDERBARGE
+Profile                                            M     WS     BS      S     T      W      I     A     Ld     Points
+Thunderbarge                                       -      -      -      6     6      8      -     -      -      275
+Crew                                               -      4      3      3     -      -      2     1      9
+
+TROOP TYPE: Chariot (Armour Save 4+)
+
+CREW: 6 Crew (Dwarf)
+
+BASE SIZE: 50x100, 60x100 or 100x150
+
+EQUIPMENT: Hand weapon, Dwarfen handgun
+
+SPECIAL RULES: Ancestral Grudge, Bombing Run (see Gyrobombers), Fly (6), Magic Resistance (1),
+Unbreakable
+   • Disaster! If the Thunderbarge is destroyed it scatters 3D6" in a random direction and then crashes to the
+       ground. Place the large template with the hole under its final position. Any model touched by the template
+       suffers a Strength 6 hit.
+   • Thunderbarge Cannon: The Thunderbarge is armed with a cannon, which cannot fire grapeshot. The cannon
+       can be fired even if the Thunderbarge marches. If the cannon misfires and rolls a "Destroyed!" result, then the
+       Thunderbarge suffers D3 Wounds with no saves allowed, and the weapon may no longer be used for the
+       remainder of the game. Other misfires are resolved as normal.
+
+NOTES:
+  • A Thunderbarge has a Line of Sight value of 5.
+
+
+
+
+38
+
+=== PAGE 39 ===
+                                     RARE UNITS
+GRUDGEBREAKER
+Profile                                                M     WS      BS      S     T      W       I     A      Ld    Points
+Grudgebreaker                                          *      3       0      6      7      8      1      *     10     200
+
+TROOP TYPE: Chariot (Armour Save 2+)
+
+BASE SIZE: 50x50, 50x75 or 50x100
+
+SPECIAL RULES: Animated Construct, Immunity (Poisoned Attacks), Magic Resistance (1), Terror
+   • Steam-pressured Engine: The Grudgebreaker follows the rules for Random Movement and Random Attacks.
+          In order to determine the Movement and Attacks value of the Grudgebreaker, roll an Artillery dice rather than a
+          set of D6's (roll separately for Movement and Attacks). Whenever you attempt to move or attack with the
+          Grudgebreaker you may re-roll the Artillery dice if it didn't score a Misfire. If a Misfire is rolled, roll a D6 and
+          consult the Grudgebreaker Incident Table. If a Misfire results on the re-roll it automatically causes a Clunk
+          result.
+
+           GRUDGEBREAKER INCIDENT TABLE
+            D6    Result
+             1    Catastrophe! The Grudgebreaker does not Move or Attack this turn, and suffers D6 Wounds with no
+                  saves allowed.
+           2-3    Malfunction: The Grudgebreaker does not Move or Attack this turn.
+           4-5    Clunk: The Grudgebreaker counts as having rolled a 1 for its Movement or Attacks value this turn.
+            6     Overdrive: The Grudgebreaker counts as having rolled a 10 for its Movement or Attack value this
+                  turn. However, the Grudgebreaker also suffers D3 Wounds with no saves allowed after it has
+                  performed its Movement or Attacks.
+
+NOTES:
+  • A Grudgebreaker has a Line of Sight value of 5.
+
+
+
+
+                                                                                                                           39
+
+=== PAGE 40 ===
+            SPECIAL CHARACTERS
+THORGRIM GRUDGEBEARER
+High King of Karaz-a-Karak
+Profile                                            M     WS     BS      S     T     W      I      A     Ld    Points
+Thorgrim                                           3      7      4      4     5     7      4      4     10     500
+Thronebearers                                      3      5      3      4     -     -      3      4      -
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+MOUNT: Thronebearers
+
+BASE SIZE: 40x60 or 50x75
+
+MAGIC ITEMS:
+  • The Axe of Grimnir: Magic Weapon. The Axe of Grimnir is inscribed with the Master Rune of Skalf
+         Blackhammer and the Master Rune of Alaric the Mad. In addition, Wounds caused by the Axe of Grimnir have
+         the Multiple Wounds (D6) special rule against Monsters.
+     •   The Armour of Skaldour: Magic Armour. Heavy armour. The Armour of Skaldour is inscribed with the
+         Master Rune of Skaldour which gives Thorgrim the Magical Ward (4+) special rule, a Rune of Preservation
+         and a Rune of Stone.
+     •   The Dragon Crown of Karaz: Talisman. The Dragon Crown of Karaz is inscribed with the Master Rune of
+         Kingship.
+     •   The Great Book of Grudges: Enchanted Item. Thorgrim and any unit he joins gain the Hatred special rule.
+
+SPECIAL RULES: Ancestral Grudge, Gromril Armour, Magic Resistance (1), Relentless, Resolute, Royal
+Clansmen (see Kings)
+    • High King: Thorgrim must be the Army General. If he is slain, all friendly Dwarf models immediately gain
+       the Frenzy special rule. In addition, one unit of Hammerers may be taken as a Special Unit instead of a Rare
+       Unit.
+    • The Throne of Power: The Throne of Power adds +4 to Thorgrim's Wounds (included in his profile), gives
+       him Unit Strength 5 and Line of Sight 2. In addition, the Throne gives Thorgrim the Inspiring Presence (6)
+       special rule. However, if Thorgrim joins a unit, he does not benefit from the "Look Out Sir!" rule.
+
+
+
+
+40
+
+=== PAGE 41 ===
+                SPECIAL CHARACTERS
+ALRIK RANULFSSON
+King of Karak Hirn
+Profile                                           M     WS     BS      S     T     W      I      A     Ld     Points
+Alrik Ranulfsson                                  3      7      4      4     5     3      4      4     10      345
+Shieldbearers                                     3      5      3      4     -     -      2      2      9
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+MOUNT: Shieldbearers
+
+BASE SIZE: 20x40 or 25x50
+
+MAGIC ITEMS:
+  • Axe of Retribution: Magic Weapon. Great weapon. The Axe of Retribution is inscribed with a Master Rune of
+        Breaking and a Grudge Rune.
+    •   Hrappi-klad: Magic Armour. Heavy armour. Hrappi-klad is inscribed with a Rune of Shielding.
+    •   Kurgaz's Shield: Talisman. Kurgaz's Shield is inscribed with two Runes of Warding.
+    •   Helm of Eagles: Enchanted Item. At the start of each of your turns, Alrik may gaze at one enemy unit within
+        his Line of Sight. Your opponent must reveal any hidden troops within the unit (such as Assassins or Night
+        Goblin Fanatics) as well as all magic items carried by models within the unit.
+    •   Karak-Hirn's Book of Grudges: Enchanted Item. This book gives Alrik the Hold Your Ground (12) special
+        rule.
+
+SPECIAL RULES: Ancestral Grudge, Gromril Armour, Inspiring Presence (6), Magic Resistance (1), Resolute,
+Relentless, Royal Clansmen (see Kings)
+    • Lord of the Hold: If Alrik is included in your army, he must be your Army General.
+    • Traditional army: If Alrik is in your army, then Thunderers counts as Special Units, Firethrowers and
+        Gyrocopters counts as Rare Units, and Irondrakes, Flame Cannons, Organ Guns, Thunderbarges and
+        Grudgebreakers counts as 2 units for the purpose of duplicate choices that are allowed.
+
+
+
+
+                                                                                                                  41
+
+=== PAGE 42 ===
+                 SPECIAL CHARACTERS
+KAZADOR THUNDERHORN
+King of Karak Azul
+Profile                                            M     WS     BS     S      T     W      I     A     Ld    Points
+Kazador                                            3      7      4     4      5     3      4     4     10     280
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • The Hammer of Karak Azul: Magic Weapon. The Hammer of Karak Azul is inscribed with the Master Rune
+          of Death and two Runes of Cleaving.
+     •    The Armour of the King of Karak Azul: Magic Armour. Medium armour. The Armour of the King of Karak
+          Azul is inscribed with one Rune of Fortitude and a Rune of Resistance.
+     •    The Thunderhorn: Enchanted Item. One use only. The Horn may be blown at the start of any enemy turn. All
+          enemy units within 24" of Kazador must pass a Leadership test to able to declare charges this turn.
+
+SPECIAL RULES: Ancestral Grudge, Gromril Armour, Magic Resistance (1), Resolute, Relentless, Royal
+Clansmen (see Kings)
+
+
+
+
+BELEGAR IRONHAMMER
+True King of the Eight Peaks
+Profile                                            M     WS     BS     S      T     W      I     A     Ld    Points
+Belegar Ironhammer                                 3      8      4     4      5     3      4     4     10     290
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Heavy armour
+
+MAGIC ITEMS:
+  • The Hammer of Angrund: Magic Weapon. The Hammer of Angrund is inscribed with the Master Rune of
+          Swiftness, and Attacks made with it receive a +1 bonus To Wound.
+     •    Shield of Defiance: Magic Armour. Shield. The Shield of Defiance is inscribed with three Runes of Warding
+          and a Rune of Preservation.
+
+SPECIAL RULES: Ancestral Grudge, Gromril Armour, Magic Resistance (1), Relentless, Royal Clansmen (see
+Kings), Stubborn
+    • Revenge Incarnate: Once per game, at the start of any Close Combat phase, Belegar can double his Attacks
+         characteristic for the remainder of the turn.
+
+
+
+
+42
+
+=== PAGE 43 ===
+                 SPECIAL CHARACTERS
+THOREK IRONBROW
+Master Runelord of Karak Azul
+Profile                                              M     WS      BS     S      T      W      I      A     Ld    Points
+Thorek Ironbrow                                      3      6       4     4      5      3      3      3     10     310
+Anvil of Doom                                        -      -       -     -      10     -      -      -      -
+Anvil Guard                                          3      5       3     4      4      1      2      1      9
+Kraggi                                               3      4       3     3      4      1      2      1      9
+
+TROOP TYPE: War Machine (Special Character)
+
+MOUNT: Anvil of Doom
+
+CREW: Thorek Ironbrow, 2 Anvil Guards, Kraggi (Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Klad Brakak: Magic Weapon. Attacks made with this weapon have the Ignores Armour saves special rule.
+         Additionally, if the victim suffers one or more unsaved Wounds, any Magic Armour they were equipped with
+         are destroyed and cannot be used for the remainder of the game.
+    •    Thorek's Rune Armour: Magic Armour. Heavy armour. Thorek’s Rune Armour is inscribed with the Master
+         Rune of Gromril.
+
+SPECIAL RULES: Ancestral Grudge, Anvil of Doom (see Anvil of Doom), Forgefire (see Runelords), Locus of
+Power (see Anvil of Doom), Magic Resistance (2), Rune Lore (see Runelords), Strike the Runes (see Anvil of
+Doom)
+   • Kraggi, Assistant at the Forge: Kraggi's forge is represented on the tabletop by a separate miniature that
+        always remains as close as possible to Thorek’s Anvil of Doom. The forge itself plays no part in the game; if it
+        gets in the way, simply move it to one side.
+
+         Thorek can re-roll a single dice on a failed attempt to Strike the Runes. If this re-rolled dice rolls a 1, Kraggi
+         has done something wrong and Thorek takes a Strength 10 hit. Kraggi is then removed from play and the
+         Kraggi, Assistant at the Forge special rule cannot be used again for the rest of the game.
+    •    Master of Ancient Lore: Thorek may roll an additional dice for his Leadership tests when attempting to Strike
+         the Runes and discard the highest result. In addition, he knows the following Rune:
+         - Rune of Doom: Until the start of the next friendly Magic phase, all friendly Dwarf units within 18" gain
+             the Fear special rule.
+
+
+
+
+                                                                                                                        43
+
+=== PAGE 44 ===
+            SPECIAL CHARACTERS
+GROMBRINDAL
+The White Dwarf
+Profile                                              M     WS      BS      S     T      W      I      A     Ld     Points
+Grombrindal                                          3      7       4      4     5      3      4      4     10      450
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Rune Axe of Grimnir: Magic Weapon. This weapon gives Grombrindal +2 Strength and allows him to re-roll
+         any failed rolls To Hit and any failed rolls To Wound. In addition, models wounded by the Rune Axe of
+         Grimnir must re-roll any successful armour saves.
+     •   Armour of Glimril Scales: Magic Armour. The Armour of Glimril Scales gives the White Dwarf a 2+ armour
+         save and the Magical Ward (4+) special rule.
+     •   Rune Cloak of Valaya: Talisman. The Rune Cloak gives the White Dwarf the Magic Resistance (3) special
+         rule.
+     •   Rune Helm of Zhufbar: Enchanted Item. Any friendly fleeing unit of Dwarfs will pass Rally tests
+         automatically if they are attempting to rally within 12" of Grombrindal.
+
+SPECIAL RULES: Ancestral Grudge, Magic Resistance (1), Relentless
+   • Disguised: The White Dwarf has the Hidden special rule. However, if the unit he is Hidden in is wiped out or
+         flees then the White Dwarf will be revealed, and will stand his ground even though the rest of the unit may be
+         fleeing or slain. Place the model in the middle of the front rank of the unit, then move/remove the rest of the
+         unit as normal. The White Dwarf will then operate as a lone character as normal. The White Dwarf may never
+         be the army's General, but units he joins may still use his Leadership once he is no longer Hidden.
+     •   Grombrindal has no Fear!: Grombrindal is Unbreakable. If his unit flees for any reason he will always stand
+         his ground. If the unit was engaged in combat, he will continue to fight while his unit flees, denying the foe the
+         chance to pursue. Grombrindal can even join a unit that does not have the Unbreakable special rule – this is an
+         exception to the normal Unbreakable rules.
+
+
+
+
+44
+
+=== PAGE 45 ===
+            SPECIAL CHARACTERS
+UNGRIM IRONFIST
+Last Slayer King of Karak Kadrin
+Profile                                           M     WS     BS     S     T     W      I     A     Ld    Points
+Ungrim Ironfist                                   3      8      4     4     5     3      5     4     10     325
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Medium armour
+
+MAGIC ITEMS:
+  • Axe of Dargo: Magic Weapon. Great weapon. The Axe of Dargo is inscribed with the Master Rune of Smiting.
+  • The Slayer Crown: Magic Armour. The Slayer Crown is inscribed with a Rune of Fortitude and a Rune of
+        Stone.
+    •   Dragon Cloak of Fyrskar: Talisman. The Dragon Cloak of Fyrskar is inscribed with three Runes of Warding
+        and a Rune of the Furnace.
+
+SPECIAL RULES: Ancestral Grudge, Daemon Slayer, Deathblow, Gromril Armour, Magic Resistance (1),
+Relentless, Unbreakable
+    • Slayer King: If Ungrim is the Army General, Troll Slayers are taken as Core units rather than Special units,
+        and Giant Slayers are taken as Special units rather than Rare units.
+    • Brotherhood of Grimnir: If Ungrim is included in your army, one unit of Troll Slayers or Giant Slayers may
+        be upgraded to the Brotherhood of Grimnir for +1 point per model. These Slayers have the Wards of Grimnir
+        special rule.
+
+
+
+
+GARAGRIM IRONFIST
+War-mourner of Karak Kadrin
+Profile                                           M     WS     BS     S     T     W      I     A     Ld    Points
+Garagrim Ironfist                                 3      6      4     4     5     2      4     3     10     185
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Axes of Kadrin: Magic Weapon. Two hand weapons. The Axes of Kadrin are inscribed with the Master Rune
+        of Skalf Blackhammer and a Grudge Rune. In addition, when Garagrim charges, he causes an Impact Hit on
+        every model in base contact with him. These Impact Hits follow all the rules for his normal attacks.
+
+SPECIAL RULES: Ancestral Grudge, Deathblow, Dragon Slayer, Magic Resistance (1), Relentless,
+Unbreakable
+   • The War-mourner: Each Wound inflicted by Garagrim counts double towards that round's Combat
+       Resolution. Against enemies with Toughness 5 or higher, Garagrim has the Multiple Wounds (D6) special rule.
+       However, Garagrim may never be the Army General.
+
+
+
+
+                                                                                                                 45
+
+=== PAGE 46 ===
+            SPECIAL CHARACTERS
+JOSEF BUGMAN
+Mysterious Master Brewer
+Profile                                             M      WS     BS      S     T      W      I      A     Ld    Points
+Josef Bugman                                        3       6      5      4     5      2      4      3      9     185
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Medium armour
+
+MAGIC ITEMS:
+  • Ol' Trustworthy: Magic Weapon. Ol' Trustworthy is inscribed with two Runes of Cleaving and a Rune of
+         Fury.
+     •   Bugman's Tankard: Enchanted Item. Josef Bugman, or a single model in the same unit, can drink from
+         Bugman’s Tankard at the start of any friendly turn. The imbiber immediately recovers 1 Wound lost previously
+         during the battle.
+
+SPECIAL RULES: Ancestral Grudge, Gromril Armour, Magic Resistance (1), Relentless, Resolute, Scouts
+   • Bugman's Rangers: Josef Bugman must be accompanied by a unit of Rangers chosen from the army list at a
+         cost of 17 points per model. This unit has Strength 4 and are equipped with great weapons, Dwarfen
+         crossbows, medium armour and shields. Josef Bugman may never choose to leave this unit.
+     •   Liquid Fortification: As long as Bugman is alive, roll a D6 at the start of each of your turns and consult the
+         following chart to see what effects his draughts have upon himself and any unit he has currently joined:
+
+           D6 Result
+            1    Bad Brew: The unit gains the Flammable special rule until the start of the next friendly turn.
+           2-4 Belligerent: The unit gains the Stubborn special rule until the start of the next friendly turn.
+           5-6 Leathered: Each member of the unit gains +1 Toughness until the start of the next friendly turn.
+     •   Stout Courage: Bugman and any unit he joins have the Immunity (Fear/Terror) special rule as long as he
+         remains with the unit.
+
+OPTIONS:
+  • May take a Dwarfen crossbow                                                                                 +7 points
+
+
+
+
+46
+
+=== PAGE 47 ===
+            SPECIAL CHARACTERS
+BURLOK DAMMINSON
+Engineer Guildmaster
+Profile                                          M     WS     BS      S     T     W      I        A   Ld    Points
+Burlok Damminson                                 3      5      4      4     4     2      2        2    9     120
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Furnace Hammer: Magic weapon. Burlok's Hammer is inscribed with the Master Rune of Swiftness and a
+        Rune of Fire.
+    •   Burlok's Armour: Magic Armour. Medium armour. Burlok’s armour is inscribed with a Rune of Warding.
+
+UPGRADES:
+  • Burlok's Ingenious Offensive New-matic Integrated Constrictor Arm: Burlok's artificial arm gives him +1
+        Attack with Strength 6 in close combat.
+    •   Range Finding Optics: Burlok gains the Sniper special rule.
+    •   Rivet Gun: The rivet gun has the following profile:
+
+            Range:     Strength:      Special Rules:
+             9/12"         5          Dwarf-crafted, Quick Shot, Multiple Shots (3), Rapid Fire
+
+SPECIAL RULES: Ancestral Grudge, Artillery Master (see Master Engineers), Entrenchment (see Master
+Engineers), Magic Resistance (1), Relentless, Resolute, "Stand Back Sir!" (see Master Engineers)
+
+OPTIONS:
+  • Must take one of the following:
+        -    Burlok's Ingenious Offensive New-matic Integrated Constrictor Arm                                 free
+        -    Range Finding Optics & Rivet Gun                                                              +5 points
+
+
+
+
+                                                                                                                 47
+
+=== PAGE 48 ===
+            SPECIAL CHARACTERS
+GRIMM BURLOKSSON
+Upstart Master Engineer
+Profile                                             M     WS      BS     S      T     W       I     A     Ld     Points
+Grimm Burloksson                                    3      4       5     4      4     2       2     2      9      95
+
+TROOP TYPE: Infantry (Special Character, Dwarf)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT:
+  • Grudge-raker: The Grudge-raker has the following profile:
+             Range:       Strength:      Special Rules:
+             15/30"           5          Armour Piercing (1), Dwarf-crafted, Multiple Shots (2D3)
+     •   Cog Axe: Hand weapon. This weapon has the Armour Piercing (1) special rule. If Grimm scores one or more
+         hits in close combat against a model using a magic weapon, roll a D6; on a 5+, that weapon is immediately
+         destroyed and cannot be used further in this game.
+
+SPECIAL RULES: Ancestral Grudge, Entrenchment (see Master Engineers), Magic Resistance (1), Relentless,
+Resolute, "Stand Back Sir!" (see Master Engineers)
+    • Master of Accuracy: At the start of each friendly Shooting phase, Grimm can bestow one of the following
+        rules on a single friendly unit within 3" for the duration of that Shooting phase, though he does not gain any
+        bonuses for it himself.
+        - Artillery Adjustment: A war machine can use Grimm’s Ballistic Skill or re-roll one artillery dice. This
+             can be the dice that determines the distance a cannonball bounces or a Flame Cannon’s burst of flame
+             moves.
+        - Increased Range: The unit’s crossbows and handguns increase their maximum range by 6".
+        - Superior Volley: Models in the unit get +1 to Hit.
+
+
+
+
+48
+
+=== PAGE 49 ===
+                      CREDITS
+                        Written & Edited by:
+                              Mathias Eliasson
+
+            Based on Warhammer Fantasy by Games-Workshop
+
+Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+                                                                                 49

@@ -1,0 +1,70 @@
+// Skaven: Scurry Away, Warpstone Weapons, Weapon Teams and their parents, Too Horrible to Die, Cloud of Flies, the Lore of
+// the Horned Rat, items and the list.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { DEFAULT_LISTS, MORE_LISTS } from './testLists.js'
+import { createGame } from './game.js'
+import { fieldUnit, distanceBetween } from './units.js'
+import { unitByNames, checkList } from './roster.js'
+import { equip, saveFor, meleeWeaponOf, removeUnit } from './damage.js'
+import { leadershipFor } from './leadership.js'
+import { shootingTargets } from './shooting.js'
+import { swapChoices } from './magic.js'
+import { machineWeapon } from './warMachines.js'
+import { scurries, warpstone, screenedTeam, tooHorribleToDie } from './skaven.js'
+
+const S = 'skaven'
+const field = (id, n, opts = {}, side = 1) => { const u = fieldUnit(S, unitByNames(S, id, n, opts), side); equip(u); return u }
+const put = (u, x, y, facing, files) => { u.placed = true; u.pos = { x, y }; u.facing = facing; if (files) u.files = files }
+const skGame = seed => createGame({ lists: [DEFAULT_LISTS[0], MORE_LISTS.find(l => l.army === S)], seed, terrain: false })
+
+test('the default list is legal; Clanrats one per 1,000 points; one Weapon Team per Clanrats or Stormvermin', () => {
+  assert.deepEqual(checkList(MORE_LISTS.find(l => l.army === S)).problems, [])
+  const few = { army: S, points: 2000, units: [unitByNames(S, 'skaven-warlord', 1, { command: ['General'] }), unitByNames(S, 'clanrats', 20), unitByNames(S, 'weapon-team', 1), unitByNames(S, 'weapon-team', 1)] }
+  const p = checkList(few).problems.join(' | ')
+  assert.match(p, /at least 2 unit of Clanrats/)
+  assert.match(p, /Weapon Team per unit/)
+})
+
+test('Scurry Away; Warpstone Weapons on a hand weapon', () => {
+  assert.ok(scurries(field('clanrats', 20)))
+  const w = field('skaven-warlord', 1)
+  assert.ok(warpstone(w, meleeWeaponOf(w)))
+})
+
+test('a Weapon Team: a ratling gun shot as an organ gun; Leadership and cover from its parent within 3"', () => {
+  const g = skGame(1)
+  const wt = g.units.find(u => u.entryId === 'weapon-team' && /ratling/i.test(u.equipment))
+  assert.equal(machineWeapon(wt).kind, 'organ')
+  const rats = g.units.find(u => u.entryId === 'clanrats')
+  put(rats, 30, 30, -Math.PI / 2, 10); put(wt, 37, 30, -Math.PI / 2)
+  assert.ok(distanceBetween(rats, wt) <= 3)
+  assert.match(leadershipFor(g, wt).from || '', /Rank Bonus/)
+  assert.ok(screenedTeam(g, wt, distanceBetween))
+  const hg = g.units.find(u => u.side === 0 && /handgun/i.test(u.equipment || ''))
+  put(hg, 37, 10, Math.PI / 2, 5)
+  const ts = shootingTargets(g, hg).map(t => t.unit)
+  assert.ok(!ts.includes(wt) || ts[0] === wt)
+})
+
+test('Too Horrible to Die: the first time, a 6 brings the Abomination back', () => {
+  let rose = false
+  for (let seed = 1; seed <= 30 && !rose; seed++) {
+    const g = skGame(seed)
+    const h = g.units.find(u => u.entryId === 'hell-pit-abomination')
+    for (const m of h.models) m.wounds = 0
+    rose = tooHorribleToDie(g, h)
+    if (rose) assert.ok(h.models.some(m => m.wounds > 0))
+    assert.equal(tooHorribleToDie(g, h), false) // only the first time
+  }
+  assert.ok(rose)
+})
+
+test('the Lore of the Horned Rat swap; items', () => {
+  const g = skGame(2)
+  const w = g.units.find(u => u.entryId === 'warlock-engineer')
+  w.special.add('Lore of the Horned Rat')
+  assert.ok(swapChoices(w).some(s => s.slug === 'warp-lightning'))
+  assert.equal(saveFor(field('skaven-warlord', 1, { items: ['warpstone-amulet'] }), {}).ward, 4)
+  assert.equal(saveFor(field('skaven-warlord', 1, { items: ['warpstone-amulet'] }), { magical: true }).ward, null)
+})

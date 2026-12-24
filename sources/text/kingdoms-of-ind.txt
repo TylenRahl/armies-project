@@ -1,0 +1,1522 @@
+SOURCE: Warhammer - Kingdoms of Ind 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+KINGDOMS
+  OF IND
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                SPECIAL UNITS .............................................................. 21
+MAGIC ITEMS.................................................................... 4            Maiden Guard .................................................... 21
+       Magic Weapons ....................................................4                   Eternals .............................................................. 21
+       Magic Armour ......................................................4                  Zamburaks ......................................................... 22
+       Talismans .............................................................5              Royal Chariot .................................................... 23
+       Arcane Items ........................................................5                Bengal Riders .................................................... 24
+       Enchanted Items ...................................................6                  War Elephant ..................................................... 25
+       Magic Standards ...................................................6                  Rakshashas ........................................................ 26
+CHARACTERS ................................................................... 7             Vanaras .............................................................. 26
+                                                                                             Garudas.............................................................. 27
+       Rajahs ...................................................................7           Ganeshas............................................................ 28
+       Mantriks ...............................................................8             Nagas ................................................................. 28
+       Sadhu....................................................................9            Kalaratris ........................................................... 29
+       Vishkanya ...........................................................10               Maruts................................................................ 29
+       Beastmaster ........................................................10
+       Avatar of Brahambhu ......................................... 11              RARE UNITS ..................................................................... 30
+       Avatar of Vishyana ............................................. 11                   Great Cannon ..................................................... 30
+       Avatar of Shidra .................................................12                  War Rocket ........................................................ 30
+CHARACTER MOUNTS ............................................. 13                            Temple Chariot .................................................. 31
+                                                                                             Vimana Chariot.................................................. 31
+       Warhorse ............................................................13               Yakshas .............................................................. 32
+       Thronebearers.....................................................13                  Makara ............................................................... 33
+       Bengal Tiger .......................................................13                Yali .................................................................... 33
+       Royal Elephant ...................................................14                  Shesha................................................................ 33
+CORE UNITS..................................................................... 15   SPECIAL CHARACTERS ........................................... 34
+       Warriors ..............................................................15             Darahma ............................................................ 34
+       Archers ...............................................................15             Karishna ............................................................ 35
+       Sepoys ................................................................ 16            Urjana ................................................................ 35
+       Urumi Swordsmen .............................................16                       Parashuruma ...................................................... 36
+       Skirmishers.........................................................17                Mhogli ............................................................... 36
+       Pindaris ..............................................................18
+       Sowars ................................................................ 19    CREDITS ..............................................................................37
+       Rajputs ...............................................................20
+       Snake Swarms ....................................................20
+
+
+
+
+2
+
+=== PAGE 3 ===
+               ARMY SPECIAL RULES
+This section of the book describes all the different units     KARMA
+used in a Kingdoms of Ind army, along with any rules           Models with this special rule can benefit from either
+necessary to use them in your games of Warhammer.              Good Karma or Bad Karma depending on their actions
+Where a model has a special rule that is explained in          during the game. If a model has Good Karma and
+the Warhammer rulebook, only the name of that rule is          receives Bad Karma or vice versa, the effects cancel
+given. If a model has a special rule that is unique to it,     each other out.
+that rule is detailed alongside its description. However,
+there are a number of commonly recurring ‘army                 • Good Karma: A unit gains Good Karma if it
+special rules’ that apply to several Kingdoms of Ind             successfully destroys, breaks or panics an enemy
+units, and these are detailed here.                              unit. Models with Good Karma may re-roll 1's To Hit
+                                                                 and To Wound in close combat and with missile
+DEVA                                                             weapons.
+Models with this special rule have the Fear,
+Independent, Magical Attacks, Magical Ward (5+) and            • Bad Karma: A unit gains Bad Karma if it breaks
+Unbreakable special rules.                                       from combat or flees as a result of a Panic test.
+                                                                 Models with Bad Karma must re-roll 6's To Hit and
+If a unit of Devas loses a round of close combat it must         To Wound in close combat and with missile weapons.
+take an Instability test. This works like a normal Break
+test, except that for every point they fail the test by, the   JINGAL
+unit suffers one additional Wound with no saves                Range:       Strength:     Special Rules:
+allowed. The Instability test can be tested on                 18/36"           6         Ponderous
+unmodified Leadership if the unit is Stubborn or
+Steadfast as normal.
+
+
+
+
+                                                                                                                   3
+
+=== PAGE 4 ===
+                                MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Kingdoms
+of Ind. These may be used in addition to the magic items found in the Warhammer rulebook.
+
+             MAGIC WEAPONS                                  SHESHA BLADE                                   25 points
+                                                            The wielder of this weapon gain +D3 Attacks and the
+MACE OF GODLY MIGHT                            60 points    Poisoned Attacks special rule.
+The wielder of this weapon gains +2 Strength. Roll a        SPEAR OF VICTORY                               25 points
+D6 for each initial Attack that Hits. On a 4+, it causes
+                                                            Light lance/spear. Attacks made with this weapon have
+another Hit.
+                                                            the Armor Piercing (1) special rule, and will always
+DIVINE THUNDERBOLT                              40 points   wound on a roll of 3+, unless they would normally
+                                                            need a lower result. Against models from armies
+Javelins. This weapon has the following profile:
+                                                            belonging to the Forces of Destruction, it wounds
+                                                            automatically instead.
+    Range:    Strength:       Special Rules:
+    16/24"        6           Lightning Attacks,
+                              Multiple Shots (D3)                       MAGIC ARMOUR
+FLAIL OF THE DEATH GODDESS                      40 points   THE KAVACHA                                    50 points
+The wielder of this weapon gains +1 Strength as well        Light armour. The Kavacha gives the wearer a 2+
+as the Armour Piercing (1), Mighty Blow (1) and             armour save, which may be re-rolled.
+Poisoned Attacks special rules.
+                                                            KARKADANN ARMOUR                               30 points
+THE PRIMORDIAL SWORD                            40 points   Medium armour. The wearer gains +1 Toughness and
+The wielder of this weapon gains +1 To Hit and +1 To        the Immunity (Poisoned Attacks) special rule.
+Wound, as well as Flaming Attacks. If they roll a
+natural 6 when rolling To Wound, the attack is done         ELEPHANT BREASTPLATE                           25 points
+with the Multiple Wounds (D3) special rule.                 Model on foot only. Light armour. The wearer gains the
+                                                            Impact Hits (D3) and Natural Armour (5+) special
+TRIDENT OF DESTRUCTION                          40 points   rules. In addition, they can reroll failed To Wound rolls
+Polearm. All attacks made with this weapon gain the         with their Impact Hits.
+Heroic Killing Blow special rule.
+                                                            PADMA ARMOUR                                   30 points
+GAUNTLETS OF THE FIRE LORD                      30 points   Medium armour. The wearer can ignore one unsaved
+Two hand weapons. Every time the wielder inflicts a         Wound per phase by passing a Leadership test using
+Hit or makes a Parry save in close combat, they inflict     their own unmodified Leadership.
+an additional automatic Strength 4 Hit with the
+Flaming Attacks special rule against the enemy. In          THE CELESTIAL DIADEM                           20 points
+addition, the wearer gains the Immunity (Flaming            The wearer gains a 6+ armour save. In addition, they
+Attacks) special rule.                                      gain a Magical Ward (4+) against missile attacks.
+
+MAHAKALI'S BOW                                  25 points   SRIVATSA SHIELD*                               15 points
+Longbow. This weapon has the following profile:             Shield. The wielder starts the game with Good Karma.
+
+    Range:    Strength:       Special Rules:
+    24/36"        5           Multiple Wounds (D3),
+                              Ignores Armour saves
+
+However, before using it, the wielder must pass a
+Leadership test or suffer 1 Wound which Ignores
+Armour Saves instead of being able to shoot with it.
+
+
+
+
+4
+
+=== PAGE 5 ===
+                TALISMANS                                              ARCANE ITEMS
+ASHWATHAMA'S GEM                             50 points   THE SUN JEWEL                                    40 points
+Infantry or Cavalry only. The wearer gains a Magical     The bearer gains a +1 casting and dispelling bonus. If
+Ward (4+) and the Unbreakable special rule. However,     they have Good Karma and Miscast, they may ignore
+they start the game with Bad Karma.                      the roll on the miscast table on a D6 roll of 4+.
+                                                         However, if they have Bad Karma, they will Miscast on
+GARLAND OF VICTORY                           30 points   any roll of any double, instead of just double 1's.
+The wearer ignores the first unsaved Wound they
+suffer. In addition, they add +1 to their Combat         THE WISH GEM                                     40 points
+resolution.                                              Bound Spell. Choose one spell from any of the eight
+                                                         Winds of Magic and roll a D3. If the roll is higher than
+CROWN OF SHAMBHALA                           25 points   the Spell Level (Signature Spells counts as Level 1), it
+The wearer gains a Magical Ward (6+). In addition,       is automatically cast with a power level equal to the
+they may re-roll one failed To Hit, To Wound, Armour     normal casting value of the spell, no power dice are
+or Ward Save roll in each phase.                         required.
+
+MAKARA EARRING                               20 points   STAFF OF BRAHAMBHU                               35 points
+The wearer gains the Aquatic, Magical Ward (6+) and      Bound spell (Level 3, cast on 11+). This item contains
+Magic Resistance (2) special rules.                      a magic missile with a range of 24" that causes 2D6
+                                                         Strength 5 Hits with the Flaming Attacks special rule.
+THE STAR JEWEL                               25 points
+The wearer gains the Dodge (5+) special rule, and        ORB OF THE DEVA                                  30 points
+automatically passes Characteristic tests.               One use only. This item may be used before casting a
+                                                         spell. If successfully cast, the spell cannot be dispelled.
+NECKLACE OF SKULLS*                          10 points   However, if the spell does not reach its minimum
+The wearer gains the Immunity (Killing Blow, Multiple    casting value, the spell counts as a Miscast.
+Wounds) special rule.
+                                                         SKULL-CUP OF TRANSCENDENCE                       30 points
+                                                         Before each attempt to cast a spell, the bearer may take
+                                                         a Leadership test using their own unmodified
+                                                         characteristic. If passed, they gain a +1 casting bonus
+                                                         this turn until they fail to cast a spell or their casting
+                                                         attempt is dispelled. The bonus is cumulative.
+
+
+
+
+                                                                                                                   5
+
+=== PAGE 6 ===
+         ENCHANTED ITEMS                                             MAGIC STANDARDS
+NECTAR OF THE GODS                              50 points   HOLY STANDARD OF THE DEVAS 75 points
+One use only. This item may be used at the start of any     All models in the unit carrying this banner gain a
+phase. When used, the bearer regains all lost Wounds        Magical Ward (5+) and the Stubborn special rule.
+and gains the Regeneration (4+) special rule until the
+start of your next turn.                                    STANDARD OF DIVINE
+                                                            INCANDESCENCE                                    45 points
+MASK OF GOOD FORTUNE                           40 points    Enemies suffer -1 To Hit with missile weapons against
+The wearer of this mask may re-roll failed rolls of 1       the unit carrying this magic standard. In addition, all
+when rolling To Hit, To Wound, and when taking              models in base contact with the standard suffer a
+armour saves and invulnerable saves.                        Strength 4 Hit with the Flaming Attacks and Magical
+                                                            Attacks special rules at the beginning of each Close
+BLESSED ANKUSHA                                 20 points   Combat phase. This is increased to Strength 5 against
+Model on Royal Elephant only. The bearer gains the          Daemons, Undead and Vampires.
+Cold-Blooded special rule when taking Stampede tests,
+and can reroll 1's when determining the number of           MARUTVANT BANNER                                 15 points
+Impact Hits.                                                Whenever a model in the unit carrying this standard
+                                                            rolls a natural 6 To Wound, that Attack has the
+SHANKHA SHELL HORN                              20 points   Lightning Attacks special rule.
+One use only. The bearer may use this item at the
+beginning of your Close Combat phase. For the               PENNANT OF ENDURING KARMA                        10 points
+remainder of the turn, all friendly units within 12" of     When the unit carrying this magic standard receives
+the bearer gains the Devastating Charge special rule.       Bad Karma, roll a D6; on a 2+, the Bad Karma is
+                                                            ignored.
+PARIJATA WREATH*                                10 points
+The bearer's characteristics (except Leadership) can        TOTEM OF BRAHAMBHU*                              10 points
+never be lowered from their starting value during the       Enemies do not receive any combat resolution bonuses
+course of the game.                                         for attacking the flanks or rear of the unit carrying this
+                                                            standard.
+PRAYER BEADS*                                   10 points
+Sadhu only. The bearer of this item gain +1 Leadership
+when using Prayers of the Deva.
+
+
+
+
+6
+
+=== PAGE 7 ===
+                             CHARACTERS
+RAJAHS
+Profile                                          M     WS    BS     S     T     W      I     A     Ld     Points
+Maharajah                                        4      6     5     4     4     3      6     4      9      90
+Rajah                                            4      5     5     4     4     2      5     3      8      50
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Karma
+
+OPTIONS:
+  • May choose one of the following:
+        - Additional hand weapon                                                                         +5 points
+        - Spear                                                                                          +5 points
+        - Light lance                                                                                    +5 points
+        - Polearm                                                                                       +10 points
+        - Great weapon                                                                                  +15 points
+    •   May choose one of the following:
+        - Throwing weapons                                                                               +5 points
+        - Javelins                                                                                       +6 points
+        - Longbow                                                                                        +6 points
+    •   May choose one of the following:
+        - Light armour                                                                                   +3 points
+        - Medium armour                                                                                  +9 points
+    •   May take a shield                                                                                +5 points
+    •   May be mounted on one of the following:
+        - Warhorse                                                                                    +15 points
+        - Thronebearers                                                                               +25 points
+        - Royal Chariot (replacing one of the crew)                                                   +70 points
+        - Vimana Chariot (replacing one of the crew)                                                 +100 points
+        - Royal Elephant                                                                             +115 points
+    •   One Rajah may carry the Battle Standard                                                       +25 points
+    •   A Rajah may take Magic Items up to a total of                                                  50 points
+    •   A Maharajah may take Magic Items up to a total of                                             100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+        Items they might have.
+
+
+
+
+                                                                                                                7
+
+=== PAGE 8 ===
+                             CHARACTERS
+MANTRIKS
+Profile                                          M     WS     BS     S     T     W      I     A     Ld     Points
+Mantrik Lord                                     4      4      3     3     3     3      4     2      8      160
+Mantrik                                          4      3      3     3     3     2      3     1      7       65
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Mantrik is a Level 1 Wizard. A Mantrik Lord is a Level 3 Wizard. They use one of the following Lores of
+Magic:
+    •    Beasts
+    •    Death
+    •    Heavens
+    •    Fire
+    •    Light
+    •    Life
+    •    Metal
+    •    Shadow
+
+SPECIAL RULES: Karma
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                  +35 points
+  • May be mounted on a Warhorse                                                                         +15 points
+  • A Mantrik may take Magic Items up to a total of                                                       50 points
+  • A Mantrik Lord may take Magic Items up to a total of                                                 100 points
+
+
+
+
+8
+
+=== PAGE 9 ===
+                                CHARACTERS
+SADHU
+Profile                                              M     WS     BS      S     T      W      I      A     Ld    Points
+Sadhu                                                4      2      3      3     3      2      3      0      7     70
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Karma, Magic Resistance (1)
+   • Tantric Discipline: The model and any unit they are currently in have the Cold-blooded and Disciplined
+          special rules.
+    •     Pacifist: A Sadhu may be placed in the second rank of any Infantry unit they join, rather than the first.
+    •     Prayers of the Deva: A model with this special rule knows the three Prayers listed below. Unless fleeing, they
+          may attempt to use one at the start of each of your turns by taking a Leadership test on their own unmodified
+          Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit can only be under the
+          effect of one Prayer at a time.
+          - Wrath of Shidra: The model and any unit they are with gain the Hatred special rule until the start of your
+               next turn.
+          - Shield of Vishyana: The model and any unit they are with gain the Magical Ward (6+) special rule until
+               the start of your next turn.
+          - Creation of Brahambhu: The model's unit gain D3 Wounds worth of models slain earlier in the battle,
+               just like a summoning spell.
+
+OPTIONS:
+  • May take Magic Items up to a total of                                                                       50 points
+
+
+
+
+                                                                                                                        9
+
+=== PAGE 10 ===
+                               CHARACTERS
+VISHKANYA
+Profile                                             M      WS     BS      S     T      W      I        A   Ld     Points
+Vishkanya                                           5       7      5      4     3      2      7        3    9      95
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Two hand weapons, throwing weapons
+
+SPECIAL RULES: Dodge (5+), Hidden, Karma, Natural Armour (6+), Poisoned Attacks, Scouts
+   • Poisoned Blood: Roll a D6 whenever the Vishkanya loses a Wound in Close Combat. On a 6, the model who
+         inflicted the Wound suffers a Wound themselves.
+
+OPTIONS:
+  • May take Magic Items up to a total of                                                                        50 points
+
+
+
+
+BEASTMASTER
+Profile                                             M      WS     BS      S     T      W      I        A   Ld     Points
+Beastmaster                                         5       4      4      4     4      2      4        2    7      30
+Tiger                                               9       4      0      4     4      2      4        2    6      20
+
+TROOP TYPE: Infantry (Character, Human), War Beast (Feline)
+
+BASE SIZE: 20x20 or 25x25 (Beastmaster), 25x50 or 30x60 (Tiger)
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Karma, Independent, Mixed Unit, Mighty Blow (1) (Tiger only), Forest Strider
+   • Beastmaster: Any friendly War Beast, Monstrous Beast, Monstrous Cavalry or Monster (except Devas) within
+         6" of a Beastmaster may re-roll failed Leadership tests and gain the Stubborn special rule.
+
+OPTIONS:
+  • May take an additional hand weapon                                                                           +2 points
+  • May choose one of the following:
+         - Bow                                                                                                   +4 points
+         - Throwing weapons                                                                                      +4 points
+         - Javelins                                                                                              +5 points
+     •   May be mounted on a Bengal Tiger                                                                       +50 points
+     •   May take Magic Items up to a total of                                                                   25 points
+
+NOTES:
+  • A Beastmaster may be accompanied by up to a total of 5 Tigers.
+  • A Beastmaster may never be the Army General.
+
+
+
+
+10
+
+=== PAGE 11 ===
+                             CHARACTERS
+AVATAR OF BRAHAMBHU
+Profile                                         M     WS    BS     S     T     W   I   A   Ld     Points
+Avatar of Brahambhu                             6      5     5     6     6     5   6   4    9      350
+
+TROOP TYPE: Monster (Character, Deva)
+
+BASE SIZE: 50x50
+
+EQUIPMENT: Hand weapon
+
+MAGIC: An Avatar of Brahambhu is a Level 2 Wizard who uses the Lore of Life.
+
+SPECIAL RULES: Deva
+
+OPTIONS:
+  • May be upgraded to one of the following:
+        - Level 3 Wizard                                                                        +35 points
+        - Level 4 Wizard                                                                        +70 points
+    •   May take Magic Items up to a total of                                                   100 points
+
+
+
+
+AVATAR OF VISHYANA
+Profile                                         M     WS    BS     S     T     W   I   A   Ld     Points
+Avatar of Vishyana                              6      7     6     6     6     6   6   5    9      365
+
+TROOP TYPE: Monster (Character, Deva)
+
+BASE SIZE: 50x50
+
+EQUIPMENT: Hand weapon
+
+MAGIC: An Avatar of Vishyana is a Level 1 Wizard who uses the Lore of Light.
+
+SPECIAL RULES: Deva
+
+OPTIONS:
+  • May take an additional Wizard Level                                                         +35 points
+  • May take Magic Items up to a total of                                                       100 points
+
+
+
+
+                                                                                                       11
+
+=== PAGE 12 ===
+                             CHARACTERS
+AVATAR OF SHIDRA
+Profile                                         M     WS     BS     S       T   W   I   A   Ld     Points
+Avatar of Shidra                                8      9      6     6       6   5   9   6    9      365
+
+TROOP TYPE: Monster (Character, Deva)
+
+BASE SIZE: 50x50
+
+EQUIPMENT: Hand weapon
+
+MAGIC: An Avatar of Shidra is a Level 1 Wizard who uses the Lore of Fire.
+
+SPECIAL RULES: Deva
+
+OPTIONS:
+  • May take an additional Wizard Level                                                          +35 points
+  • May take Magic Items up to a total of                                                        100 points
+
+
+
+
+12
+
+=== PAGE 13 ===
+               CHARACTER MOUNTS
+WARHORSE
+Profile                                         M     WS     BS     S     T     W      I     A   Ld    Points
+Warhorse                                        8      3      0     3     3     1      3     1    5      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+OPTIONS:
+  • May take barding                                                                                  +5 points
+
+
+
+
+THRONEBEARERS
+Profile                                         M     WS     BS     S     T     W      I     A   Ld    Points
+Thronebearers                                   4      4      3     4     -     -      4     4    8      -
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 40x40 or 50x50
+
+SPECIAL RULES: Inspiring Presence (6)
+
+NOTES:
+  • Thronebearers have a Line of Sight value of 2 and add +4 to the model's Unit Strength.
+
+
+
+BENGAL TIGER
+Profile                                         M     WS     BS     S     T     W      I     A   Ld    Points
+Bengal Tiger                                    9      5      0     4     4     3      4     3    5      -
+
+TROOP TYPE: Monstrous Beast (Feline)
+
+BASE SIZE: 50x75
+
+SPECIAL RULES: Mighty Blow (1), Forest Strider
+
+
+
+
+                                                                                                            13
+
+=== PAGE 14 ===
+             CHARACTER MOUNTS
+ROYAL ELEPHANT
+Profile                                             M     WS      BS     S      T     W       I     A     Ld     Points
+Royal Elephant                                      6      3       0     5      5     5       2     4      6       -
+Crew                                                -      3       3     3      -     -       3     1      7
+
+TROOP TYPE: Monstrous Creature (Elephantine)
+
+CREW: 1 (Human)
+
+BASE SIZE: 50x75 or 50x100
+
+EQUIPMENT: Light lance (Crew only)
+
+SPECIAL RULES: Impact Hits (D3+1), Natural Armour (5+), Karma (Crew only)
+   • Stampede: If a Royal Elephant suffers a wound from a missile attack, it must immediately take a Panic test.
+         Any time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the
+         Scatter dice. If it flees through any unit, it inflicts D3 Strength 5 hits.
+
+UPGRADES:
+  • Mahout Expert: The Royal Elephant may re-roll failed Panic tests.
+  • Spike Chain: The Royal Elephant gains the Impact Hits (D3) special rule.
+  • Spiked Tusks: The Royal Elephant gains +1 Strength to its Attacks.
+OPTIONS:
+  • May choose one of the following:
+         - Shortbows                                                                                      +1 point/Crew
+         - Longbows                                                                                       +1 point/Crew
+         - Javelins                                                                                      +2 points/Crew
+     •   May take up to two extra Crew                                                                   +5 points/Crew
+     •   May take barding                                                                                    +10 points
+     •   May take Mahout Expert                                                                              +10 points
+     •   May take Spike Chains                                                                               +15 points
+     •   May take Spiked Tusks                                                                               +15 points
+
+
+
+
+14
+
+=== PAGE 15 ===
+                                 CORE UNITS
+WARRIORS
+Profile                                           M   WS    BS   S   T   W   I   A      Ld    Points
+Warrior                                           4    3     3   3   3   1   3   1       7     3.5
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, buckler
+
+SPECIAL RULES: Karma
+
+OPTIONS:
+  • May choose one of the following:
+          - Replace bucklers with additional hand weapons                            +0.5 point/model
+          - Spears                                                                   +0.5 point/model
+          - Replace bucklers with great weapons                                      +2.5 points/model
+    •     May replace bucklers with shields                                          +0.5 point/model
+    •     May take light armour                                                      +0.5 point/model
+    •     May upgrade one Warrior to a Leader                                                +5 points
+    •     May upgrade one Warrior to a Musician                                              +5 points
+    •     May upgrade one Warrior to a Standard Bearer                                      +10 points
+          - May take a Magic Standard worth up to                                            25 points
+
+
+
+
+ARCHERS
+Profile                                           M   WS    BS   S   T   W   I   A      Ld    Points
+Archer                                            4    3     3   3   3   1   3   1       7      7
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, longbow
+
+SPECIAL RULES: Karma
+
+OPTIONS:
+  • May take bucklers                                                                +0.5 point/model
+  • May upgrade one Archer to a Leader                                                       +5 points
+  • May upgrade one Archer to a Musician                                                     +5 points
+  • May upgrade one Archer to a Standard Bearer                                            +10 points
+          -   May take a Magic Standard worth up to                                          25 points
+
+
+
+                                                                                                   15
+
+=== PAGE 16 ===
+                                 CORE UNITS
+SEPOYS
+Profile                                           M   WS   BS     S     T     W     I     A      Ld     Points
+Sepoy                                             4    3    3     3     3     1     3     1       7       8
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, handgun
+
+SPECIAL RULES: Karma
+
+OPTIONS:
+  • May upgrade one Sepoy to a Leader                                                                  +5 points
+  • May upgrade one Sepoy to a Musician                                                                +5 points
+  • May upgrade one Sepoy to a Standard Bearer                                                        +10 points
+          -   May take a Magic Standard worth up to                                                    25 points
+
+
+
+
+URUMI SWORDSMEN
+Profile                                           M   WS   BS     S     T     W     I     A      Ld     Points
+Urumi Swordsman                                   4    4    3     3     3     1     4     1       7       5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Urumi sword
+  • Urumi Sword: Hand weapon. A model using an Urimi Sword gain +2 Attacks but suffer -1 to their Strength.
+SPECIAL RULES: Karma, Skirmishers
+
+OPTIONS:
+  • May take bucklers                                                                         +0.5 point/model
+  • May upgrade one Urumi Swordsman to a Leader                                                       +5 points
+
+
+
+
+16
+
+=== PAGE 17 ===
+                                CORE UNITS
+SKIRMISHERS
+Profile                                           M        WS   BS   S   T   W   I   A      Ld    Points
+Skirmisher                                        4         3    3   3   3   1   3   1       7      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, throwing weapons
+
+SPECIAL RULES: Karma, Skirmishers
+
+OPTIONS:
+  • May replace throwing weapons one of the following:
+        - Javelins                                                                        +1 point/model
+        - Shortbows                                                                       +1 point/model
+        - Slings                                                                          +1 point/model
+    •   May choose one of the following (javelins only):
+        - Bucklers                                                                       +0.5 point/model
+        - Shields                                                                         +1 point/model
+    •   May upgrade one Skirmisher to a Leader                                                   +5 points
+    •   May upgrade one Skirmisher to a Musician                                                 +5 points
+
+
+
+
+                                                                                                       17
+
+=== PAGE 18 ===
+                                CORE UNITS
+PINDARIS
+Profile                                          M      WS   BS   S   T   W   I   A      Ld    Points
+Pindari                                          4       3    3   3   3   1   3   1       7     11
+Warhorse                                         8       3    0   3   3   1   3   1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, buckler
+
+SPECIAL RULES: Fast Cavalry, Karma
+
+OPTIONS:
+  • May choose one of the following:
+         - Replace buckler with shortbows                                             +0.5 point/model
+         - Light lances                                                                +1 point/model
+         - Javelins                                                                    +2 points/model
+     •   May replace bucklers with shields                                            +0.5 point/model
+     •   May upgrade one Pindari to a Leader                                                  +5 points
+     •   May upgrade one Pindari to a Musician                                                +5 points
+     •   May upgrade one Pindari to a Standard Bearer                                       +10 points
+         - May take a Magic Standard worth up to                                              25 points
+
+
+
+
+18
+
+=== PAGE 19 ===
+                                CORE UNITS
+SOWARS
+Profile                                          M     WS     BS     S     T     W      I     A      Ld    Points
+Sowar                                            4      3      3     3     3     1      3     1       7     12
+Camel                                            7      3      0     3     4     1      3     1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Camel (Camelid)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, buckler
+
+SPECIAL RULES: Fast Cavalry, Karma
+   • Scare Horses: Models with this special rule have the Fear special rule when fighting Equines.
+OPTIONS:
+  • May choose one of the following:
+          - Replace bucklers with shortbows                                                       +0.5 point/model
+          - Light lances                                                                           +1 point/model
+          - Javelins                                                                               +2 points/model
+    •     May replace bucklers with shields                                                       +0.5 point/model
+    •     May take light armour                                                                    +1 point/model
+    •     May upgrade one Sowar to a Leader                                                               +5 points
+    •     May upgrade one Sowar to a Musician                                                             +5 points
+    •     May upgrade one Sowar to a Standard Bearer                                                    +10 points
+          - May take a Magic Standard worth up to                                                         25 points
+
+
+
+
+                                                                                                                19
+
+=== PAGE 20 ===
+                                 CORE UNITS
+RAJPUTS
+Profile                                           M     WS      BS     S     T     W      I      A      Ld    Points
+Rajput                                            4      4       3     3     3     1      3      1       8     15
+Warhorse                                          8      3       0     3     3     1      3      1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, medium armour, buckler
+
+SPECIAL RULES: Fast Cavalry, Karma
+
+OPTIONS:
+  • May choose one of the following:
+         - Light lances                                                                                +1 point/model
+         - Replace buckler with flails                                                               +1.5 points/model
+     •   May replace bucklers with shields                                                           +0.5 point/model
+     •   May upgrade one Rajput to a Leader                                                                  +5 points
+     •   May upgrade one Rajput to a Musician                                                                +5 points
+     •   May upgrade one Rajput to a Standard Bearer                                                        +10 points
+         - May take a Magic Standard worth up to                                                             50 points
+
+
+
+
+SNAKE SWARMS
+Profile                                           M     WS      BS     S     T     W      I      A      Ld    Points
+Snake Swarm                                       4      3       0     2     2     6      1      6       3     35
+Snake Charmer                                     4      3       3     3     3     1      3      1       7      5
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Swarm (Ophidian)
+
+HANDLER: 1 Snake Charmer (Human)
+
+SPECIAL RULES: Cold-blooded, Poisoned Attacks, Mixed Unit
+   • Snake Charmer: You must include one Snake Charmer for every 3 Snake Swarms. Each Snake Charmer can
+         only control 3 Snake Swarms each. If a Snake Charmer is killed, the Snake Swarms he controlled are
+         automatically removed as casualties as soon as the unit is out of close combat.
+
+
+
+
+20
+
+=== PAGE 21 ===
+                            SPECIAL UNITS
+MAIDEN GUARD
+Profile                                            M    WS     BS   S   T   W   I    A      Ld     Points
+Maiden Guard                                       4     4      3   3   3   1   4    1       8       7
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, buckler
+
+SPECIAL RULES: Karma, Stubborn
+
+OPTIONS:
+  • May choose one of the following:
+           - Spears                                                                      +0.5 point/model
+           - Replace bucklers with polearms                                              +1.5 points/model
+    •      May replace bucklers with shields                                             +0.5 point/model
+    •      May take light armour                                                         +0.5 point/model
+    •      May upgrade one Maiden Guard to a Leader                                              +5 points
+    •      May upgrade one Maiden Guard to a Musician                                            +5 points
+    •      May upgrade one Maiden Guard to a Standard Bearer                                    +10 points
+           - May take a Magic Standard worth up to                                               50 points
+
+
+
+
+ETERNALS
+Profile                                            M    WS     BS   S   T   W   I    A      Ld     Points
+Eternals                                           4     4      3   4   3   1   3    1       8      13
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Great weapon, medium armour
+
+SPECIAL RULES: Immunity (Psychology), Karma, Magical Attacks, Magic Resistance (1)
+
+OPTIONS:
+  • May upgrade one Eternal to a Leader                                                           +5 points
+  • May upgrade one Eternal to a Musician                                                         +5 points
+  • May upgrade one Eternal to a Standard Bearer                                                 +10 points
+           -   May take a Magic Standard worth up to                                              50 points
+
+
+
+
+                                                                                                        21
+
+=== PAGE 22 ===
+                          SPECIAL UNITS
+ZAMBURAKS
+Profile                                          M     WS     BS     S     T     W      I     A      Ld     Points
+Zamburak                                         4      3      4     3     3     1      3     1       7      15
+Camel                                            7      3      0     3     4     1      3     1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Camel (Camelid)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, jingal
+
+SPECIAL RULES: Fast Cavalry, Karma
+   • Scare Horses: Models with this special rule have the Fear special rule when fighting Equines.
+OPTIONS:
+  • May upgrade one Zamburak to a Leader                                                                   +5 points
+  • May upgrade one Zamburak to a Musician                                                                 +5 points
+  • May upgrade one Zamburak to a Standard Bearer                                                         +10 points
+        -   May take a Magic Standard worth up to                                                          25 points
+
+
+
+
+22
+
+=== PAGE 23 ===
+                        SPECIAL UNITS
+ROYAL CHARIOT
+Profile                                      M     WS    BS   S   T   W   I   A    Ld    Points
+Royal Chariot                                7      -     -   5   4   4   -   -     -     70
+Charioteer                                   -      4     3   3   -   -   3   1     8
+Warhorse                                     -      3     0   3   -   -   3   1     5
+
+UNIT SIZE: 1-3
+
+TROOP TYPE: Chariot (Armour Save 6+)
+
+CREW: 2 (Human)
+
+DRAWN BY: 2 Warhorses (Equine)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Light lance, bow
+
+SPECIAL RULES: Karma
+
+OPTIONS:
+  • May replace bows with javelins                                                           free
+  • May take light armour                                                         +4 points/model
+  • May take up to three additional Crew                                          +6 points/Crew
+  • May take two additional Warhorses                                                   +6 points
+  • May upgrade one Royal Chariot to a standard bearer                                 +10 points
+
+
+
+
+                                                                                              23
+
+=== PAGE 24 ===
+                          SPECIAL UNITS
+BENGAL RIDERS
+Profile                                          M     WS    BS   S   T   W     I    A    Ld    Points
+Bengal Rider                                     4      3     3   3   3   1     4    1     7     36
+Bengal Tiger                                     9      5     0   4   4   3     4    3     -
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Monstrous Cavalry (Human)
+
+MOUNT: Bengal Tiger (Feline)
+
+BASE SIZE: 50x75
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Forest Strider, Independent, Karma, Mighty Blow (1) (Bengal Tiger only)
+
+OPTIONS:
+  • May choose one of the following:
+         - Additional hand weapons                                                       +1 point/model
+         - Light lances                                                                  +1 point/model
+         - Great weapons                                                                 +3 points/model
+     •   May upgrade one Bengal Rider to a Leader                                              +5 points
+     •   May upgrade one Bengal Rider to a Musician                                            +5 points
+     •   May upgrade one Bengal Rider to a Standard Bearer                                    +10 points
+         - May take a Magic Standard worth up to                                               25 points
+
+
+
+
+24
+
+=== PAGE 25 ===
+                           SPECIAL UNITS
+WAR ELEPHANT
+Profile                                             M     WS     BS      S      T     W       I     A      Ld    Points
+War Elephant                                        6      3      0      5      5     4       2     4       6     85
+Crew                                                -      3      3      3      -     -       3     1       7
+
+UNIT SIZE: 1-3
+
+TROOP TYPE: Monstrous Creature (Elephantine)
+
+CREW: 3 (Human)
+
+BASE SIZE: 50x75 or 50x100
+
+EQUIPMENT: Light lance (Crew only)
+  • Giant Bow: Instead of firing another missile weapon in the Shooting phase, one of the crew may fire the giant
+        bow. Giant bows are bolt throwers with the following profile:
+
+           Range:       Strength:       Special Rules:
+           28/42"           5           Cumbersome, Multiple Wounds (D3)
+
+SPECIAL RULES: Karma, Natural Armour (5+)
+   • Stampede: If a War Elephant suffers a wound from a missile attack, it must immediately take a Panic test. Any
+        time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the Scatter
+        dice. If it flees through any unit, it inflicts D3 Strength 5 hits.
+
+UPGRADES:
+  • Mahout Expert: The War Elephant may re-roll failed Stampede tests.
+  • Spike Chain: The War Elephant gains the Impact Hits (D3) special rule.
+  • Spiked Tusks: The War Elephant gains +1 Strength to its Attacks.
+OPTIONS:
+  • May choose one of the following:
+        - Shortbows                                                                                       +1 point/Crew
+        - Longbows                                                                                        +1 point/Crew
+        - Javelins                                                                                       +2 points/Crew
+    •   May take one additional Crew                                                                     +5 points/model
+    •   May choose one of the following:
+        - Jingal                                                                                         +5 points/model
+        - Giant bow                                                                                     +20 points/model
+    •   May take light armour                                                                           +10 points/model
+    •   May take barding                                                                                 +5 points/model
+    •   May take Mahout Expert                                                                          +10 points/model
+    •   May take Spike Chains                                                                           +15 points/model
+    •   May take Spiked Tusks                                                                           +15 points/model
+
+
+
+
+                                                                                                                      25
+
+=== PAGE 26 ===
+                           SPECIAL UNITS
+RAKSHASHAS
+Profile                                          M   WS   BS    S    T     W     I     A    Ld    Points
+Rakshasa                                         6    4    3    4    4     1     4     1     7     11
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Beastman)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Ambushers, Forest Striders, Hatred, Independent, Skirmishers
+
+OPTIONS:
+  • May replace hand weapons with great weapons                                            +2 points/model
+  • May upgrade one Rakshasa to a Leader                                                         +5 points
+  • May upgrade one Rakshasa to a Musician                                                       +5 points
+
+
+
+
+VANARAS
+Profile                                          M   WS   BS    S    T     W     I     A    Ld    Points
+Vanara                                           5    3    3    3    3     1     4     1     6      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Beastman)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Dodge (6+), Forest Strider, Independent, Obstacle Strider, Scouts, Skirmishers
+
+OPTIONS:
+  • May choose one of the following:
+          - Additional hand weapons                                                        +1 point/model
+          - Blowpipes                                                                      +3 points/model
+     •    May upgrade one Vanara to a Leader                                                     +5 points
+     •    May upgrade one Vanara to a Musician                                                   +5 points
+
+
+
+
+26
+
+=== PAGE 27 ===
+                      SPECIAL UNITS
+GARUDAS
+Profile                                  M   WS   BS   S   T   W   I   A    Ld    Points
+Garuda                                   4    3    3   3   3   1   4   2     7     11
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Beastman)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Fly (10), Independent
+
+OPTIONS:
+  • May take shortbows                                                     +2 points/model
+  • May upgrade one Garuda to a Leader                                           +5 points
+
+
+
+
+                                                                                       27
+
+=== PAGE 28 ===
+                           SPECIAL UNITS
+GANESHAS
+Profile                                          M       WS   BS   S   T   W   I   A     Ld    Points
+Ganesha                                          6        4    0   4   5   3   2   3      8     36
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Beastman)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Impact Hits (1), Independent, Natural Armour (5+)
+
+OPTIONS:
+  • May choose one of the following:
+          - Additional hand weapons                                                     +3 point/model
+          - Shields                                                                     +3 points/model
+          - Great weapons                                                               +9 points/model
+     •    May upgrade one Ganesha to a Leader                                                 +5 points
+     •    May upgrade one Ganesha to a Musician                                               +5 points
+     •    May upgrade one Ganesha to a Standard Bearer                                       +10 points
+          - May take a Magic Standard worth up to                                             50 points
+
+
+
+
+NAGAS
+Profile                                          M       WS   BS   S   T   W   I   A     Ld    Points
+Naga                                             7        4    4   4   4   3   5   4      8     40
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Beast (Beastman)
+
+BASE SIZE: 50x50 or 50x75
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Aquatic, Independent, Poisoned Attacks, Natural Armour (6+)
+
+OPTIONS:
+  • May take great bows                                                                +10 points/model
+  • May upgrade one Naga to a Leader                                                          +5 points
+
+
+
+
+28
+
+=== PAGE 29 ===
+                             SPECIAL UNITS
+KALARATRIS
+Profile                                             M   WS   BS   S   T   W   I   A   Ld     Points
+Kalaratri                                           4    4    3   3   3   1   4   3    7      12
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Deva)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Deva
+
+OPTIONS:
+  • May upgrade one Kalaratri to a Leader                                                   +5 points
+  • May upgrade one Kalaratri to a Musician                                                 +5 points
+  • May upgrade one Kalaratri to a Standard Bearer                                         +10 points
+            -   May take a Magic Standard worth up to                                       50 points
+
+
+
+
+MARUTS
+Profile                                             M   WS   BS   S   T   W   I   A   Ld     Points
+Marut                                               4    4    0   4   4   1   1   1    7      14
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Deva)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon, medium armour, shield
+
+SPECIAL RULES: Deva, Lightning Attacks
+
+OPTIONS:
+  • May upgrade one Marut to a Leader                                                       +5 points
+  • May upgrade one Marut to a Musician                                                     +5 points
+  • May upgrade one Marut to a Standard Bearer                                             +10 points
+            -   May take a Magic Standard worth up to                                       50 points
+
+
+
+
+                                                                                                  29
+
+=== PAGE 30 ===
+                              RARE UNITS
+GREAT CANNON
+Profile                                      M    WS     BS   S   T   W   I   A   Ld    Points
+Great Cannon                                 -     -      -   -   7   -   -   -    -     100
+Crew                                         4     3      3   3   3   1   3   1    7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x75 (Great Cannon), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, great cannon
+
+OPTIONS:
+  • May take an additional Crew                                                        +5 points
+
+
+
+
+WAR ROCKET
+Profile                                      M    WS     BS   S   T   W   I   A   Ld    Points
+War Rocket                                   -     -      -   -   7   -   -   -    -     85
+Crew                                         4     3      3   3   3   1   3   1    7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x75 (War Rocket), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, rocket launcher
+
+OPTIONS:
+  • May take an additional Crew                                                        +5 points
+
+
+
+
+30
+
+=== PAGE 31 ===
+                                  RARE UNITS
+TEMPLE CHARIOT
+Profile                                             M     WS      BS      S      T     W       I     A      Ld     Points
+Temple Chariot                                      4      -       -      6      6     10      -     -       -      200
+
+TROOP TYPE: Shrine (Armour Save 5+)
+
+BASE SIZE: 50x100 or 60x100
+
+SPECIAL RULES:
+   • Totem of the Devas: A Temple Chariot has a Magical Ward (5+). For each friendly Temple Chariot on the
+        battlefield at the start of your magic phase, add 1 dice to your power pool. In addition, any unit joined by a
+        Temple Chariot gains the Unbreakable special rule.
+    •   Unstoppable Force: A Temple Chariot inflicts D6 Impact Hits at the start of each round of close combat.
+
+NOTES:
+  • A Temple Chariot has a Line of Sight value of 5.
+
+
+
+VIMANA CHARIOT
+Profile                                             M     WS      BS      S      T     W       I     A      Ld     Points
+Vimana Chariot                                      -      -       -      5      5     4       -     -       -      100
+Charioteer                                          -      4       3      3      -     -       3     1       8
+
+TROOP TYPE: Chariot (Armour Save 5+)
+
+CREW: 3 (Human)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Light lance, bow, light armour
+  • Giant Bow: Instead of firing another missile weapon in the Shooting phase, one of the crew may fire the giant
+        bow. Giant bows are bolt throwers with the following profile:
+
+           Range:       Strength:       Special Rules:
+           28/42"           5           Cumbersome, Multiple Wounds (D3)
+
+SPECIAL RULES: Fly (7), Karma
+
+OPTIONS:
+  • May take a giant bow                                                                                         +20 points
+
+
+
+
+                                                                                                                         31
+
+=== PAGE 32 ===
+                                  RARE UNITS
+YAKSHAS
+Profile                                           M   WS   BS   S   T   W   I   A   Ld     Points
+Yaksha                                            6    4    2   5   4   3   2   3    7      50
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Deva)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Great weapon, light armour
+
+SPECIAL RULES: Deva
+
+OPTIONS:
+  • May upgrade one Yaksha to a Leader                                                    +5 points
+  • May upgrade one Yaksha to a Musician                                                  +5 points
+  • May upgrade one Yaksha to a Standard Bearer                                          +10 points
+          -   May take a Magic Standard worth up to                                       50 points
+
+
+
+
+32
+
+=== PAGE 33 ===
+                              RARE UNITS
+MAKARA
+Profile                                       M     WS     BS      S     T     W      I   A   Ld     Points
+Makara                                        6      4      0      6     5     5      3   5    7      175
+
+TROOP TYPE: Monster (Chimeric)
+
+BASE SIZE: 50x100 or 60x100
+
+SPECIAL RULES: Aquatic, Multiple Wounds (D3), Natural Armour (4+)
+
+
+
+YALI
+Profile                                       M     WS     BS      S     T     W      I   A   Ld     Points
+Yali                                          6      4      0      5     5     5      4   4    7      175
+
+TROOP TYPE: Monster (Chimeric)
+
+BASE SIZE: 50x100 or 60x100
+
+SPECIAL RULES: Immunity (Psychology), Mighty Blow (1), Natural Armour (5+), Stubborn
+
+OPTIONS:
+  • May have the Fly (7) special rule                                                              +20 points
+
+
+
+
+SHESHA
+Profile                                       M     WS     BS      S     T     W      I   A   Ld     Points
+Shesha                                        6      4      3      5     5     5      4   7    7      210
+
+TROOP TYPE: Monster (Ophidian)
+
+BASE SIZE: 50x100, 60x100, 100x100
+
+SPECIAL RULES: Cold-Blooded, Natural Armour (4+), Poisoned Attacks
+   • Spit Poison: Spit Poison has the following profile:
+          Range:     Strength:     Special Rules:
+           6/12"         3         Multiple Shots (5), Poisoned Attacks, Rapid Fire
+
+
+
+
+                                                                                                          33
+
+=== PAGE 34 ===
+            SPECIAL CHARACTERS
+DARAHMA
+God-Hero of Ind
+Profile                                             M     WS     BS      S     T     W       I     A     Ld     Points
+Darahma                                             4      6      6      5     5     3       6     4      9      300
+
+TROOP TYPE: Infantry (Special Character, Deva)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • Kodandam: Magic Weapon. Kodandam has the following profile:
+            Range:      Strength:       Special Rules:
+            24/36"          5           Flaming Attacks, Multiple Shots (4)
+
+         Roll a D6 for each initial unsaved Wound caused. On a 5+, the target takes another D6 Strength 4 hits.
+     •   The Brahmastra Arrow: Enchanted Item. One use only. This item can be used instead of firing normally in
+         the Shooting phase. When used, this arrow automatically Hits. Place the large template with the hole centred
+         on the target model. Any model under the template takes a Strength 6 Hit with the Magical Attacks and
+         Multiple Wounds (D3) special rules.
+
+SPECIAL RULES: Deva
+
+OPTIONS:
+  • May be mounted on a Royal Chariot (replacing one of the crew)                                             +70 points
+
+
+
+
+34
+
+=== PAGE 35 ===
+              SPECIAL CHARACTERS
+KARISHNA
+The Current Avatara
+Profile                                                M      WS     BS      S      T     W       I     A      Ld     Points
+Karishna                                               4       7      6      5      5     3       7     4       9      290
+
+TROOP TYPE: Infantry (Special Character, Deva)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC: Karishna is a Level 2 Wizard who uses spells from the Lore of Light.
+
+EQUIPMENT: Hand weapon, light armour
+
+MAGIC ITEMS:
+  • Sudarshana Chakram: Sudarshana Chakram has the following profile:
+              Range:       Strength:       Special Rules:
+              12/18"           3           Armour Piercing (1), Quick Shot
+
+           If the attack hits, place the 3" template over the target model. Roll a D6 and the Scatter dice to determine in
+           which direction Sudarshana Chakram moves. Any model the template passes over suffers a hit.
+
+SPECIAL RULES: Deva
+
+OPTIONS:
+  • May be mounted on a Royal Chariot (replacing one of the crew)                                                   +70 points
+
+
+
+
+URJANA
+Master of the Bow
+Profile                                                M      WS     BS      S      T     W       I     A      Ld     Points
+Urjana                                                 4       5      6      4      4     2       6     3       8      160
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Gandvia: Magic Weapon. Gandvia has the following profile:
+             Range:     Strength:      Special Rules:
+             24/36"         4          Flaming Attacks, Killing Blow
+    •      Kaustubha: Talisman. Close combat attacks targeting the wearer require natural 6's To Hit.
+
+SPECIAL RULES: Karma, Sniper
+
+OPTIONS:
+  • May be mounted on a Royal Chariot (replacing one of the crew)                                                   +70 points
+
+
+
+                                                                                                                             35
+
+=== PAGE 36 ===
+            SPECIAL CHARACTERS
+PARASHURUMA
+The Holy Slayer
+Profile                                           M     WS     BS     S     T     W      I      A   Ld   Points
+Parashuruma                                       4      6      5     4     4     2      5      3    8    190
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Parashu of Shidra: Magic Weapon. This weapon gives the wielder +2 Strength. In addition, they gain the
+         Killing Blow special rule, which takes effect on a 5+ rather than a 6+.
+     •   Pinaka: Longbow. Shots fired from this bow automatically hit and ignore Dodge saves.
+
+SPECIAL RULES: Hatred, Immunity (Psychology), Karma, Regeneration (4+)
+   • Head-taker: Each time a model is slain by a Killing Blow, Parashuruma gains an additional +1 Combat
+         Resolution bonus.
+
+
+
+
+MHOGLI
+The Beastmaster
+Profile                                           M     WS     BS     S     T     W      I      A   Ld   Points
+Mhogli                                            5      5      5     4     4     2      5      3    8    220
+Sher Khana (Bengal Tiger)                         8      5      0     5     5     4      5      4    7
+
+TROOP TYPE: Monstrous Cavalry (Special Character, Human)
+
+MOUNT: Sher Khana (Feline)
+
+BASE SIZE: 50x75
+
+MAGIC ITEMS:
+  • Beast's Bane: Magic Weapon. Light lance. All attacks made by this weapon have the Armour Piercing (1) and
+         Multiple Wounds (D6) special rules.
+     •   Helmet of the Dark Beast: Magic Armour. This helmet gives the wearer a 6+ armour save. Enemies must re-
+         roll successful Terror tests caused by the wearer.
+
+SPECIAL RULES: Beastmaster (see Beastmasters), Karma, Independent, Terror
+
+
+
+
+36
+
+=== PAGE 37 ===
+                      CREDITS
+                        Written & Edited by:
+                              Mathias Eliasson
+
+            Based on Warhammer Fantasy by Games-Workshop
+
+                        Additional Material:
+                               Antti Sinivuori
+
+Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+                                                                                 37

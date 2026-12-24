@@ -1,0 +1,4140 @@
+{
+  "army": "araby",
+  "title": "araby",
+  "source": "sources/text/araby.txt",
+  "armyRules": [
+    {
+      "name": "TACTICAL WITHDRAWAL",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Units with this special rule use the Swiftstride special rule when choosing Flee as a charge reaction."
+    },
+    {
+      "name": "ZEALOTRY",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Units with this rule count as having one rank more than they actually have when determining if they are Steadfast. In addition, they have the Cold-blooded special rule for any Break tests taken in the first round of combat."
+    }
+  ],
+  "spells": [],
+  "magicItems": [
+    {
+      "name": "MARTYR'S SHARD",
+      "points": 50,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "If the wielder of this weapon causes an unsaved wound on an enemy model, they may choose to lose D3 of their own Wounds to instantly kill the opponent. No kind of saves may be taken by either side."
+    },
+    {
+      "name": "BEDAYAH",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder of this weapon gains +3 Weapon Skill and the Always Strikes First special rule."
+    },
+    {
+      "name": "DHAMI, THE BLACK SWORD OF ANTAR",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder gains +1 To Wound and the Lightning Attacks special rule."
+    },
+    {
+      "name": "SUNSPEAR",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Light lance/spear. The wielder of this weapon gains +1 To Hit and may re-roll failed rolls To Wound."
+    },
+    {
+      "name": "BLADE OF HOLY WRATH",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder gains a Strength bonus equal to the Wound characteristics of any enemy model he Hits in close combat."
+    },
+    {
+      "name": "FIRE EATER",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder of this item gains a Breath Weapon with Strength 4 and the Flaming Attack special rule. In addition, they gain the Immunity (Flaming Attacks) special rule."
+    },
+    {
+      "name": "BOW OF SEEKING",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Shortbow. Shots fired with this weapon are resolved at Strength 4 and have the Sniper special rule."
+    },
+    {
+      "name": "EBONY BOW",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Shortbow. Shots fired with this weapon are resolved at Strength 5 and have the Multiple Wounds (D3) special rule."
+    },
+    {
+      "name": "EFREET'S BLADE",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "One use only. The power of this weapon can be activated at the start of any round of Close Combat. For the remainder of the round, the model gains +3 Strength and Attacks as well as the Flaming Attacks and Multiple Wounds (D3) special rules."
+    },
+    {
+      "name": "HORN OF THE AL-MIRAJ",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Light lance/spear. The wielder of this weapon gains the Killing Blow and Terror special rules against War Beasts, Monstrous Beasts, Cavalry, Monstrous Cavalry and Chariots.\nand powerful magical artefacts used by the Arabyans. e Warhammer rulebook."
+    },
+    {
+      "name": "THE DAGGER OF THE GRAND MASTER",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Hashishin only. Additional hand weapon. Nominate\none enemy character at the start of the battle. The wielder of the Dagger will wound that model on a 2+. In addition, that model must re-roll successful armour saves against Wounds caused by this weapon."
+    },
+    {
+      "name": "THE THIRSTING BLADE",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder gains the Frenzy special rule. For every 6 rolled To Hit, they gain +1 Attack. These additional Attacks can also generate additional Attacks. However, every time the wielder rolls a 1 To Hit, they must resolve a Hit against themselves instead."
+    },
+    {
+      "name": "SHIELD OF FAITH",
+      "points": 45,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Shield. The bearer gains a Magical Ward (5+). If the bearer is wounded by an enemy with a magical weapon but passes their Magical Ward save, the enemy's weapon is destroyed."
+    },
+    {
+      "name": "SCALES OF AL-TINNIN",
+      "points": 40,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Medium armour. The wearer gains the Natural Armour (6+) and Terror special rules."
+    },
+    {
+      "name": "ARMOUR OF DEFLECTION",
+      "points": 25,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Medium armour. For every successful armour save the wearer of this item makes in close combat, the attacking model suffers back a Hit using the same Strength and special rules as they used to attack."
+    },
+    {
+      "name": "HELM OF THE SUN'S WRATH",
+      "points": 25,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "This item adds a 6+ armour save. This item gives the wearer the Immunity (Flaming Attacks) and Hatred special rules."
+    },
+    {
+      "name": "BRACERS OF THE SNAKE",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "This item adds a 6+ armour save. One enemy model in base contact, chosen by the bearer, suffer -1 penalty to their Attack characteristic."
+    },
+    {
+      "name": "SCORPION ARMOUR",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Light armour. The wearer has the Natural Armour (5+) and Poisoned Attacks special rules."
+    },
+    {
+      "name": "RING OF DIVINE HEALING",
+      "points": 40,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "At the start of each player’s turn, the ring will restore one lost Wound suffered earlier in the game, up to the model's starting value."
+    },
+    {
+      "name": "ORB OF ILLUSION",
+      "points": 40,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "Hashishin only. Roll a D6 for every Hit the bearer suffers in close combat. On a 1-3, the Hit is ignored."
+    },
+    {
+      "name": "TALISMANIC TUNIC OF THE ONE",
+      "points": 40,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "This item gives the wearer a Magical Ward (5+). In addition, the wearer may re-roll armour save rolls of 1."
+    },
+    {
+      "name": "HABOOB CLOAK",
+      "points": 35,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "All close combat attacks against the wearer suffer -1 To Hit. In addition, the wearer and any unit they join always counts as being in soft cover."
+    },
+    {
+      "name": "HAND OF FATIMA",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "This item gives the bearer the Magic Resistance (1) special rule. In addition, they may re-roll one roll To Hit, To Wound or when taking armour or invulnerable saves per turn."
+    },
+    {
+      "name": "NAZAR AMULET",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "One use only. The first time the wielder or their unit is targeted by an enemy spell that is successfully cast, it is automatically dispelled."
+    },
+    {
+      "name": "THE SUN OF KNOWLEDGE",
+      "points": 50,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The bearer of this item gain a +D3 casting bonus to each of their spell casting attempts and the Loremaster special rule. However, if they roll a Miscast, they must add their casting bonus from this item to the result on the Miscast table."
+    },
+    {
+      "name": "BOOK OF HIDDEN THINGS",
+      "points": 40,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The bearer of this item may re-roll any failed Dispel attempts."
+    },
+    {
+      "name": "THE AIM OF THE SAGE",
+      "points": 35,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The bearer of this item may roll an additional free dice when casting spells from the Lore of the Heavens, and discard one dice of their choice."
+    },
+    {
+      "name": "ENCHANTED PUZZLEBOX",
+      "points": 25,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The Puzzlebox has an effect based on the Winds of Magic roll. If the total rolled for the Winds of Magic is an odd number, add 1 dice to your power pool. If it is an even number, the bearer gains a +1 casting bonus this Magic phase."
+    },
+    {
+      "name": "ABODE OF DJINN",
+      "points": 20,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The bearer of this item may re-roll one Power Dice each spellcasting attempt. However, they also suffer a -1 casting penalty."
+    },
+    {
+      "name": "TOME OF OMENS",
+      "points": 20,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The wielder of this item may re-roll 1's when channelling power and dispel dice."
+    },
+    {
+      "name": "BOOK OF IDOLS",
+      "points": 15,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The bearer may reroll failed attempts of Genie Binding, and may summon them up to 12\" away instead of 6\"."
+    },
+    {
+      "name": "ARCANE WINDGLASS",
+      "points": 10,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Charm. One use only. The bearer can use the Windglass immediately after your opponent has rolled the dice for the Winds of Magic. If they do so, your opponent must re-roll the result."
+    },
+    {
+      "name": "SCROLLS OF RUQYAH",
+      "points": 35,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Bound Spell. This item contains the spell Healing Energy from the Lore of Light."
+    },
+    {
+      "name": "CROWN OF SULTAN SHADDAD",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Army General only. The wearer of this item gains the Inspiring Presence (6) special rule."
+    },
+    {
+      "name": "THE GOLDEN CARAFE",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Enemy armours lose all magical bonuses against any close combat attacks made by the bearer; they count as mundane armours of their type. In addition, any successful enemy Magical Ward saves must be re-rolled."
+    },
+    {
+      "name": "LAMP OF ALA UD-DIN",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. At the start of any of his turns, the bearer of this item may choose to summon a Genie of any type. The Genie must be placed within 6\" of the bearer, at least 1\" away from any units or impassable terrain. This Genie lasts until the start of the bearer's next turn."
+    },
+    {
+      "name": "CHALICE OF PAIN",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "If the bearer of this item rolls a 5 or 6 To Hit with either close combat or missile weapons that Attack automatically Wounds."
+    },
+    {
+      "name": "CLOAK OF SHADOWS",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Hashishin only. Enemy missile attacks suffer -2 To Hit against the wearer of this item."
+    },
+    {
+      "name": "ECHO OF THE HATIF",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "At the beginning of each of your turns, choose one friendly unit with the Zealotry special rule within 24\" of the bearer. Until the start of your next turn, the chosen unit has the same Leadership characteristic as the bearer of this item."
+    },
+    {
+      "name": "HORN OF SHADHAVAR",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. This item can be used at the start of any of your turns. Until the start of your next turn, all friendly units within 12\" gain +1 Leadership."
+    },
+    {
+      "name": "RING OF ALI AL-MAWLA",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The wearer and any unit they have joined gain the Immunity (Fear, Panic) special rule."
+    },
+    {
+      "name": "ROPE OF KADIZAR",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Model on foot only. The bearer may use this item at the start of their Remaining Moves sub-phase instead of moving normally, as long as they are not in base contact with an enemy model or have moved previously this turn. The model can move to any location on the battlefield, but must be placed at least 1\" away from enemy units and impassable terrain."
+    },
+    {
+      "name": "STANDARD OF AL-HAIKK",
+      "points": 75,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard gains the Fear special rule. In addition, all friendly units within 12\" gains +1 to their Combat Resolution bonus."
+    },
+    {
+      "name": "BANNER OF THE DESERT",
+      "points": 50,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "Enemies firing at the unit must re-roll successful To Hit rolls with their missile weapons. In addition, enemy units in base contact with the unit carrying this standard suffer -1 to their Weapon Skill."
+    },
+    {
+      "name": "BANNER OF THE JEWELLED OASIS",
+      "points": 35,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard gains the Vanguard special rule. In addition, they may re-roll failed rolls To Hit in close combat on any turn that they charge."
+    },
+    {
+      "name": "BANNER OF THE DJINN",
+      "points": 35,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard counts as being Ethereal for the purposes of Movement."
+    },
+    {
+      "name": "ICON OF THE BLESSED WALI",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard gains a Magical Ward (6+) against non-Magical Attacks."
+    },
+    {
+      "name": "STANDARD OF BEL-ALIAD",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "At the start of each close combat phase, all enemy units in base contact with the unit carrying this standard suffer D6 Strength 3 Hits."
+    },
+    {
+      "name": "BANNER OF HOLY FERVOUR",
+      "points": 20,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "The unit carrying this standard gains +1 to their Movement and Initiative characteristics."
+    },
+    {
+      "name": "STANDARD OF THE STEED",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "Cavalry only. The unit carrying this standard gains +D3 to their charge and pursuit distances."
+    }
+  ],
+  "frontPreamble": [
+    "p3: This section of the book describes all the different units",
+    "p3: used in an Araby army, along with any rules necessary",
+    "p3: to use them in your games of Warhammer. Where a",
+    "p3: model has a special rule that is explained in the",
+    "p3: Warhammer rulebook, only the name of that rule is",
+    "p3: given. If a model has a special rule that is unique to it,",
+    "p3: that rule is detailed alongside its description. However,",
+    "p3: there are a number of commonly recurring ‘army",
+    "p3: special rules' that apply to several Araby units, and",
+    "p3: these are detailed here.",
+    "p4: This section contains the rules for some of the most iconic",
+    "p4: These may be used in addition to the magic items found in th"
+  ],
+  "frontUnparsed": [],
+  "units": [
+    {
+      "id": "commanders",
+      "name": "Commanders",
+      "category": "CHARACTERS",
+      "page": 7,
+      "profiles": [
+        {
+          "name": "Emir",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 90
+        },
+        {
+          "name": "Sheikh",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 50
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Spear",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Light lance",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 15,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Shortbow",
+              "points": 4,
+              "perModel": false
+            },
+            {
+              "text": "Handgun",
+              "points": 7,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 9,
+              "perModel": false
+            },
+            {
+              "text": "Heavy armour",
+              "points": 18,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a shield",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Camel",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Flying Carpet",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Arabyan Steed",
+              "points": 20,
+              "perModel": false
+            },
+            {
+              "text": "Radiant Pegasus",
+              "points": 40,
+              "perModel": false
+            },
+            {
+              "text": "War Elephant (Emir only, replacing two of the crew)",
+              "points": 120,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "One Sheikh may carry the Battle Standard",
+          "points": 25,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Sheikh may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "An Emir may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic Items they might have."
+      ],
+      "unparsed": [],
+      "raw": "COMMANDERS\nProfile                                           M    WS     BS    S     T     W      I     A     Ld     Points\nEmir                                              4     6      5    4     4     3      6     4      9      90\nSheikh                                            4     5      5    4     4     2      5     3      8      50\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May choose one of the following:\n          - Additional hand weapon                                                                       +5 points\n          - Spear                                                                                        +5 points\n          - Light lance                                                                                  +5 points\n          - Great weapon                                                                                +15 points\n    •     May choose one of the following:\n          - Shortbow                                                                                     +4 points\n          - Handgun                                                                                      +7 points\n    •     May choose one of the following:\n          - Light armour                                                                                 +3 points\n          - Medium armour                                                                                +9 points\n          - Heavy armour                                                                                +18 points\n    •     May take a shield                                                                              +5 points\n    •     May be mounted on one of the following:\n          - Camel                                                                                     +10 points\n          - Flying Carpet                                                                             +15 points\n          - Arabyan Steed                                                                             +20 points\n          - Radiant Pegasus                                                                           +40 points\n          - War Elephant (Emir only, replacing two of the crew)                                      +120 points\n    •     One Sheikh may carry the Battle Standard                                                    +25 points\n    •     A Sheikh may take Magic Items up to a total of                                               50 points\n    •     An Emir may take Magic Items up to a total of                                               100 points\n\nNOTES:\n  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic\n          Items they might have."
+    },
+    {
+      "id": "sorcerers",
+      "name": "Sorcerers",
+      "category": "CHARACTERS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Magus",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 160
+        },
+        {
+          "name": "Sahir",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 65
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Wizard Level",
+          "points": 35,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Camel",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Flying Carpet",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Arabyan Steed",
+              "points": 20,
+              "perModel": false
+            },
+            {
+              "text": "Radiant Pegasus",
+              "points": 40,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "A Sahir may be accompanied by one Genie",
+          "points": 85,
+          "perModel": false
+        },
+        {
+          "text": "A Magus may be accompanied by up to two Genies                                          +85 points/Genie",
+          "points": null,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Sahir may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Magus may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "A Sahir is a Level 1 Wizard. A Magus is a Level 3 Wizard. They use one of the following Lores of Magic: Death, Heavens, Fire, Light, Metal, Shadow",
+      "notes": [],
+      "unparsed": [],
+      "raw": "SORCERERS\nProfile                                          M    WS     BS      S     T     W      I     A     Ld     Points\nMagus                                            4     4      3      3     3     3      4     2      8      160\nSahir                                            4     3      3      3     3     2      3     1      7       65\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC: A Sahir is a Level 1 Wizard. A Magus is a Level 3 Wizard. They use one of the following Lores of Magic:\n  • Death\n  • Heavens\n  • Fire\n  • Light\n  • Metal\n  • Shadow\nSPECIAL RULES: Zealotry\n\nOPTIONS:\n  • May take an additional Wizard Level                                                                  +35 points\n  • May be mounted on one of the following:\n          - Camel                                                                                       +10 points\n          - Flying Carpet                                                                               +15 points\n          - Arabyan Steed                                                                               +20 points\n          - Radiant Pegasus                                                                             +40 points\n    •     A Sahir may be accompanied by one Genie                                                       +85 points\n    •     A Magus may be accompanied by up to two Genies                                          +85 points/Genie\n    •     A Sahir may take Magic Items up to a total of                                                  50 points\n    •     A Magus may take Magic Items up to a total of                                                 100 points"
+    },
+    {
+      "id": "cleric-of-the-one",
+      "name": "Cleric of the One",
+      "category": "CHARACTERS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Cleric",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 90
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Magic Resistance (1)"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Battle Prayers of The One",
+          "text": "A model with this special rule knows the three Battle Prayers listed below. Unless fleeing, they may attempt to use one at the start of each of your turns by taking a Leadership test on their own unmodified Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit can only be under the effect of one Battle Prayer at a time.\n- Invocation of the Blade: The unit gains the Hatred special rule until the start of your next turn.\n- Resolve of the Devout: The unit gains the Stubborn special rule until the start of your next turn.\n- Shield of the Crescent Moon: The unit gains a Magical Ward (6+) until the start of your next turn."
+        },
+        {
+          "name": "Holy Fury",
+          "text": "The model and any unit they are currently in have the Frenzy special rule."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light armour",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Camel",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Arabyan Steed",
+              "points": 20,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CLERIC OF THE ONE\nProfile                                               M     WS      BS     S      T     W       I     A      Ld     Points\nCleric                                                4      4       3     4      4     2       4     2       8      90\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nOPTIONS:\n  • May take light armour                                                                                          +3 points\n  • May be mounted on one of the following:\n          - Camel                                                                                                 +15 points\n          - Arabyan Steed                                                                                         +20 points\n    •     May take Magic Items up to a total of                                                                    50 points\n\nSPECIAL RULES: Magical Attacks, Magic Resistance (1), Zealotry\n   • Battle Prayers of The One: A model with this special rule knows the three Battle Prayers listed below. Unless\n          fleeing, they may attempt to use one at the start of each of your turns by taking a Leadership test on their own\n          unmodified Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit can only\n          be under the effect of one Battle Prayer at a time.\n          - Invocation of the Blade: The unit gains the Hatred special rule until the start of your next turn.\n          - Resolve of the Devout: The unit gains the Stubborn special rule until the start of your next turn.\n          - Shield of the Crescent Moon: The unit gains a Magical Ward (6+) until the start of your next turn.\n    •     Holy Fury: The model and any unit they are currently in have the Frenzy special rule."
+    },
+    {
+      "id": "hashishin",
+      "name": "Hashishin",
+      "category": "CHARACTERS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Hashishin",
+          "M": 5,
+          "WS": 6,
+          "BS": 6,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 7,
+          "A": 3,
+          "Ld": 9,
+          "points": 95
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Dodge (5+)"
+        },
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional hand weapon",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May have the Killing Blow special rule",
+          "points": 15,
+          "perModel": false
+        },
+        {
+          "text": "May have the Poisoned Attacks special rule",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "HASHISHIN\nProfile                                               M     WS      BS     S      T     W       I     A      Ld     Points\nHashishin                                             5      6       6     4      4     2       7     3       9      95\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Dodge (5+), Hidden, Immunity (Psychology), Scouts, Zealotry\n\nOPTIONS:\n  • May take an additional hand weapon                                                                             +5 points\n  • May have the Killing Blow special rule                                                                        +15 points\n  • May have the Poisoned Attacks special rule                                                                    +10 points\n  • May take Magic Items up to a total of                                                                          50 points"
+    },
+    {
+      "id": "arabyan-steed",
+      "name": "Arabyan Steed",
+      "category": "CHARACTER MOUNTS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Arabyan Steed",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Equine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take barding",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ARABYAN STEED\nProfile                                          M     WS     BS     S     T     W      I     A      Ld    Points\nArabyan Steed                                    9      3      0     3     3     1      3     1       5      -\n\nTROOP TYPE: War Beast (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nOPTIONS:\n  • May take barding                                                                                      +5 points"
+    },
+    {
+      "id": "camel",
+      "name": "Camel",
+      "category": "CHARACTER MOUNTS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Camel",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 4,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Camelid"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Scare Horses",
+          "text": "Models with this special rule have the Fear special rule when fighting Equines."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CAMEL\nProfile                                          M     WS     BS     S     T     W      I     A      Ld    Points\nCamel                                            7      3      0     3     4     1      3     1       5      -\n\nTROOP TYPE: War Beast (Camelid)\n\nBASE SIZE: 25x50 or 30x60\n\nSPECIAL RULES:\n   • Scare Horses: Models with this special rule have the Fear special rule when fighting Equines."
+    },
+    {
+      "id": "flying-carpet",
+      "name": "Flying Carpet",
+      "category": "CHARACTER MOUNTS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Flying Carpet",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": null,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Animated Construct"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (10)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "FLYING CARPET\nProfile                                          M     WS     BS     S     T     W      I     A      Ld    Points\nFlying Carpet                                    -      -      -     -     -     -      -     -       -\n\nTROOP TYPE: Infantry (Animated Construct)\n\nBASE SIZE: 40x40\n\nSPECIAL RULES: Fly (10)"
+    },
+    {
+      "id": "radiant-pegasus",
+      "name": "Radiant Pegasus",
+      "category": "CHARACTER MOUNTS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Radiant Pegasus",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 6,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Equine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 40x60",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (9)"
+        },
+        {
+          "name": "Radiant Aura",
+          "text": "Any unit in base contact with a model with this special rule at the start of each round of close combat suffers D6 Strength 2 Hits with the Magical Attacks special rule."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "RADIANT PEGASUS\nProfile                                              M     WS     BS      S     T      W      I     A     Ld     Points\nRadiant Pegasus                                      8      3      0      4     4      2      4     2      6       -\n\nTROOP TYPE: War Beast (Equine)\n\nBASE SIZE: 40x40 or 40x60\n\nSPECIAL RULES: Fly (9)\n   • Radiant Aura: Any unit in base contact with a model with this special rule at the start of each round of close\n          combat suffers D6 Strength 2 Hits with the Magical Attacks special rule."
+    },
+    {
+      "id": "genies",
+      "name": "Genies",
+      "category": "CHARACTER MOUNTS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Dao",
+          "M": 6,
+          "WS": 5,
+          "BS": 3,
+          "S": 4,
+          "T": 5,
+          "W": 3,
+          "I": 4,
+          "A": 3,
+          "Ld": 7,
+          "points": null
+        },
+        {
+          "name": "Marid",
+          "M": 6,
+          "WS": 5,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 4,
+          "Ld": 7,
+          "points": null
+        },
+        {
+          "name": "Djinn",
+          "M": 6,
+          "WS": 5,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 3,
+          "Ld": 7,
+          "points": null
+        },
+        {
+          "name": "Efreet",
+          "M": 6,
+          "WS": 5,
+          "BS": 3,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 3,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Daemon"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Unstable"
+        },
+        {
+          "name": "Ward save (5+)"
+        },
+        {
+          "name": "Genie Binding",
+          "text": "A Genie is not deployed on the table at the start of the battle, but may instead be summoned at the start of any of your turns (as long as they are not already summoned and alive) by the Magus who controls the Genie by passing a Leadership test (using their own Leadership characteristics). Place the Genie within 6\" of the Magus, at least 1\" away from other units or impassable terrain. It may act normally in the turn it is summoned. If the Genie is slain, it can be summoned back in a later turn, but the Magus will suffer a cumulative -1 penalty to the Leadership test required every time they try to do so. However, if the Magus is slain, the Genie is immediately removed as a casualty."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Dao",
+          "text": "A Dao has the Natural Armour (4+) special rule."
+        },
+        {
+          "name": "Djinn",
+          "text": "A Djinn has the Fly (10) special rule."
+        },
+        {
+          "name": "Efreet",
+          "text": "An Efreet has the Hatred, Flaming Attacks, and Immunity (Flaming Attacks) special rules."
+        },
+        {
+          "name": "Marid",
+          "text": "A Marid has the Magic Resistance (2) special rule."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A Genie must be given one of the upgrades above at no additional cost."
+      ],
+      "unparsed": [],
+      "raw": "GENIES\nProfile                                              M     WS     BS      S     T      W      I     A     Ld     Points\nDao                                                  6      5      3      4     5      3      4     3      7       -\nMarid                                                6      5      3      4     4      3      5     4      7       -\nDjinn                                                6      5      3      4     4      3      6     3      7       -\nEfreet                                               6      5      3      5     4      3      5     3      7       -\n\nTROOP TYPE: Monstrous Infantry (Daemon)\n\nBASE SIZE: 40x40 or 50x50\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Magical Attacks, Unstable, Ward save (5+)\n   • Genie Binding: A Genie is not deployed on the table at the start of the battle, but may instead be summoned at\n          the start of any of your turns (as long as they are not already summoned and alive) by the Magus who controls\n          the Genie by passing a Leadership test (using their own Leadership characteristics). Place the Genie within 6\"\n          of the Magus, at least 1\" away from other units or impassable terrain. It may act normally in the turn it is\n          summoned. If the Genie is slain, it can be summoned back in a later turn, but the Magus will suffer a\n          cumulative -1 penalty to the Leadership test required every time they try to do so. However, if the Magus is\n          slain, the Genie is immediately removed as a casualty.\n\nUPGRADES:\n  • Dao: A Dao has the Natural Armour (4+) special rule.\n  • Djinn: A Djinn has the Fly (10) special rule.\n  • Efreet: An Efreet has the Hatred, Flaming Attacks, and Immunity (Flaming Attacks) special rules.\n  • Marid: A Marid has the Magic Resistance (2) special rule.\nNOTES:\n  • A Genie must be given one of the upgrades above at no additional cost."
+    },
+    {
+      "id": "warriors",
+      "name": "Warriors",
+      "category": "CORE UNITS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Warrior",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 4
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take spears",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Warrior to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Warrior to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Warrior to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Warrior to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WARRIORS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nWarrior                                           4    3    3   3   3   1   3   1       7      4\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May take spears                                                                 +0.5 point/model\n  • May take light armour                                                           +0.5 point/model\n  • May upgrade one Warrior to a Leader                                                     +5 points\n  • May upgrade one Warrior to a Musician                                                   +5 points\n  • May upgrade one Warrior to a Standard Bearer                                          +10 points\n          -   May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "bowmen",
+      "name": "Bowmen",
+      "category": "CORE UNITS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Bowman",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace shortbows with crossbows",
+          "points": 3,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take bucklers",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Bowman to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bowman to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bowman to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Bowman to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "BOWMEN\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nBowman                                            4    3    3   3   3   1   3   1       7      5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May replace shortbows with crossbows                                             +3 points/model\n  • May take light armour                                                           +0.5 point/model\n  • May take bucklers                                                               +0.5 point/model\n  • May upgrade one Bowman to a Leader                                                      +5 points\n  • May upgrade one Bowman to a Musician                                                    +5 points\n  • May upgrade one Bowman to a Standard Bearer                                           +10 points\n          -   May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "tribal-skirmishers",
+      "name": "Tribal Skirmishers",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Tribal Skirmisher",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 6,
+          "points": 6
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "javelins"
+      ],
+      "specialRules": [
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace javelins with slings",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Tribal Skirmisher to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Tribal Skirmisher to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Tribal Skirmisher to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "TRIBAL SKIRMISHERS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nTribal Skirmisher                                 4    3    3   3   3   1   3   1       6      6\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, javelins\n\nSPECIAL RULES: Skirmishers, Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May replace javelins with slings                                                 +1 point/model\n  • May take shields                                                                 +1 point/model\n  • May upgrade one Tribal Skirmisher to a Leader                                          +5 points\n  • May upgrade one Tribal Skirmisher to a Musician                                        +5 points\n  • May upgrade one Tribal Skirmisher to a Standard Bearer                               +10 points"
+    },
+    {
+      "id": "corsairs",
+      "name": "Corsairs",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Corsair",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be upgraded to Ambushers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May replace bucklers with additional hand weapons",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take throwing weapons",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Corsair to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Corsair to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Corsair to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Corsair to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CORSAIRS\nProfile                                           M   WS   BS   S   T   W   I   A      Ld    Points\nCorsair                                           4    4    3   3   3   1   4   1       7      5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, buckler\n\nSPECIAL RULES: Skirmishers, Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May be upgraded to Ambushers                                                     +1 point/model\n  • May replace bucklers with additional hand weapons                               +0.5 point/model\n  • May take throwing weapons                                                        +1 point/model\n  • May upgrade one Corsair to a Leader                                                     +5 points\n  • May upgrade one Corsair to a Musician                                                   +5 points\n  • May upgrade one Corsair to a Standard Bearer                                          +10 points\n          -   May take a Magic Standard worth up to                                         25 points"
+    },
+    {
+      "id": "slave-levies",
+      "name": "Slave Levies",
+      "category": "CORE UNITS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Slave",
+          "M": 4,
+          "WS": 2,
+          "BS": 2,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 3,
+          "points": 2
+        },
+        {
+          "name": "Slavemaster",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 20
+        }
+      ],
+      "unitSize": {
+        "min": 20,
+        "max": 60
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": "Slavemaster (Human)",
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Mixed Unit"
+        },
+        {
+          "name": "Slavemaster",
+          "text": "Each unit of Slaves must take a leadership test at the start of each of their turns. If failed, the unit will suffer D6 Strength 3 Hits for each Slavemaster."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take spears",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You must include one Slavemaster for every 20 Slaves in the unit."
+      ],
+      "unparsed": [],
+      "raw": "SLAVE LEVIES\nProfile                                             M      WS     BS      S     T      W      I      A     Ld    Points\nSlave                                               4       2      2      3     3      1      3      1      3      2\nSlavemaster                                         4       3      3      3     3      1      3      1      7     20\n\nUNIT SIZE: 20-60\n\nTROOP TYPE: Infantry (Human)\n\nHANDLER: Slavemaster (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Mixed Unit\n   • Slavemaster: Each unit of Slaves must take a leadership test at the start of each of their turns. If failed, the unit\n         will suffer D6 Strength 3 Hits for each Slavemaster.\n\nOPTIONS:\n  • May take spears                                                                                      +0.5 point/model\n  • May take shields                                                                                      +1 point/model\n\nNOTES:\n  • You must include one Slavemaster for every 20 Slaves in the unit."
+    },
+    {
+      "id": "sipahis",
+      "name": "Sipahis",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Sipahi",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": 16
+        },
+        {
+          "name": "Arabyan Steed",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Arabyan Steed (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "light armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light lances",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shortbows",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take medium armour",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Sipahi to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Sipahi to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Sipahi to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Sipahi to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SIPAHIS\nProfile                                        M   WS   BS   S   T   W   I   A      Ld    Points\nSipahi                                         4    4    4   3   3   1   3   1       8     16\nArabyan Steed                                  9    3    0   3   3   1   3   1       5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Arabyan Steed (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, light armour, shield\n\nSPECIAL RULES: Fast Cavalry, Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May take light lances                                                          +1 point/model\n  • May take shortbows                                                             +1 point/model\n  • May take medium armour                                                       +1.5 points/model\n  • May upgrade one Sipahi to a Leader                                                   +5 points\n  • May upgrade one Sipahi to a Musician                                                 +5 points\n  • May upgrade one Sipahi to a Standard Bearer                                         +10 points\n       -   May take a Magic Standard worth up to                                         50 points"
+    },
+    {
+      "id": "desert-riders",
+      "name": "Desert Riders",
+      "category": "CORE UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Desert Rider",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 11
+        },
+        {
+          "name": "Arabyan Steed",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Arabyan Steed (Equine)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Quick Shot"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light lances",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shortbows",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Desert Rider to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Desert Rider to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Desert Rider to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Desert Rider to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "DESERT RIDERS\nProfile                                        M   WS   BS   S     T     W   I   A    Ld    Points\nDesert Rider                                   4    3    3   3     3     1   3   1     7     11\nArabyan Steed                                  9    3    0   3     3     1   3   1     5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Arabyan Steed (Equine)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Fast Cavalry, Quick Shot, Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May take light lances                                                            +1 point/model\n  • May take shortbows                                                               +1 point/model\n  • May take light armour                                                            +1 point/model\n  • May take shields                                                                 +1 point/model\n  • May upgrade one Desert Rider to a Leader                                               +5 points\n  • May upgrade one Desert Rider to a Musician                                             +5 points\n  • May upgrade one Desert Rider to a Standard Bearer                                    +10 points\n       -   May take a Magic Standard worth up to                                           25 points"
+    },
+    {
+      "id": "camel-riders",
+      "name": "Camel Riders",
+      "category": "CORE UNITS",
+      "page": 17,
+      "profiles": [
+        {
+          "name": "Camel Rider",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 11
+        },
+        {
+          "name": "Camel",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 4,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Camel (Camelid)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Scare Horses",
+          "text": "Models with this special rule have the Fear special rule when fighting Equines."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light lances",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shortbows",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Camel Rider to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Camel Rider to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Camel Rider to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Camel Rider to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CAMEL RIDERS\nProfile                                           M    WS     BS     S     T     W      I     A       Ld    Points\nCamel Rider                                       4     3      3     3     3     1      3     1        7     11\nCamel                                             7     3      0     3     4     1      3     1        5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Camel (Camelid)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Fast Cavalry, Tactical Withdrawal, Zealotry\n   • Scare Horses: Models with this special rule have the Fear special rule when fighting Equines.\nOPTIONS:\n  • May take light lances                                                                            +1 point/model\n  • May take shortbows                                                                               +1 point/model\n  • May take light armour                                                                            +1 point/model\n  • May take shields                                                                                 +1 point/model\n  • May upgrade one Camel Rider to a Leader                                                                +5 points\n  • May upgrade one Camel Rider to a Musician                                                              +5 points\n  • May upgrade one Camel Rider to a Standard Bearer                                                     +10 points\n        -     May take a Magic Standard worth up to                                                        25 points"
+    },
+    {
+      "id": "palace-guard",
+      "name": "Palace Guard",
+      "category": "SPECIAL UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Palace Guard",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": 12
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Great weapon",
+        "medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Palace Guard to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Palace Guard to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Palace Guard to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Palace Guard to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "PALACE GUARD\nProfile                                            M      WS   BS   S   T   W   I   A      Ld     Points\nPalace Guard                                       4       4    3   4   3   1   3   1       8      12\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Great weapon, medium armour\n\nSPECIAL RULES: Stubborn, Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May upgrade one Palace Guard to a Leader                                                     +5 points\n  • May upgrade one Palace Guard to a Musician                                                   +5 points\n  • May upgrade one Palace Guard to a Standard Bearer                                           +10 points\n         -     May take a Magic Standard worth up to                                             50 points"
+    },
+    {
+      "id": "janissaries",
+      "name": "Janissaries",
+      "category": "SPECIAL UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Janissary",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 7
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Disciplined"
+        },
+        {
+          "name": "Immunity (Panic)"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace bucklers with one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Shields",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Polearms",
+              "points": 1.5,
+              "perModel": true
+            },
+            {
+              "text": "Shortbows",
+              "points": 2.5,
+              "perModel": true
+            },
+            {
+              "text": "Handguns",
+              "points": 5.5,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Medium armour",
+              "points": 1.5,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May upgrade one Janissary to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Janissary to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Janissary to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Janissary to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "JANISSARIES\nProfile                                            M      WS   BS   S   T   W   I   A      Ld     Points\nJanissary                                          4       4    4   3   3   1   4   1       8       7\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, buckler\n\nSPECIAL RULES: Disciplined, Immunity (Panic), Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May replace bucklers with one of the following:\n         - Shields                                                                      +0.5 point/model\n         - Polearms                                                                     +1.5 points/model\n         - Shortbows                                                                    +2.5 points/model\n         - Handguns                                                                     +5.5 points/model\n     •   May choose one of the following:\n         - Light armour                                                                 +0.5 point/model\n         - Medium armour                                                                +1.5 points/model\n     •   May upgrade one Janissary to a Leader                                                  +5 points\n     •   May upgrade one Janissary to a Musician                                                +5 points\n     •   May upgrade one Janissary to a Standard Bearer                                        +10 points\n         - May take a Magic Standard worth up to                                                50 points"
+    },
+    {
+      "id": "mamelukes",
+      "name": "Mamelukes",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Mameluke",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 22
+        },
+        {
+          "name": "Arabyan Steed",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Arabyan Steed (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Light lance",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Devastating Charge"
+        },
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take shortbows",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take heavy armour",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take barding",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Mameluke to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Mameluke to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Mameluke to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Mameluke to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MAMELUKES\nProfile                                            M   WS   BS   S   T   W       I   A    Ld     Points\nMameluke                                           4    4    4   4   3   1       4   1     8      22\nArabyan Steed                                      9    3    0   3   3   1       3   1     5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Arabyan Steed (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Light lance, medium armour, shield\n\nSPECIAL RULES: Devastating Charge, Fast Cavalry, Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May take shortbows                                                                   +2 points/model\n  • May take heavy armour                                                                +2 points/model\n  • May take barding                                                                     +1 point/model\n  • May upgrade one Mameluke to a Leader                                                       +5 points\n  • May upgrade one Mameluke to a Musician                                                     +5 points\n  • May upgrade one Mameluke to a Standard Bearer                                             +10 points\n        -      May take a Magic Standard worth up to                                           50 points"
+    },
+    {
+      "id": "silent-guard",
+      "name": "Silent Guard",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Silent Guard",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 9,
+          "points": 11
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Spear",
+        "light armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Unbreakable"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Silent Guard to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Silent Guard to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Silent Guard to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Silent Guard to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SILENT GUARD\nProfile                                            M   WS   BS   S   T   W       I   A    Ld     Points\nSilent Guard                                       4    4    3   3   3   1       4   1     9      11\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human).\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Spear, light armour, shield\n\nSPECIAL RULES: Unbreakable\n\nOPTIONS:\n  • May upgrade one Silent Guard to a Leader                                                    +5 points\n  • May upgrade one Silent Guard to a Musician                                                  +5 points\n  • May upgrade one Silent Guard to a Standard Bearer                                          +10 points\n        -      May take a Magic Standard worth up to                                            50 points"
+    },
+    {
+      "id": "bladedancers",
+      "name": "Bladedancers",
+      "category": "SPECIAL UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Bladedancer",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 9
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Two hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Dodge (6+)"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Bladedances",
+          "text": "At the start of each round of combat, the unit must choose one of the following dances whose effect lasts for the duration of the turn. They may not use the same dance in two consecutive turns of the same combat engagement.\n- Kiss of the Scorpion: The Bladedancers gain the Killing Blow special rule.\n- Serpent's Embrace: The Bladedancers gain +1 To Hit.\n- Veil of Seduction: Enemies suffer -1 To Hit the Bladedancers in close combat."
+        }
+      ],
+      "options": [
+        {
+          "text": "May have Poisoned Attacks",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May be upgraded to Skirmishers",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Bladedancer to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bladedancer to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bladedancer to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Bladedancer to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "BLADEDANCERS\nProfile                                              M     WS      BS     S      T     W       I     A     Ld     Points\nBladedancer                                          4      5       5     3      3     1       5     1      8       9\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Two hand weapons\n\nSPECIAL RULES: Dodge (6+), Tactical Withdrawal, Zealotry\n   • Bladedances: At the start of each round of combat, the unit must choose one of the following dances whose\n          effect lasts for the duration of the turn. They may not use the same dance in two consecutive turns of the same\n          combat engagement.\n          - Kiss of the Scorpion: The Bladedancers gain the Killing Blow special rule.\n          - Serpent's Embrace: The Bladedancers gain +1 To Hit.\n          - Veil of Seduction: Enemies suffer -1 To Hit the Bladedancers in close combat.\n\nOPTIONS:\n  • May have Poisoned Attacks                                                                             +1 point/model\n  • May be upgraded to Skirmishers                                                                        +1 point/model\n  • May upgrade one Bladedancer to a Leader                                                                     +5 points\n  • May upgrade one Bladedancer to a Musician                                                                   +5 points\n  • May upgrade one Bladedancer to a Standard Bearer                                                          +10 points\n          -   May take a Magic Standard worth up to                                                             50 points"
+    },
+    {
+      "id": "whirling-dervishes",
+      "name": "Whirling Dervishes",
+      "category": "SPECIAL UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Dervish",
+          "M": 5,
+          "WS": 5,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 5,
+          "A": 1,
+          "Ld": 8,
+          "points": 12
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Two hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Impact Hits (1)"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Swiftstride"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Dervish to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WHIRLING DERVISHES\nProfile                                              M     WS      BS     S      T     W       I     A     Ld     Points\nDervish                                              5      5       3     3      3     1       5     1      8      12\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Two hand weapons\n\nSPECIAL RULES: Frenzy, Impact Hits (1), Independent, Skirmishers, Swiftstride, Zealotry\n\nOPTIONS:\n  • May upgrade one Dervish to a Leader                                                                         +5 points"
+    },
+    {
+      "id": "naffatun",
+      "name": "Naffatun",
+      "category": "SPECIAL UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "Naffatah",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "naphtha bombs • Naphtha Bombs: Naphtha bombs have the following profile: Range:       Strength:      Special Rules: 6/9\"            4          Flaming Attacks (non-physical)",
+        "Ignore Armour Saves",
+        "March & Shoot",
+        "Quick Shot\n•      Naphtha Siphon: Naphtha siphons are fire throwers with the following profile:\nRange:       Strength:      Special Rules: n/a             3          Flaming Attacks",
+        "Ignore Armour Saves\nUnlike normal fire throwers",
+        "naphtha siphons do not roll any artillery dice. An enemy unit taking a casualty from naphtha siphons must take a Panic test"
+      ],
+      "specialRules": [
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "One model may replace their naphtha bombs with a naphtha siphon",
+          "points": 20,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "NAFFATUN\nProfile                                               M     WS      BS     S      T     W      I      A     Ld     Points\nNaffatah                                              4      3       3     3      3     1      3      1      7      10\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, naphtha bombs\n  • Naphtha Bombs: Naphtha bombs have the following profile:\n              Range:       Strength:      Special Rules:\n               6/9\"            4          Flaming Attacks (non-physical), Ignore Armour Saves, March & Shoot,\n                                          Quick Shot\n\n    •      Naphtha Siphon: Naphtha siphons are fire throwers with the following profile:\n\n              Range:       Strength:      Special Rules:\n               n/a             3          Flaming Attacks, Ignore Armour Saves\n\n           Unlike normal fire throwers, naphtha siphons do not roll any artillery dice. An enemy unit taking a casualty\n           from naphtha siphons must take a Panic test.\n\nSPECIAL RULES: Skirmishers, Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • One model may replace their naphtha bombs with a naphtha siphon                                              +20 points"
+    },
+    {
+      "id": "nomad-scouts",
+      "name": "Nomad Scouts",
+      "category": "SPECIAL UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Nomad Scout",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 11
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "handgun"
+      ],
+      "specialRules": [
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Skirmishers"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Nomad Scout to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "NOMAD SCOUTS\nProfile                                            M     WS      BS     S      T     W       I     A     Ld     Points\nNomad Scout                                        4      3       4     3      3     1       3     1      7      11\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, handgun\n\nSPECIAL RULES: Scouts, Skirmishers, Tactical Withdrawal, Zealotry\n\nOPTIONS:\n  • May upgrade one Nomad Scout to a Leader                                                                   +5 points"
+    },
+    {
+      "id": "flying-carpet-riders",
+      "name": "Flying Carpet Riders",
+      "category": "SPECIAL UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Carpet Rider",
+          "M": 0,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 12
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Fly (10)"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Carpet Bombing",
+          "text": "Once per turn, during the Remaining Moves segment of the Movement phase, a unit of Carpet Riders may carpet bomb an enemy unit at least one of its models has moved over during that phase. Each Flying Carpet Rider inflicts D3 Strength 2 Hits with the Poisoned Attacks special rule, resolved as Shooting attacks against the rear."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "FLYING CARPET RIDERS\nProfile                                            M     WS      BS     S      T     W       I     A     Ld     Points\nCarpet Rider                                       0      3       3     3      3     1       3     1      7      12\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 40x40\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Fly (10), Tactical Withdrawal, Zealotry\n   • Carpet Bombing: Once per turn, during the Remaining Moves segment of the Movement phase, a unit of Carpet\n        Riders may carpet bomb an enemy unit at least one of its models has moved over during that phase. Each Flying\n        Carpet Rider inflicts D3 Strength 2 Hits with the Poisoned Attacks special rule, resolved as Shooting attacks\n        against the rear."
+    },
+    {
+      "id": "pegasus-guard",
+      "name": "Pegasus Guard",
+      "category": "RARE UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Pegasus Guard",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 38
+        },
+        {
+          "name": "Radiant Pegasus",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 6,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Radiant Pegasus (Equine)",
+      "handler": null,
+      "baseSize": "40x40 or 40x60",
+      "equipment": [
+        "Light lance",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Fly (9)"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Radiant Aura",
+          "text": "Any unit in base contact with a model with this special rule at the start of each round of close combat suffer D6 Strength 2 Hits with the Magical Attacks special rule."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take shortbows",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Pegasus Guard to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Pegasus Guard to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Pegasus Guard to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Pegasus Guard to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "PEGASUS GUARD\nProfile                                           M     WS      BS     S      T    W       I     A     Ld    Points\nPegasus Guard                                     4      4       4     4      3    1       4     1      8     38\nRadiant Pegasus                                   8      3       0     4      4    2       4     2      6\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Radiant Pegasus (Equine)\n\nBASE SIZE: 40x40 or 40x60\n\nEQUIPMENT: Light lance, medium armour, shield\n\nSPECIAL RULES: Fly (9), Tactical Withdrawal, Zealotry\n   • Radiant Aura: Any unit in base contact with a model with this special rule at the start of each round of close\n        combat suffer D6 Strength 2 Hits with the Magical Attacks special rule.\n\nOPTIONS:\n  • May take shortbows                                                                               +2 points/model\n  • May upgrade one Pegasus Guard to a Leader                                                              +5 points\n  • May upgrade one Pegasus Guard to a Musician                                                            +5 points\n  • May upgrade one Pegasus Guard to a Standard Bearer                                                    +10 points\n        -    May take a Magic Standard worth up to                                                         50 points"
+    },
+    {
+      "id": "war-elephant",
+      "name": "War Elephant",
+      "category": "RARE UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "War Elephant",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": 2,
+          "A": 4,
+          "Ld": 6,
+          "points": 100
+        },
+        {
+          "name": "Crew",
+          "M": null,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 1,
+        "max": 3
+      },
+      "troopType": "Monstrous Creature",
+      "troopTags": [
+        "Elephantine"
+      ],
+      "armourSave": null,
+      "crew": "3 (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 or 50x100",
+      "equipment": [
+        "Hand weapon",
+        "shortbow (Crew only)"
+      ],
+      "specialRules": [
+        {
+          "name": "Natural Armour (5+)"
+        },
+        {
+          "name": "Zealotry (Crew only)"
+        },
+        {
+          "name": "Stampede",
+          "text": "If a War Elephant suffers a wound from a missile attack, it must immediately take a Panic test. Any time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the Scatter dice. If it flees through any unit, it inflicts D3 Strength 5 hits."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take up to two extra Crew                                                                        +5 points/Crew",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May take light armour",
+          "points": 10,
+          "perModel": true
+        },
+        {
+          "text": "May take barding",
+          "points": 5,
+          "perModel": true
+        },
+        {
+          "text": "May take Mahout Expert",
+          "points": 10,
+          "perModel": true
+        },
+        {
+          "text": "May take Spike Chains",
+          "points": 15,
+          "perModel": true
+        },
+        {
+          "text": "May take Spiked Tusks",
+          "points": 15,
+          "perModel": true
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Mahout Expert",
+          "text": "The War Elephant may re-roll failed Panic tests."
+        },
+        {
+          "name": "Spike Chain",
+          "text": "The War Elephant gains the Impact Hits (D3) special rule."
+        },
+        {
+          "name": "Spiked Tusks",
+          "text": "The War Elephant gains +1 Strength to its Attacks."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WAR ELEPHANT\nProfile                                             M     WS     BS      S      T     W       I     A      Ld    Points\nWar Elephant                                        6      3      0      5      5     5       2     4       6     100\nCrew                                                -      3      3      3      3     -       3     1       7\n\nUNIT SIZE: 1-3\n\nTROOP TYPE: Monstrous Creature (Elephantine)\n\nCREW: 3 (Human)\n\nBASE SIZE: 50x75 or 50x100\n\nEQUIPMENT: Hand weapon, shortbow (Crew only)\n\nSPECIAL RULES: Natural Armour (5+), Zealotry (Crew only)\n   • Stampede: If a War Elephant suffers a wound from a missile attack, it must immediately take a Panic test. Any\n        time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the Scatter\n        dice. If it flees through any unit, it inflicts D3 Strength 5 hits.\n\nUPGRADES:\n  • Mahout Expert: The War Elephant may re-roll failed Panic tests.\n  • Spike Chain: The War Elephant gains the Impact Hits (D3) special rule.\n  • Spiked Tusks: The War Elephant gains +1 Strength to its Attacks.\nOPTIONS:\n  • May take up to two extra Crew                                                                        +5 points/Crew\n  • May take light armour                                                                               +10 points/model\n  • May take barding                                                                                     +5 points/model\n  • May take Mahout Expert                                                                              +10 points/model\n  • May take Spike Chains                                                                               +15 points/model\n  • May take Spiked Tusks                                                                               +15 points/model"
+    },
+    {
+      "id": "cannon",
+      "name": "Cannon",
+      "category": "RARE UNITS",
+      "page": 25,
+      "profiles": [
+        {
+          "name": "Cannon",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 85
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 (Cannon), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "cannon"
+      ],
+      "specialRules": [
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Crew",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CANNON\nProfile                                             M     WS     BS     S      T     W      I     A     Ld     Points\nCannon                                              -      -      -     -      7     -      -     -      -      85\nCrew                                                4      3      3     3      3     1      3     1      7\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x75 (Cannon), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, cannon\n\nSPECIAL RULES: Zealotry\n\nOPTIONS:\n  • May take an additional Crew                                                                              +5 points"
+    },
+    {
+      "id": "monster-bombard",
+      "name": "Monster Bombard",
+      "category": "RARE UNITS",
+      "page": 25,
+      "profiles": [
+        {
+          "name": "Monster Bombard",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 10,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 140
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 (Monster Bombard), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "monster bombard • Monster Bombard: A monster bombard is a great cannon with the following profile: Range:      Strength:      Special Rules: 12-72         10          Multiple Wounds (D6+1)\nA monster bombard may re-roll the distance bounced by the cannon ball and failed rolls To Wound. If a Misfire is rolled",
+        "add -1 to the result on the Blackpowder Misfire Chart"
+      ],
+      "specialRules": [
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take up to two additional Crew                                                                 +5 points/Crew",
+          "points": null,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MONSTER BOMBARD\nProfile                                             M     WS     BS     S     T      W      I     A     Ld     Points\nMonster Bombard                                     -      -      -     -     10     -      -     -      -      140\nCrew                                                4      3      3     3     3      1      3     1      7\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x100 (Monster Bombard), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, monster bombard\n  • Monster Bombard: A monster bombard is a great cannon with the following profile:\n             Range:      Strength:      Special Rules:\n              12-72         10          Multiple Wounds (D6+1)\n\n          A monster bombard may re-roll the distance bounced by the cannon ball and failed rolls To Wound. If a Misfire\n          is rolled, add -1 to the result on the Blackpowder Misfire Chart.\n\nSPECIAL RULES: Zealotry\n\nOPTIONS:\n  • May take up to two additional Crew                                                                 +5 points/Crew"
+    },
+    {
+      "id": "qamar-sandglass",
+      "name": "Qamar Sandglass",
+      "category": "RARE UNITS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Qamar Sandglass",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 125
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 or 50x75 (Qamar Sandglass), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Zealotry"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Well of Endless Dunes",
+            "text": "Arcane Item. Relic. This contains the following three Bound Spells:\n- Mirage: Level 2, cast on 8+. Remains in Play. Mirage is a hex spell with a range of 24\". Place a marker within 24\" and Line of Sight of the target. While the spell is in effect, the target must wheel and move directly towards the marker using the Random Movement (2D6) special rule. The spell is immediately dispelled if the target reaches the marker, has lost Line of Sight to it at the start of their Movement phase or becomes engaged in close combat.\n- Sandstorm: Level 2, cast on 8+. Sandstorm is an hex aura spell with a range of 12\" Until the start of your next Magic phase, all units (friend and foe) within range cannot use missile weapons or the Fly special rule, and no Line of Sight can be drawn to or from units within range. In addition, enemy units within range cannot March.\n- Shifting Sands: Level 2, cast on 8+. Shifting Sands is a hex spell with a range of 24\". Until the start of your next Magic phase, all models in the target unit halve all their movement and must take a Dangerous Terrain test whenever they move."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "QAMAR SANDGLASS\nProfile                                              M     WS      BS     S      T      W      I      A     Ld    Points\nQamar Sandglass                                      -      -       -     -      7      -      -      -      -     125\nCrew                                                 4      3       3     3      3      1      3      1      8\n\nTROOP TYPE: War Machine (Human)\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x50 or 50x75 (Qamar Sandglass), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon\n\nMAGIC ITEMS:\n  • Well of Endless Dunes: Arcane Item. Relic. This contains the following three Bound Spells:\n          -   Mirage: Level 2, cast on 8+. Remains in Play. Mirage is a hex spell with a range of 24\". Place a marker\n              within 24\" and Line of Sight of the target. While the spell is in effect, the target must wheel and move\n              directly towards the marker using the Random Movement (2D6) special rule. The spell is immediately\n              dispelled if the target reaches the marker, has lost Line of Sight to it at the start of their Movement phase\n              or becomes engaged in close combat.\n          -   Sandstorm: Level 2, cast on 8+. Sandstorm is an hex aura spell with a range of 12\" Until the start of your\n              next Magic phase, all units (friend and foe) within range cannot use missile weapons or the Fly special\n              rule, and no Line of Sight can be drawn to or from units within range. In addition, enemy units within\n              range cannot March.\n          -   Shifting Sands: Level 2, cast on 8+. Shifting Sands is a hex spell with a range of 24\". Until the start of\n              your next Magic phase, all models in the target unit halve all their movement and must take a Dangerous\n              Terrain test whenever they move.\n\nSPECIAL RULES: Zealotry"
+    },
+    {
+      "id": "roc",
+      "name": "Roc",
+      "category": "RARE UNITS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Roc",
+          "M": 4,
+          "WS": 5,
+          "BS": 0,
+          "S": 6,
+          "T": 6,
+          "W": 6,
+          "I": 5,
+          "A": 5,
+          "Ld": 7,
+          "points": 230
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Avian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100, 60x100 or 100x150",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (8)"
+        },
+        {
+          "name": "Drop Attack",
+          "text": "Once per turn, during the Remaining Moves sub-phase, a Roc using their Fly move may pick up one enemy model with maximum Unit Strength of 3 (except Swarms or models with the Ethereal special rules) chosen by the Araby player (\"Look Out Sir!\" still applies) that it has moved over during that phase. The model can avoid the Drop Attack by passing an Initiative test.\nIf the model is successfully picked up, it is then either dropped to the ground, or it may be dropped over another unengaged enemy unit that the Roc moves over afterwards during their Fly move. That target unit immediately suffers D6 hits with a Strength equal to the Unit Strength of the picked-up model plus 2, resolved as Shooting attacks against the rear. The dropped model is automatically removed as a casualty with no saves allowed."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ROC\nProfile                                              M     WS      BS     S      T      W      I      A     Ld    Points\nRoc                                                  4      5       0     6      6      6      5      5      7     230\n\nTROOP TYPE: Monster (Avian)\n\nBASE SIZE: 50x100, 60x100 or 100x150\n\nSPECIAL RULES: Fly (8)\n   • Drop Attack: Once per turn, during the Remaining Moves sub-phase, a Roc using their Fly move may pick up\n          one enemy model with maximum Unit Strength of 3 (except Swarms or models with the Ethereal special rules)\n          chosen by the Araby player (\"Look Out Sir!\" still applies) that it has moved over during that phase. The model\n          can avoid the Drop Attack by passing an Initiative test.\n\n          If the model is successfully picked up, it is then either dropped to the ground, or it may be dropped over\n          another unengaged enemy unit that the Roc moves over afterwards during their Fly move. That target unit\n          immediately suffers D6 hits with a Strength equal to the Unit Strength of the picked-up model plus 2, resolved\n          as Shooting attacks against the rear. The dropped model is automatically removed as a casualty with no saves\n          allowed."
+    },
+    {
+      "id": "khalil-al-zahir",
+      "name": "Khalil Al-Zahir",
+      "category": "SPECIAL CHARACTERS",
+      "page": 27,
+      "profiles": [
+        {
+          "name": "Khalil al-Zahir",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 4,
+          "A": 2,
+          "Ld": 10,
+          "points": 290
+        },
+        {
+          "name": "Thronebearers",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 4,
+          "Ld": 8,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Thronebearers (Human)",
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [
+        "Hand weapon",
+        "medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Inspiring Presence (6)"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Bodyguard",
+          "text": "When Khalil al-Zahir joins a unit of Palace Guard whose front rank contains five or more models, he must be placed in the second rank, rather than the first. If the unit's front rank is ever reduced to four or fewer Palace Guards, Khalil al-Zahir must immediately move to the front rank (displacing rank and file models if necessary). As long as the Khalil al-Zahir is alive, the Palace Guard have the Immunity (Psychology) special rule."
+        },
+        {
+          "name": "Great Sultan of Araby",
+          "text": "Khalil al-Zahir must be the Army General. In addition, he has the Hold Your Ground (12) and Inspiring Presence (6) special rules. Furthermore, any friendly unit within 12\" add +1 to their Combat Resolution bonus."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Jewel of Mullah Aklan'd",
+            "text": "Talisman. This item gives the bearer the Magical Ward (5+) and Magic Resistance (2) special rules."
+          },
+          {
+            "name": "Scriptures of the Prophet",
+            "text": "Enchanted Item. This item gives the bearer the Battle Prayers of The One (see Clerics of the One) special rule. However, each Battle Prayer can target any friendly unit with the Zealotry special rule within 12\" rather than just the bearer's unit."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "Khalil al-Zahir has a Unit Strength of 5 and a Line of Sight value of 2."
+      ],
+      "unparsed": [],
+      "title": "Great Sultan of Araby",
+      "raw": "KHALIL AL-ZAHIR\nGreat Sultan of Araby\nProfile                                             M      WS     BS      S     T      W      I      A     Ld    Points\nKhalil al-Zahir                                     4       4      3      4     4      3      4      2     10     290\nThronebearers                                       4       4      3      4     -      -      3      4      8\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nMOUNT: Thronebearers (Human)\n\nBASE SIZE: 40x40 or 50x50\n\nEQUIPMENT: Hand weapon, medium armour\n\nMAGIC ITEMS:\n  • Jewel of Mullah Aklan'd: Talisman. This item gives the bearer the Magical Ward (5+) and Magic Resistance\n         (2) special rules.\n    •    Scriptures of the Prophet: Enchanted Item. This item gives the bearer the Battle Prayers of The One (see\n         Clerics of the One) special rule. However, each Battle Prayer can target any friendly unit with the Zealotry\n         special rule within 12\" rather than just the bearer's unit.\n\nSPECIAL RULES: Inspiring Presence (6), Tactical Withdrawal, Zealotry\n   • Bodyguard: When Khalil al-Zahir joins a unit of Palace Guard whose front rank contains five or more models,\n         he must be placed in the second rank, rather than the first. If the unit's front rank is ever reduced to four or\n         fewer Palace Guards, Khalil al-Zahir must immediately move to the front rank (displacing rank and file models\n         if necessary). As long as the Khalil al-Zahir is alive, the Palace Guard have the Immunity (Psychology) special\n         rule.\n    •    Great Sultan of Araby: Khalil al-Zahir must be the Army General. In addition, he has the Hold Your Ground\n         (12) and Inspiring Presence (6) special rules. Furthermore, any friendly unit within 12\" add +1 to their Combat\n         Resolution bonus.\n\nNOTES:\n  • Khalil al-Zahir has a Unit Strength of 5 and a Line of Sight value of 2."
+    },
+    {
+      "id": "salah-ad-din",
+      "name": "Salah Ad-Din",
+      "category": "SPECIAL CHARACTERS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Salâh ad-Dîn",
+          "M": 4,
+          "WS": 7,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 10,
+          "points": 265
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Righteousness of Faith",
+          "text": "Salâh ad-Dîn has the Inspiring Presence (6) special rule, and any unit joined by him may re-roll failed Psychology tests and add +1 to their combat resolution."
+        },
+        {
+          "name": "Strategic Genius",
+          "text": "If Salâh ad-Dîn is the Army General, Core Units may deploy as Ambushers per the normal rules."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on an Arabyan Steed",
+          "points": 20,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Zulfiqar",
+            "text": "Magic Weapon. This weapon gives the wielder the Always Strikes First and Ignores Armour Saves special rules."
+          },
+          {
+            "name": "Armour of the Sun",
+            "text": "Magic Armour. Medium armour. Enemies attempting to strike the wearer must re-roll all successful rolls to hit in close combat."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Sword of The One",
+      "raw": "SALAH AD-DIN\nThe Sword of The One\nProfile                                          M     WS     BS      S     T     W      I     A     Ld     Points\nSalâh ad-Dîn                                     4      7      5      4     4     3      6     4     10      265\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Zulfiqar: Magic Weapon. This weapon gives the wielder the Always Strikes First and Ignores Armour Saves\n         special rules.\n     •   Armour of the Sun: Magic Armour. Medium armour. Enemies attempting to strike the wearer must re-roll all\n         successful rolls to hit in close combat.\n\nOPTIONS:\n  • May be mounted on an Arabyan Steed                                                                    +20 points\n\nSPECIAL RULES: Tactical Withdrawal, Zealotry\n   • Righteousness of Faith: Salâh ad-Dîn has the Inspiring Presence (6) special rule, and any unit joined by him\n         may re-roll failed Psychology tests and add +1 to their combat resolution.\n     •   Strategic Genius: If Salâh ad-Dîn is the Army General, Core Units may deploy as Ambushers per the normal\n         rules."
+    },
+    {
+      "id": "layla-bint-suraya",
+      "name": "Layla Bint Suraya",
+      "category": "SPECIAL CHARACTERS",
+      "page": 29,
+      "profiles": [
+        {
+          "name": "Layla bint Suraya",
+          "M": 4,
+          "WS": 5,
+          "BS": 3,
+          "S": 4,
+          "T": 3,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 130
+        },
+        {
+          "name": "Silvermane (Arabyan Steed)",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Silvermane (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Enchanting Beauty",
+          "text": "Any fleeing friendly Human Arabyan unit within 12\" of Layla will rally automatically. If she is killed, all friendly Human Arabyan units will get the Hatred special rule against the model or unit responsible for her death."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Sword of Light",
+            "text": "Magic Weapon. The Sword of Light gives the wielder the Mighty Blow (2) special rule when charging and +1 Attack."
+          },
+          {
+            "name": "Anklet of The One",
+            "text": "Talisman. The Anklet of The One gives the bearer a Magical Ward (4+)."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Princess of Araby",
+      "raw": "LAYLA BINT SURAYA\nPrincess of Araby\nProfile                                             M     WS      BS     S      T     W       I      A     Ld    Points\nLayla bint Suraya                                   4      5       3     4      3     2       5      3      8     130\nSilvermane (Arabyan Steed)                          9      3       0     3      3     1       3      1      5\n\nTROOP TYPE: Cavalry (Special Character, Human)\n\nMOUNT: Silvermane (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nMAGIC ITEMS:\n  • Sword of Light: Magic Weapon. The Sword of Light gives the wielder the Mighty Blow (2) special rule when\n        charging and +1 Attack.\n    •   Anklet of The One: Talisman. The Anklet of The One gives the bearer a Magical Ward (4+).\n\nSPECIAL RULES: Tactical Withdrawal, Zealotry\n   • Enchanting Beauty: Any fleeing friendly Human Arabyan unit within 12\" of Layla will rally automatically. If\n        she is killed, all friendly Human Arabyan units will get the Hatred special rule against the model or unit\n        responsible for her death."
+    },
+    {
+      "id": "mehmed-agha",
+      "name": "Mehmed Agha",
+      "category": "SPECIAL CHARACTERS",
+      "page": 29,
+      "profiles": [
+        {
+          "name": "Mehmed Agha",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 120
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Pistol",
+        "medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Disciplined"
+        },
+        {
+          "name": "Immunity (Panic)"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "The First Division",
+          "text": "Mehmed Agha must be accompanied by a unit of Janissaries. This unit may be armed with both a special close combat weapon and a missile weapon, chosen among the normal weapon options for Janissaries in the army list. Mehmed Agha may never choose to leave this unit."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Commander's Yatagan",
+            "text": "Magic Weapon. This weapon gives Mehmed Agha +1 To Hit in close combat and the Parry (6+) special rule."
+          },
+          {
+            "name": "Blessed Ketche of the Crescent Moon",
+            "text": "Talisman. This item gives Mehmed Agha a Magical Ward (5+). In addition, any Janissary unit he joins gains the Stubborn special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Commander of the First Division",
+      "raw": "MEHMED AGHA\nCommander of the First Division\nProfile                                             M     WS      BS     S      T     W       I      A     Ld    Points\nMehmed Agha                                         4      6       5     4      4     2       6      3      8     120\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Pistol, medium armour\n\nMAGIC ITEMS:\n  • Commander's Yatagan: Magic Weapon. This weapon gives Mehmed Agha +1 To Hit in close combat and the\n        Parry (6+) special rule.\n    •   Blessed Ketche of the Crescent Moon: Talisman. This item gives Mehmed Agha a Magical Ward (5+). In\n        addition, any Janissary unit he joins gains the Stubborn special rule.\n\nSPECIAL RULES: Disciplined, Immunity (Panic), Tactical Withdrawal, Zealotry\n   • The First Division: Mehmed Agha must be accompanied by a unit of Janissaries. This unit may be armed with\n        both a special close combat weapon and a missile weapon, chosen among the normal weapon options for\n        Janissaries in the army list. Mehmed Agha may never choose to leave this unit."
+    },
+    {
+      "id": "sindabad",
+      "name": "Sindabad",
+      "category": "SPECIAL CHARACTERS",
+      "page": 30,
+      "profiles": [
+        {
+          "name": "Sindabad",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 150
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Corsair Captain",
+          "text": "All friendly Corsair units always treat Sindabad as the Army General for all purposes, regardless of what character is the Army General."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Blades of the Great Seas",
+            "text": "Magic Weapon. Two hand weapons. These weapons allow the wielder to re-roll 1's To Hit. In addition, they gain 1 additional Attack for every enemy model in base contact."
+          },
+          {
+            "name": "The Ruby Eye",
+            "text": "Talisman. This item gives the bearer a a Magical Ward (5+). In addition, enemies attempting to strike them in close combat must first pass a Leadership test; if failed, they can only Hit the bearer on the roll of a natural 6."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Corsair Captain of Lashiek",
+      "raw": "SINDABAD\nCorsair Captain of Lashiek\nProfile                                              M     WS      BS      S     T      W      I      A     Ld     Points\nSindabad                                             4      6       5      4     4      2      6      3      8      150\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Blades of the Great Seas: Magic Weapon. Two hand weapons. These weapons allow the wielder to re-roll 1's\n         To Hit. In addition, they gain 1 additional Attack for every enemy model in base contact.\n     •   The Ruby Eye: Talisman. This item gives the bearer a a Magical Ward (5+). In addition, enemies attempting\n         to strike them in close combat must first pass a Leadership test; if failed, they can only Hit the bearer on the\n         roll of a natural 6.\n\nSPECIAL RULES: Tactical Withdrawal, Zealotry\n   • Corsair Captain: All friendly Corsair units always treat Sindabad as the Army General for all purposes,\n         regardless of what character is the Army General."
+    },
+    {
+      "id": "sultan-jaffar",
+      "name": "Sultan Jaffar",
+      "category": "SPECIAL CHARACTERS",
+      "page": 31,
+      "profiles": [
+        {
+          "name": "Jaffar",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 3,
+          "A": 2,
+          "Ld": 9,
+          "points": 320
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Despot of Araby",
+          "text": "Jaffar must be the Army General. All friendly units within 12\" of Jaffar may re-roll failed Psychology tests. However, units that are outside his Inspiring Presence range suffer -1 to their Leadership."
+        }
+      ],
+      "options": [
+        {
+          "text": "Jaffar may be accompanied by up to two Genies                                                            +85 points/Genie",
+          "points": null,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Serpent Staff",
+            "text": "Enchanted Item. At the start of the close combat phase, one enemy model in base contact must pass a Leadership test or it will come under the bearer's control for the duration of the combat phase, and will attack any friendly models in base contact (chosen by the Araby player), even if in a challenge."
+          },
+          {
+            "name": "Black Book of Ibn Naggazar",
+            "text": "Arcane Item. Relic. The Black Book gives the bearer the Loremaster special rule. In addition, whenever the bearer attempt to casts a spell, they must roll a D3 – remove this number of models from the caster's unit as casualties, and add this many dice to the casting attempt. If there are insufficient models for this, the caster and their unit are removed as casualties and the spell automatically fails. No saves of any kind can be taken by models slain this way. If the bearer has not managed to successfully cast at least one spell at the end of each of their Magic phases, they suffer 1 Wound with no saves allowed."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "Jaffar is a Level 4 Wizard who uses one of the following Lores of Magic: Death, Shadow",
+      "notes": [],
+      "unparsed": [],
+      "title": "Despot of Araby",
+      "raw": "SULTAN JAFFAR\nDespot of Araby\nProfile                                                M     WS      BS      S      T     W       I      A     Ld     Points\nJaffar                                                 4      4       3      3      3     3       3      2      9      320\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC: Jaffar is a Level 4 Wizard who uses one of the following Lores of Magic:\n  • Death\n  • Shadow\nMAGIC ITEMS:\n  • Serpent Staff: Enchanted Item. At the start of the close combat phase, one enemy model in base contact must\n          pass a Leadership test or it will come under the bearer's control for the duration of the combat phase, and will\n          attack any friendly models in base contact (chosen by the Araby player), even if in a challenge.\n    •     Black Book of Ibn Naggazar: Arcane Item. Relic. The Black Book gives the bearer the Loremaster special\n          rule. In addition, whenever the bearer attempt to casts a spell, they must roll a D3 – remove this number of\n          models from the caster's unit as casualties, and add this many dice to the casting attempt. If there are\n          insufficient models for this, the caster and their unit are removed as casualties and the spell automatically fails.\n          No saves of any kind can be taken by models slain this way. If the bearer has not managed to successfully cast\n          at least one spell at the end of each of their Magic phases, they suffer 1 Wound with no saves allowed.\n\nSPECIAL RULES: Tactical Withdrawal, Zealotry\n   • Despot of Araby: Jaffar must be the Army General. All friendly units within 12\" of Jaffar may re-roll failed\n          Psychology tests. However, units that are outside his Inspiring Presence range suffer -1 to their Leadership.\n\nOPTIONS:\n  • Jaffar may be accompanied by up to two Genies                                                            +85 points/Genie"
+    },
+    {
+      "id": "the-golden-magus",
+      "name": "The Golden Magus",
+      "category": "SPECIAL CHARACTERS",
+      "page": 32,
+      "profiles": [
+        {
+          "name": "The Golden Magus",
+          "M": 4,
+          "WS": 4,
+          "BS": 2,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 4,
+          "A": 2,
+          "Ld": 9,
+          "points": 365
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Conjure Genies",
+          "text": "At the beginning of the Araby player's turn, the Golden Magus may summon either a Djinn, Efreet or Marid to do his bidding following the normal rules for Genie Binding. This model acts like a normal Genie in all respects. He may have a maximum of 3 Genies summoned at any one time, and every summoned Genie must be of a different type."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "The Sword of Fiery Curses",
+            "text": "Magic Weapon. This sword gives the Golden Magus +1 Strength and the Flaming Attacks special rule. Any Flammable model that suffers an unsaved wound from this weapon is slain outright."
+          },
+          {
+            "name": "Golden Robe of Protection",
+            "text": "Talisman. The Golden Robe grants the Golden Magus a Magical Ward (5+). In addition, any attacks allocated towards him in close combat suffer -1 To Hit."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "The Golden Magus is a Level 3 Wizard who uses one of the following Lores of Magic: Death, Heavens, Fire, Light, Metal, Shadow",
+      "notes": [],
+      "unparsed": [],
+      "title": "Sultan of the Seas",
+      "raw": "THE GOLDEN MAGUS\nSultan of the Seas\nProfile                                            M     WS      BS     S      T     W      I      A     Ld    Points\nThe Golden Magus                                   4      4       2     4      4     3      4      2      9     365\n\nTROOP TYPE: Infantry (Special Character, Human).\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC: The Golden Magus is a Level 3 Wizard who uses one of the following Lores of Magic:\n  • Death\n  • Heavens\n  • Fire\n  • Light\n  • Metal\n  • Shadow\nMAGIC ITEMS:\n  • The Sword of Fiery Curses: Magic Weapon. This sword gives the Golden Magus +1 Strength and the\n         Flaming Attacks special rule. Any Flammable model that suffers an unsaved wound from this weapon is slain\n         outright.\n     •   Golden Robe of Protection: Talisman. The Golden Robe grants the Golden Magus a Magical Ward (5+). In\n         addition, any attacks allocated towards him in close combat suffer -1 To Hit.\n\nSPECIAL RULES: Tactical Withdrawal, Zealotry\n   • Conjure Genies: At the beginning of the Araby player's turn, the Golden Magus may summon either a Djinn,\n         Efreet or Marid to do his bidding following the normal rules for Genie Binding. This model acts like a normal\n         Genie in all respects. He may have a maximum of 3 Genies summoned at any one time, and every summoned\n         Genie must be of a different type."
+    },
+    {
+      "id": "abdul-alhazred",
+      "name": "Abdul Alhazred",
+      "category": "SPECIAL CHARACTERS",
+      "page": 33,
+      "profiles": [
+        {
+          "name": "Abdul Alhazred",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": 160
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Genie Master",
+          "text": "Abdul may re-roll failed Leadership tests when trying to summon Genies."
+        },
+        {
+          "name": "Mad Magus",
+          "text": "Before Abdul attempts to cast any spell besides the Lore's Signature spell, you must first roll 2D6 and refer to the spell order in the Lore of Death to determine which spell he may cast at this time. This can allow him to cast the same spell several times in the same Magic phase. The resulting spell is otherwise cast as normal. In addition, Abdul may never be the Army General, nor may any unit he joins use his Leadership."
+        }
+      ],
+      "options": [
+        {
+          "text": "May be accompanied by a Genie",
+          "points": 85,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "The Eye Pendant",
+            "text": "Talisman. The Eye Pendant gives Abdul a Magical Ward (4+). In addition, any model with the Undead special rule wishing to attack Abdul must first pass a Leadership test. If failed, that model may not attack this round."
+          },
+          {
+            "name": "The Necronomicon",
+            "text": "Arcane Item. This item gives the bearer the Loremaster (Lore of Death) special rule, and gives them knowledge of all spells in their chosen Lore regardless of Wizard Level. In addition, the bearer may re-roll any 1's when casting spells. However, every time he successfully casts a spell, he must pass a Leadership test. If he fails the test and the result is an even number, Abdul counts as having failed a Stupidity test. If he fails the test and the result is an odd number, Abdul suffers a Wound with no saves allowed. In addition, any unit joined by Abdul suffers -1 to its Leadership value."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "Abdul Alhazred is a Level 2 Wizard who uses the Lore of Death.",
+      "notes": [],
+      "unparsed": [],
+      "title": "The Mad Sorcerer",
+      "raw": "ABDUL ALHAZRED\nThe Mad Sorcerer\nProfile                                            M      WS     BS      S      T     W      I      A     Ld     Points\nAbdul Alhazred                                     4       3      3      3      3     2      3      1      8      160\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC: Abdul Alhazred is a Level 2 Wizard who uses the Lore of Death.\n\nEQUIPMENT: Hand weapon\n\nMAGIC ITEMS:\n  • The Eye Pendant: Talisman. The Eye Pendant gives Abdul a Magical Ward (4+). In addition, any model with\n        the Undead special rule wishing to attack Abdul must first pass a Leadership test. If failed, that model may not\n        attack this round.\n    •   The Necronomicon: Arcane Item. This item gives the bearer the Loremaster (Lore of Death) special rule, and\n        gives them knowledge of all spells in their chosen Lore regardless of Wizard Level. In addition, the bearer may\n        re-roll any 1's when casting spells. However, every time he successfully casts a spell, he must pass a\n        Leadership test. If he fails the test and the result is an even number, Abdul counts as having failed a Stupidity\n        test. If he fails the test and the result is an odd number, Abdul suffers a Wound with no saves allowed. In\n        addition, any unit joined by Abdul suffers -1 to its Leadership value.\n\nSPECIAL RULES: Immunity (Psychology), Tactical Withdrawal, Zealotry\n   • Genie Master: Abdul may re-roll failed Leadership tests when trying to summon Genies.\n   • Mad Magus: Before Abdul attempts to cast any spell besides the Lore's Signature spell, you must first roll\n        2D6 and refer to the spell order in the Lore of Death to determine which spell he may cast at this time. This can\n        allow him to cast the same spell several times in the same Magic phase. The resulting spell is otherwise cast as\n        normal. In addition, Abdul may never be the Army General, nor may any unit he joins use his Leadership.\n\nOPTIONS:\n  • May be accompanied by a Genie                                                                              +85 points"
+    },
+    {
+      "id": "malik-ibn-laahad",
+      "name": "Malik Ibn La'ahad",
+      "category": "SPECIAL CHARACTERS",
+      "page": 34,
+      "profiles": [
+        {
+          "name": "Malik Ibn La'Ahad",
+          "M": 5,
+          "WS": 7,
+          "BS": 6,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 7,
+          "A": 3,
+          "Ld": 9,
+          "points": 185
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Throwing weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Dodge (4+)"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Killing Blow"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Zealotry"
+        },
+        {
+          "name": "Counterattack",
+          "text": "For every Close Combat Attack that fails To Hit against Malik, he may make an additional Attack back at that model."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Dimashquine Blade",
+            "text": "Magic Weapon. This weapon adds +1 Strength. In addition, if Malik is fighting an enemy with a magic weapon, roll a D6 for every attack that Malik Hit with. On a 5+, the enemy’s magic weapon is destroyed."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Master Assassin",
+      "raw": "MALIK IBN LA'AHAD\nMaster Assassin\nProfile                                               M     WS      BS     S      T      W      I      A     Ld    Points\nMalik Ibn La'Ahad                                     5      7       6     4      4      2      7      3      9     185\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Throwing weapons\n\nMAGIC ITEMS:\n  • Dimashquine Blade: Magic Weapon. This weapon adds +1 Strength. In addition, if Malik is fighting an\n          enemy with a magic weapon, roll a D6 for every attack that Malik Hit with. On a 5+, the enemy’s magic\n          weapon is destroyed.\n\nSPECIAL RULES: Dodge (4+), Immunity (Psychology), Hidden, Killing Blow, Scouts, Tactical Withdrawal,\nZealotry\n    • Counterattack: For every Close Combat Attack that fails To Hit against Malik, he may make an additional\n        Attack back at that model."
+    },
+    {
+      "id": "kassim",
+      "name": "Kassim",
+      "category": "SPECIAL CHARACTERS",
+      "page": 34,
+      "profiles": [
+        {
+          "name": "Kassim",
+          "M": 5,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 165
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Tactical Withdrawal"
+        },
+        {
+          "name": "Acrobat",
+          "text": "Kassim has the Obstacle Strider special rule and can move over solid impassable terrain such as walls, rock formations or buildings, but not water and the like. In close combat, all successful hits against him must be re-rolled. At the end of each combat he is in, before break tests are taken, he may choose to leave his unit and move out of combat. Place him anywhere within 1\" his unit. He may move as normal in his next turn."
+        },
+        {
+          "name": "Master Thief",
+          "text": "If Kassim is in base contact with an enemy character or champion with magic items, he may attempt to steal them. Roll a D6 at the start of each combat phase: on a 4+, Kassim successfully steals one random Talisman, Enchanted or Arcane item from the character. The item is then removed from play."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Dagger of Truth",
+            "text": "Magic Weapon. Attacks made with this weapon always Wound on a 2+, and any enemy wounded must re-roll all successful armour saves."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Prince of Thieves",
+      "raw": "KASSIM\nThe Prince of Thieves\nProfile                                               M     WS      BS     S      T      W      I      A     Ld    Points\nKassim                                                5      5       5     4      4      2      6      3      8     165\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Dagger of Truth: Magic Weapon. Attacks made with this weapon always Wound on a 2+, and any enemy\n          wounded must re-roll all successful armour saves.\n\nSPECIAL RULES: Hidden, Tactical Withdrawal\n   • Acrobat: Kassim has the Obstacle Strider special rule and can move over solid impassable terrain such as\n          walls, rock formations or buildings, but not water and the like. In close combat, all successful hits against him\n          must be re-rolled. At the end of each combat he is in, before break tests are taken, he may choose to leave his\n          unit and move out of combat. Place him anywhere within 1\" his unit. He may move as normal in his next turn.\n     •    Master Thief: If Kassim is in base contact with an enemy character or champion with magic items, he may\n          attempt to steal them. Roll a D6 at the start of each combat phase: on a 4+, Kassim successfully steals one\n          random Talisman, Enchanted or Arcane item from the character. The item is then removed from play."
+    },
+    {
+      "id": "khar-mel",
+      "name": "Khar-Mel",
+      "category": "SPECIAL CHARACTERS",
+      "page": 35,
+      "profiles": [
+        {
+          "name": "Khar-mel",
+          "M": 6,
+          "WS": 6,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 3,
+          "Ld": 7,
+          "points": 145
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Special Character",
+        "Daemon"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": null,
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Fly (10)"
+        },
+        {
+          "name": "Genie Binding (see Genies)"
+        },
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Magical Ward (5+)"
+        },
+        {
+          "name": "Unstable"
+        },
+        {
+          "name": "Khar-mel's Curse",
+          "text": "All enemy units within 6\" of Khar-mel suffer a -1 modifier to their To Hit rolls for both close combat and missile attacks, as well as -1 to any armour or invulnerable saves they might have."
+        },
+        {
+          "name": "Khar-mel's Luck",
+          "text": "Khar-mel may re-roll failed Magical Ward saves."
+        },
+        {
+          "name": "Wind Forms",
+          "text": "Khar-mel can turn into one of the following Wind Forms at the start of each of your turns (including after being summoned). The effect lasts until the start of your next turn.\n- Heat Haze: All missile fire targeting Khar-mel suffer -1 To Hit.\n- Dust Devil: All units that Khar-mel moves over during the Remaining Moves sub-phase suffer D6 Strength 2 Hits, resolved as Shooting attacks against the rear.\n- Pillar of Fire: All enemy models in base contact with Khar-mel at the start of each round of close combat suffer a Strength 4 Hit with the Flaming Attacks special rule."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "Khar-mel must be taken in addition to a Magus or Sahir as one of their normal Genie choices."
+      ],
+      "unparsed": [],
+      "title": "The Desert Wind",
+      "raw": "KHAR-MEL\nThe Desert Wind\nProfile                                           M     WS     BS     S     T     W      I      A     Ld    Points\nKhar-mel                                          6      6      3     4     4     3      6      3      7     145\n\nTROOP TYPE: Monstrous Infantry (Special Character, Daemon)\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Fly (10), Genie Binding (see Genies), Magical Attacks, Magical Ward (5+), Unstable\n   • Khar-mel's Curse: All enemy units within 6\" of Khar-mel suffer a -1 modifier to their To Hit rolls for both\n        close combat and missile attacks, as well as -1 to any armour or invulnerable saves they might have.\n    •   Khar-mel's Luck: Khar-mel may re-roll failed Magical Ward saves.\n    •   Wind Forms: Khar-mel can turn into one of the following Wind Forms at the start of each of your turns\n        (including after being summoned). The effect lasts until the start of your next turn.\n        - Heat Haze: All missile fire targeting Khar-mel suffer -1 To Hit.\n        - Dust Devil: All units that Khar-mel moves over during the Remaining Moves sub-phase suffer D6\n             Strength 2 Hits, resolved as Shooting attacks against the rear.\n        - Pillar of Fire: All enemy models in base contact with Khar-mel at the start of each round of close combat\n             suffer a Strength 4 Hit with the Flaming Attacks special rule.\n\nNOTES:\n  • Khar-mel must be taken in addition to a Magus or Sahir as one of their normal Genie choices."
+    }
+  ]
+}

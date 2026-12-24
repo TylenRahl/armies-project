@@ -1,0 +1,4405 @@
+{
+  "army": "kingdoms-of-ind",
+  "title": "kingdoms-of-ind",
+  "source": "sources/text/kingdoms-of-ind.txt",
+  "armyRules": [
+    {
+      "name": "DEVA",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Models with this special rule have the Fear, Independent, Magical Attacks, Magical Ward (5+) and Unbreakable special rules.\nIf a unit of Devas loses a round of close combat it must take an Instability test. This works like a normal Break test, except that for every point they fail the test by, the unit suffers one additional Wound with no saves allowed. The Instability test can be tested on unmodified Leadership if the unit is Stubborn or Steadfast as normal."
+    },
+    {
+      "name": "KARMA",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Models with this special rule can benefit from either Good Karma or Bad Karma depending on their actions during the game. If a model has Good Karma and receives Bad Karma or vice versa, the effects cancel each other out.\n• Good Karma: A unit gains Good Karma if it successfully destroys, breaks or panics an enemy unit. Models with Good Karma may re-roll 1's To Hit and To Wound in close combat and with missile weapons.\n• Bad Karma: A unit gains Bad Karma if it breaks from combat or flees as a result of a Panic test. Models with Bad Karma must re-roll 6's To Hit and To Wound in close combat and with missile weapons."
+    },
+    {
+      "name": "JINGAL",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Range:       Strength:     Special Rules: 18/36\"           6         Ponderous"
+    }
+  ],
+  "spells": [],
+  "magicItems": [
+    {
+      "name": "MACE OF GODLY MIGHT",
+      "points": 60,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder of this weapon gains +2 Strength. Roll a D6 for each initial Attack that Hits. On a 4+, it causes\nanother Hit."
+    },
+    {
+      "name": "DIVINE THUNDERBOLT",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Javelins. This weapon has the following profile:\nRange:    Strength:       Special Rules: 16/24\"        6           Lightning Attacks, Multiple Shots (D3)"
+    },
+    {
+      "name": "FLAIL OF THE DEATH GODDESS",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder of this weapon gains +1 Strength as well as the Armour Piercing (1), Mighty Blow (1) and Poisoned Attacks special rules."
+    },
+    {
+      "name": "THE PRIMORDIAL SWORD",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder of this weapon gains +1 To Hit and +1 To Wound, as well as Flaming Attacks. If they roll a natural 6 when rolling To Wound, the attack is done with the Multiple Wounds (D3) special rule."
+    },
+    {
+      "name": "TRIDENT OF DESTRUCTION",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Polearm. All attacks made with this weapon gain the Heroic Killing Blow special rule."
+    },
+    {
+      "name": "GAUNTLETS OF THE FIRE LORD",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Two hand weapons. Every time the wielder inflicts a Hit or makes a Parry save in close combat, they inflict an additional automatic Strength 4 Hit with the Flaming Attacks special rule against the enemy. In addition, the wearer gains the Immunity (Flaming Attacks) special rule."
+    },
+    {
+      "name": "MAHAKALI'S BOW",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Longbow. This weapon has the following profile:\nRange:    Strength:       Special Rules: 24/36\"        5           Multiple Wounds (D3), Ignores Armour saves\nHowever, before using it, the wielder must pass a Leadership test or suffer 1 Wound which Ignores Armour Saves instead of being able to shoot with it.\nand powerful magical artefacts used by the Kingdoms nd in the Warhammer rulebook."
+    },
+    {
+      "name": "SHESHA BLADE",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder of this weapon gain +D3 Attacks and the Poisoned Attacks special rule."
+    },
+    {
+      "name": "SPEAR OF VICTORY",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Light lance/spear. Attacks made with this weapon have\nthe Armor Piercing (1) special rule, and will always wound on a roll of 3+, unless they would normally need a lower result. Against models from armies\nbelonging to the Forces of Destruction, it wounds automatically instead."
+    },
+    {
+      "name": "THE KAVACHA",
+      "points": 50,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Light armour. The Kavacha gives the wearer a 2+ armour save, which may be re-rolled."
+    },
+    {
+      "name": "KARKADANN ARMOUR",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Medium armour. The wearer gains +1 Toughness and the Immunity (Poisoned Attacks) special rule."
+    },
+    {
+      "name": "ELEPHANT BREASTPLATE",
+      "points": 25,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Model on foot only. Light armour. The wearer gains the Impact Hits (D3) and Natural Armour (5+) special rules. In addition, they can reroll failed To Wound rolls with their Impact Hits."
+    },
+    {
+      "name": "PADMA ARMOUR",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Medium armour. The wearer can ignore one unsaved Wound per phase by passing a Leadership test using their own unmodified Leadership."
+    },
+    {
+      "name": "THE CELESTIAL DIADEM",
+      "points": 20,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "The wearer gains a 6+ armour save. In addition, they gain a Magical Ward (4+) against missile attacks."
+    },
+    {
+      "name": "SRIVATSA SHIELD*",
+      "points": 15,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Shield. The wielder starts the game with Good Karma."
+    },
+    {
+      "name": "ASHWATHAMA'S GEM",
+      "points": 50,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "Infantry or Cavalry only. The wearer gains a Magical Ward (4+) and the Unbreakable special rule. However, they start the game with Bad Karma."
+    },
+    {
+      "name": "GARLAND OF VICTORY",
+      "points": 30,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The wearer ignores the first unsaved Wound they suffer. In addition, they add +1 to their Combat resolution."
+    },
+    {
+      "name": "CROWN OF SHAMBHALA",
+      "points": 25,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The wearer gains a Magical Ward (6+). In addition, they may re-roll one failed To Hit, To Wound, Armour or Ward Save roll in each phase."
+    },
+    {
+      "name": "MAKARA EARRING",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The wearer gains the Aquatic, Magical Ward (6+) and Magic Resistance (2) special rules."
+    },
+    {
+      "name": "THE STAR JEWEL",
+      "points": 25,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The wearer gains the Dodge (5+) special rule, and automatically passes Characteristic tests."
+    },
+    {
+      "name": "NECKLACE OF SKULLS*",
+      "points": 10,
+      "type": "TALISMANS",
+      "page": 5,
+      "text": "The wearer gains the Immunity (Killing Blow, Multiple Wounds) special rule."
+    },
+    {
+      "name": "THE SUN JEWEL",
+      "points": 40,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "The bearer gains a +1 casting and dispelling bonus. If they have Good Karma and Miscast, they may ignore the roll on the miscast table on a D6 roll of 4+. However, if they have Bad Karma, they will Miscast on any roll of any double, instead of just double 1's."
+    },
+    {
+      "name": "THE WISH GEM",
+      "points": 40,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Bound Spell. Choose one spell from any of the eight Winds of Magic and roll a D3. If the roll is higher than the Spell Level (Signature Spells counts as Level 1), it is automatically cast with a power level equal to the normal casting value of the spell, no power dice are required."
+    },
+    {
+      "name": "STAFF OF BRAHAMBHU",
+      "points": 35,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Bound spell (Level 3, cast on 11+). This item contains a magic missile with a range of 24\" that causes 2D6 Strength 5 Hits with the Flaming Attacks special rule."
+    },
+    {
+      "name": "ORB OF THE DEVA",
+      "points": 30,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "One use only. This item may be used before casting a spell. If successfully cast, the spell cannot be dispelled. However, if the spell does not reach its minimum casting value, the spell counts as a Miscast."
+    },
+    {
+      "name": "SKULL-CUP OF TRANSCENDENCE",
+      "points": 30,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Before each attempt to cast a spell, the bearer may take a Leadership test using their own unmodified characteristic. If passed, they gain a +1 casting bonus this turn until they fail to cast a spell or their casting attempt is dispelled. The bonus is cumulative."
+    },
+    {
+      "name": "NECTAR OF THE GODS",
+      "points": 50,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. This item may be used at the start of any phase. When used, the bearer regains all lost Wounds and gains the Regeneration (4+) special rule until the start of your next turn."
+    },
+    {
+      "name": "MASK OF GOOD FORTUNE",
+      "points": 40,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The wearer of this mask may re-roll failed rolls of 1 when rolling To Hit, To Wound, and when taking armour saves and invulnerable saves."
+    },
+    {
+      "name": "BLESSED ANKUSHA",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Model on Royal Elephant only. The bearer gains the Cold-Blooded special rule when taking Stampede tests, and can reroll 1's when determining the number of Impact Hits."
+    },
+    {
+      "name": "SHANKHA SHELL HORN",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "One use only. The bearer may use this item at the beginning of your Close Combat phase. For the remainder of the turn, all friendly units within 12\" of the bearer gains the Devastating Charge special rule."
+    },
+    {
+      "name": "PARIJATA WREATH*",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "The bearer's characteristics (except Leadership) can never be lowered from their starting value during the course of the game."
+    },
+    {
+      "name": "PRAYER BEADS*",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 6,
+      "text": "Sadhu only. The bearer of this item gain +1 Leadership when using Prayers of the Deva."
+    },
+    {
+      "name": "HOLY STANDARD OF THE DEVAS",
+      "points": 75,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "All models in the unit carrying this banner gain a Magical Ward (5+) and the Stubborn special rule."
+    },
+    {
+      "name": "STANDARD OF DIVINE INCANDESCENCE",
+      "points": 45,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "Enemies suffer -1 To Hit with missile weapons against the unit carrying this magic standard. In addition, all models in base contact with the standard suffer a Strength 4 Hit with the Flaming Attacks and Magical Attacks special rules at the beginning of each Close Combat phase. This is increased to Strength 5 against Daemons, Undead and Vampires."
+    },
+    {
+      "name": "MARUTVANT BANNER",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "Whenever a model in the unit carrying this standard rolls a natural 6 To Wound, that Attack has the Lightning Attacks special rule."
+    },
+    {
+      "name": "PENNANT OF ENDURING KARMA",
+      "points": 10,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "When the unit carrying this magic standard receives Bad Karma, roll a D6; on a 2+, the Bad Karma is ignored."
+    },
+    {
+      "name": "TOTEM OF BRAHAMBHU*",
+      "points": 10,
+      "type": "MAGIC STANDARDS",
+      "page": 6,
+      "text": "Enemies do not receive any combat resolution bonuses for attacking the flanks or rear of the unit carrying this standard."
+    }
+  ],
+  "frontPreamble": [
+    "p3: This section of the book describes all the different units",
+    "p3: used in a Kingdoms of Ind army, along with any rules",
+    "p3: necessary to use them in your games of Warhammer.",
+    "p3: Where a model has a special rule that is explained in",
+    "p3: the Warhammer rulebook, only the name of that rule is",
+    "p3: given. If a model has a special rule that is unique to it,",
+    "p3: that rule is detailed alongside its description. However,",
+    "p3: there are a number of commonly recurring ‘army",
+    "p3: special rules’ that apply to several Kingdoms of Ind",
+    "p3: units, and these are detailed here.",
+    "p4: This section contains the rules for some of the most iconic",
+    "p4: of Ind. These may be used in addition to the magic items fou"
+  ],
+  "frontUnparsed": [],
+  "units": [
+    {
+      "id": "rajahs",
+      "name": "Rajahs",
+      "category": "CHARACTERS",
+      "page": 7,
+      "profiles": [
+        {
+          "name": "Maharajah",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 90
+        },
+        {
+          "name": "Rajah",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 50
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Spear",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Light lance",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Polearm",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 15,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Throwing weapons",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Javelins",
+              "points": 6,
+              "perModel": false
+            },
+            {
+              "text": "Longbow",
+              "points": 6,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light armour",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Medium armour",
+              "points": 9,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take a shield",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Warhorse",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Thronebearers",
+              "points": 25,
+              "perModel": false
+            },
+            {
+              "text": "Royal Chariot (replacing one of the crew)",
+              "points": 70,
+              "perModel": false
+            },
+            {
+              "text": "Vimana Chariot (replacing one of the crew)",
+              "points": 100,
+              "perModel": false
+            },
+            {
+              "text": "Royal Elephant",
+              "points": 115,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "One Rajah may carry the Battle Standard",
+          "points": 25,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Rajah may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Maharajah may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic Items they might have."
+      ],
+      "unparsed": [],
+      "raw": "RAJAHS\nProfile                                          M     WS    BS     S     T     W      I     A     Ld     Points\nMaharajah                                        4      6     5     4     4     3      6     4      9      90\nRajah                                            4      5     5     4     4     2      5     3      8      50\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Karma\n\nOPTIONS:\n  • May choose one of the following:\n        - Additional hand weapon                                                                         +5 points\n        - Spear                                                                                          +5 points\n        - Light lance                                                                                    +5 points\n        - Polearm                                                                                       +10 points\n        - Great weapon                                                                                  +15 points\n    •   May choose one of the following:\n        - Throwing weapons                                                                               +5 points\n        - Javelins                                                                                       +6 points\n        - Longbow                                                                                        +6 points\n    •   May choose one of the following:\n        - Light armour                                                                                   +3 points\n        - Medium armour                                                                                  +9 points\n    •   May take a shield                                                                                +5 points\n    •   May be mounted on one of the following:\n        - Warhorse                                                                                    +15 points\n        - Thronebearers                                                                               +25 points\n        - Royal Chariot (replacing one of the crew)                                                   +70 points\n        - Vimana Chariot (replacing one of the crew)                                                 +100 points\n        - Royal Elephant                                                                             +115 points\n    •   One Rajah may carry the Battle Standard                                                       +25 points\n    •   A Rajah may take Magic Items up to a total of                                                  50 points\n    •   A Maharajah may take Magic Items up to a total of                                             100 points\n\nNOTES:\n  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic\n        Items they might have."
+    },
+    {
+      "id": "mantriks",
+      "name": "Mantriks",
+      "category": "CHARACTERS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Mantrik Lord",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 160
+        },
+        {
+          "name": "Mantrik",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 65
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Wizard Level",
+          "points": 35,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on a Warhorse",
+          "points": 15,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Mantrik may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Mantrik Lord may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "A Mantrik is a Level 1 Wizard. A Mantrik Lord is a Level 3 Wizard. They use one of the following Lores of Magic: Beasts, Death, Heavens, Fire, Light, Life, Metal, Shadow",
+      "notes": [],
+      "unparsed": [],
+      "raw": "MANTRIKS\nProfile                                          M     WS     BS     S     T     W      I     A     Ld     Points\nMantrik Lord                                     4      4      3     3     3     3      4     2      8      160\nMantrik                                          4      3      3     3     3     2      3     1      7       65\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC: A Mantrik is a Level 1 Wizard. A Mantrik Lord is a Level 3 Wizard. They use one of the following Lores of\nMagic:\n    •    Beasts\n    •    Death\n    •    Heavens\n    •    Fire\n    •    Light\n    •    Life\n    •    Metal\n    •    Shadow\n\nSPECIAL RULES: Karma\n\nOPTIONS:\n  • May take an additional Wizard Level                                                                  +35 points\n  • May be mounted on a Warhorse                                                                         +15 points\n  • A Mantrik may take Magic Items up to a total of                                                       50 points\n  • A Mantrik Lord may take Magic Items up to a total of                                                 100 points"
+    },
+    {
+      "id": "sadhu",
+      "name": "Sadhu",
+      "category": "CHARACTERS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Sadhu",
+          "M": 4,
+          "WS": 2,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 3,
+          "A": 0,
+          "Ld": 7,
+          "points": 70
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Magic Resistance (1)"
+        },
+        {
+          "name": "Tantric Discipline",
+          "text": "The model and any unit they are currently in have the Cold-blooded and Disciplined special rules."
+        },
+        {
+          "name": "Pacifist",
+          "text": "A Sadhu may be placed in the second rank of any Infantry unit they join, rather than the first."
+        },
+        {
+          "name": "Prayers of the Deva",
+          "text": "A model with this special rule knows the three Prayers listed below. Unless fleeing, they may attempt to use one at the start of each of your turns by taking a Leadership test on their own unmodified Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit can only be under the effect of one Prayer at a time.\n- Wrath of Shidra: The model and any unit they are with gain the Hatred special rule until the start of your next turn.\n- Shield of Vishyana: The model and any unit they are with gain the Magical Ward (6+) special rule until the start of your next turn.\n- Creation of Brahambhu: The model's unit gain D3 Wounds worth of models slain earlier in the battle, just like a summoning spell."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SADHU\nProfile                                              M     WS     BS      S     T      W      I      A     Ld    Points\nSadhu                                                4      2      3      3     3      2      3      0      7     70\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Karma, Magic Resistance (1)\n   • Tantric Discipline: The model and any unit they are currently in have the Cold-blooded and Disciplined\n          special rules.\n    •     Pacifist: A Sadhu may be placed in the second rank of any Infantry unit they join, rather than the first.\n    •     Prayers of the Deva: A model with this special rule knows the three Prayers listed below. Unless fleeing, they\n          may attempt to use one at the start of each of your turns by taking a Leadership test on their own unmodified\n          Leadership. If passed, the prayer is answered and takes immediate effect. A friendly unit can only be under the\n          effect of one Prayer at a time.\n          - Wrath of Shidra: The model and any unit they are with gain the Hatred special rule until the start of your\n               next turn.\n          - Shield of Vishyana: The model and any unit they are with gain the Magical Ward (6+) special rule until\n               the start of your next turn.\n          - Creation of Brahambhu: The model's unit gain D3 Wounds worth of models slain earlier in the battle,\n               just like a summoning spell.\n\nOPTIONS:\n  • May take Magic Items up to a total of                                                                       50 points"
+    },
+    {
+      "id": "vishkanya",
+      "name": "Vishkanya",
+      "category": "CHARACTERS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Vishkanya",
+          "M": 5,
+          "WS": 7,
+          "BS": 5,
+          "S": 4,
+          "T": 3,
+          "W": 2,
+          "I": 7,
+          "A": 3,
+          "Ld": 9,
+          "points": 95
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Two hand weapons",
+        "throwing weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Dodge (5+)"
+        },
+        {
+          "name": "Hidden"
+        },
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Poisoned Attacks"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Poisoned Blood",
+          "text": "Roll a D6 whenever the Vishkanya loses a Wound in Close Combat. On a 6, the model who inflicted the Wound suffers a Wound themselves."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "VISHKANYA\nProfile                                             M      WS     BS      S     T      W      I        A   Ld     Points\nVishkanya                                           5       7      5      4     3      2      7        3    9      95\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Two hand weapons, throwing weapons\n\nSPECIAL RULES: Dodge (5+), Hidden, Karma, Natural Armour (6+), Poisoned Attacks, Scouts\n   • Poisoned Blood: Roll a D6 whenever the Vishkanya loses a Wound in Close Combat. On a 6, the model who\n         inflicted the Wound suffers a Wound themselves.\n\nOPTIONS:\n  • May take Magic Items up to a total of                                                                        50 points"
+    },
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "category": "CHARACTERS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Beastmaster",
+          "M": 5,
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 7,
+          "points": 30
+        },
+        {
+          "name": "Tiger",
+          "M": 9,
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 4,
+          "A": 2,
+          "Ld": 6,
+          "points": 20
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human",
+        "Feline"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25 (Beastmaster), 25x50 or 30x60 (Tiger)",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Mixed Unit"
+        },
+        {
+          "name": "Mighty Blow (1) (Tiger only)"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Beastmaster",
+          "text": "Any friendly War Beast, Monstrous Beast, Monstrous Cavalry or Monster (except Devas) within 6\" of a Beastmaster may re-roll failed Leadership tests and gain the Stubborn special rule."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional hand weapon",
+          "points": 2,
+          "perModel": false
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Bow",
+              "points": 4,
+              "perModel": false
+            },
+            {
+              "text": "Throwing weapons",
+              "points": 4,
+              "perModel": false
+            },
+            {
+              "text": "Javelins",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May be mounted on a Bengal Tiger",
+          "points": 50,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 25,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A Beastmaster may be accompanied by up to a total of 5 Tigers.",
+        "A Beastmaster may never be the Army General."
+      ],
+      "unparsed": [],
+      "raw": "BEASTMASTER\nProfile                                             M      WS     BS      S     T      W      I        A   Ld     Points\nBeastmaster                                         5       4      4      4     4      2      4        2    7      30\nTiger                                               9       4      0      4     4      2      4        2    6      20\n\nTROOP TYPE: Infantry (Character, Human), War Beast (Feline)\n\nBASE SIZE: 20x20 or 25x25 (Beastmaster), 25x50 or 30x60 (Tiger)\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Karma, Independent, Mixed Unit, Mighty Blow (1) (Tiger only), Forest Strider\n   • Beastmaster: Any friendly War Beast, Monstrous Beast, Monstrous Cavalry or Monster (except Devas) within\n         6\" of a Beastmaster may re-roll failed Leadership tests and gain the Stubborn special rule.\n\nOPTIONS:\n  • May take an additional hand weapon                                                                           +2 points\n  • May choose one of the following:\n         - Bow                                                                                                   +4 points\n         - Throwing weapons                                                                                      +4 points\n         - Javelins                                                                                              +5 points\n     •   May be mounted on a Bengal Tiger                                                                       +50 points\n     •   May take Magic Items up to a total of                                                                   25 points\n\nNOTES:\n  • A Beastmaster may be accompanied by up to a total of 5 Tigers.\n  • A Beastmaster may never be the Army General."
+    },
+    {
+      "id": "avatar-of-brahambhu",
+      "name": "Avatar of Brahambhu",
+      "category": "CHARACTERS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Avatar of Brahambhu",
+          "M": 6,
+          "WS": 5,
+          "BS": 5,
+          "S": 6,
+          "T": 6,
+          "W": 5,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 350
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Character",
+        "Deva"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Deva"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be upgraded to one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Level 3 Wizard",
+              "points": 35,
+              "perModel": false
+            },
+            {
+              "text": "Level 4 Wizard",
+              "points": 70,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "An Avatar of Brahambhu is a Level 2 Wizard who uses the Lore of Life.",
+      "notes": [],
+      "unparsed": [],
+      "raw": "AVATAR OF BRAHAMBHU\nProfile                                         M     WS    BS     S     T     W   I   A   Ld     Points\nAvatar of Brahambhu                             6      5     5     6     6     5   6   4    9      350\n\nTROOP TYPE: Monster (Character, Deva)\n\nBASE SIZE: 50x50\n\nEQUIPMENT: Hand weapon\n\nMAGIC: An Avatar of Brahambhu is a Level 2 Wizard who uses the Lore of Life.\n\nSPECIAL RULES: Deva\n\nOPTIONS:\n  • May be upgraded to one of the following:\n        - Level 3 Wizard                                                                        +35 points\n        - Level 4 Wizard                                                                        +70 points\n    •   May take Magic Items up to a total of                                                   100 points"
+    },
+    {
+      "id": "avatar-of-vishyana",
+      "name": "Avatar of Vishyana",
+      "category": "CHARACTERS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Avatar of Vishyana",
+          "M": 6,
+          "WS": 7,
+          "BS": 6,
+          "S": 6,
+          "T": 6,
+          "W": 6,
+          "I": 6,
+          "A": 5,
+          "Ld": 9,
+          "points": 365
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Character",
+        "Deva"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Deva"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Wizard Level",
+          "points": 35,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "An Avatar of Vishyana is a Level 1 Wizard who uses the Lore of Light.",
+      "notes": [],
+      "unparsed": [],
+      "raw": "AVATAR OF VISHYANA\nProfile                                         M     WS    BS     S     T     W   I   A   Ld     Points\nAvatar of Vishyana                              6      7     6     6     6     6   6   5    9      365\n\nTROOP TYPE: Monster (Character, Deva)\n\nBASE SIZE: 50x50\n\nEQUIPMENT: Hand weapon\n\nMAGIC: An Avatar of Vishyana is a Level 1 Wizard who uses the Lore of Light.\n\nSPECIAL RULES: Deva\n\nOPTIONS:\n  • May take an additional Wizard Level                                                         +35 points\n  • May take Magic Items up to a total of                                                       100 points"
+    },
+    {
+      "id": "avatar-of-shidra",
+      "name": "Avatar of Shidra",
+      "category": "CHARACTERS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Avatar of Shidra",
+          "M": 8,
+          "WS": 9,
+          "BS": 6,
+          "S": 6,
+          "T": 6,
+          "W": 5,
+          "I": 9,
+          "A": 6,
+          "Ld": 9,
+          "points": 365
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Character",
+        "Deva"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Deva"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Wizard Level",
+          "points": 35,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "An Avatar of Shidra is a Level 1 Wizard who uses the Lore of Fire.",
+      "notes": [],
+      "unparsed": [],
+      "raw": "AVATAR OF SHIDRA\nProfile                                         M     WS     BS     S       T   W   I   A   Ld     Points\nAvatar of Shidra                                8      9      6     6       6   5   9   6    9      365\n\nTROOP TYPE: Monster (Character, Deva)\n\nBASE SIZE: 50x50\n\nEQUIPMENT: Hand weapon\n\nMAGIC: An Avatar of Shidra is a Level 1 Wizard who uses the Lore of Fire.\n\nSPECIAL RULES: Deva\n\nOPTIONS:\n  • May take an additional Wizard Level                                                          +35 points\n  • May take Magic Items up to a total of                                                        100 points"
+    },
+    {
+      "id": "warhorse",
+      "name": "Warhorse",
+      "category": "CHARACTER MOUNTS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Equine"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take barding",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WARHORSE\nProfile                                         M     WS     BS     S     T     W      I     A   Ld    Points\nWarhorse                                        8      3      0     3     3     1      3     1    5      -\n\nTROOP TYPE: War Beast (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nOPTIONS:\n  • May take barding                                                                                  +5 points"
+    },
+    {
+      "id": "thronebearers",
+      "name": "Thronebearers",
+      "category": "CHARACTER MOUNTS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Thronebearers",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": null,
+          "W": null,
+          "I": 4,
+          "A": 4,
+          "Ld": 8,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Inspiring Presence (6)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "Thronebearers have a Line of Sight value of 2 and add +4 to the model's Unit Strength."
+      ],
+      "unparsed": [],
+      "raw": "THRONEBEARERS\nProfile                                         M     WS     BS     S     T     W      I     A   Ld    Points\nThronebearers                                   4      4      3     4     -     -      4     4    8      -\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 40x40 or 50x50\n\nSPECIAL RULES: Inspiring Presence (6)\n\nNOTES:\n  • Thronebearers have a Line of Sight value of 2 and add +4 to the model's Unit Strength."
+    },
+    {
+      "id": "bengal-tiger",
+      "name": "Bengal Tiger",
+      "category": "CHARACTER MOUNTS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Bengal Tiger",
+          "M": 9,
+          "WS": 5,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 4,
+          "A": 3,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Beast",
+      "troopTags": [
+        "Feline"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Mighty Blow (1)"
+        },
+        {
+          "name": "Forest Strider"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "BENGAL TIGER\nProfile                                         M     WS     BS     S     T     W      I     A   Ld    Points\nBengal Tiger                                    9      5      0     4     4     3      4     3    5      -\n\nTROOP TYPE: Monstrous Beast (Feline)\n\nBASE SIZE: 50x75\n\nSPECIAL RULES: Mighty Blow (1), Forest Strider"
+    },
+    {
+      "id": "royal-elephant",
+      "name": "Royal Elephant",
+      "category": "CHARACTER MOUNTS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Royal Elephant",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": 2,
+          "A": 4,
+          "Ld": 6,
+          "points": null
+        },
+        {
+          "name": "Crew",
+          "M": null,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Creature",
+      "troopTags": [
+        "Elephantine"
+      ],
+      "armourSave": null,
+      "crew": "1 (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 or 50x100",
+      "equipment": [
+        "Light lance (Crew only)"
+      ],
+      "specialRules": [
+        {
+          "name": "Impact Hits (D3+1)"
+        },
+        {
+          "name": "Natural Armour (5+)"
+        },
+        {
+          "name": "Karma (Crew only)"
+        },
+        {
+          "name": "Stampede",
+          "text": "If a Royal Elephant suffers a wound from a missile attack, it must immediately take a Panic test. Any time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the Scatter dice. If it flees through any unit, it inflicts D3 Strength 5 hits."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Shortbows                                                                                      +1 point/Crew",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Longbows                                                                                       +1 point/Crew",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Javelins                                                                                      +2 points/Crew",
+              "points": null,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take up to two extra Crew                                                                   +5 points/Crew",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May take barding",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May take Mahout Expert",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May take Spike Chains",
+          "points": 15,
+          "perModel": false
+        },
+        {
+          "text": "May take Spiked Tusks",
+          "points": 15,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Mahout Expert",
+          "text": "The Royal Elephant may re-roll failed Panic tests."
+        },
+        {
+          "name": "Spike Chain",
+          "text": "The Royal Elephant gains the Impact Hits (D3) special rule."
+        },
+        {
+          "name": "Spiked Tusks",
+          "text": "The Royal Elephant gains +1 Strength to its Attacks."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ROYAL ELEPHANT\nProfile                                             M     WS      BS     S      T     W       I     A     Ld     Points\nRoyal Elephant                                      6      3       0     5      5     5       2     4      6       -\nCrew                                                -      3       3     3      -     -       3     1      7\n\nTROOP TYPE: Monstrous Creature (Elephantine)\n\nCREW: 1 (Human)\n\nBASE SIZE: 50x75 or 50x100\n\nEQUIPMENT: Light lance (Crew only)\n\nSPECIAL RULES: Impact Hits (D3+1), Natural Armour (5+), Karma (Crew only)\n   • Stampede: If a Royal Elephant suffers a wound from a missile attack, it must immediately take a Panic test.\n         Any time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the\n         Scatter dice. If it flees through any unit, it inflicts D3 Strength 5 hits.\n\nUPGRADES:\n  • Mahout Expert: The Royal Elephant may re-roll failed Panic tests.\n  • Spike Chain: The Royal Elephant gains the Impact Hits (D3) special rule.\n  • Spiked Tusks: The Royal Elephant gains +1 Strength to its Attacks.\nOPTIONS:\n  • May choose one of the following:\n         - Shortbows                                                                                      +1 point/Crew\n         - Longbows                                                                                       +1 point/Crew\n         - Javelins                                                                                      +2 points/Crew\n     •   May take up to two extra Crew                                                                   +5 points/Crew\n     •   May take barding                                                                                    +10 points\n     •   May take Mahout Expert                                                                              +10 points\n     •   May take Spike Chains                                                                               +15 points\n     •   May take Spiked Tusks                                                                               +15 points"
+    },
+    {
+      "id": "warriors",
+      "name": "Warriors",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Warrior",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 3.5
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Replace bucklers with additional hand weapons",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Spears",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Replace bucklers with great weapons",
+              "points": 2.5,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May replace bucklers with shields",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Warrior to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Warrior to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Warrior to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Warrior to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WARRIORS\nProfile                                           M   WS    BS   S   T   W   I   A      Ld    Points\nWarrior                                           4    3     3   3   3   1   3   1       7     3.5\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, buckler\n\nSPECIAL RULES: Karma\n\nOPTIONS:\n  • May choose one of the following:\n          - Replace bucklers with additional hand weapons                            +0.5 point/model\n          - Spears                                                                   +0.5 point/model\n          - Replace bucklers with great weapons                                      +2.5 points/model\n    •     May replace bucklers with shields                                          +0.5 point/model\n    •     May take light armour                                                      +0.5 point/model\n    •     May upgrade one Warrior to a Leader                                                +5 points\n    •     May upgrade one Warrior to a Musician                                              +5 points\n    •     May upgrade one Warrior to a Standard Bearer                                      +10 points\n          - May take a Magic Standard worth up to                                            25 points"
+    },
+    {
+      "id": "archers",
+      "name": "Archers",
+      "category": "CORE UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Archer",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 7
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "longbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take bucklers",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Archer to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Archer to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Archer to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Archer to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ARCHERS\nProfile                                           M   WS    BS   S   T   W   I   A      Ld    Points\nArcher                                            4    3     3   3   3   1   3   1       7      7\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, longbow\n\nSPECIAL RULES: Karma\n\nOPTIONS:\n  • May take bucklers                                                                +0.5 point/model\n  • May upgrade one Archer to a Leader                                                       +5 points\n  • May upgrade one Archer to a Musician                                                     +5 points\n  • May upgrade one Archer to a Standard Bearer                                            +10 points\n          -   May take a Magic Standard worth up to                                          25 points"
+    },
+    {
+      "id": "sepoys",
+      "name": "Sepoys",
+      "category": "CORE UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Sepoy",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 8
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "handgun"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Sepoy to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Sepoy to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Sepoy to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Sepoy to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SEPOYS\nProfile                                           M   WS   BS     S     T     W     I     A      Ld     Points\nSepoy                                             4    3    3     3     3     1     3     1       7       8\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, handgun\n\nSPECIAL RULES: Karma\n\nOPTIONS:\n  • May upgrade one Sepoy to a Leader                                                                  +5 points\n  • May upgrade one Sepoy to a Musician                                                                +5 points\n  • May upgrade one Sepoy to a Standard Bearer                                                        +10 points\n          -   May take a Magic Standard worth up to                                                    25 points"
+    },
+    {
+      "id": "urumi-swordsmen",
+      "name": "Urumi Swordsmen",
+      "category": "CORE UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Urumi Swordsman",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Urumi sword • Urumi Sword: Hand weapon. A model using an Urimi Sword gain +2 Attacks but suffer -1 to their Strength"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take bucklers",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Urumi Swordsman to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "URUMI SWORDSMEN\nProfile                                           M   WS   BS     S     T     W     I     A      Ld     Points\nUrumi Swordsman                                   4    4    3     3     3     1     4     1       7       5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Urumi sword\n  • Urumi Sword: Hand weapon. A model using an Urimi Sword gain +2 Attacks but suffer -1 to their Strength.\nSPECIAL RULES: Karma, Skirmishers\n\nOPTIONS:\n  • May take bucklers                                                                         +0.5 point/model\n  • May upgrade one Urumi Swordsman to a Leader                                                       +5 points"
+    },
+    {
+      "id": "skirmishers",
+      "name": "Skirmishers",
+      "category": "CORE UNITS",
+      "page": 17,
+      "profiles": [
+        {
+          "name": "Skirmisher",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "throwing weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace throwing weapons one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Javelins",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Shortbows",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Slings",
+              "points": 1,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following (javelins only):",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Bucklers",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Shields",
+              "points": 1,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May upgrade one Skirmisher to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Skirmisher to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SKIRMISHERS\nProfile                                           M        WS   BS   S   T   W   I   A      Ld    Points\nSkirmisher                                        4         3    3   3   3   1   3   1       7      5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, throwing weapons\n\nSPECIAL RULES: Karma, Skirmishers\n\nOPTIONS:\n  • May replace throwing weapons one of the following:\n        - Javelins                                                                        +1 point/model\n        - Shortbows                                                                       +1 point/model\n        - Slings                                                                          +1 point/model\n    •   May choose one of the following (javelins only):\n        - Bucklers                                                                       +0.5 point/model\n        - Shields                                                                         +1 point/model\n    •   May upgrade one Skirmisher to a Leader                                                   +5 points\n    •   May upgrade one Skirmisher to a Musician                                                 +5 points"
+    },
+    {
+      "id": "pindaris",
+      "name": "Pindaris",
+      "category": "CORE UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Pindari",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 11
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warhorse (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Replace buckler with shortbows",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Javelins",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May replace bucklers with shields",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Pindari to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Pindari to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Pindari to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Pindari to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "PINDARIS\nProfile                                          M      WS   BS   S   T   W   I   A      Ld    Points\nPindari                                          4       3    3   3   3   1   3   1       7     11\nWarhorse                                         8       3    0   3   3   1   3   1       5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Warhorse (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, buckler\n\nSPECIAL RULES: Fast Cavalry, Karma\n\nOPTIONS:\n  • May choose one of the following:\n         - Replace buckler with shortbows                                             +0.5 point/model\n         - Light lances                                                                +1 point/model\n         - Javelins                                                                    +2 points/model\n     •   May replace bucklers with shields                                            +0.5 point/model\n     •   May upgrade one Pindari to a Leader                                                  +5 points\n     •   May upgrade one Pindari to a Musician                                                +5 points\n     •   May upgrade one Pindari to a Standard Bearer                                       +10 points\n         - May take a Magic Standard worth up to                                              25 points"
+    },
+    {
+      "id": "sowars",
+      "name": "Sowars",
+      "category": "CORE UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Sowar",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 12
+        },
+        {
+          "name": "Camel",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 4,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Camel (Camelid)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Scare Horses",
+          "text": "Models with this special rule have the Fear special rule when fighting Equines."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Replace bucklers with shortbows",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Javelins",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May replace bucklers with shields",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Sowar to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Sowar to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Sowar to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Sowar to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SOWARS\nProfile                                          M     WS     BS     S     T     W      I     A      Ld    Points\nSowar                                            4      3      3     3     3     1      3     1       7     12\nCamel                                            7      3      0     3     4     1      3     1       5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Camel (Camelid)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, buckler\n\nSPECIAL RULES: Fast Cavalry, Karma\n   • Scare Horses: Models with this special rule have the Fear special rule when fighting Equines.\nOPTIONS:\n  • May choose one of the following:\n          - Replace bucklers with shortbows                                                       +0.5 point/model\n          - Light lances                                                                           +1 point/model\n          - Javelins                                                                               +2 points/model\n    •     May replace bucklers with shields                                                       +0.5 point/model\n    •     May take light armour                                                                    +1 point/model\n    •     May upgrade one Sowar to a Leader                                                               +5 points\n    •     May upgrade one Sowar to a Musician                                                             +5 points\n    •     May upgrade one Sowar to a Standard Bearer                                                    +10 points\n          - May take a Magic Standard worth up to                                                         25 points"
+    },
+    {
+      "id": "rajputs",
+      "name": "Rajputs",
+      "category": "CORE UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Rajput",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": 15
+        },
+        {
+          "name": "Warhorse",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Warhorse (Equine)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "medium armour",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Replace buckler with flails",
+              "points": 1.5,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May replace bucklers with shields",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Rajput to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Rajput to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Rajput to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Rajput to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "RAJPUTS\nProfile                                           M     WS      BS     S     T     W      I      A      Ld    Points\nRajput                                            4      4       3     3     3     1      3      1       8     15\nWarhorse                                          8      3       0     3     3     1      3      1       5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Warhorse (Equine)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, medium armour, buckler\n\nSPECIAL RULES: Fast Cavalry, Karma\n\nOPTIONS:\n  • May choose one of the following:\n         - Light lances                                                                                +1 point/model\n         - Replace buckler with flails                                                               +1.5 points/model\n     •   May replace bucklers with shields                                                           +0.5 point/model\n     •   May upgrade one Rajput to a Leader                                                                  +5 points\n     •   May upgrade one Rajput to a Musician                                                                +5 points\n     •   May upgrade one Rajput to a Standard Bearer                                                        +10 points\n         - May take a Magic Standard worth up to                                                             50 points"
+    },
+    {
+      "id": "snake-swarms",
+      "name": "Snake Swarms",
+      "category": "CORE UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Snake Swarm",
+          "M": 4,
+          "WS": 3,
+          "BS": 0,
+          "S": 2,
+          "T": 2,
+          "W": 6,
+          "I": 1,
+          "A": 6,
+          "Ld": 3,
+          "points": 35
+        },
+        {
+          "name": "Snake Charmer",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Swarm",
+      "troopTags": [
+        "Ophidian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": "1 Snake Charmer (Human)",
+      "baseSize": null,
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Cold-blooded"
+        },
+        {
+          "name": "Poisoned Attacks"
+        },
+        {
+          "name": "Mixed Unit"
+        },
+        {
+          "name": "Snake Charmer",
+          "text": "You must include one Snake Charmer for every 3 Snake Swarms. Each Snake Charmer can only control 3 Snake Swarms each. If a Snake Charmer is killed, the Snake Swarms he controlled are automatically removed as casualties as soon as the unit is out of close combat."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SNAKE SWARMS\nProfile                                           M     WS      BS     S     T     W      I      A      Ld    Points\nSnake Swarm                                       4      3       0     2     2     6      1      6       3     35\nSnake Charmer                                     4      3       3     3     3     1      3      1       7      5\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Swarm (Ophidian)\n\nHANDLER: 1 Snake Charmer (Human)\n\nSPECIAL RULES: Cold-blooded, Poisoned Attacks, Mixed Unit\n   • Snake Charmer: You must include one Snake Charmer for every 3 Snake Swarms. Each Snake Charmer can\n         only control 3 Snake Swarms each. If a Snake Charmer is killed, the Snake Swarms he controlled are\n         automatically removed as casualties as soon as the unit is out of close combat."
+    },
+    {
+      "id": "maiden-guard",
+      "name": "Maiden Guard",
+      "category": "SPECIAL UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "Maiden Guard",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 7
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "buckler"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Stubborn"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Spears",
+              "points": 0.5,
+              "perModel": true
+            },
+            {
+              "text": "Replace bucklers with polearms",
+              "points": 1.5,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May replace bucklers with shields",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 0.5,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Maiden Guard to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Maiden Guard to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Maiden Guard to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Maiden Guard to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MAIDEN GUARD\nProfile                                            M    WS     BS   S   T   W   I    A      Ld     Points\nMaiden Guard                                       4     4      3   3   3   1   4    1       8       7\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, buckler\n\nSPECIAL RULES: Karma, Stubborn\n\nOPTIONS:\n  • May choose one of the following:\n           - Spears                                                                      +0.5 point/model\n           - Replace bucklers with polearms                                              +1.5 points/model\n    •      May replace bucklers with shields                                             +0.5 point/model\n    •      May take light armour                                                         +0.5 point/model\n    •      May upgrade one Maiden Guard to a Leader                                              +5 points\n    •      May upgrade one Maiden Guard to a Musician                                            +5 points\n    •      May upgrade one Maiden Guard to a Standard Bearer                                    +10 points\n           - May take a Magic Standard worth up to                                               50 points"
+    },
+    {
+      "id": "eternals",
+      "name": "Eternals",
+      "category": "SPECIAL UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "Eternals",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": 13
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Great weapon",
+        "medium armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Magic Resistance (1)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Eternal to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Eternal to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Eternal to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Eternal to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ETERNALS\nProfile                                            M    WS     BS   S   T   W   I    A      Ld     Points\nEternals                                           4     4      3   4   3   1   3    1       8      13\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Great weapon, medium armour\n\nSPECIAL RULES: Immunity (Psychology), Karma, Magical Attacks, Magic Resistance (1)\n\nOPTIONS:\n  • May upgrade one Eternal to a Leader                                                           +5 points\n  • May upgrade one Eternal to a Musician                                                         +5 points\n  • May upgrade one Eternal to a Standard Bearer                                                 +10 points\n           -   May take a Magic Standard worth up to                                              50 points"
+    },
+    {
+      "id": "zamburaks",
+      "name": "Zamburaks",
+      "category": "SPECIAL UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Zamburak",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 15
+        },
+        {
+          "name": "Camel",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 4,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Camel (Camelid)",
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [
+        "Hand weapon",
+        "jingal"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Scare Horses",
+          "text": "Models with this special rule have the Fear special rule when fighting Equines."
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Zamburak to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Zamburak to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Zamburak to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Zamburak to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ZAMBURAKS\nProfile                                          M     WS     BS     S     T     W      I     A      Ld     Points\nZamburak                                         4      3      4     3     3     1      3     1       7      15\nCamel                                            7      3      0     3     4     1      3     1       5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Camel (Camelid)\n\nBASE SIZE: 25x50 or 30x60\n\nEQUIPMENT: Hand weapon, jingal\n\nSPECIAL RULES: Fast Cavalry, Karma\n   • Scare Horses: Models with this special rule have the Fear special rule when fighting Equines.\nOPTIONS:\n  • May upgrade one Zamburak to a Leader                                                                   +5 points\n  • May upgrade one Zamburak to a Musician                                                                 +5 points\n  • May upgrade one Zamburak to a Standard Bearer                                                         +10 points\n        -   May take a Magic Standard worth up to                                                          25 points"
+    },
+    {
+      "id": "royal-chariot",
+      "name": "Royal Chariot",
+      "category": "SPECIAL UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Royal Chariot",
+          "M": 7,
+          "WS": null,
+          "BS": null,
+          "S": 5,
+          "T": 4,
+          "W": 4,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 70
+        },
+        {
+          "name": "Charioteer",
+          "M": null,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        },
+        {
+          "name": "Warhorse",
+          "M": null,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 1,
+        "max": 3
+      },
+      "troopType": "Chariot",
+      "troopTags": [],
+      "armourSave": "6+",
+      "crew": "2 (Human)",
+      "drawnBy": "2 Warhorses (Equine)",
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 60x100",
+      "equipment": [
+        "Light lance",
+        "bow"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace bows with javelins                                                           free",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May take light armour",
+          "points": 4,
+          "perModel": true
+        },
+        {
+          "text": "May take up to three additional Crew                                          +6 points/Crew",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May take two additional Warhorses",
+          "points": 6,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Royal Chariot to a standard bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ROYAL CHARIOT\nProfile                                      M     WS    BS   S   T   W   I   A    Ld    Points\nRoyal Chariot                                7      -     -   5   4   4   -   -     -     70\nCharioteer                                   -      4     3   3   -   -   3   1     8\nWarhorse                                     -      3     0   3   -   -   3   1     5\n\nUNIT SIZE: 1-3\n\nTROOP TYPE: Chariot (Armour Save 6+)\n\nCREW: 2 (Human)\n\nDRAWN BY: 2 Warhorses (Equine)\n\nBASE SIZE: 50x100 or 60x100\n\nEQUIPMENT: Light lance, bow\n\nSPECIAL RULES: Karma\n\nOPTIONS:\n  • May replace bows with javelins                                                           free\n  • May take light armour                                                         +4 points/model\n  • May take up to three additional Crew                                          +6 points/Crew\n  • May take two additional Warhorses                                                   +6 points\n  • May upgrade one Royal Chariot to a standard bearer                                 +10 points"
+    },
+    {
+      "id": "bengal-riders",
+      "name": "Bengal Riders",
+      "category": "SPECIAL UNITS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Bengal Rider",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 36
+        },
+        {
+          "name": "Bengal Tiger",
+          "M": 9,
+          "WS": 5,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 4,
+          "A": 3,
+          "Ld": null,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 6
+      },
+      "troopType": "Monstrous Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Bengal Tiger (Feline)",
+      "handler": null,
+      "baseSize": "50x75",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Mighty Blow (1) (Bengal Tiger only)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapons",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Great weapons",
+              "points": 3,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May upgrade one Bengal Rider to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bengal Rider to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Bengal Rider to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Bengal Rider to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "BENGAL RIDERS\nProfile                                          M     WS    BS   S   T   W     I    A    Ld    Points\nBengal Rider                                     4      3     3   3   3   1     4    1     7     36\nBengal Tiger                                     9      5     0   4   4   3     4    3     -\n\nUNIT SIZE: 3-6\n\nTROOP TYPE: Monstrous Cavalry (Human)\n\nMOUNT: Bengal Tiger (Feline)\n\nBASE SIZE: 50x75\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Forest Strider, Independent, Karma, Mighty Blow (1) (Bengal Tiger only)\n\nOPTIONS:\n  • May choose one of the following:\n         - Additional hand weapons                                                       +1 point/model\n         - Light lances                                                                  +1 point/model\n         - Great weapons                                                                 +3 points/model\n     •   May upgrade one Bengal Rider to a Leader                                              +5 points\n     •   May upgrade one Bengal Rider to a Musician                                            +5 points\n     •   May upgrade one Bengal Rider to a Standard Bearer                                    +10 points\n         - May take a Magic Standard worth up to                                               25 points"
+    },
+    {
+      "id": "war-elephant",
+      "name": "War Elephant",
+      "category": "SPECIAL UNITS",
+      "page": 25,
+      "profiles": [
+        {
+          "name": "War Elephant",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": 2,
+          "A": 4,
+          "Ld": 6,
+          "points": 85
+        },
+        {
+          "name": "Crew",
+          "M": null,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 1,
+        "max": 3
+      },
+      "troopType": "Monstrous Creature",
+      "troopTags": [
+        "Elephantine"
+      ],
+      "armourSave": null,
+      "crew": "3 (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 or 50x100",
+      "equipment": [
+        "Light lance (Crew only) • Giant Bow: Instead of firing another missile weapon in the Shooting phase",
+        "one of the crew may fire the giant bow. Giant bows are bolt throwers with the following profile:\nRange:       Strength:       Special Rules: 28/42\"           5           Cumbersome",
+        "Multiple Wounds (D3)"
+      ],
+      "specialRules": [
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Natural Armour (5+)"
+        },
+        {
+          "name": "Stampede",
+          "text": "If a War Elephant suffers a wound from a missile attack, it must immediately take a Panic test. Any time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the Scatter dice. If it flees through any unit, it inflicts D3 Strength 5 hits."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Shortbows                                                                                       +1 point/Crew",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Longbows                                                                                        +1 point/Crew",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Javelins                                                                                       +2 points/Crew",
+              "points": null,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take one additional Crew",
+          "points": 5,
+          "perModel": true
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Jingal",
+              "points": 5,
+              "perModel": true
+            },
+            {
+              "text": "Giant bow",
+              "points": 20,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 10,
+          "perModel": true
+        },
+        {
+          "text": "May take barding",
+          "points": 5,
+          "perModel": true
+        },
+        {
+          "text": "May take Mahout Expert",
+          "points": 10,
+          "perModel": true
+        },
+        {
+          "text": "May take Spike Chains",
+          "points": 15,
+          "perModel": true
+        },
+        {
+          "text": "May take Spiked Tusks",
+          "points": 15,
+          "perModel": true
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Mahout Expert",
+          "text": "The War Elephant may re-roll failed Stampede tests."
+        },
+        {
+          "name": "Spike Chain",
+          "text": "The War Elephant gains the Impact Hits (D3) special rule."
+        },
+        {
+          "name": "Spiked Tusks",
+          "text": "The War Elephant gains +1 Strength to its Attacks."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WAR ELEPHANT\nProfile                                             M     WS     BS      S      T     W       I     A      Ld    Points\nWar Elephant                                        6      3      0      5      5     4       2     4       6     85\nCrew                                                -      3      3      3      -     -       3     1       7\n\nUNIT SIZE: 1-3\n\nTROOP TYPE: Monstrous Creature (Elephantine)\n\nCREW: 3 (Human)\n\nBASE SIZE: 50x75 or 50x100\n\nEQUIPMENT: Light lance (Crew only)\n  • Giant Bow: Instead of firing another missile weapon in the Shooting phase, one of the crew may fire the giant\n        bow. Giant bows are bolt throwers with the following profile:\n\n           Range:       Strength:       Special Rules:\n           28/42\"           5           Cumbersome, Multiple Wounds (D3)\n\nSPECIAL RULES: Karma, Natural Armour (5+)\n   • Stampede: If a War Elephant suffers a wound from a missile attack, it must immediately take a Panic test. Any\n        time a War Elephant fails a Panic or Break test it will Flee in a random direction, as determined by the Scatter\n        dice. If it flees through any unit, it inflicts D3 Strength 5 hits.\n\nUPGRADES:\n  • Mahout Expert: The War Elephant may re-roll failed Stampede tests.\n  • Spike Chain: The War Elephant gains the Impact Hits (D3) special rule.\n  • Spiked Tusks: The War Elephant gains +1 Strength to its Attacks.\nOPTIONS:\n  • May choose one of the following:\n        - Shortbows                                                                                       +1 point/Crew\n        - Longbows                                                                                        +1 point/Crew\n        - Javelins                                                                                       +2 points/Crew\n    •   May take one additional Crew                                                                     +5 points/model\n    •   May choose one of the following:\n        - Jingal                                                                                         +5 points/model\n        - Giant bow                                                                                     +20 points/model\n    •   May take light armour                                                                           +10 points/model\n    •   May take barding                                                                                 +5 points/model\n    •   May take Mahout Expert                                                                          +10 points/model\n    •   May take Spike Chains                                                                           +15 points/model\n    •   May take Spiked Tusks                                                                           +15 points/model"
+    },
+    {
+      "id": "rakshashas",
+      "name": "Rakshashas",
+      "category": "SPECIAL UNITS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Rakshasa",
+          "M": 6,
+          "WS": 4,
+          "BS": 3,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 11
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Beastman"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x25 or 30x30",
+      "equipment": [
+        "Two hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Ambushers"
+        },
+        {
+          "name": "Forest Striders"
+        },
+        {
+          "name": "Hatred"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace hand weapons with great weapons",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Rakshasa to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Rakshasa to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "RAKSHASHAS\nProfile                                          M   WS   BS    S    T     W     I     A    Ld    Points\nRakshasa                                         6    4    3    4    4     1     4     1     7     11\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Beastman)\n\nBASE SIZE: 25x25 or 30x30\n\nEQUIPMENT: Two hand weapons\n\nSPECIAL RULES: Ambushers, Forest Striders, Hatred, Independent, Skirmishers\n\nOPTIONS:\n  • May replace hand weapons with great weapons                                            +2 points/model\n  • May upgrade one Rakshasa to a Leader                                                         +5 points\n  • May upgrade one Rakshasa to a Musician                                                       +5 points"
+    },
+    {
+      "id": "vanaras",
+      "name": "Vanaras",
+      "category": "SPECIAL UNITS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Vanara",
+          "M": 5,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 6,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Beastman"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Dodge (6+)"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Obstacle Strider"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapons",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Blowpipes",
+              "points": 3,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May upgrade one Vanara to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Vanara to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "VANARAS\nProfile                                          M   WS   BS    S    T     W     I     A    Ld    Points\nVanara                                           5    3    3    3    3     1     4     1     6      5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Beastman)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Dodge (6+), Forest Strider, Independent, Obstacle Strider, Scouts, Skirmishers\n\nOPTIONS:\n  • May choose one of the following:\n          - Additional hand weapons                                                        +1 point/model\n          - Blowpipes                                                                      +3 points/model\n     •    May upgrade one Vanara to a Leader                                                     +5 points\n     •    May upgrade one Vanara to a Musician                                                   +5 points"
+    },
+    {
+      "id": "garudas",
+      "name": "Garudas",
+      "category": "SPECIAL UNITS",
+      "page": 27,
+      "profiles": [
+        {
+          "name": "Garuda",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 2,
+          "Ld": 7,
+          "points": 11
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Beastman"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x25 or 30x30",
+      "equipment": [
+        "Two hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Fly (10)"
+        },
+        {
+          "name": "Independent"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take shortbows",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Garuda to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GARUDAS\nProfile                                  M   WS   BS   S   T   W   I   A    Ld    Points\nGaruda                                   4    3    3   3   3   1   4   2     7     11\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Beastman)\n\nBASE SIZE: 25x25 or 30x30\n\nEQUIPMENT: Two hand weapons\n\nSPECIAL RULES: Fly (10), Independent\n\nOPTIONS:\n  • May take shortbows                                                     +2 points/model\n  • May upgrade one Garuda to a Leader                                           +5 points"
+    },
+    {
+      "id": "ganeshas",
+      "name": "Ganeshas",
+      "category": "SPECIAL UNITS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Ganesha",
+          "M": 6,
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 5,
+          "W": 3,
+          "I": 2,
+          "A": 3,
+          "Ld": 8,
+          "points": 36
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Beastman"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Impact Hits (1)"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Natural Armour (5+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Additional hand weapons",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Shields",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Great weapons",
+              "points": 9,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May upgrade one Ganesha to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Ganesha to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Ganesha to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Ganesha to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GANESHAS\nProfile                                          M       WS   BS   S   T   W   I   A     Ld    Points\nGanesha                                          6        4    0   4   5   3   2   3      8     36\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Beastman)\n\nBASE SIZE: 40x40 or 50x50\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Impact Hits (1), Independent, Natural Armour (5+)\n\nOPTIONS:\n  • May choose one of the following:\n          - Additional hand weapons                                                     +3 point/model\n          - Shields                                                                     +3 points/model\n          - Great weapons                                                               +9 points/model\n     •    May upgrade one Ganesha to a Leader                                                 +5 points\n     •    May upgrade one Ganesha to a Musician                                               +5 points\n     •    May upgrade one Ganesha to a Standard Bearer                                       +10 points\n          - May take a Magic Standard worth up to                                             50 points"
+    },
+    {
+      "id": "nagas",
+      "name": "Nagas",
+      "category": "SPECIAL UNITS",
+      "page": 28,
+      "profiles": [
+        {
+          "name": "Naga",
+          "M": 7,
+          "WS": 4,
+          "BS": 4,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 5,
+          "A": 4,
+          "Ld": 8,
+          "points": 40
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Beast",
+      "troopTags": [
+        "Beastman"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 or 50x75",
+      "equipment": [
+        "Two hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Aquatic"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Poisoned Attacks"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take great bows",
+          "points": 10,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Naga to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "NAGAS\nProfile                                          M       WS   BS   S   T   W   I   A     Ld    Points\nNaga                                             7        4    4   4   4   3   5   4      8     40\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Beast (Beastman)\n\nBASE SIZE: 50x50 or 50x75\n\nEQUIPMENT: Two hand weapons\n\nSPECIAL RULES: Aquatic, Independent, Poisoned Attacks, Natural Armour (6+)\n\nOPTIONS:\n  • May take great bows                                                                +10 points/model\n  • May upgrade one Naga to a Leader                                                          +5 points"
+    },
+    {
+      "id": "kalaratris",
+      "name": "Kalaratris",
+      "category": "SPECIAL UNITS",
+      "page": 29,
+      "profiles": [
+        {
+          "name": "Kalaratri",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 3,
+          "Ld": 7,
+          "points": 12
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Deva"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x25 or 30x30",
+      "equipment": [
+        "Two hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Deva"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Kalaratri to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Kalaratri to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Kalaratri to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Kalaratri to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "KALARATRIS\nProfile                                             M   WS   BS   S   T   W   I   A   Ld     Points\nKalaratri                                           4    4    3   3   3   1   4   3    7      12\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Deva)\n\nBASE SIZE: 25x25 or 30x30\n\nEQUIPMENT: Two hand weapons\n\nSPECIAL RULES: Deva\n\nOPTIONS:\n  • May upgrade one Kalaratri to a Leader                                                   +5 points\n  • May upgrade one Kalaratri to a Musician                                                 +5 points\n  • May upgrade one Kalaratri to a Standard Bearer                                         +10 points\n            -   May take a Magic Standard worth up to                                       50 points"
+    },
+    {
+      "id": "maruts",
+      "name": "Maruts",
+      "category": "SPECIAL UNITS",
+      "page": 29,
+      "profiles": [
+        {
+          "name": "Marut",
+          "M": 4,
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 1,
+          "A": 1,
+          "Ld": 7,
+          "points": 14
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Deva"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x25 or 30x30",
+      "equipment": [
+        "Hand weapon",
+        "medium armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Deva"
+        },
+        {
+          "name": "Lightning Attacks"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Marut to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Marut to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Marut to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Marut to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MARUTS\nProfile                                             M   WS   BS   S   T   W   I   A   Ld     Points\nMarut                                               4    4    0   4   4   1   1   1    7      14\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Deva)\n\nBASE SIZE: 25x25 or 30x30\n\nEQUIPMENT: Hand weapon, medium armour, shield\n\nSPECIAL RULES: Deva, Lightning Attacks\n\nOPTIONS:\n  • May upgrade one Marut to a Leader                                                       +5 points\n  • May upgrade one Marut to a Musician                                                     +5 points\n  • May upgrade one Marut to a Standard Bearer                                             +10 points\n            -   May take a Magic Standard worth up to                                       50 points"
+    },
+    {
+      "id": "great-cannon",
+      "name": "Great Cannon",
+      "category": "RARE UNITS",
+      "page": 30,
+      "profiles": [
+        {
+          "name": "Great Cannon",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 100
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 (Great Cannon), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "great cannon"
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take an additional Crew",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GREAT CANNON\nProfile                                      M    WS     BS   S   T   W   I   A   Ld    Points\nGreat Cannon                                 -     -      -   -   7   -   -   -    -     100\nCrew                                         4     3      3   3   3   1   3   1    7\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x75 (Great Cannon), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, great cannon\n\nOPTIONS:\n  • May take an additional Crew                                                        +5 points"
+    },
+    {
+      "id": "war-rocket",
+      "name": "War Rocket",
+      "category": "RARE UNITS",
+      "page": 30,
+      "profiles": [
+        {
+          "name": "War Rocket",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 85
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x75 (War Rocket), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "rocket launcher"
+      ],
+      "specialRules": [],
+      "options": [
+        {
+          "text": "May take an additional Crew",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WAR ROCKET\nProfile                                      M    WS     BS   S   T   W   I   A   Ld    Points\nWar Rocket                                   -     -      -   -   7   -   -   -    -     85\nCrew                                         4     3      3   3   3   1   3   1    7\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x75 (War Rocket), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, rocket launcher\n\nOPTIONS:\n  • May take an additional Crew                                                        +5 points"
+    },
+    {
+      "id": "temple-chariot",
+      "name": "Temple Chariot",
+      "category": "RARE UNITS",
+      "page": 31,
+      "profiles": [
+        {
+          "name": "Temple Chariot",
+          "M": 4,
+          "WS": null,
+          "BS": null,
+          "S": 6,
+          "T": 6,
+          "W": 10,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 200
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Shrine",
+      "troopTags": [],
+      "armourSave": "5+",
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 60x100",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Totem of the Devas",
+          "text": "A Temple Chariot has a Magical Ward (5+). For each friendly Temple Chariot on the battlefield at the start of your magic phase, add 1 dice to your power pool. In addition, any unit joined by a Temple Chariot gains the Unbreakable special rule."
+        },
+        {
+          "name": "Unstoppable Force",
+          "text": "A Temple Chariot inflicts D6 Impact Hits at the start of each round of close combat."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "A Temple Chariot has a Line of Sight value of 5."
+      ],
+      "unparsed": [],
+      "raw": "TEMPLE CHARIOT\nProfile                                             M     WS      BS      S      T     W       I     A      Ld     Points\nTemple Chariot                                      4      -       -      6      6     10      -     -       -      200\n\nTROOP TYPE: Shrine (Armour Save 5+)\n\nBASE SIZE: 50x100 or 60x100\n\nSPECIAL RULES:\n   • Totem of the Devas: A Temple Chariot has a Magical Ward (5+). For each friendly Temple Chariot on the\n        battlefield at the start of your magic phase, add 1 dice to your power pool. In addition, any unit joined by a\n        Temple Chariot gains the Unbreakable special rule.\n    •   Unstoppable Force: A Temple Chariot inflicts D6 Impact Hits at the start of each round of close combat.\n\nNOTES:\n  • A Temple Chariot has a Line of Sight value of 5."
+    },
+    {
+      "id": "vimana-chariot",
+      "name": "Vimana Chariot",
+      "category": "RARE UNITS",
+      "page": 31,
+      "profiles": [
+        {
+          "name": "Vimana Chariot",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 100
+        },
+        {
+          "name": "Charioteer",
+          "M": null,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": null,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Chariot",
+      "troopTags": [],
+      "armourSave": "5+",
+      "crew": "3 (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 60x100",
+      "equipment": [
+        "Light lance",
+        "bow",
+        "light armour • Giant Bow: Instead of firing another missile weapon in the Shooting phase",
+        "one of the crew may fire the giant bow. Giant bows are bolt throwers with the following profile:\nRange:       Strength:       Special Rules: 28/42\"           5           Cumbersome",
+        "Multiple Wounds (D3)"
+      ],
+      "specialRules": [
+        {
+          "name": "Fly (7)"
+        },
+        {
+          "name": "Karma"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take a giant bow",
+          "points": 20,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "VIMANA CHARIOT\nProfile                                             M     WS      BS      S      T     W       I     A      Ld     Points\nVimana Chariot                                      -      -       -      5      5     4       -     -       -      100\nCharioteer                                          -      4       3      3      -     -       3     1       8\n\nTROOP TYPE: Chariot (Armour Save 5+)\n\nCREW: 3 (Human)\n\nBASE SIZE: 50x100 or 60x100\n\nEQUIPMENT: Light lance, bow, light armour\n  • Giant Bow: Instead of firing another missile weapon in the Shooting phase, one of the crew may fire the giant\n        bow. Giant bows are bolt throwers with the following profile:\n\n           Range:       Strength:       Special Rules:\n           28/42\"           5           Cumbersome, Multiple Wounds (D3)\n\nSPECIAL RULES: Fly (7), Karma\n\nOPTIONS:\n  • May take a giant bow                                                                                         +20 points"
+    },
+    {
+      "id": "yakshas",
+      "name": "Yakshas",
+      "category": "RARE UNITS",
+      "page": 32,
+      "profiles": [
+        {
+          "name": "Yaksha",
+          "M": 6,
+          "WS": 4,
+          "BS": 2,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 2,
+          "A": 3,
+          "Ld": 7,
+          "points": 50
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Deva"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [
+        "Great weapon",
+        "light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Deva"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Yaksha to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Yaksha to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Yaksha to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Yaksha to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "YAKSHAS\nProfile                                           M   WS   BS   S   T   W   I   A   Ld     Points\nYaksha                                            6    4    2   5   4   3   2   3    7      50\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Deva)\n\nBASE SIZE: 40x40 or 50x50\n\nEQUIPMENT: Great weapon, light armour\n\nSPECIAL RULES: Deva\n\nOPTIONS:\n  • May upgrade one Yaksha to a Leader                                                    +5 points\n  • May upgrade one Yaksha to a Musician                                                  +5 points\n  • May upgrade one Yaksha to a Standard Bearer                                          +10 points\n          -   May take a Magic Standard worth up to                                       50 points"
+    },
+    {
+      "id": "makara",
+      "name": "Makara",
+      "category": "RARE UNITS",
+      "page": 33,
+      "profiles": [
+        {
+          "name": "Makara",
+          "M": 6,
+          "WS": 4,
+          "BS": 0,
+          "S": 6,
+          "T": 5,
+          "W": 5,
+          "I": 3,
+          "A": 5,
+          "Ld": 7,
+          "points": 175
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Chimeric"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 60x100",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Aquatic"
+        },
+        {
+          "name": "Multiple Wounds (D3)"
+        },
+        {
+          "name": "Natural Armour (4+)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "MAKARA\nProfile                                       M     WS     BS      S     T     W      I   A   Ld     Points\nMakara                                        6      4      0      6     5     5      3   5    7      175\n\nTROOP TYPE: Monster (Chimeric)\n\nBASE SIZE: 50x100 or 60x100\n\nSPECIAL RULES: Aquatic, Multiple Wounds (D3), Natural Armour (4+)"
+    },
+    {
+      "id": "yali",
+      "name": "Yali",
+      "category": "RARE UNITS",
+      "page": 33,
+      "profiles": [
+        {
+          "name": "Yali",
+          "M": 6,
+          "WS": 4,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": 4,
+          "A": 4,
+          "Ld": 7,
+          "points": 175
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Chimeric"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 60x100",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Mighty Blow (1)"
+        },
+        {
+          "name": "Natural Armour (5+)"
+        },
+        {
+          "name": "Stubborn"
+        }
+      ],
+      "options": [
+        {
+          "text": "May have the Fly (7) special rule",
+          "points": 20,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "YALI\nProfile                                       M     WS     BS      S     T     W      I   A   Ld     Points\nYali                                          6      4      0      5     5     5      4   4    7      175\n\nTROOP TYPE: Monster (Chimeric)\n\nBASE SIZE: 50x100 or 60x100\n\nSPECIAL RULES: Immunity (Psychology), Mighty Blow (1), Natural Armour (5+), Stubborn\n\nOPTIONS:\n  • May have the Fly (7) special rule                                                              +20 points"
+    },
+    {
+      "id": "shesha",
+      "name": "Shesha",
+      "category": "RARE UNITS",
+      "page": 33,
+      "profiles": [
+        {
+          "name": "Shesha",
+          "M": 6,
+          "WS": 4,
+          "BS": 3,
+          "S": 5,
+          "T": 5,
+          "W": 5,
+          "I": 4,
+          "A": 7,
+          "Ld": 7,
+          "points": 210
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Ophidian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100, 60x100, 100x100",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Cold-Blooded"
+        },
+        {
+          "name": "Natural Armour (4+)"
+        },
+        {
+          "name": "Poisoned Attacks"
+        },
+        {
+          "name": "Spit Poison",
+          "text": "Spit Poison has the following profile: Range:     Strength:     Special Rules: 6/12\"         3         Multiple Shots (5), Poisoned Attacks, Rapid Fire"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SHESHA\nProfile                                       M     WS     BS      S     T     W      I   A   Ld     Points\nShesha                                        6      4      3      5     5     5      4   7    7      210\n\nTROOP TYPE: Monster (Ophidian)\n\nBASE SIZE: 50x100, 60x100, 100x100\n\nSPECIAL RULES: Cold-Blooded, Natural Armour (4+), Poisoned Attacks\n   • Spit Poison: Spit Poison has the following profile:\n          Range:     Strength:     Special Rules:\n           6/12\"         3         Multiple Shots (5), Poisoned Attacks, Rapid Fire"
+    },
+    {
+      "id": "darahma",
+      "name": "Darahma",
+      "category": "SPECIAL CHARACTERS",
+      "page": 34,
+      "profiles": [
+        {
+          "name": "Darahma",
+          "M": 4,
+          "WS": 6,
+          "BS": 6,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 300
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Deva"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Deva"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on a Royal Chariot (replacing one of the crew)",
+          "points": 70,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Kodandam",
+            "text": "Magic Weapon. Kodandam has the following profile: Range:      Strength:       Special Rules: 24/36\"          5           Flaming Attacks, Multiple Shots (4)\nRoll a D6 for each initial unsaved Wound caused. On a 5+, the target takes another D6 Strength 4 hits."
+          },
+          {
+            "name": "The Brahmastra Arrow",
+            "text": "Enchanted Item. One use only. This item can be used instead of firing normally in the Shooting phase. When used, this arrow automatically Hits. Place the large template with the hole centred on the target model. Any model under the template takes a Strength 6 Hit with the Magical Attacks and Multiple Wounds (D3) special rules."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "God-Hero of Ind",
+      "raw": "DARAHMA\nGod-Hero of Ind\nProfile                                             M     WS     BS      S     T     W       I     A     Ld     Points\nDarahma                                             4      6      6      5     5     3       6     4      9      300\n\nTROOP TYPE: Infantry (Special Character, Deva)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC ITEMS:\n  • Kodandam: Magic Weapon. Kodandam has the following profile:\n            Range:      Strength:       Special Rules:\n            24/36\"          5           Flaming Attacks, Multiple Shots (4)\n\n         Roll a D6 for each initial unsaved Wound caused. On a 5+, the target takes another D6 Strength 4 hits.\n     •   The Brahmastra Arrow: Enchanted Item. One use only. This item can be used instead of firing normally in\n         the Shooting phase. When used, this arrow automatically Hits. Place the large template with the hole centred\n         on the target model. Any model under the template takes a Strength 6 Hit with the Magical Attacks and\n         Multiple Wounds (D3) special rules.\n\nSPECIAL RULES: Deva\n\nOPTIONS:\n  • May be mounted on a Royal Chariot (replacing one of the crew)                                             +70 points"
+    },
+    {
+      "id": "karishna",
+      "name": "Karishna",
+      "category": "SPECIAL CHARACTERS",
+      "page": 35,
+      "profiles": [
+        {
+          "name": "Karishna",
+          "M": 4,
+          "WS": 7,
+          "BS": 6,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "I": 7,
+          "A": 4,
+          "Ld": 9,
+          "points": 290
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Deva"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Deva"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on a Royal Chariot (replacing one of the crew)",
+          "points": 70,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Sudarshana Chakram",
+            "text": "Sudarshana Chakram has the following profile: Range:       Strength:       Special Rules: 12/18\"           3           Armour Piercing (1), Quick Shot\nIf the attack hits, place the 3\" template over the target model. Roll a D6 and the Scatter dice to determine in which direction Sudarshana Chakram moves. Any model the template passes over suffers a hit."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "Karishna is a Level 2 Wizard who uses spells from the Lore of Light.",
+      "notes": [],
+      "unparsed": [],
+      "title": "The Current Avatara",
+      "raw": "KARISHNA\nThe Current Avatara\nProfile                                                M      WS     BS      S      T     W       I     A      Ld     Points\nKarishna                                               4       7      6      5      5     3       7     4       9      290\n\nTROOP TYPE: Infantry (Special Character, Deva)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC: Karishna is a Level 2 Wizard who uses spells from the Lore of Light.\n\nEQUIPMENT: Hand weapon, light armour\n\nMAGIC ITEMS:\n  • Sudarshana Chakram: Sudarshana Chakram has the following profile:\n              Range:       Strength:       Special Rules:\n              12/18\"           3           Armour Piercing (1), Quick Shot\n\n           If the attack hits, place the 3\" template over the target model. Roll a D6 and the Scatter dice to determine in\n           which direction Sudarshana Chakram moves. Any model the template passes over suffers a hit.\n\nSPECIAL RULES: Deva\n\nOPTIONS:\n  • May be mounted on a Royal Chariot (replacing one of the crew)                                                   +70 points"
+    },
+    {
+      "id": "urjana",
+      "name": "Urjana",
+      "category": "SPECIAL CHARACTERS",
+      "page": 35,
+      "profiles": [
+        {
+          "name": "Urjana",
+          "M": 4,
+          "WS": 5,
+          "BS": 6,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 160
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Sniper"
+        }
+      ],
+      "options": [
+        {
+          "text": "May be mounted on a Royal Chariot (replacing one of the crew)",
+          "points": 70,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Gandvia",
+            "text": "Magic Weapon. Gandvia has the following profile: Range:     Strength:      Special Rules: 24/36\"         4          Flaming Attacks, Killing Blow"
+          },
+          {
+            "name": "Kaustubha",
+            "text": "Talisman. Close combat attacks targeting the wearer require natural 6's To Hit."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Master of the Bow",
+      "raw": "URJANA\nMaster of the Bow\nProfile                                                M      WS     BS      S      T     W       I     A      Ld     Points\nUrjana                                                 4       5      6      4      4     2       6     3       8      160\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Gandvia: Magic Weapon. Gandvia has the following profile:\n             Range:     Strength:      Special Rules:\n             24/36\"         4          Flaming Attacks, Killing Blow\n    •      Kaustubha: Talisman. Close combat attacks targeting the wearer require natural 6's To Hit.\n\nSPECIAL RULES: Karma, Sniper\n\nOPTIONS:\n  • May be mounted on a Royal Chariot (replacing one of the crew)                                                   +70 points"
+    },
+    {
+      "id": "parashuruma",
+      "name": "Parashuruma",
+      "category": "SPECIAL CHARACTERS",
+      "page": 36,
+      "profiles": [
+        {
+          "name": "Parashuruma",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 190
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Hatred"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Regeneration (4+)"
+        },
+        {
+          "name": "Head-taker",
+          "text": "Each time a model is slain by a Killing Blow, Parashuruma gains an additional +1 Combat Resolution bonus."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Parashu of Shidra",
+            "text": "Magic Weapon. This weapon gives the wielder +2 Strength. In addition, they gain the Killing Blow special rule, which takes effect on a 5+ rather than a 6+."
+          },
+          {
+            "name": "Pinaka",
+            "text": "Longbow. Shots fired from this bow automatically hit and ignore Dodge saves."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Holy Slayer",
+      "raw": "PARASHURUMA\nThe Holy Slayer\nProfile                                           M     WS     BS     S     T     W      I      A   Ld   Points\nParashuruma                                       4      6      5     4     4     2      5      3    8    190\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Parashu of Shidra: Magic Weapon. This weapon gives the wielder +2 Strength. In addition, they gain the\n         Killing Blow special rule, which takes effect on a 5+ rather than a 6+.\n     •   Pinaka: Longbow. Shots fired from this bow automatically hit and ignore Dodge saves.\n\nSPECIAL RULES: Hatred, Immunity (Psychology), Karma, Regeneration (4+)\n   • Head-taker: Each time a model is slain by a Killing Blow, Parashuruma gains an additional +1 Combat\n         Resolution bonus."
+    },
+    {
+      "id": "mhogli",
+      "name": "Mhogli",
+      "category": "SPECIAL CHARACTERS",
+      "page": 36,
+      "profiles": [
+        {
+          "name": "Mhogli",
+          "M": 5,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 220
+        },
+        {
+          "name": "Sher Khana (Bengal Tiger)",
+          "M": 8,
+          "WS": 5,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": 5,
+          "A": 4,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Sher Khana (Feline)",
+      "handler": null,
+      "baseSize": "50x75",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Beastmaster (see Beastmasters)"
+        },
+        {
+          "name": "Karma"
+        },
+        {
+          "name": "Independent"
+        },
+        {
+          "name": "Terror"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Beast's Bane",
+            "text": "Magic Weapon. Light lance. All attacks made by this weapon have the Armour Piercing (1) and Multiple Wounds (D6) special rules."
+          },
+          {
+            "name": "Helmet of the Dark Beast",
+            "text": "Magic Armour. This helmet gives the wearer a 6+ armour save. Enemies must re-roll successful Terror tests caused by the wearer."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Beastmaster",
+      "raw": "MHOGLI\nThe Beastmaster\nProfile                                           M     WS     BS     S     T     W      I      A   Ld   Points\nMhogli                                            5      5      5     4     4     2      5      3    8    220\nSher Khana (Bengal Tiger)                         8      5      0     5     5     4      5      4    7\n\nTROOP TYPE: Monstrous Cavalry (Special Character, Human)\n\nMOUNT: Sher Khana (Feline)\n\nBASE SIZE: 50x75\n\nMAGIC ITEMS:\n  • Beast's Bane: Magic Weapon. Light lance. All attacks made by this weapon have the Armour Piercing (1) and\n         Multiple Wounds (D6) special rules.\n     •   Helmet of the Dark Beast: Magic Armour. This helmet gives the wearer a 6+ armour save. Enemies must re-\n         roll successful Terror tests caused by the wearer.\n\nSPECIAL RULES: Beastmaster (see Beastmasters), Karma, Independent, Terror"
+    }
+  ]
+}

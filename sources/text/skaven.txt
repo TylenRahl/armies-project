@@ -1,0 +1,2774 @@
+SOURCE: Warhammer - Skaven 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+  SKAVEN
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                        Rat Ogres ........................................................... 28
+THE LORE OF RUIN ....................................................... 4                   Plague Censer Bearers ....................................... 29
+                                                                                             Warplock Jezzails .............................................. 29
+THE LORE OF PLAGUE ............................................... 5                         Poisoned Wind Globadiers ................................ 30
+THE LORE OF STEALTH.............................................6                            Warpfire Thrower .............................................. 31
+MAGIC ITEMS.................................................................... 7            Ratling Gun ....................................................... 32
+                                                                                             Warpvolt Scourger ............................................. 33
+       Magic Weapons ....................................................7
+                                                                                             Poisoned Wind Mortar ....................................... 34
+       Magic Armour ......................................................8
+                                                                                             Warp-grinder...................................................... 35
+       Talismans .............................................................8
+                                                                                             Doom-flayer ...................................................... 36
+       Arcane Items ........................................................8
+       Enchanted Items ...................................................9          RARE UNITS ......................................................................37
+       Magic Standards ................................................. 11                  Eshin triad.......................................................... 37
+CHARACTERS ..................................................................12              Stormfiend ......................................................... 38
+                                                                                             Brood Horror ..................................................... 40
+       Grey Seer ...........................................................12
+                                                                                             Brood Terror ...................................................... 40
+       Commanders ......................................................13
+                                                                                             Hell Pit Abomination ......................................... 41
+       Verminlord .........................................................14
+                                                                                             Plagueclaw Catapult .......................................... 42
+       Assassins ............................................................16
+                                                                                             Warp Lightning Cannon .................................... 43
+       Sorcerers ............................................................16
+                                                                                             Ratling Warpblaster ........................................... 44
+       Master Moulders ................................................17
+                                                                                             Doomwheel ....................................................... 45
+       Plague Priests .....................................................18
+       Warlock Engineers .............................................19             SPECIAL CHARACTERS ........................................... 46
+CHARACTER MOUNTS ............................................. 20                            Thanquol............................................................ 46
+                                                                                             Boneripper ......................................................... 47
+       War-litter ............................................................20
+                                                                                             Queek Headtaker ............................................... 48
+       Great Pox Rat .....................................................20
+                                                                                             Krittok Foulblade .............................................. 48
+       Gnaw-beast.........................................................20
+                                                                                             Spinetail ............................................................. 49
+       Rat Ogre Bonebreaker ........................................21
+                                                                                             Tretch Craventail ............................................... 49
+       Plague Furnace ...................................................21
+                                                                                             Skreech Verminking .......................................... 50
+       Screaming Bell ...................................................22
+                                                                                             Vizzik Skour ...................................................... 51
+CORE UNITS..................................................................... 23           Deathmaster Snikch ........................................... 52
+       Clanrats ..............................................................23             Veskit ................................................................. 52
+       Stormvermin.......................................................23                  Throt the Unclean .............................................. 53
+       Skavenslaves ......................................................24                 Skweel Gnawtooth ............................................ 53
+       Rat Swarms ........................................................24                 Ghoritch ............................................................. 54
+       Night Runners ....................................................25                  Nurglitch ............................................................ 54
+       Giant Rats ...........................................................25              Lord Skrolk........................................................ 55
+       Plague Monks.....................................................26                   Morbus Sanguis ................................................. 55
+SPECIAL UNITS .............................................................. 27              Ikit Claw ............................................................ 56
+                                                                                             Klawmunkast ..................................................... 57
+       Gutter Runners ...................................................27
+       Wolf Rats............................................................27
+                                                                                     CREDITS ............................................................................. 58
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+This section of the book describes all the different units    SCURRY AWAY
+used in a Skaven army, along with any rules necessary         All models with this special rule have the Swiftstride
+to use them in your games of Warhammer. Where a               special rule when fleeing.
+model has a special rule that is explained in the
+Warhammer rulebook, only the name of that rule is             STRENGTH IN NUMBERS
+given. If a model has a special rule that is unique to it,    Units with this special rule add +1 to its Leadership if it
+that rule is detailed alongside its description. However,     has Unit Strength 10 or more, +2 Leadership if it has
+there are a number of commonly recurring ‘army                Unit Strength 15 or more, and +3 Leadership if it has
+special rules’ that apply to several Skaven units, and        Unit Strength 20 or more. To calculate the Leadership
+these are detailed here.                                      of a unit with the Strength in Numbers rule, first
+                                                              determine the unit's Leadership as normal and then add
+CLAN ENMITY                                                   the Leadership bonus of the unit to this value, up to a
+Units belonging to each of the Greater Clans (Pestilens,      maximum Leadership of 10.
+Eshin, Moulder, Skryre) may only be joined by
+characters from the same Clan. Characters from one of         Note that the Army General confers their basic
+these Clans may not join a unit containing models from        Leadership and then units modify it with their own
+another Clan.                                                 Unit Strength. Any bonus from the Unit Strength of the
+                                                              Army General's unit is not passed on to units within
+GAS MASK                                                      their Inspiring Presence range.
+When a model with a gas mask is forced to take a
+Toughness test caused by any weapon or Magic Item in          TAIL WEAPON
+this army book, they get a +2 bonus for the test.             The model gains +1 Attack. Note that this attack does
+                                                              not gain any of the rules of other weapons the model
+LIFE IS CHEAP                                                 might carry.
+All models in this book can voluntarily target missile
+attacks at enemy units engaged in close combat with           UNSTABLE AMMUNITION
+other friendly units even if they are further than 4"         Anytime a weapon that uses Unstable Ammunition
+away. However, if they do so, they will hit their own         scores a result of 1 on its roll To Hit, roll another dice.
+troops on To Hit rolls of both 1's and 2's rather than just   On a following roll of 1-2 the gun misfires and the
+1's. In addition, the normal limitation of templates not      shooter suffer the hit themselves.
+being allowed to be placed over friendly troops does
+not apply.                                                    VERMINOUS VALOUR
+                                                              If a Skaven player refuses a challenge, the unit may
+PLAGUE CENSER                                                 still use the model’s Leadership value, Inspiring
+Flail. At the start of each round of close combat, all        Presence or Hold Your Ground special rules.
+enemy models in base contact with one or more models
+bearing a plague censer, as well the Censer Bearers           SMOKE BOMBS
+themselves that are allowed to fight this round, must         A unit where all models are equipped with Smoke
+pass a Toughness test or suffer a single wound with the       Bombs may use them at the end of any Close Combat
+Ignores Armour Saves and Magical Attacks special              phase in which they take part. If they do so, the unit
+rules. All Clan Pestilens models gain a +1 bonus for          may disengage from combat by making a flee move. If
+these tests.                                                  they do so, the enemy cannot pursue them and they will
+                                                              rally automatically in their next turn.
+RAT HOUND BODYGUARD
+A model with a Rat Hound upgrade can make an                  WARPLOCK PISTOL
+additional Weapon Skill 3, Strength 3, Initiative 3            Range:        Strength:        Special Rules:
+Attack. However, on a To Hit roll of 1 from this attack,
+                                                                6/12"            5            Armour Piercing (1),
+the Rat Hound will instead inflict an automatic hit on
+                                                                                              Magical Attacks,
+its owner.
+                                                                                              Quick Shot,
+                                                                                              Unstable Ammunition
+RATLING PISTOL
+ Range:        Strength:       Special Rules:
+                                                              WHIP
+  6/12"            5           Magical Attacks,               A whip gives the wielder +1 Attack and the Fight in
+                               Multiple Shots (3)             Extra Ranks (2) special rule. In addition, they may
+                               Quick Shot,                    make supporting attacks equal to their Attack
+                               Rapid Fire,                    characteristic.
+                               Unstable Ammunition
+
+                                                                                                                            3
+
+=== PAGE 4 ===
+                     THE LORE OF RUIN
+MUSK OF FEAR                                                  PIT OF THE UNDERWORLD
+Lore Attribute                                                Level 2                                       Cast on 9+
+If one or more spells from the Lore of Ruin affects an        Pit of the Underworld is a summoning spell with a
+enemy unit, the target suffers -1 to their Leadership (to     range of 36". Place a suitable marker over the exact
+a minimum of 1) until the start of the caster's next          spot affected. Once cast, the Pit cannot be dispelled.
+magic phase.                                                  For as long as the spell lasts, the player rolls a D6 at
+                                                              the start of each player's following Magic phase. On a
+WARP LIGHTNING                                                4+, the Pit opens. Place the large round template over
+Signature spell                                Cast on 5+     the centre of the marker. All models under the template
+Warp Lightning is a magic missile with a range of 24"         must roll a D6 per Wound on their profile – for each
+that causes D3 Strength 5 hits with the Lightning             roll of a 4+ they suffer a Wound which Ignores Armour
+Attacks special rule. If the number of hits rolled is a       Saves and Regeneration. After any casualties have been
+natural 1 (using a D6), then the caster suffers a             resolved the spell ends.
+Strength 5 hit instead of the target.
+                                                              FLENSING RUIN
+DEATH FRENZY                                                  Level 3                                      Cast on 10+
+Level 1                                        Cast on 6+     Flensing Ruin is a direct damage spell with a range of
+Death Frenzy is an augment spell with a range of 18".         12" that targets a single model (even a character in a
+The target unit gains the Frenzy special rule for the         unit). The target suffers D3 Strength 6 Hits with the
+remainder of the game, though it can be lost as normal.       Lightning Attacks special rule.
+This spell can be cast multiple times on the same
+target. If the unit already has the Frenzy special rule, it   MADNESS
+also suffers D3 Wounds with the Ignores Armour save           Level 3                                      Cast on 10+
+special rule at the end of each Magic phase.                  Madness is a hex spell with a range of 24" that can be
+                                                              cast on an unengaged unit. The target unit will
+WARP POWER                                                    immediately turn on the spot and move 2D6" in a
+Level 1                                        Cast on 6+     random direction as determined by the scatter dice.
+Warp Power is an augment spell with a range of 18".           They will stop within 1" of any unit or impassable
+The target unit may re-roll failed rolls To Hit and To        terrain.
+Wound until the start of the caster's next Magic phase.
+However, the target unit suffers D3 Wounds with the           WARPSTORM
+Ignores Armour Saves special rule when the spell ends.        Level 3                                      Cast on 10+
+                                                              Warpstorm is a direct damage aura spell with a range
+WARP SHIELD                                                   of 12". Roll a D6 for each unit within range; enemy
+Level 1                                        Cast on 6+     units are affected on a 3+, friendly units are affected on
+Warp Shield is an augment spell with a range of 18".          a 6. Each unit that is affected suffers D6 Strength 5 hits
+Until the start of the caster's next Magic phase, the         with the Lightning Attacks special rule. Roll separately
+target unit ignores a number of Hits from missile             for each unit.
+attacks equal to the casting result (to a maximum of
+10). However, if the unit suffers more Hits than that,        CRACKS CALL
+the spell ends after resolving the Hits and the unit          Level 4                                      Cast on 13+
+suffers D6 Strength 3 Hits.                                   Cracks Call is a direct damage area spell that uses the
+                                                              line template. Place it 24" in length from the caster's
+HOWLING WARPGALE                                              base, entirely within their front arc. Each model in the
+Level 2                                        Cast on 7+     way must roll a D6 per Wound on their profile – for
+Howling Warpgale is a hex aura spell with a range of          each roll of a 4+ they suffer a Wound which Ignores
+18". Until the start of the caster's next Magic phase, no     armour saves and Regeneration.
+units within range may use the Fly special rule, and all
+non-magical missile attacks shooting from or at targets       SCORCH
+within range suffer -1 To Hit.                                Level 4                                      Cast on 15+
+                                                              Scorch is a direct damage area spell with a range of
+SPLINTER                                                      24" that uses the large round template. All models
+Level 2                                        Cast on 7+     under the template suffer a Strength 4 hit with the
+Splinter is a direct damage aura spell with a range of        Flaming Attacks special rule. A unit that suffers one or
+6". All target units within range must pass a Leadership      more casualties from Scorch must take a Panic test.
+test or suffer one Wound that Ignores Armour Saves for
+every point they failed the Leadership test by.
+
+4
+
+=== PAGE 5 ===
+              THE LORE OF PLAGUE
+PLAGUE RASH                                                    PUTREFY
+Lore Attribute                                                 Level 3                                      Cast on 11+
+If one or more spells from the Lore of Plague affects an       Putrefy is a hex spell with a range of 18". The target
+enemy unit, the target suffers -1 to their Weapon Skill        suffers -1 to their Strength for the remainder of the
+and Initiative (to a minimum of 1) until the start of the      game. This can be cast multiple times on the same
+caster's next magic phase.                                     target and the effects are cumulative.
+
+PESTILENT BREATH                                               WITHER
+Signature Spell                                Cast on 5+      Level 3                                      Cast on 11+
+Pestilent Breath is a direct damage spell. The caster          Wither is a hex spell with a range of 18". The target
+makes a Strength 2 Breath Weapon Attack with the               suffers -1 to their Toughness for the remainder of the
+Ignores Armour Saves special rule. This may be cast in         game. This can be cast multiple times on the same
+close combat, following the normal rules for Breath            target and the effects are cumulative.
+Weapons.
+                                                               AIR OF PESTILENCE
+BLESS WITH FILTH                                               Level 3                                      Cast on 12+
+Level 1                                        Cast on 5+      Air of Pestilence is a direct damage aura spell with a
+Bless with Filth is an augment spell with a range of           range of 12". Roll a D6 for each unit within range;
+18". The target gets the Poisoned Attacks special rule         enemy units are affected on a 2+, friendly units are
+until the start of the caster's next Magic phase.              affected on a 4+, and models from Clan Pestilens
+                                                               (friend or foe) are affected on a roll of 5+. Each unit
+MANTLE OF CONTAGION                                            that is affected suffers 2D6 Strength 3 hits with the
+Level 1                                        Cast on 5+      Ignores Armour Saves special rule. Roll separately for
+Mantle of Contagion is an augment spell with a range           each unit.
+of 18". The target unit and any units in base contact
+with it suffer 2D6 Strength 3 hits with the Ignores            CLOUD OF CORRUPTION
+Armour Saves special rule.                                     Level 4                                      Cast on 12+
+                                                               Cloud of Corruption is a direct damage area spell
+VEIL OF FLIES                                                  with a range of 24" that uses the large template. All
+Level 1                                        Cast on 5+      models touched by the template suffer a Strength 2 Hit
+Veil of Flies is an augment spell with a range of 18".         with the Ignores Armour Saves special rule.
+All enemy units in base contact with the target unit
+suffer -1 To Hit until the start of the caster's next Magic    PLAGUE
+phase.                                                         Level 4                                      Cast on 15+
+                                                               Plague is a direct damage spell with a range of 18"
+VERMINTIDE                                                     that may be cast on units in close combat. All models
+Level 2                                        Cast on 7+      in the target unit must pass a Toughness test or suffer a
+Remains in play. Vermintide is a magical vortex that           Wound with the Ignores Armour save special rule. If
+uses the large round template. Any model touched by            cast on a unit engaged in close combat, all units in base
+the template suffers a Strength 1 hit.                         contact (friend and foe) will be affected. After working
+                                                               out the effects of the spell and removing casualties, roll
+WEEPING WOUNDS                                                 a D6 and consult the chart below and continue to apply
+Level 2                                        Cast on 8+      the results until the spell ends or there are no more
+Remains in play. Weeping Wounds is a hex spell with a          viable targets. A unit can only be the target of Plague
+range of 24". The target unit suffer D6 Strength 2 hits        once per Magic phase.
+with the Ignores Armour Saves special rule. While the
+spell is in effect, the target unit suffers an additional D6     D6    Result
+Strength 2 hits with the Ignores Armour Saves special            1     Your opponent can decide to end the spell or
+rule at the start of each subsequent Magic phase.                      choose any one unit within 6" of a previous
+                                                                       target to be affected by Plague.
+PURULENT WORLD SORES                                            2-4    The spell ends.
+Level 2                                        Cast on 9+       5-6    The casting player can decide to end the spell
+Purulent World Sores is a summoning spell with a                       or choose any one unit within 6" of a
+range of 18". This summons a normal marshland no                       previous target to be affected by Plague.
+more than 6" in diameter. In addition, all models within
+the marsh when it is summoned or who enter later
+suffer a Strength 1 Hit with the Ignores Armour Saves
+special rule.
+                                                                                                                         5
+
+=== PAGE 6 ===
+           THE LORE OF STEALTH
+TOXIC RAIN                                                   PELT OF THE ASSASSIN
+Lore Attribute                                               Level 2                                        Cast on 7+
+If one or more spells from the Lore of Stealth affects an    Remains in play. Pelt of the Assassin is an augment
+enemy unit, the target suffers a -1 penalty to their         spell with a range of 18". While the spell is in effect, no
+armour saves until the start of the caster's next magic      units can draw line of sight to this unit unless they are
+phase.                                                       within 12" of it. However, if the target unit moves for
+                                                             any reason, the spell is immediately dispelled.
+WARP STARS
+Signature Spell                               Cast on 6+     SHADOW STRIKE
+Warp Stars is a magic missile with a range of 18" that       Level 2                                        Cast on 7+
+causes D6 Strength 4 hits with the Armour Piercing (1)       Shadow Strike is a direct damage spell with a range of
+and Poisoned Attacks special rule.                           24". The target unit must take 3D6 Weapon Skill tests.
+                                                             For every test that is failed, the unit suffers a Strength 4
+STICKYPAWS                                                   Hit.
+Level 1                                       Cast on 5+
+Stickypaws is an augment spell with a range of 18"           SWIFTSCAMPER
+that can be cast on an Infantry unit. The target unit        Level 3                                        Cast on 9+
+treats cliffs and buildings as open ground (note that it     Swiftscamper is an augment spell with a range of 18".
+may not end its move within 1" of it as normal) until        The target unit doubles its Movement rate (to a
+the start of the caster's next Magic phase.                  maximum of 10) and can re-roll their Charge, Flee and
+                                                             Pursuit results until the start of the caster's next Magic
+ARMOUR OF DARKNESS                                           phase.
+Level 1                                       Cast on 6+
+Armour of Darkness is an augment spell that is cast on       SKITTERLEAP
+the Wizard itself. Until the start of the caster's next      Level 3                                       Cast on 10+
+turn, the caster and their unit gain a 6+ armour save        Skitterleap is a conveyance spell with a range of 12".
+and all missile fire directed at them suffer -1 To Hit.      The target is immediately picked up and may be moved
+                                                             to any position on the battlefield within 24" of their
+MARKED FOR DEATH                                             original position, just like a summoning spell.
+Level 1                                       Cast on 6+
+Marked for Death is a hex spell with a range of 24".         BLACK WHIRLWIND
+All attacks against the target gain +1 To Hit until the      Level 3                                       Cast on 10+
+start of the caster's next Magic phase.                      Black Whirlwind is a direct damage area spell with a
+                                                             range of 24" that uses the small round template. All
+BRITTLE BONE                                                 models underneath the template suffer a Strength 3 hit.
+Level 2                                       Cast on 7+     The unit then suffers -1 to its Weapon Skill, Ballistic
+Brittle Bone is a hex spell with a range of 24". Until the   Skill and Initiative until the start of the caster's next
+start of the caster's next Magic phase, all models in the    Magic phase.
+target unit must take a Dangerous Terrain test every
+time they attempt to charge, march, flee or pursue.          VEIL OF SHADOWS
+Tests in terrain that is already Dangerous Terrain will      Level 4                                       Cast on 15+
+fail the tests on a 1 or 2, rather than a 1.                 Remains in Play. Veil of Shadows is a magical vortex
+                                                             that uses the large round template. Any model touched
+                                                             by the template takes a Strength 4 hit, and the unit will
+                                                             count as being Disrupted for the remainder of the turn.
+
+
+
+
+6
+
+=== PAGE 7 ===
+                               MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Skaven.
+These may be used in addition to the magic items found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                    SNAP-SNAP SNAREPOLE*                          20 points
+                                                            Clan Moulder only. Polearm. One enemy model in base
+FELLBLADE                                     85 points     contact of your choice suffer a -1 penalty to their
+                                                            Attacks.
+Clawlord only. This foul sword gives the bearer
+Strength 10 and the Multiple Wounds (D6) special rule,      THINGS-CATCHER*                               20 points
+and successful Magical Ward saves taken against
+                                                            Clan Moulder only. Polearm. A Things-catcher gives the
+Wounds inflicted by the bearer in close combat must be
+                                                            wielder the Killing Blow special rule.
+re-rolled. Roll a D6 at the end of each of the wielder's
+turns; on a 3+ there is no effect. On a roll of 1-2 the
+                                                            BLADE OF BLACK FURY                           15 points
+wielder suffers 1 wound which Ignores Armour Saves.
+                                                            The Blade of Black Fury gives the wielder +2 Initiative
+ELECTRO-WHIP                                  40 points     and +1 Attack.
+Clan Moulder only. Whip. An Electro-whip gives the
+                                                            GNAWSHARD                                     15 points
+wielder +D3 Attacks rather than 1 as well as the
+Lightning Attacks special rule.                             Any character, Monstrous Creature or Monster that
+                                                            suffers one or more unsaved Wounds from this weapon
+DWARF SLAYER                                  35 points     must pass a Toughness test at the start of each
+All attacks made with this weapon are resolved at +1        subsequent close combat phase for the rest of the game
+Strength and have the Multiple Wounds (2) special           or suffer one Wound with no saves allowed.
+rule. Against all models from Warhammer: Dwarfs, all
+                                                            THINGS-BANE                                   15 points
+hits have the Armour Piercing (1) special rule and the
+wielder may re-roll all failed rolls To Wound.              This weapon gives the bearer the Multiple Wounds (2)
+                                                            special rule.
+DESOLATE BLADE                                30 points
+                                                            WEEPING BLADES*                               15 points
+The Desolate Blade gives the wielder +1 Strength and
+allows them to re-roll all failed rolls To Wound.           Clan Eshin only. Two hand weapons. All attacks made
+                                                            by Weeping Blades have the Armour Piercing (1) and
+THE FUMIGATOUS                                30 points     Multiple Wounds (D3) special rules.
+Clan Pestilens only. Plague Censer. All Toughness tests
+                                                            WARPSTONE STARS*                              15 points
+taken from this weapon suffer a +1 modifier.
+                                                            Clan Eshin only. Throwing weapons. These weapons
+LANGUISHER SWORD                              25 points     have the following profile:
+The Languisher Sword causes all enemy models in
+base contact with the wielder to be subject to the            Range:      Strength:      Special Rules:
+Always Strikes Last special rule.                              6/9"        As user       Armour Piercing (1),
+                                                                                         Multiple Shots (2),
+SHOCK-PROD*                                   25 points                                  Multiple Wounds (D3),
+Clan Moulder only. Polearm. A Shock-Prod gives the                                       Quick Shot
+wielder the Lightning Attacks special rule.
+                                                            BROODING BLADE                                10 points
+THE THREE FANGS                               25 points
+                                                            Any model that suffers one or more unsaved Wounds
+Two hand weapons & tail weapon. If the wielder of
+                                                            from this weapon suffers 2D6 Strength 1 Hits with no
+these weapons scores 3 or more Hits against a single
+                                                            saves allowed at the end of that round of close combat.
+model, all those hits automatically Wound with the
+Ignores Armour Saves special rule.                          LASH OF FANGS                                 10 points
+CURSED BLADE OF DELIRIUM                      20 points     Clan Moulder only. Whip. Any character, Monstrous
+                                                            Creature or Monster that suffers one or more unsaved
+The Cursed Blade of Delirium causes all enemy
+                                                            Wounds from this weapon are subject to the Stupidity
+models attempting to strike the wielder in close combat
+                                                            special rule for the remainder of the game.
+to suffer -1 To Hit.
+                                                            WARPFORGED BLADE*                             10 points
+HEADSPLITTER                                  20 points
+                                                            Clan Skryre only. A Warpforged Blade gives the
+Clan Eshin only. Sling. Against models with Toughness       wielder the Ignores Armour Saves special rule.
+5+, Headsplitter automatically Wounds on the roll of a
+2+ with the Ignores Armour Saves special rule.
+
+                                                                                                                   7
+
+=== PAGE 8 ===
+            MAGIC ARMOUR                                                   ARCANE ITEMS
+FOULHIDE                                         30 points   WARPSCROLL                                        25 points
+Medium armour. This armour gives the wearer the              Charm. One use only. Bound spell (Level 3, cast on
+Regeneration (5+) special rule.                              9+). The Warpscroll contains a direct damage spell
+                                                             with a range of 24". All models in the target unit suffer
+SHIELD OF DISTRACTION                            30 points   a Strength 3 Hit. If the unit suffers any casualties from
+Shield. The Shield of Distraction causes all enemies in      the spell, they must also take a Panic test.
+base contact with the bearer to suffer -1 Attack.
+                                                             WARPSTORM SCROLL                                  25 points
+RUST ARMOUR                                      25 points   Charm. One use only. Bound Spell (Level 2, cast on
+Medium armour. The first time the wearer is wounded          7+). The Warpstorm Scroll contains a direct damage
+by a Strength high enough to completely cancel his           spell that targets all units with the Fly special rule
+armour save, or is not permitted an armour save for any      within 24". The target units suffer D6 Strength 6 Hits
+reason, the Wound is discounted, but the armour is           with the Lightning Attacks special rule.
+completely destroyed.
+                                                             ESOTERIC WARP RESONATOR                           20 points
+                 TALISMANS                                   Clan Skryre only. Relic. The bearer of this item adds a
+                                                             free Power dice to their casting attempt whenever they
+                                                             attempt to cast the Warp Lightning spell from the Lore
+TENEBROUS CLOAK                                  30 points
+                                                             of Ruin.
+The Tenebrous Cloak gives the wearer a Magical Ward
+(3+) against all missile attacks and spells.                 STAFF OF RIGHTFUL SUPREMACY 20 points
+                                                             Staff. All enemy Wizards within 12" of the bearer of
+TWISTED CROWN OF THE
+                                                             this item suffer a -1 casting penalty. In addition, if the
+HORNED RAT                                       30 points
+                                                             bearer's dispel roll result is 13, the spell is
+The Twisted Crown of the Horned Rat gives the wearer         automatically dispelled.
+the Regeneration (4+) special rule.
+                                                             EYE OF THE HORNED RAT                             15 points
+RIVAL HIDE TALISMAN                              25 points
+                                                             Relic. The Eye of the Horned Rat may be used at the
+The Rival Hide Talisman forces all enemies attempting        start of your Magic Phase. Roll a D6, on a 2+, add one
+to strike the wearer in close combat to re-roll              dice to your power dice pool. On 1, remove one dice
+successful rolls To Hit.                                     from your power dice pool.
+SHADOW MAGNET TRINKET                            25 points   SCRYING STONE*                                    10 points
+All missile attacks targeted at the bearer or the unit       Charm. One use only. The bearer of the Scrying Stone
+they are with suffer -1 To Hit.                              gains a Magical Ward (2+) against their first wounding
+                                                             Hit suffered. However, if this Wound is saved the
+WARPSTONE AMULET                                 25 points   model gains the Stupidity rule for the remainder of the
+The Amulet confers to the bearer a Magical Ward (4+).        game.
+At the end of each of your turns, roll a D6. On the
+result of 1, the character suffers a Wound with no saves     WARPSTONE TOKEN*                                  10 points
+allowed.                                                     Charm. One use only. Multiples of this item may be
+                                                             taken by a single model. The model can choose to use
+AMULET OF DARKNESS                               15 points   one or more tokens whenever they cast a spell. For
+The Amulet of Darkness gives the wearer and any unit         each token consumed, they add add an additional
+they join the Magical Resistance (1) special rule. In        power dice to their casting attempt. This allows them to
+addition, if a spell or magic item that would normally       roll more dice than is normally allowed by their level.
+force the wearer and any unit they are with to reveal        A spell may be cast entirely with Warpstone Tokens if
+any Magic Items or Hidden models, they only need to          you wish. However, for every Warpstone generated
+reveal the Amulet of Darkness.                               dice that rolls a 1 the Wizard suffers a Wound with no
+                                                             saves allowed.
+SUSPICIOUS STONE                                 15 points
+This item gives the wearer a Magical Ward (6+) which
+may be re-rolled.
+
+WARPSCALE PENDANT*                               10 points
+The Warpscale Pendant gives the bearer the Immunity
+(Flaming Attacks, Lightning Attacks) and Magic
+Resistance (2) special rules. However, at the beginning
+of the game, the bearer must pass a Toughness test or
+suffer a Wound with no saves allowed.
+
+8
+
+=== PAGE 9 ===
+          ENCHANTED ITEMS                                      FLESHGIFT VIAL                                 30 points
+                                                               Clan Moulder only. One use only. This item can be
+BRASS ORB                                          40 points   used at the start of any Close Combat phase. Roll a D6
+                                                               and consult the table below:
+Clan Skryre only. One use only. The bearer can throw
+the Brass Orb in the Shooting phase. Place the small
+                                                                 D6    Result
+round template with its centre anywhere within 6" of
+                                                                  1    The bearer suffers 1 Wound with no saves
+the character and in his line of sight. The template then
+                                                                       allowed.
+scatters D3". Models touched by the template must roll
+a D6 per Wound on their profile – for each roll of a 4+         2-4    One enemy unit in base contact suffer D3
+they suffer a Wound with the Ignores Armour Saves                      Wounds with no saves allowed.
+and Magical Attacks special rules.                              5-6    One enemy unit in base contact suffer D6
+                                                                       Wounds with no saves allowed.
+BILIOUS BELL                                       30 points
+Clan Pestilens only. One use only. This item can be
+                                                               INFERNAL BOMB                                  30 points
+used at the start of any of your turns. When used, all         Clan Eshin only. One use only. As long as they are not
+enemy units within 18" of the bearer of this item suffer       Hidden, the bearer can place an Infernal Bomb
+a Strength 3 Hit, while enemy units within 12" instead         anywhere along their Movement path during the
+suffer D3 Strength 4 Hits and enemy units within 6"            Remaining Movement phase. Place a marker where the
+instead suffer D6 Strength 5 Hits.                             bomb is placed. You may choose to detonate the bomb
+                                                               at the start of any Movement sub-phase by rolling a
+THE CUBE OF MISTS                                  30 points   D6. On a roll of 1, nothing happens. On a 2+, the bomb
+Clan Eshin only. One use only. This item can be used at        will explode; place the large round template centred on
+the start of any round of close combat. Once used, no          the marker. Any model at the template's centre takes a
+enemy units in base contact with the bearer can make           single Strength 10 Hit with the Multiple Wounds (D6)
+Supporting Attacks this round. In addition, all enemy          special rule. Any models touched by the template suffer
+models in the unit suffer -1 To Hit.                           a Strength 3 hit with the Armour Piercing (1) special
+                                                               rule.
+DOOMROCKET                                         30 points
+Clan Skryre only. One use only. A Doomrocket is a rocket
+                                                               SKALM                                          30 points
+launcher that uses the small template with the following       One use only. Skalm can be used at the beginning of
+profile:                                                       any phase in either player’s turn. The bearer recovers
+                                                               all Wounds suffered up to that point in the battle.
+ Range:        Strength:        Special Rules:
+ 12-36"            5            Cumbersome                     SCREECHSKULL TROPHIES                          30 points
+                                                               All enemy units within 6" of the bearer of this item
+In case a Misfire is rolled, roll a D6 and consult the         must roll an additional D6 when taking Leadership
+Doomrocket Misfire chart.                                      tests and discard the lowest result.
+
+        DOOMROCKET MISFIRE CHART                               SKAVENBREW                                     30 points
+  D6     Result:                                               One use only. This item can be used at the start of the
+   1     Thoooooom: Place the template over the model          game. Skavenbrew affects all rank-and-file models in
+         that fired the rocket and resolve the blast as        the unit. Roll a D6 and consult the table below:
+         normal.
+  2-5    Stabilising Fin Lost: The template scatters             D6    Result
+         3D6" from its original position. Resolve any             1    Gone Bad: The unit takes D6 Strength 3
+         hits as normal.                                               automatic hits with the Ignores Armour save
+   6     It's a Dud: Resolve the shot as normal, but do                special rule. The Skavenbrew has no
+         not place the template. Any model directly                    additional effect.
+         below the impact spot suffers a single Strength        2-3    Inspired Hatred: The unit gains the Hatred
+         5 hit.                                                        special rule.
+                                                                4-5    Frenzied: The unit gains the Frenzy special
+                                                                       rule.
+                                                                 6     Rabid: The unit gains the Frenzy and Hatred
+                                                                       special rules. At the start of each of your
+                                                                       subsequent turns, the unit suffers D6
+                                                                       automatic Wounds.
+
+
+
+
+                                                                                                                         9
+
+=== PAGE 10 ===
+DEATH GLOBE                                    25 points    RABID CROWN                                     20 points
+Clan Skryre only. One use only. Place the small round       Clan Moulder only. All friendly Clan Moulder units
+template with its centre anywhere within 6" of the          (except characters) within 6" of the bearer of this item
+bearer and in their line of sight. The template then        may re-roll failed rolls To Wound.
+scatters D3". All models touched by the template must
+pass a Toughness test or suffer a Wound with the            SNOUTGROVEL ROBES                               20 points
+Ignores Armour Saves and Magical Attacks special            All friendly units within 12" of the bearer of this item
+rules.                                                      gain the Immunity (Fear) special rule.
+
+PIPES OF PIEBALD                               25 points    FARSKITTER CLOAK                                15 points
+All enemy units within 12" of the bearer of the Pipes of    Clan Eshin only. Bound spell (Level 1, cast on 5+).
+Piebald are subject to the Stupidity special rule.          This item contains a conveyance spell that targets the
+                                                            bearer. The bearer is immediately picked up and may
+SKRYRE'S-BREATH BELLOWS                        25 points    be moved to any position on the battlefield within 24"
+Clan Skryre only. One use only. This is a Breath            of their original position, just like a summoning spell.
+Weapon Attack. Any model Hit must take a Toughness
+test or suffer a Wound which Ignores Armour saves.          WARPSTONE INNARDS*                              15 points
+                                                            Mounted Clan Moulder model only. The bearer's mount
+BLISTREVOUS, THE LIVING CYST                   20 points    gains +1 Strength and the Frenzy special rule.
+Clan Pestilens only. The bearer of this item gains the      However, it must take a Toughness test at the start of
+Frenzy and Hatred special rules. At the start of your       each of your turns or suffer a Wound with no saves
+second turn and onward, if you have any friendly Clan       allowed.
+Pestilens character within 12" of the bearer, this item
+gets transferred to one of them instead (randomise          ASSASSINS-BANE RIGGING*                         10 points
+which).                                                     Clan Eshin only. All enemy models that Attack the
+                                                            bearer of this item in close combat suffer a Strength 3
+FLAYPELT CLOAK                                 20 points    Hit for each Hit they inflict on the bearer.
+The bearer of this item may re-roll 1's To Hit and To
+Wound in Close Combat.                                      RAT-TAIL SNAKE*                                 10 points
+                                                            Clan Moulder only. If an enemy model rolls a 6's To
+GNAWBOMB                                       20 points    Hit against the bearer of this item, they immediately
+Clan Eshin only. One use only. This item can be used at     suffer a Strength 4 Hit.
+the start of any of your turns. When used, remove the
+bearer of this item and any unit they are with, but place   VIAL OF THE FULMINATOR                           5 points
+a marker where the bearer was. In the Remaining             Clan Skryre only. At the start of each of your
+Moves sub-phase of this turn, place the unit anywhere       Remaining Moves sub-phases, you may pick one
+within 3D6" of the marker, just like a summoning            friendly War Machine within 12" of the bearer. This
+spell.                                                      War Machine may march this turn or move and shoot.
+                                                            However, if they do so, all remaining crew must pass a
+PORTENTS OF VERMINOUS DOOM 20 points                        Toughness test or suffer a Wound with no saves
+The Portents of Verminous Doom give the bearer the          allowed.
+Fear special rule.
+                                                            WARPSTONE CHARM*                                 5 points
+                                                            One use only. The Warpstone Charm allows the bearer
+                                                            to re-roll any one single dice roll To Hit, To Wound,
+                                                            when taking armour saves and invulnerable saves.
+
+
+
+
+10
+
+=== PAGE 11 ===
+         MAGIC STANDARDS                                     PLAGUE BANNER                                  25 points
+                                                             Plague Monks only. One use only. This standard may
+SACRED STANDARD OF THE                                       be activated at the start of any Close Combat phase.
+                                                             For the remainder of the phase all Pestilens models in
+HORNED RAT                                       75 points
+                                                             the unit may re-roll failed To Hit rolls and failed To
+All enemy units within 12" of this standard suffer a -1
+                                                             Wound rolls.
+penalty to their Leadership and enemy units in base
+contact with the bearer of this banner must re-roll any      SHROUD OF DRIPPING DEATH                        25 points
+successful Leadership tests.
+                                                             Clan Pestilens only. This standard causes all enemy
+                                                             models in base contact with the unit carrying it to
+ICON OF GREAT-TOTAL
+                                                             suffer a Strength 2 Hit which Ignores Armour Saves at
+SUPREMACY                                        35 points
+                                                             the start of every Close Combat phase.
+At the start of each of your turns, the unit carrying this
+standard regains D3 Infantry models slain previously         BANNER OF THE UNDER-EMPIRE                       20 points
+during the game, just like a summoning spell.
+                                                             This standard causes all enemy units in base contact
+                                                             with the unit carrying it to suffer 3D6 Strength 1 Hits at
+STORM BANNER                                     35 points
+                                                             the start of every Close Combat phase.
+Bound spell. This item contains the Howling Warpgale
+spell from the Lore of Ruin.                                 BANNER OF THE SWARM                              15 points
+                                                             The unit carrying this standard gains +2 to their combat
+UMBRANNER                                        35 points
+                                                             resolution bonus from outnumbering their enemies,
+The unit carrying this standard gains a Magical Ward         rather than +1.
+(4+) against non-magical missiles with Strength 4 or
+less.                                                        BANNER OF THE FOUR BLACK
+                                                             WINDS                                            10 points
+GRAND BANNER OF CLAN
+                                                             Enemies cannot use the Fly special rule to charge the
+SUPERIORITY                                      30 points
+                                                             unit carrying this standard. If this would result in the
+The unit carrying this standard gains +D3 combat             charging unit being out of range, treat it as having
+resolution bonus if they have more ranks than each           failed the charge.
+enemy unit in base contact.
+                                                             BANNER OF VERMINOUS
+BANNER OF BURNING HATRED                         25 points   SCURRYING                                        10 points
+The unit carrying this standard gains the Hatred special
+                                                             The unit carrying this standard can march three times
+rule.
+                                                             their Movement value. However, if they do so, the unit
+                                                             suffers 2D6 Strength 3 Hits with no saves allowed after
+                                                             making their march move.
+
+
+
+
+                                                                                                                    11
+
+=== PAGE 12 ===
+                              CHARACTERS
+GREY SEER
+Profile                                           M     WS     BS      S     T     W      I      A    Ld     Points
+Grey Seer                                         5      4      3      3     3     3      5      2     6      190
+
+TROOP TYPE: Infantry (Character, Skaven)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Grey Seer is a Level 4 Wizard who uses the following Lores of Magic:
+  • Plague
+  • Ruin
+They may use a combination of spells from both Lores. In addition, they can also choose the following spell:
+   • Curse of the Horned Rat: Level 4, cast on 15+. Curse of the Horned Rat is a direct damage spell with a
+       range of 18" that targets Infantry. Up to 3D6 models in the unit suffer a Wound which Ignores Armour Saves. If
+       the whole unit is removed as casualties, replace them with a number of Clanrats (armed with hand weapons
+       and no other equipment or upgrades) equal to the number of casualties, facing the same direction as before.
+       The casting player now controls this unit. If the casting player does not have enough models to replace the
+       entire unit, the rest are considered destroyed.
+
+SPECIAL RULES: Scurry Away, Strength in Numbers, Verminous Valour
+
+OPTIONS:
+  • May be mounted on one of the following:
+         - War-litter                                                                                     +30 points
+         - Screaming Bell                                                                                +200 points
+     •   May take Magic Items up to a total of                                                            100 points
+
+
+
+
+12
+
+=== PAGE 13 ===
+                             CHARACTERS
+COMMANDERS
+Profile                                          M     WS    BS     S     T     W      I     A     Ld     Points
+Clawlord                                         5      6     4     4     4     3      7     4      7      85
+Clawleader                                       5      5     4     4     4     2      6     3      6      45
+
+TROOP TYPE: Infantry (Character, Skaven)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Scurry Away, Strength in Numbers, Verminous Valour
+   • Clawguard: You may upgrade one unit of Stormvermin with heavy armour for +1.5 points/model for each
+        Clawlord in your army.
+
+OPTIONS:
+  • May choose one of the following:
+        - Additional hand weapon                                                                         +5 points
+        - Polearm                                                                                       +10 points
+        - Great weapon                                                                                  +15 points
+    •   May choose one of the following:
+        - Warplock pistol                                                                                +7 points
+        - Ratling pistol                                                                                 +7 points
+    •   May choose one of the following:
+        - Light armour                                                                                   +3 points
+        - Medium armour                                                                                  +9 points
+        - Heavy armour                                                                                  +18 points
+    •   May take a shield                                                                                +5 points
+    •   May take a tail weapon                                                                           +5 points
+    •   May take a Rat Hound Bodyguard                                                                   +3 points
+    •   May be mounted on one of the following:
+        - Great Pox Rat                                                                               +20 points
+        - War-litter                                                                                  +25 points
+        - Gnaw-beast                                                                                  +35 points
+        - Rat Ogre Bonebreaker                                                                        +75 points
+        - Brood Horror (Clawlord only)                                                               +150 points
+    •   One Clawleader may carry the Battle Standard                                                  +25 points
+    •   A Clawleader may take Magic Items up to a total of                                             50 points
+    •   A Clawlord may take Magic Items up to a total of                                              100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+        Items they might have.
+
+
+
+
+                                                                                                               13
+
+=== PAGE 14 ===
+                               CHARACTERS
+VERMINLORD
+Profile                                              M     WS      BS      S      T     W       I      A     Ld     Points
+Verminlord                                           8      8       4      6      6     6      10      5      8      450
+
+TROOP TYPE: Monster (Character, Daemon, Skaven)
+
+BASE SIZE: 50x50 or 100x50
+
+MAGIC ITEMS:
+  • Doom Glaive: Magic Weapon. Attacks made with this weapon have the Multiple Wounds (D3) special rule.
+MAGIC: A Verminlord is a Level 4 Wizard who the following Lores of Magic:
+  • Plague
+  • Ruin
+They may use a combination of spells from both Lores.
+
+SPECIAL RULES:
+   • Daemonic: A Verminlord has the Magical Attacks, Magical Ward (5+) and Unbreakable special rules.
+        However, if a Verminlord loses a round of close combat it must take a Daemonic Instability test. This works
+        like a normal Break test, except that for every point it fails the test by, it suffers one additional Wound with no
+        saves allowed.
+
+
+
+
+14
+
+=== PAGE 15 ===
+UPGRADES:
+  • Warpseer: A Warpseer has the following:
+       -  Master of Lightning: A Verminlord Warpseer must choose all its spells from the Lore of Ruin, and can re-
+          roll failed casting attempts when attempting to cast Warp Lightning.
+       - Scry-orb: Enchanted Item. A Verminlord Warpseer gains a Magical Ward (6+) while it carries this item.
+          Once per game, in the Shooting phase, you may choose to throw the Scry-orb. If you do so, the bonus to
+          its Magical Ward Save is immediately lost for the rest of the game. To throw the Scry-orb, place the small
+          round template with its centre anywhere within 12" and line of sight of the Verminlord Warpseer – it
+          scatters D3". Models touched by the template must pass an Initiative test or be destroyed, with no saves of
+          any kind allowed.
+   •   Deceiver: A Deceiver has the following:
+       - Shrouded in Darkness: Enemy units that target a Verminlord Deceiver with a shooting attack suffer a -1
+          To Hit modifier in addition to any other modifiers.
+       - Shadowstrider: A Verminlord Deceiver must choose all its spells from the Lore of Stealth, and can re-roll
+          failed casting attempts when attempting to cast Skitterleap, and can choose itself as the target of this spell.
+       - Warpstiletto: Magic Weapon. Attacks made with this weapon have the Armour Piercing (1) and Poisoned
+          Attacks special rules. This replaces the Doom-glaive.
+       - Doomstar: Magic Weapon: This is a missile weapon with the following profile:
+
+              Range:       Strength:      Special Rules:
+               8/12"        As user       Arcing Death, Poisoned Attacks, Quick Shot
+
+          Arcing Death: A weapon with this special rule makes as many shots as the number of models in the front
+          rank of the target unit that are within range.
+   •   Corruptor: A Corruptor has the following:
+       - Plaguemaster: A Verminlord Corruptor must choose all its spells from the Lore of Plague, and can re-roll
+          failed casting attempts when attempting to cast Plague.
+       - Plaguereapers: Magic Weapon. Two hand weapons. Attacks made with these weapons have the Always
+          Strikes First special rule. This replaces the Doom-glaive.
+   •   Warbringer: A Warbringer has the following:
+       - Verminous Fury: A Verminlord Warbringer must choose all its spells from the Lore of Ruin, and can re-
+          roll failed casting attempts when attempting to cast Death Frenzy.
+       - Doom Glaive and Punch-dagger: Magic Weapon. Two hand weapons. Attacks made with these weapons
+          have the Killing Blow and Multiple Wounds (D3) special rules.
+
+OPTIONS:
+  • May be upgraded to one of the following
+       -   Corruptor                                                                                          +5 points
+       -   Deceiver                                                                                          +25 points
+       -   Warbringer                                                                                        +25 points
+       -   Warpseer                                                                                          +50 points
+
+NOTES:
+  • A Verminlord may never be the Army General.
+
+
+
+
+                                                                                                                     15
+
+=== PAGE 16 ===
+                               CHARACTERS
+ASSASSINS
+Profile                                              M     WS      BS   S   T     W      I     A     Ld       Points
+Master Assassin                                      6      7       6   4   4     3      9     4      8        140
+Assassin                                             6      6       5   4   4     2      8     3      7         95
+
+TROOP TYPE: Infantry (Character, Skaven, Clan Eshin)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Dodge (5+), Hidden, Poisoned Attacks, Scouts, Strength in Numbers, Scurry Away
+   • Sensei: A Master Assassin may be the Army General despite being Hidden. However, he can only pass on his
+         Leadership value to other units if he is not Hidden.
+
+OPTIONS:
+  • May choose one of the following:
+         - Throwing weapons                                                                                  +5 points
+         - Blowpipe                                                                                          +6 points
+         - Sling                                                                                             +7 points
+     •   May take a tail weapon                                                                              +5 points
+     •   May take smoke bombs                                                                                +5 points
+     •   An Assassin may take Magic Items up to a total of                                                   50 points
+     •   A Master Assassin may take Magic Items up to a total of                                            100 points
+
+
+
+
+SORCERERS
+Profile                                              M     WS      BS   S   T     W      I     A     Ld       Points
+Sorcerer Lord                                        6      4       4   3   3     3      6     2      6        160
+Sorcerer                                             6      3       3   3   3     2      5     1      5         65
+
+TROOP TYPE: Infantry (Character, Skaven, Clan Eshin)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Sorcerer is a Level 1 Wizard. A Sorcerer Lord is a Level 3 Wizard. They use the Lore of Stealth.
+
+SPECIAL RULES: Poisoned Attacks, Scurry Away, Strength in Numbers, Verminous Valour
+
+OPTIONS:
+  • A Sorcerer may take an additional Wizard Level                                                          +35 points
+  • A Sorcerer may take Magic Items up to a total of                                                         50 points
+  • A Sorcerer Lord may take Magic Items up to a total of                                                   100 points
+
+
+
+
+16
+
+=== PAGE 17 ===
+                              CHARACTERS
+MASTER MOULDERS
+Profile                                             M     WS      BS      S      T     W       I     A      Ld     Points
+Master Mutator                                      6      5       3      4      4     3       6     3       7      80
+Master Moulder                                      6      4       3      4      4     2       5     2       6      30
+
+TROOP TYPE: Infantry (Character, Skaven, Clan Moulder)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Scurry Away, Strength in Numbers
+   • Leader of the Pack: Models with this special rule that are on foot may join units of Giant Rats or Rat Ogres
+        and act as their handlers following the Mixed Units special rule, or be deployed in the front rank if they wish.
+        In addition, all friendly Clan Moulder units within 6" of a character with this special rule gain the Disciplined
+        special rule.
+
+OPTIONS:
+  • May choose one of the following:
+        - Additional hand weapon                                                                                  +5 points
+        - Polearm                                                                                                +10 points
+        - Whip                                                                                                   +10 points
+        - Great weapon                                                                                           +15 points
+    •   May take light armour                                                                                     +3 points
+    •   May take a tail weapon                                                                                    +5 points
+    •   May take a Rat Hound Bodyguard                                                                            +3 points
+    •   May be mounted on one of the following:
+        - Great Pox Rat                                                                                        +20 points
+        - Gnaw-beast                                                                                           +36 points
+        - Rat Ogre Bonebreaker                                                                                 +75 points
+        - Brood Horror (Master Mutator only)                                                                  +150 points
+    •   A Master Moulder may take Magic Items up to a total of                                                  50 points
+    •   A Master Mutator may take Magic Items up to a total of                                                 100 points
+
+
+
+
+                                                                                                                        17
+
+=== PAGE 18 ===
+                               CHARACTERS
+PLAGUE PRIESTS
+Profile                                            M     WS      BS   S     T     W      I     A     Ld      Points
+Plaguelord                                         5      5       3   4     5     3      6     3      7       165
+Plague Priest                                      5      4       3   4     5     2      5     2      6        90
+
+TROOP TYPE: Infantry (Character, Skaven, Clan Pestilens)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Plague Priest is a Level 1 Wizard. A Plaguelord is a Level 2 Wizard. They use the Lore of Plague.
+
+SPECIAL RULES: Frenzy, Scurry Away, Strength in Numbers
+
+OPTIONS:
+  • May choose one of the following:
+         - Additional hand weapon                                                                          +5 points
+         - Flail                                                                                          +10 points
+         - Great weapon                                                                                   +15 points
+         - Plague censer                                                                                  +20 points
+     •   May be mounted on one of the following:
+         - Great Pox Rat                                                                                +20 points
+         - Plague Furnace (Plaguelord only)                                                            +150 points
+     •   A Plague Priest may take Magic Items up to a total of                                           50 points
+     •   A Plaguelord may take Magic Items up to a total of                                             100 points
+
+
+
+
+18
+
+=== PAGE 19 ===
+                             CHARACTERS
+WARLOCK ENGINEERS
+Profile                                           M     WS     BS     S      T     W      I     A     Ld     Points
+Warlock Master                                    5      4      4     3      3     3      5     2      6      155
+Warlock Engineer                                  5      3      3     3      3     2      4     1      5       60
+
+TROOP TYPE: Infantry (Character, Skaven, Clan Skryre)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+  • Warpmusket: A Warpmusket has the following profile:
+          Range:      Strength:     Special Rules:
+          12/24"          5         Armour Piercing (1), Magical Attacks, Ponderous, Unstable Ammunition
+    •   Warpvolt Obliterator: A Warpvolt Obliterator has the following profile:
+
+           Range:      Strength:      Special Rules:
+            9/18"          5          Lightning Attacks, Magical Attacks
+
+MAGIC: A Warlock Engineer is a Level 1 Wizard. A Warlock Master is a Level 3 Wizard. They choose spells from the
+Lore of Ruin.
+
+SPECIAL RULES: Scurry Away, Strength in Numbers, Verminous Valour
+
+UPGRADES:
+  • Supercharged Warp-Power Accumulator: A Supercharged Warp-Power Accumulator allows the bearer to
+        cast spells with one more Power dice than they are normally allowed.
+    •   Upgraded Warp-Energy Condenser: An Upgraded Warp-Energy Condenser gives the wearer a +1 bonus
+        when channelling Power dice.
+    •   Warlock Optics: A Warlock Engineer equipped with Warlock Optics gains +1 to their Ballistic Skill as well as
+        the Sniper special rule.
+    •   Warp-Blades: Warp-Blades give the bearer a +1 casting bonus when using the Warp Lightning spell from the
+        Lore of Ruin.
+
+OPTIONS:
+  • A Warlock Engineer may take an additional Wizard Level                                                 +35 points
+  • May take a polearm                                                                                      +5 points
+  • May choose one of the following:
+        - Warplock Pistol                                                                                   +6 points
+        - Ratling Pistol                                                                                    +6 points
+        - Warpmusket                                                                                        +9 points
+        - Warpvolt Obliterator                                                                             +15 points
+    •   May choose one of the following:
+        - Gas Mask                                                                                          +5 points
+        - Warlock Optics                                                                                   +15 points
+    •   May choose one of the following:
+        - Warp-Blades                                                                                       +5 points
+        - Supercharged Warp-Power Accumulator                                                              +10 points
+        - Upgraded Warp-Energy Condenser                                                                   +15 points
+    •   May take light armour                                                                               +3 points
+    •   A Warlock Engineer may take Magic Items up to a total of                                            50 points
+    •   A Warlock Master may take Magic Items up to a total of                                             100 points
+                                                                                                                  19
+
+=== PAGE 20 ===
+              CHARACTER MOUNTS
+WAR-LITTER
+Profile                                            M   WS     BS     S     T     W      I     A     Ld    Points
+War-litter                                         5    4      3     4     -     -      5     4      5      -
+
+TROOP TYPE: Infantry (Skaven)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Inspiring Presence (6), Scurry Away, Strength in Numbers
+
+NOTES:
+  • A War-litter has a Line of Sight value of 2.
+
+
+
+GREAT POX RAT
+Profile                                            M   WS     BS     S     T     W      I     A     Ld    Points
+Great Pox Rat                                      7    3      0     4     4     1      5     2      2      -
+
+TROOP TYPE: War Beast (Rodent)
+
+BASE SIZE: 20x40, 25x50, 40x40 or 50x50
+
+SPECIAL RULES: Poisoned Attacks, Scurry Away
+   • Skittering: A model mounted on a Great Pox Rat is treated as an Infantry model for the purpose of 'Look Out,
+         Sir!'.
+
+
+
+
+GNAW-BEAST
+Profile                                            M   WS     BS     S     T     W      I     A     Ld    Points
+Gnaw-beast                                         8    4      0     4     4     3      4     4      5      -
+
+TROOP TYPE: Monstrous Beast (Rodent)
+
+BASE SIZE: 50x75
+
+SPECIAL RULES: Scurry Away
+
+
+
+
+20
+
+=== PAGE 21 ===
+              CHARACTER MOUNTS
+RAT OGRE BONEBREAKER
+Profile                                            M     WS      BS     S      T     W       I     A      Ld    Points
+Bonebreaker                                        6      4       0     5      5     3       3     4       5      -
+
+TROOP TYPE: Monstrous Beast (Skaven)
+
+BASE SIZE: 40x40 or 50x50
+
+SPECIAL RULES: Scurry Away
+
+
+
+PLAGUE FURNACE
+Profile                                            M     WS      BS     S      T     W       I     A      Ld    Points
+Plague Furnace                                     5      -       -     -      6     6       -     -       -      -
+Plague Monk                                        -      3       -     3      -     -       4     1       -
+
+TROOP TYPE: Shrine
+
+CREW: 3 Plague Monks (Skaven, Clan Pestilens)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Fear, Frenzy, Magic Resistance (2)
+   • Altar of the Horned Rat: This model and any unit it joins has the Stubborn special rule.
+   • Billowing Death: Billowing Death follows the rules for Breath Weapons, but can be used in every turn. All
+        models Hit must pass a Toughness test or suffer a Wound with the Ignores Armour Saves and Magical Attacks
+        special rules. All Clan Pestilens models gain a +1 bonus for this test.
+    •   Wrecker Attack: The Plague Furnace may inflict a special attack after all other attacks have been resolved,
+        inflicting an Artillery dice's worth of Strength 5 Hits against a single enemy unit to their front. A roll of a
+        Misfire means something has gone wrong; roll a D6 on the Plague Furnace Mishap chart below.
+
+         PLAGUE FURNACE MISHAP CHART
+          D6     Result:
+          1-2    Crunch: The Plague Furnace immediately suffers D3 Wounds and the unit pushing it takes D6
+                 Strength 5 hits.
+          3-5    Bilious Cloud: Immediately work out a special Billowing Death attack that causes 2D6 hits on any
+                 unit pushing the Plague Furnace.
+           6     Maddening Fumes: Any unit pushing the Plague Furnace makes an additional full round of close
+                 combat attacks against any enemy unit in base contact. After this, they suffer D6 Wounds. Any
+                 casualties caused count towards combat resolution.
+
+NOTES:
+  • A Plague Furnace has a Line of Sight value of 5.
+
+
+
+
+                                                                                                                     21
+
+=== PAGE 22 ===
+            CHARACTER MOUNTS
+SCREAMING BELL
+Profile                                              M     WS      BS      S     T      W       I     A      Ld    Points
+Screaming Bell                                       5      -       -      -     6      6       -     -       -      -
+Rat Ogre                                             -      3       -      5     -      -       4     3       -
+
+TROOP TYPE: Shrine
+
+CREW: 1 Rat Ogre (Skaven)
+
+BASE SIZE: 50x100 or 60x100
+
+SPECIAL RULES: Fear, Magical Ward (4+), Magic Resistance (2)
+   • Altar of the Horned Rat: This model and any unit it joins has the Stubborn special rule.
+   • Tolling the Bell: In your Magic phase, immediately after generating power dice, you can choose to ring the
+        Screaming Bell. The owning player can choose to roll between 1-3 D6's and consult the table below to see
+        what effect it has. If any doubles are rolled, the unit pushing the Screaming Bell immediately takes D6
+        Strength 4 Hits in addition to the result on the chart. If a triple is rolled, the unit pushing the Bell immediately
+        suffers 2D6 Strength 5 hits, and the Screaming Bell itself suffer a single Strength 5 hit in addition to the result
+        on the chart. If the Screaming Bell suffers one or more wounds inflicted by a shooting attack with a Strength of
+        5 or more, it will immediately ring once using one D6, even if it is destroyed as a result of the attack.
+
+          Dice Result    Effect
+               1         Not yet in stride: No effect.
+              2-4        Unholy Clamour: The unit pushing the Bell immediately moves using the Random
+                         Movement (D6) special rule.
+              5-8        Emboldened: All friendly Skaven within 24" of the Bell can re-roll failed Leadership tests
+                         until the start of your next turn.
+             9-10        Scorch: The Bell itself (not the Grey Seer) immediately casts the Scorch spell from the Lore
+                         of Ruin with a Casting Value of 5 (this requires no power dice and cannot be increased in
+                         any way).
+             11-12       Deafening Peals: All enemy Chariots, Shrines and War Machines within 18" of the
+                         Screaming Bell immediately take a Wound with the Multiple Wounds (D3) special rule. Roll
+                         a D6 for each building within 18" of the Bell – each collapses on a roll of 5+. Models inside
+                         collapsed buildings are treated the same as per the Cracks Call spell from the Lore of Ruin.
+                 13      A Stirring Beyond the Veil: All enemy units within 12" of the Bell take D6 Strength 4 hits
+                         (as from shooting). Additionally, if the unit pushing the Screaming Bell is in combat, it gains
+                         the Fight in Extra Ranks (1) special rule for the remainder of the turn.
+             14-16       Wall of Unholy Sound: All models in each friendly unit within 12" of the Screaming Bell
+                         gain +1 Attack until the end of the player turn. Roll a D6 for each building within 24" - each
+                         collapses on a roll of 4+ (see Deafening Peals).
+                 17      Avalanche of Energy: All friendly models within 12" of the Bell gain +1 Attack and may
+                         re-roll failed To Hit and To Wound rolls until the end of the player turn. Any friendly Skaven
+                         units within 12" of the Screaming Bell and not in close combat can immediately move using
+                         the Random Movement (D6) special rule.
+                 18      Apocalyptic Doom: The Screaming Bell is destroyed. All models within 12" take a Strength
+                         4 hit with the Ignores Armour saves special rule.
+
+NOTES:
+  • A Screaming Bell has a Line of Sight value of 5.
+
+
+
+
+22
+
+=== PAGE 23 ===
+                                 CORE UNITS
+CLANRATS
+Profile                                           M    WS    BS     S     T     W      I        A      Ld    Points
+Clanrat                                           5     3     3     3     3     1      4        1       5      4
+
+UNIT SIZE: 20-60
+
+TROOP TYPE: Infantry (Skaven)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, light armour, shield
+
+SPECIAL RULES: Scurry Away, Strength in Numbers
+
+OPTIONS:
+  • May take spears                                                                                 +0.5 point/model
+  • May upgrade one Clanrat to a Leader                                                                     +5 points
+  • May upgrade one Clanrat to a Musician                                                                   +5 points
+  • May upgrade one Clanrat to a Standard Bearer                                                          +10 points
+          -   May take a Magic Standard worth up to                                                         25 points
+
+NOTES:
+  • You may not have more units of any single Core Unit type than you have units of Clanrats.
+
+
+STORMVERMIN
+Profile                                           M    WS    BS     S     T     W      I        A      Ld    Points
+Stormvermin                                       5     4     3     3     3     1      5        1       6      6
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Skaven)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, medium armour
+
+SPECIAL RULES: Scurry Away, Strength in Numbers
+
+OPTIONS:
+  • May take one of the following:
+          - Spears                                                                                  +0.5 point/model
+          - Polearms                                                                                 +2 points/model
+    •     May take shields                                                                           +1 point/model
+    •     May upgrade one Stormvermin to a Leader                                                           +5 points
+          - May take a Warplock Pistol                                                                      +5 points
+    •     May upgrade one Stormvermin to a Musician                                                         +5 points
+    •     May upgrade one Stormvermin to a Standard Bearer                                                +10 points
+          - May take a Magic Standard worth up to                                                           50 points
+
+
+                                                                                                                  23
+
+=== PAGE 24 ===
+                                 CORE UNITS
+SKAVENSLAVES
+Profile                                            M      WS     BS     S      T     W      I      A      Ld    Points
+Skavenslave                                        5       2      2     3      3     1      4      1       2      2
+Pawleader                                          5       3      3     3      3     1      4      1       4     15
+
+UNIT SIZE: 20-60
+
+TROOP TYPE: Infantry (Skaven)
+
+HANDLERS: 1 Pawleader (Skaven)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Expendable, Mixed Unit, Scurry Away, Strength in Numbers
+   • Cornered Rats: If a unit of Skavenslaves breaks from combat, any units that they flee through (friend or foe)
+         immediately take D6 Strength 3 hits for each complete rank of 5 or more Skavenslaves left in the unit. The
+         broken unit is then removed as casualties.
+
+OPTIONS:
+  • May take one of the following:
+         - Spears                                                                                      +0.5 point/model
+         - Shields                                                                                      +1 point/model
+         - Polearms                                                                                     +2 points/model
+         - Slings                                                                                       +2 points/model
+     •   May upgrade one Skavenslave to a Musician                                                             +5 points
+
+NOTES:
+  • You must include 1 Pawleader for every 20 Skavenslaves in the unit.
+
+
+
+RAT SWARMS
+Profile                                            M      WS     BS     S      T     W      I      A      Ld    Points
+Rat Swarm                                          6       3      0     1      1     8      4      8       3     25
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Swarm (Rodent)
+
+BASE SIZE: 40x40
+
+UPGRADES:
+  • Plague Rats: The Rat Swarms gain the Poison Attacks special rule and counts as Clan Pestilens.
+OPTIONS:
+  • May be upgrades to Plague Rats                                                                      +5 points/model
+
+
+
+
+24
+
+=== PAGE 25 ===
+                                CORE UNITS
+NIGHT RUNNERS
+Profile                                           M     WS    BS     S     T     W      I     A        Ld   Points
+Night Runner                                      6      3     3     3     3     1      5     1         5     4
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Skaven, Clan Eshin)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Scurry Away, Skirmishers, Strength in Numbers
+
+OPTIONS:
+  • May take additional hand weapons                                                               +1 point/model
+  • May take one of the following:
+        - Throwing weapons                                                                        +1 point/model
+        - Slings                                                                                  +2 points/model
+    •   May have Poisoned Attacks (does not affect slings)                                        +1 point/model
+    •   May upgrade one Night Runner to a Leader                                                        +5 points
+
+NOTES:
+  • If your Army General is a Clan Eshin Character, the requirement to take Clanrats does not apply.
+
+
+
+GIANT RATS
+Profile                                           M     WS    BS     S     T     W      I     A        Ld   Points
+Giant Rat                                         6      3     0     2     2     1      4     1         3     2
+Packmaster                                        6      3     3     3     3     1      4     1         5     5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: War Beast (Rodent, Clan Moulder)
+
+HANDLERS: Packmaster (Skaven, Clan Moulder)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, whip, light armour (Packmaster only)
+
+SPECIAL RULES: Fight in Extra Ranks (1), Mixed Unit, Scurry Away, Strength in Numbers
+
+NOTES:
+  • You must include 1 Packmaster for every 5 Giant Rats in the unit.
+  • If your Army General is a Clan Moulder Character, the requirement to take Clanrats does not apply.
+
+
+
+
+                                                                                                                25
+
+=== PAGE 26 ===
+                                 CORE UNITS
+PLAGUE MONKS
+Profile                                           M    WS     BS      S     T     W      I     A     Ld      Points
+Plague Monk                                       5     3      3      3     4     1      3     1      5        8
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Skaven, Clan Pestilens)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Two hand weapons
+
+SPECIAL RULES: Frenzy, Scurry Away, Strength in Numbers
+
+OPTIONS:
+  • May upgrade one Plague Monk to a Leader                                                                 +5 points
+  • May upgrade one Plague Monk to a Musician                                                               +5 points
+  • May upgrade one Plague Monk to a Standard Bearer                                                       +10 points
+        -     May take a Magic Standard worth up to                                                         25 points
+
+NOTES:
+  • If your Army General is a Clan Pestilens Character, the requirement to take Clanrats does not apply.
+
+
+
+
+26
+
+=== PAGE 27 ===
+                             SPECIAL UNITS
+GUTTER RUNNERS
+Profile                                              M     WS      BS     S     T      W      I     A     Ld     Points
+Gutter Runner                                        6      4       4     3     3      1      6     1      6       8
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Skaven, Clan Eshin)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+  • Snare-nets: When it is their turn to attack, roll a D6 for each model armed with snare-nets. On a 2+, one
+           enemy model in base contact is ensnared and suffers -1 Attack for the remainder of the close combat phase.
+
+SPECIAL RULES: Ambushers, Dodge (6+), Scurry Away, Strength in Numbers, Scouts, Skirmishers
+
+OPTIONS:
+  • May take additional hand weapons                                                                     +1 point/model
+  • May take one of the following:
+           - Throwing weapons                                                                           +1 point/model
+           - Slings                                                                                     +2 points/model
+    •      May take snare-nets                                                                          +2 points/model
+    •      May have Poisoned Attacks (does not affect slings)                                           +1 point/model
+    •      May upgrade one Gutter Runner to a Leader                                                          +5 points
+
+
+
+
+WOLF RATS
+Profile                                              M     WS      BS     S     T      W      I     A     Ld     Points
+Wolf Rat                                             9      4       0     4     3      1      4     1      4       7
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: War Beast (Skaven, Clan Moulder)
+
+BASE SIZE: 25x50
+
+SPECIAL RULES: Frenzy, Scurry Away, Strength in Numbers
+
+UPGRADES:
+  • Bloated Mutants: The unit gains +1 Toughness but suffer -1 to their Movement and Initiative.
+  • Pox Feeders: The unit gains the Poisoned Attacks special rule.
+  • Warpstone Shard Teeth: The unit gains the Armour Piercing (1) and Magical Attacks special rules.
+OPTIONS:
+  • May take one of the following:
+           -   Pox Feeders                                                                               +1 point/model
+           -   Warpstone Shard Teeth                                                                     +1 point/model
+           -   Bloated Mutants                                                                           +1 point/model
+
+
+                                                                                                                        27
+
+=== PAGE 28 ===
+                                 SPECIAL UNITS
+RAT OGRES
+Profile                                          M     WS     BS     S     T     W      I        A    Ld    Points
+Rat Ogre                                         6      3      1     5     4     3      4        3     5     33
+Packmaster                                       6      3      3     3     3     1      4        1     5      5
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Skaven, Clan Moulder)
+
+HANDLERS: Packmaster (Skaven, Clan Moulder)
+
+BASE SIZE: 40x40 or 50x50 (Rat Ogres), 20x20 or 25x25 (Packmasters)
+
+EQUIPMENT: Hand weapon, whip, light armour (Packmaster only)
+
+SPECIAL RULES: Frenzy, Mixed Unit, Scurry Away, Strength in Numbers, Stupidity
+
+UPGRADES:
+  • Armoured: All Rat Ogres in the unit gain medium armour.
+  • Brain Transplant: All Rat Ogres in the unit are no longer subject to Stupidity and Frenzy.
+  • Extra Extremities: All Rat Ogres in the unit gain +1 Attack.
+  • Quadrupedal: All Rat Ogres in the unit gain +1 Movement.
+  • Resilient: All Rat Ogres in the unit gain +1 Toughness.
+  • Troll-blooded: All Rat Ogres in the unit gain the Regeneration (5+) special rule.
+OPTIONS:
+  • May choose up to two of the following:
+        -    Brain Transplant                                                                        +3 points/model
+        -    Extra Extremities                                                                       +3 points/model
+        -    Quadrupedal                                                                             +3 points/model
+        -    Armoured                                                                                +5 points/model
+        -    Resilient                                                                               +6 points/model
+        -    Troll-blooded                                                                           +6 points/model
+
+NOTES:
+  • You must include 1 Packmaster for every 3 Rat Ogres in the unit.
+
+
+
+
+28
+
+=== PAGE 29 ===
+                           SPECIAL UNITS
+PLAGUE CENSER BEARERS
+Profile                                             M     WS      BS     S      T      W      I      A     Ld     Points
+Plague Censer Bearer                                5      3       3     3      4      1      3      1      5      13
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Skaven, Clan Pestilens)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Plague censer
+
+SPECIAL RULES: Frenzy, Hatred, Scurry Away, Skirmishers, Strength in Numbers
+   • Plague Disciples: A unit of Plague Censer Bearers within 3" of a friendly units of Plague Monks may use the
+        "Look Out, Sir" rule as if they were characters. In addition, if the Plague Censer Bearers are within 6" of a
+        Plague Furnace they have the Stubborn special rule.
+
+OPTIONS:
+  • May upgrade one Plague Censer Bearer to a Leader                                                            +5 points
+
+
+
+
+WARPLOCK JEZZAILS
+Profile                                             M     WS      BS     S      T      W      I      A     Ld     Points
+Warplock Jezzail                                    5      3       3     3      3      2      4      2      5      20
+
+UNIT SIZE: 3-10
+
+TROOP TYPE: Infantry (Skaven, Clan Skryre)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, Warplock Jezzail, pavise
+  • Warplock Jezzail: Warplock Jezzails have the following profile:
+           Range:       Strength:     Special Rules:
+           18/36"           6         Armour Piercing (1), Magical Attacks, Move or Fire, Ponderous, Unstable
+                                      Ammunition
+    •   Pavise: A pavise gives the model a 4+ armour save against missile attacks to the front.
+
+SPECIAL RULES: Scurry Away, Strength in Numbers
+
+OPTIONS:
+  • May upgrade one Warplock Jezzail to a Leader                                                                +5 points
+
+
+
+
+                                                                                                                        29
+
+=== PAGE 30 ===
+                           SPECIAL UNITS
+POISONED WIND GLOBADIERS
+Profile                                             M     WS      BS      S     T      W       I     A      Ld    Points
+Poisoned Wind Globadier                             5      3       3      3     3      1       4     1       5     10
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Skaven, Clan Skryre)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, poisoned wind globes, gas mask
+  • Poisoned Wind Globes: Poisoned wind globes have the following profile:
+           Range:       Strength:       Special Rules:
+            6/9"           n/a          Ignores Armour Saves, Magical Attacks, Quick Shot
+
+        Each Hit from a poisoned wind globe is multiplied into D3 Hits. Models hit by a poisoned wind globe must
+        pass a Toughness test or suffer a Wound. On the To Hit roll of a 1, the Globadier hits itself instead (including
+        when firing into close combat).
+
+SPECIAL RULES: Scurry Away, Skirmishers, Strength in Numbers
+
+OPTIONS:
+  • May take light armour                                                                                +0.5 point/model
+  • May upgrade one Poisoned Wind Globadier to a Leader                                                          +5 points
+
+
+
+
+30
+
+=== PAGE 31 ===
+                           SPECIAL UNITS
+WARPFIRE THROWER
+Profile                                             M     WS        BS   S      T     W          I   A   Ld   Points
+Warpfire Thrower                                    5      3         3   3      3     2          4   2    5    50
+
+TROOP TYPE: Infantry (Skaven, Clan Skryre)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, warpfire thrower
+  • Warpfire Thrower: A warpfire thrower is a fire thrower with the following profile:
+           Range:       Strength:       Special Rules:
+            n/a             4           Armour Piercing (1), Cumbersome, Flaming Attacks, Magical Attacks,
+                                        Multiple Wounds (D3)
+
+        In case a Misfire is rolled, roll a D6 and consult the Warpfire Thrower Misfire chart.
+
+         WARPFIRE THROWER MISFIRE CHART
+         D6     Result
+         1-2    Whompfff: Place the large round template over the Warpfire Thrower. Any model touched by the
+                template suffers a Hit from the Warpfire Thrower. After this, the Warpfire Thrower is removed from
+                play as a casualty.
+         3-4    Fuel Leak: The Weapon Team flees in random direction as decided by the scatter dice before
+                exploding. After movement, the Warpfire Thrower explodes exactly as the Whompfff result above.
+         5-6    Pppphhtt: The Warpfire Thrower may not fire this turn.
+
+SPECIAL RULES: Scurry Away, Weapon Team
+
+NOTES:
+  • Each Warpfire Thrower, Ratling Gun, Warpvolt Scourger and Poisoned Wind Mortar counts as the same
+        Special choice for the purpose of taking duplicate units.
+
+
+
+
+                                                                                                                     31
+
+=== PAGE 32 ===
+                           SPECIAL UNITS
+RATLING GUN
+Profile                                              M     WS       BS     S     T      W       I     A      Ld    Points
+Ratling Gun                                          5      3        3     3     3      2       4     2       5     55
+
+TROOP TYPE: Infantry (Skaven, Clan Skryre)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, ratling gun
+  • Ratling Gun: A ratling gun is an organ gun with the following profile:
+           Range:       Strength:        Special Rules:
+           12/24"           4            Armour Piercing (1), Magical Attacks, Multiple Shots (Artillery Dice), Rapid
+                                         Fire, Ponderous
+
+        After the first Artillery Dice is rolled, you can now decide whether to stop or to roll an additional Artillery
+        Dice, and repeat the process up to a maximum of 3 Artillery Dice. In case a Misfire is rolled, roll a D6 and
+        consult the Ratling Gun Misfire chart, no further Artillery Dice may be rolled.
+
+         RATLING GUN MISFIRE CHART
+         D6     Result
+         1-2    Slam: Resolve the shots from the previous Artillery Dice rolled. After this, the Ratling Gun is
+                removed from play as a casualty.
+         3-4    Spins Wildly: Resolve the shots from the previous Artillery Dice rolled. After this, the Ratling Gun
+                fires D6 shots at all units (roll separately for each one) within 24" that you can draw Line of Sight to
+                in all directions from the Ratling Gun.
+         5-6    Bbbbrrrrrttt: Resolve the shots from the previous Artillery Dice rolled. The last Artillery Dice is
+                ignored.
+
+SPECIAL RULES: Scurry Away, Weapon Team
+
+NOTES:
+  • Each Warpfire Thrower, Ratling Gun, Warpvolt Scourger and Poisoned Wind Mortar counts as the same
+        Special choice for the purpose of taking duplicate units.
+
+
+
+
+32
+
+=== PAGE 33 ===
+                           SPECIAL UNITS
+WARPVOLT SCOURGER
+Profile                                             M     WS        BS   S    T     W      I      A     Ld    Points
+Warpvolt Scourger                                   5      3         3   3    3     2      4      2      5     50
+
+TROOP TYPE: Infantry (Skaven, Clan Skryre)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, warpvolt scourger
+  • Warpvolt Scourger: A warpvolt scourger is an artillery weapon with the following profile:
+           Range:       Strength:       Special Rules:
+           12/24"           6           Lightning Attacks, Magical Attacks, Multiple Shots (D6), Ponderous
+
+        If you roll a 1 when determining the number of shots fired, the Warpvolt Scourger has Misfired. Roll a D6 and
+        consult the Warpvolt Scourger Misfire chart.
+
+         WARPVOLT SCOURGER MISFIRE CHART
+         D6     Result
+         1-2    Electric Surge: Place the large round template over the Warpvolt Scourger. Any model touched by
+                the template suffers a Hit from the Warpvolt Scourger. After this, the Warpvolt Scourger is removed
+                from play as a casualty.
+         3-4    Short Circuit: All units within 6" suffer D3 Hits from the Warpvolt Scourger. The Warpvolt
+                Scourger suffers 1 Hit.
+         5-6    Power Outage: The Warpvolt Scourger does not fire this turn.
+
+SPECIAL RULES: Scurry Away, Weapon Team
+
+NOTES:
+  • Each Warpfire Thrower, Ratling Gun, Warpvolt Scourger and Poisoned Wind Mortar counts as the same
+        Special choice for the purpose of taking duplicate units.
+
+
+
+
+                                                                                                                      33
+
+=== PAGE 34 ===
+                             SPECIAL UNITS
+POISONED WIND MORTAR
+Profile                                              M     WS       BS     S     T      W       I     A      Ld    Points
+Poisoned Wind Mortar                                 5      3        3     3     3      2       4     2       5     60
+
+TROOP TYPE: Infantry (Skaven, Clan Skryre)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, poisoned wind mortar, gas mask
+  • Poisoned Wind Mortar: A poisoned wind mortar is a mortar that uses the small template and the following
+        profile:
+
+           Range:         Strength:       Special Rules:
+           12-36"            n/a          Cumbersome, Ignores Armour Saves, Magical Attacks
+
+        Models hit by a Poisoned Wind Mortar must pass a Toughness test or suffer a Wound. If the Poisoned Wind
+        Mortar moves and fires in the same turn, the shot will always be fired indirectly. In case a Misfire is rolled, roll
+        a D6 and consult the Poisoned Wind Mortar Misfire chart.
+
+         POISONED WIND MORTAR MISFIRE CHART
+         D6        Result
+         1-2       Foomph: Place the large round template over the Poisoned Wind Mortar. Any model touched by the
+                   template suffers a Hit from the Poisoned Wind Mortar. After this, the Poisoned Wind Mortar is
+                   removed from play as a casualty.
+         3-4       Clogged: The Poisoned Wind Mortar may not fire this turn.
+         5-6       Wildly off Target: The template scatters 3D6" from its original position. Resolve any hits as normal.
+
+SPECIAL RULES: Scurry Away, Weapon Team
+
+NOTES:
+  • Each Warpfire Thrower, Ratling Gun, Warpvolt Scourger and Poisoned Wind Mortar counts as the same
+        Special choice for the purpose of taking duplicate units.
+
+
+
+
+34
+
+=== PAGE 35 ===
+                            SPECIAL UNITS
+WARP-GRINDER
+Profile                                              M     WS      BS      S      T      W      I      A      Ld    Points
+Warp-grinder                                         5      3       3      3      3      2      4      2       5     30
+
+TROOP TYPE: Infantry (Skaven, Clan Skryre)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, warp-grinder
+  • Warp-grinder: A warp-grinder uses the following profile:
+           Range:       Strength:        Special Rules:
+           Combat           4            Impact Hits (D3), Magical Attacks
+
+        The Warp-grinder fights in close combat using its crew's Initiative, but not their Attack profile. The Warp-
+        grinder inflicts D3 Strength 4 Hits with the Magical Attacks special rule in each Close Combat phase.
+
+        A Warp-grinder must deploy with one friendly Infantry unit chosen before deployment, but otherwise operates
+        as a separate unit. These units have the Ambushers special rule, with the following exceptions.
+
+        When these units enter the battle in the Remaining Moves sub-phase, they do not move onto the board as
+        reinforcements in the normal way. Instead, when the Warpgrinder and their unit enter the battle, place a small
+        marker no more than 1" in diameter anywhere on the battlefield, but not in impassable terrain or within 1" of a
+        deployed unit.
+
+        Roll a scatter dice and an artillery dice. If you roll a Hit on the scatter dice, the marker stays in place. If you
+        roll an arrow, move the marker the number, in inches, indicated by the artillery dice in the direction shown. If
+        the marker is under a friendly unit, impassable terrain or a building, place it 1" away from the closest edge of
+        the unit/terrain.
+
+        Once the final position of the marker is established, place the Warpgrinder and their unit in a legal formation
+        such that it touches the marker, facing any direction. If the marker is under an enemy unit, you may place your
+        unit into base contact with the enemy unit in their front arc; your unit will count as charging this turn.
+
+        If you roll a misfire, or if for any reason some of the models in the unit cannot be placed, then the Warpgrinder
+        and their unit do not emerge successfully. Instead, remove the marker and roll on the Warp-grinder Misfire
+        table.
+
+         WARP-GRINDER MISFIRE CHART
+         D6     Result
+         1-2    Cave-in: The Warp-grinder and any unit deploying with it are removed as casualties.
+         3-4    Partial Collapse: All models in the parent unit must pass a Strength test or be removed as casualties.
+                Any models that survive may not move this turn. If the models emerge into close combat they have
+                the Always Strikes Last special rule for the remainder of the turn. After this, the Warp-grinder is
+                removed from play as a casualty.
+         5-6    Should Have Taken That Left Turn: Your opponent places the marker anywhere within 18" of the
+                original position on the table and this is where the Warp-grinder and any unit deploying with it
+                emerge.
+
+SPECIAL RULES: Scurry Away, Weapon Team
+
+
+
+
+                                                                                                                          35
+
+=== PAGE 36 ===
+                           SPECIAL UNITS
+DOOM-FLAYER
+Profile                                            M     WS     BS      S      T     W      I      A     Ld    Points
+Doom-flayer                                        6      -      -      4      4     2      -      -      -     30
+Crew                                               -      3      3      3      -     -      4      1      5
+
+TROOP TYPE: Chariot (Armour save 6+, Skaven, Clan Skryre)
+
+CREW: 1 Crew (Skaven)
+
+BASE SIZE: 25x50, 30x60 or 50x50
+
+EQUIPMENT: Hand weapon, light armour
+
+SPECIAL RULES: Scurry Away
+   • The Best Defence: The Doom-flayer gains +2 to its armour save against all models attacking it from the front.
+   • Whirling Death: Doom-flayers only inflict Impact Hits (D3) on the charge. In addition, instead of attacking
+        normally, the Doom-flayer causes one artillery dice worth of Impact Hits at the start of each close combat
+        phase. In case a Misfire is rolled, roll a D6 and consult the Doom-flayer Mishap chart.
+
+         DOOM-FLAYER MISFIRE CHART
+          D6    Result
+          1-2   Ba-Blam: Place the large round template over the Doom-flayer. Any model touched by the template
+                suffers a Strength 4 Hit with the Armour Piercing (1) special rule. After this, the Doom-flayer is
+                removed from play as a casualty.
+          3-5   ZZZZzap: The Doom-flayer and all models in base contact take a Strength 4 Hit with the Lightning
+                Attacks special rule.
+           6    Power Failure: The Doom-flayer may not attack or use The Best Defence this turn.
+
+OPTIONS:
+  • May take an additional crew                                                                               +5 points
+
+
+
+
+36
+
+=== PAGE 37 ===
+                             RARE UNITS
+ESHIN TRIAD
+Profile                                     M   WS     BS    S    T     W     I    A       Ld   Points
+Assassin Adept                              6    5      5    4    4     2     7    2        7    35
+
+UNIT SIZE: 3
+
+TROOP TYPE: Infantry (Skaven, Clan Eshin)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Two hand weapons, throwing weapons
+
+SPECIAL RULES: Ambushers, Dodge (5+), Scurry Away, Poisoned Attacks, Scouts, Skirmishers
+
+OPTIONS:
+  • May take tail weapons                                                              +2 points/model
+  • May take Smoke Bombs                                                               +5 points/model
+
+
+
+
+                                                                                                    37
+
+=== PAGE 38 ===
+                                     RARE UNITS
+STORMFIEND
+Profile                                                 M     WS      BS      S       T     W       I      A      Ld     Points
+Stormfiend                                              6      4       3      5       5     4       5      4       7      70
+
+TROOP TYPE: Monstrous Creature (Skaven, Clan Moulder)
+
+BASE SIZE: 50x50
+
+EQUIPMENT: Hand weapon, light armour
+  • Doom-Flayer Gauntlets: Doom-Flayer Gauntlets use the following profile:
+           Range:       Strength:        Special Rules:
+           Combat        As user         +2D3 Attacks, Impact Hits (D3)
+     •   Grinderfists: Grinderfists use the following profile:
+
+             Range:       Strength:        Special Rules:
+             Combat        As user         Magical Attacks
+
+         Rather than attacking normally, a model with Grinderfists inflicts 2D3 Impact Hits at the start of each round of
+         Close Combat.
+
+         A Stormfiend with Grinderfists has the Ambushers special rule, with the following exceptions.
+
+         When the Stormfiend enters the battle in the Remaining Moves sub-phase, it does not move onto the board as
+         reinforcements in the normal way. Instead, when the Stormfiend enters the battle, place a small marker no
+         more than 1" in diameter anywhere on the battlefield, but not in impassable terrain or within 1" of a deployed
+         unit.
+
+         Roll a scatter dice and an artillery dice. If you roll a Hit on the scatter dice, the marker stays in place. If you
+         roll an arrow, move the marker the number, in inches, indicated by the artillery dice in the direction shown. If
+         the marker is under a friendly unit, impassable terrain or a building, place it 1" away from the closest edge of
+         the unit/terrain.
+
+         Once the final position of the marker is established, place the Stormfiend such that it touches the marker,
+         facing any direction. If the marker is under an enemy unit, you may place your unit into base contact with the
+         enemy unit in their front arc; your unit will count as charging this turn.
+
+         If you roll a misfire, or if for any reason some of the models in the unit cannot be placed, then the Stormfiend
+         does not emerge. Instead, the unit is delayed and you will need to roll the scatter and artillery dice again for
+         them next round.
+     •   Ratling Cannons: Ratling Cannons are artillery weapons that use the following profile:
+
+             Range:       Strength:        Special Rules:
+             12/24"           4            Armour Piercing (1), Magical Attacks, Multiple Shots (3D6), Rapid Fire
+
+         Each To Hit roll result of 1 inflicts one hit on the closest friendly unit in the firing unit's front arc that is within
+         range. If there are no eligible friendly units, then the attack misses.
+     •   Shock Gauntlets: Shock Gauntlets use the following profile:
+
+             Range:       Strength:        Special Rules:
+             Combat          +1            +1 Attack, Impact Hits (D3), Lightning Attacks, Magical Attacks
+
+
+
+
+38
+
+=== PAGE 39 ===
+    •   Warpfire Projectors: Warpfire Projectors are fire throwers with the following profile:
+
+           Range:        Strength:       Special Rules:
+            n/a              4           Armour Piercing (1), Cumbersome, Flaming Attacks, Magical Attacks,
+                                         Multiple Wounds (D3)
+
+        Any failed To Wound rolls with Warpfire Projectors may be re-rolled. If the Warpfire Projector misfires, the
+        weapon inflicts D6 automatic hits on the closest friendly unit in the firing unit's front arc that is within 12". If
+        there are no eligible friendly units, the Warpfire Projector simply does not fire this turn.
+    •   Windlaunchers: Windlaunchers are mortars that use the small round temple and the following profile:
+
+           Range:        Strength:       Special Rules:
+           12-36"           n/a          Cumbersome, Ignores Armour saves, Magical Attacks
+
+        Models hit by a Windlauncher must pass a Toughness test or suffer a Wound. Successful tests must be re-
+        rolled. If a Misfire is rolled, the template for the attack scatters 2D6"
+
+SPECIAL RULES: Scurry Away
+
+OPTIONS:
+  • Must pick one of the following:
+        - Doom-flayer Gauntlets                                                                                    +15 points
+        - Grinderfists                                                                                             +20 points
+        - Shock Gauntlets                                                                                          +20 points
+        - Ratling Cannons                                                                                          +45 points
+        - Warpfire Projectors                                                                                      +50 points
+        - Windlaunchers                                                                                            +50 points
+    •   May take medium armour (if armed with Doom-flayer Gauntlets, Shock Gauntlets or Grinderfists)               +4 points
+
+NOTES:
+  • You may take 1-2 Stormfiends as a single Rare choice.
+
+
+
+
+                                                                                                                           39
+
+=== PAGE 40 ===
+                                   RARE UNITS
+BROOD HORROR
+Profile                                             M      WS     BS      S      T      W      I      A     Ld     Points
+Brood Horror                                        8       3      0      5      5      5      4      5      6      150
+
+TROOP TYPE: Monster (Skaven, Clan Moulder)
+
+BASE SIZE: 50x100 or 60x100
+
+SPECIAL RULES: Poisoned Attacks, Scurry Away
+   • Foul Ichor: If a Brood Horror is slain, all units in base contact with the Brood Horror suffer 2D6 Strength 2
+        hits, distributed as shooting attacks.
+
+UPGRADES:
+  • Lash Tail: The Brood Horror gains +1 Attack.
+  • Pestilent Breath: The Brood Horror gains a Strength 2 Breath Weapon which Ignores Armour saves.
+  • Rusted Armour: The Brood Horror gains medium armour.
+  • Skryre Claws: The Brood Horror gains the Armour Piercing (1) and Magical Attacks special rule.
+OPTIONS:
+  • May take one of the following:
+        -      Skryre Claws                                                                                       +5 points
+        -      Rusted Armour                                                                                     +10 points
+        -      Lash Tail                                                                                         +15 points
+        -      Pestilent Breath                                                                                  +25 points
+
+
+
+
+BROOD TERROR
+Profile                                             M      WS     BS      S      T      W      I      A     Ld     Points
+Brood Terror                                        6       3      0      5      5      5      4      5      6      220
+
+TROOP TYPE: Monster (Skaven, Clan Moulder)
+
+BASE SIZE: 60x100 or 100x100
+
+EQUIPMENT: Flail, warpfire thrower
+  • Warpfire Thrower: A warpfire thrower is a fire thrower with the following profile:
+            Range:        Strength:      Special Rules:
+             n/a              5          Cumbersome, Flaming Attacks, Magical Attacks, Multiple Wounds (D3)
+
+        If the warpfire thrower misfires, the weapon inflicts D6 automatic hits on the closest friendly unit in the firing
+        unit's front arc that is within 12". If there are no eligible friendly units, the warpfire thrower simply does not
+        fire this turn.
+
+SPECIAL RULES: Regeneration (4+), Scurry Away
+   • Warpstone Fumes: All missile fire directed against a Brood Terror or any unit within 6" of it suffer -1 To Hit.
+
+
+
+
+40
+
+=== PAGE 41 ===
+                                  RARE UNITS
+HELL PIT ABOMINATION
+Profile                                             M     WS      BS      S     T      W      I      A     Ld     Points
+Hell Pit Abomination                                *      3       1      6     5      6      4      *      8      225
+
+TROOP TYPE: Monster (Skaven, Clan Moulder)
+
+BASE SIZE: 60x100
+
+SPECIAL RULES: Impact Hits (D6), Immunity (Psychology), Random Movement (3D6), Regeneration (4+),
+Stubborn
+    • Shambling Horror: If two or more 1's or any triples are rolled when the Abomination is making its Random
+       Movement, do not move the Hell Pit Abomination; instead roll a D6 on the Berserk Abomination chart.
+
+         BERSERK ABOMINATION CHART
+          D6      Result
+           1      Grinding Halt: The beast does not move this turn.
+          2-5     Blind Fury: The model moves the distance rolled in a random direction determined by a scatter
+                  dice.
+           6      Fluid Injected: The Hell Pit Abomination moves as normal, and will increase its Strength by +1
+                  for the remainder of the game. Further Berserk Abomination rolls of 6 will not increase the beast’s
+                  profile, but will instead immediately inflict D6 wounds on it.
+    •   Special Close Combat Attacks: Abominations do not attack in the same way as other creatures. Roll a D6
+        when it is the Hell Pit Abomination's turn to attack to see what the mutated beast does:
+
+         CLOSE COMBAT ATTACKS CHART
+          D6      Result
+          1-2     Feed: All enemy models in base contact suffer an automatic Strength 6 hit with the Multiple
+                  Wounds (D3) special rules.
+          3-4     Flailing Fists: The Hell Pit Abomination attacks using the Random Attacks (2D6) special rule.
+          5-6     Avalanche of Flesh: Every enemy model in base contact with the Abomination must pass an
+                  Initiative test or suffer an automatic Strength 6 hit. Additionally, the Hell Pit Abomination attacks
+                  using the Random Attacks (D6) special rule.
+    •   Too Horrible to Die: As soon as the Hell Pit Abomination loses its last Wound, roll a D6 and check the Too
+        Horrible to Die chart:
+
+         TOO HORRIBLE TO DIE CHART
+          D6      Result
+          1-3     Dead: The Hell Pit Abomination is removed from play as casualty.
+          4-5     The Rats Emerge: All units in base contact with the Abomination take 2D6 Strength 2 Hits. The
+                  Hell Pit Abomination is then removed from play as a casualty.
+            6     It's Alive: The Hell Pit Abomination remains alive with D3 Wounds left.
+
+UPGRADES:
+  • Warpstone Spikes: The Hell Pit Abomination gains the Magical Attacks and Magic Resistance (1) special
+        rules.
+
+OPTIONS:
+  • May take Warpstone Spikes                                                                                   +10 points
+
+
+
+
+                                                                                                                          41
+
+=== PAGE 42 ===
+                                  RARE UNITS
+PLAGUECLAW CATAPULT
+Profile                                            M     WS      BS      S     T      W      I      A     Ld    Points
+Plagueclaw Catapult                                -      -       -      -     7      -      -      -      -     100
+Plague Monk Crew                                   5      3       3      3     4      -      3      1      5
+
+TROOP TYPE: War Machine (Clan Pestilens)
+
+CREW: 3 Plague Monk Crew (Skaven)
+
+BASE SIZE: 50x100 (Plagueclaw Catapult), 20x20 or 25x25 (Plague Monk Crew)
+
+EQUIPMENT: Hand weapon, plagueclaw catapult
+  • Plagueclaw Catapult: A plagueclaw catapult is a stone thrower that uses the large round temple and the
+        following profile:
+
+           Range:       Strength:       Special Rules:
+           12-48"           2           Ignores Armour Saves
+
+        Any unit that takes one or more wounds must immediately take a Panic test. In case a Misfire is rolled, roll a
+        D6 and consult the Plagueclaw Misfire chart.
+
+         PLAGUECLAW MISFIRE CHART
+          D6    Result
+          1-2   Twang: The war machine is destroyed and is removed from the battle.
+          3-5   Suspiciously Off Target: The opposing player may reposition the template anywhere within 3D6" of
+                the intended target position.
+           6    Accident: The Plagueclaw Catapult cannot fire this turn.
+
+SPECIAL RULES: Frenzy
+
+
+
+
+42
+
+=== PAGE 43 ===
+                                   RARE UNITS
+WARP LIGHTNING CANNON
+Profile                                               M     WS      BS      S      T      W       I      A     Ld     Points
+Warp Lightning Cannon                                 -      -       -      -      7      -       -      -      -      100
+Crew                                                  5      3       3      3      3      -       4      1      5
+
+TROOP TYPE: War Machine (Clan Skryre)
+
+CREW: 3 Crew (Skaven)
+
+BASE SIZE: 50x100 (Warp Lightning Cannon), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, warp lightning cannon
+  • Warp Lightning Cannon: A warp lightning cannon is a cannon that uses the following profile:
+           Range:        Strength:       Special Rules:
+            72"           Artillery      Cumbersome, Lightning Attacks, Magical Attacks, Multiple Wounds (D6)
+                           Dice
+
+        This is a non-physical attack. In case a Misfire is rolled on the first artillery dice, roll a D6 and consult the
+        Warp Lightning Misfire chart.
+
+        The Warp Lightning Cannon fires like the normal cannon, with the following exceptions. A roll of a Misfire on
+        the bounce means no hits at all are suffered. If a number is rolled, centre the small round template where the
+        shot first lands before the bounce, to represent the crackling and exploding ball of energy. The shot then
+        bounces like a normal cannon ball.
+
+        All models touched by the template or the bounce suffer a hit at a Strength equal to the result on the Artillery
+        Dice for the bounce roll. Note that only the model under the centre of the template and the bounce itself suffers
+        Multiple Wounds.
+
+        The Warp Lightning Cannon cannot fire grapeshot.
+
+         WARP LIGHTNING MISFIRE CHART
+         D6     Result
+         1-2    Meltdown: The Warp Lightning Cannon is removed from play as a casualty.
+         3-5    Energy Overload: Roll the scatter dice and turn the cannon to face the direction rolled. Resolve a
+                shot at maximum Strength (10) that emanates from the barrel and travels along the ground in a
+                straight line 4D6" before terminating in a large round template.
+           6    Spluttering Fizzle: The Warp Lightning Cannon cannot fire this turn, but can shoot as normal next
+                turn.
+
+
+
+
+                                                                                                                            43
+
+=== PAGE 44 ===
+                                   RARE UNITS
+RATLING WARPBLASTER
+Profile                                              M     WS      BS      S     T      W       I     A      Ld    Points
+Ratling Warpblaster                                  -      -       -      -     7      -       -     -       -     100
+Crew                                                 5      3       3      3     3      1       4     1       5
+
+TROOP TYPE: War Machine (Organ Gun, Clan Skryre)
+
+CREW: 5 Crew (Skaven)
+
+BASE SIZE: 50x100 (Ratling Warpblaster)
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Scurry Away
+   • Ratling Warpblaster: A Ratling Warpblaster is an organ gun with the following profile:
+           Range:       Strength:        Special Rules:
+           15/30"           5            Armour Piercing (1), Magical Attacks, Multiple Shots (Artillery Dice), Rapid
+                                         Fire
+
+        After the first Artillery Dice is rolled, you can now decide whether to stop or to roll an additional Artillery
+        Dice, and repeat the process up to a maximum of 3 Artillery Dice. In case a Misfire is rolled, roll a D6 and
+        consult the Warpblaster Misfire chart, no further Artillery Dice may be rolled.
+
+         WARPBLASTER MISFIRE CHART
+          D6    Result
+          1-2   Slam: Resolve the shots from the previous Artillery Dice rolled. After this, the Ratling Warpblaster is
+                removed from play as a casualty.
+          3-4   Uncontrollable Recoil: Resolve the shots from the previous Artillery Dice rolled. After this, the
+                Ratling Warpblaster fires D6 shots at all units (roll separately for each one) within the model's front
+                arc that you can draw Line of Sight to.
+          5-6   Bbbbrrrrrttt: Resolve the shots from the previous Artillery Dice rolled. The last Artillery Dice is
+                ignored.
+
+
+
+
+44
+
+=== PAGE 45 ===
+                                   RARE UNITS
+DOOMWHEEL
+Profile                                               M     WS      BS      S      T      W       I      A     Ld     Points
+Doomwheel                                             *      -       -      6      6      5       -      -      -      175
+Warlock Engineer                                      -      3       3      3      -      -       4      1      7
+
+TROOP TYPE: Chariot (Armour save 4+, Skaven, Clan Skryre)
+
+CREW: 1 Warlock Engineer (Skaven)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Hand weapon, scythes
+
+SPECIAL RULES: Immunity (Psychology), Random Movement (3D6), Terror
+   • Grind Attack: The Doomwheel has the Stomp (D6) special rule like a Monster in any turn it does not charge,
+        but only against units to its front.
+    •   Loss of Control: At the end of any phase in which a Doomwheel that is not in close combat or fleeing suffers
+        a Wound, the Skaven player must take a Loss of Control test. Roll a D6 for each wound suffered in that phase.
+        On the roll of one or more 1's, the Doomwheel goes immediately Out of Control (as detailed in the
+        Doomwheel Misfire chart).
+    •   Zzzzap: In each friendly Shooting phase, even when engaged in close combat or when fleeing, the
+        Doomwheel automatically unleashes bolts of warp lightning using the following profile:
+
+           Range:        Strength:       Special Rules:
+            18"           Artillery      Lightning Attacks, Magical Attacks, Multiple Shots (3), Multiple Wounds
+                           Dice          (D3)
+
+        Each warp lightning bolt will automatically hit the nearest unit (friend or foe), regardless of line of sight and
+        direction. This is a non-physical attack.
+
+        The Warlock Engineer may choose to take a Leadership test in an attempt to stop the Doomwheel from firing.
+        If the test is failed, the machine fires as normal.
+
+        Roll an Artillery dice to determine the Strength for the bolts, measuring from the Doomwheel's base. If the
+        closest unit dies from the first bolt, the second bolt hits the next closest unit in range, and so on. If two targets
+        are equidistant, the owning player may choose which unit is struck.
+
+        If you roll a misfire result something has gone awry. No more shots are fired this turn and you must
+        immediately roll a D6 and consult the Doomwheel Mishap chart.
+
+         DOOMWHEEL MISFIRE CHART
+          D6    Result
+          1-2   Disaster: The Doomwheel immediately takes D6 Strength 6 hits. In addition, from now on roll one
+                less D6 for the Doomwheel's movement. If reduced to zero dice the Doomwheel is removed as a
+                casualty.
+          3-5   Out of Control: If the Doomwheel is unengaged, it immediately moves in a random direction
+                determined by the scatter dice. If it hits any unit (friend or foe) the Doomwheel inflicts Impact Hits
+                as normal and counts as charging if the unit is an enemy. In the case of a Doomwheel hitting a
+                friendly unit, resolve Impact Hits immediately after contact and then move the Doomwheel back 1".
+           6    Burst of Speed: The Doomwheel gains the Random Movement (4D6) special rule.
+
+
+
+
+                                                                                                                            45
+
+=== PAGE 46 ===
+            SPECIAL CHARACTERS
+THANQUOL
+Favoured Agent of the Council of Thirteen
+Profile                                            M     WS      BS     S      T     W      I      A     Ld    Points
+Thanquol                                           5      4       3     3      3     3      6      2      7     255
+
+TROOP TYPE: Infantry (Special Character, Skaven).
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: Thanquol is a Level 4 Wizard who uses the following Lores of Magic:
+  • Plague
+  • Ruin
+He may use a combination of spells from both Lores. In addition, he can choose the Curse of the Horned Rat spell (see
+Grey Seers).
+
+MAGIC ITEMS:
+  • Amulet of the Horned One: Talisman. As long as Thanquol has at least a single Wound remaining, at the
+         beginning of each of his turns, Thanquol can use the amulet to heal himself. On a roll of 5+, Thanquol regains
+         a single Wound.
+     •   Staff of the Horned One: Arcane Item. Staff. The Staff of the Horned One gives Thanquol an additional spell.
+
+SPECIAL RULES: Scurry Away, Strength in Numbers, Verminous Valour
+   • Blessing of the Horned Rat: Thanquol has a Magical Ward (4+). For every wound Thanquol saves, one
+         friendly model within 6" (owning player's choice) takes a wound instead. Normal saves apply. If no friendly
+         model is within 6" the Wound fails to deflect anywhere and is ignored.
+     •   Warpstone Addiction: When casting a spell, if Thanquol rolls a 1 with any power dice generated by a
+         Warpstone Token, he can re-roll the dice. The second result will cause a wound on a roll of 1 or a 2.
+
+OPTIONS:
+  • May take Magic Items up to a total of                                                                     50 points
+
+
+
+
+46
+
+=== PAGE 47 ===
+            SPECIAL CHARACTERS
+BONERIPPER
+Bodyguard of Thanquol
+Profile                                             M      WS     BS      S      T      W      I      A     Ld     Points
+Boneripper                                          6       3      1      5      5      4      1      4     10      160
+Boneripper Mk II                                    6       3      1      6      5      5      1      5     10      320
+
+TROOP TYPE: Boneripper is Monstrous Infantry (Special Character, Skaven), Boneripper Mk II is a Monster
+(Special Character, Skaven).
+
+BASE SIZE: 40x40 or 50x50 (Boneripper), 100x50 or 100x60 (Boneripper Mk II)
+
+EQUIPMENT: Warpfire Thrower
+  • Warpfire Thrower: Warpfire throwers are fire throwers with the following profile:
+           Range:       Strength:       Special Rules:
+            n/a             5           Cumbersome, Flaming Attacks, Magical Attacks, Multiple Wounds (D3)
+
+        Boneripper may fire one warpfire thrower each turn, while Boneripper Mk II can fire two warpfire throwers
+        each turn. These attacks are completely resolved one at a time, and may be directed at different targets if
+        desired. Boneripper Mk II may re-roll all failed rolls To Wound with them.
+
+        If the warpfire thrower misfires, the weapon inflicts D6 automatic hits on the closest friendly unit in the firing
+        unit's front arc that is within 12". If there are no eligible friendly units, the warpfire thrower simply does not
+        fire this turn.
+
+SPECIAL RULES: Unbreakable
+   • Bodyguard of Thanquol: If, at the start of any friendly turn, Boneripper (either version) is not within 12" of
+        Thanquol, he cannot do anything at all, and in combat he will be hit automatically and will not strike back. If
+        the game ends while Boneripper is shut down, he counts as a casualty. If Thanquol is slain or flees off the
+        table, Boneripper is removed as a casualty as well.
+
+UPGRADES:
+  • Warpfire Braziers: Warpfire Braziers have the following profile:
+           Range:       Strength:       Special Rules:
+           Combat          +1           Flaming Attacks, Magical Attacks, Multiple Wounds (D3)
+
+        At the beginning of any Close Combat phase all models in base contact (friend or foe) with Boneripper Mk II
+        must pass a Toughness test or suffer a single wound with the Ignores Armour Saves and Magical Attacks
+        special rules. All Clan Pestilens models gain a +1 bonus for these tests. Because Boneripper Mk II has four
+        Warpfire Braziers, he may re-roll all failed rolls To Wound with them.
+
+OPTIONS:
+  • May exchange Warpfire Thrower for Warpfire Braziers (Boneripper Mk II only)                                        free
+
+NOTES:
+  • You may only include one version of Boneripper in your army. Boneripper (either version) may not be taken
+        unless Thanquol is in your army. Thanquol may be mounted on Boneripper Mk II. Boneripper (either version)
+        may never be the Army General.
+
+
+
+
+                                                                                                                        47
+
+=== PAGE 48 ===
+            SPECIAL CHARACTERS
+QUEEK HEADTAKER
+Right Claw of Clan Mors
+Profile                                             M     WS     BS      S     T      W      I     A      Ld    Points
+Queek Headtaker                                     5      7      6      4     4      3      7     4       8     220
+
+TROOP TYPE: Infantry (Special Character, Skaven)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Dwarf-Gouger: Magic Weapon. Two hand weapons. Attacks with this weapon have the Ignores Armour saves
+         special rule. In addition, against Dwarfs, it always wounds on a 2+.
+     •   Warpstone Armour: Magic Armour. Heavy armour. For each successful armour save made in close combat,
+         the armour inflicts a Strength 5 hit against the enemy that struck the blow.
+     •   The Foul Pendant: Talisman. The Foul Pendant gives Queek a Magical Ward (5+).
+
+SPECIAL RULES: Clawguard (see Commanders), Hatred (Dwarfs, Goblins, Orcs), Scurry Away, Strength in
+Numbers
+   • The Red Guard: Queek must be accompanied by a unit of Stormvermin chosen from the army list at a cost of
+      +2 points per model. This unit has +1 Strength. Queek may never choose to leave this unit. No Grey Seers may
+      join the unit.
+   • Trophy Heads: Queek must issue or accept challenges whenever possible. When fighting in a challenge,
+      Queek gains +1 To Hit and To Wound.
+
+
+
+
+KRITTOK FOULBLADE
+Clawlord of Clan Verminus
+Profile                                             M     WS     BS      S     T      W      I     A      Ld    Points
+Krittok Foulblade                                   5      6      5      4     4      3      6     3       8     180
+
+TROOP TYPE: Infantry (Special Character, Skaven)
+
+BASE SIZE: 40x50 or 50x50
+
+EQUIPMENT: Warplock pistol, heavy armour
+
+MAGIC ITEMS:
+  • Doomfang: Magic Weapon. This weapon gives Krittok +2 Strength and the Always Strikes First special rule.
+         However, no friendly units can use his Inspiring Presence special rule while he is engaged in close combat.
+
+SPECIAL RULES: Clawguard (see Commanders), Scurry Away, Strength in Numbers
+   • A Reputation for Cunning: Roll a D3 before starting deployment, the result is the number of friendly Skaven
+         Infantry units that may deploy using the Vanguard special rule.
+     •   Foster Competition: All friendly Stormvermin units within 12" of Krittok may re-roll 1's To Hit in close
+         combat.
+
+OPTIONS:
+  • May take Magic Items up to a total of                                                                      25 points
+
+
+48
+
+=== PAGE 49 ===
+               SPECIAL CHARACTERS
+SPINETAIL
+Clawlord of Clan Klaw
+Profile                                                 M     WS      BS     S      T     W       I     A      Ld    Points
+Spinetail                                               5      6       4     4      4     3       7     4       7     160
+
+TROOP TYPE: Infantry (Special Character, Skaven)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Medium armour
+
+MAGIC ITEMS:
+  • Blade of Corruption: Magic Weapon. Two hand weapons. The wielder of this sword always wounds on at
+            least a 3+, regardless of the enemy's Toughness. For each wound suffered (after saves), the enemy model must
+            pass a Toughness test or suffer an additional Wound, with no saves allowed.
+
+SPECIAL RULES: Clawguard (see Commanders), Scurry Away, Strength in Numbers, Verminous Valour
+   • Spined Tail: If Clawlord Spinetail is in base contact with one or more enemy Infantry Character at the start of
+            any close combat phase, choose one of them and then both you and your opponent roll a D6. If you roll the
+            higher result, the enemy Character suffers one Wound which Ignores Armour Saves. If your result is at least
+            double your opponent’s, that model suffers D3 Wounds which Ignores Armour Saves instead.
+    •       Attack-attack: Any unit joined by Spinetail may re-roll To Wound rolls of 1 in close combat.
+
+OPTIONS:
+  • May take Magic Items up to a total of                                                                           50 points
+
+
+
+
+TRETCH CRAVENTAIL
+Clawleader of Clan Rictus
+Profile                                                 M     WS      BS     S      T     W       I     A      Ld    Points
+Tretch Craventail                                       5      5       4     4      4     2       6     3       6     105
+
+TROOP TYPE: Infantry (Special Character, Skaven)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Two hand weapons, light armour, tail weapon
+
+MAGIC ITEMS:
+    •       Lucky Skullhelm: Magic Armour. The Skullhelm gives Tretch a 6+ armour save and a Magical Ward (4+). In
+            addition, once per game he can re-roll a dice roll. The re-roll can be one of his To Hit, To Wound, armour or
+            invulnerable save, Leadership test, or a Stay Here, I'll Get Help roll.
+
+SPECIAL RULES: Scurry Away, Strength in Numbers, Verminous Valour.
+   • Tretch's Raiders: Tretch can choose one unit of Clanrats or Stormvermin in your army to deploy as
+            Ambushers. If so, Tretch must deploy with this unit. In addition, he and his unit re-roll all failed To Hit rolls
+            when attacking in the flank or rear.
+    •       Stay Here, I'll Get Help: Once per friendly turn, at the start of any phase, Tretch can leave any unit he is with
+            and make a move of 2D6" as if it was the Remaining Moves phase, even if engaged in close combat.
+
+                                                                                                                          49
+
+=== PAGE 50 ===
+            SPECIAL CHARACTERS
+SKREECH VERMINKING
+The Rat King
+Profile                                            M     WS     BS     S      T     W      I     A     Ld      Points
+Skreech Verminking                                 8      8      4     6      6     6     10     5      8       470
+
+TROOP TYPE: Monster (Special Character, Skaven)
+
+BASE SIZE: 100x50 or 100x60
+
+MAGIC: Skreech Verminking is a Level 4 Wizard who uses the following Lores of Magic:
+  • Plague
+  • Ruin
+He may use a combination of spells from both Lores. In addition, he knows the Curse of the Horned Rat spell.
+
+MAGIC ITEMS:
+  • Doom Glaive: Magic Weapon. Attacks made with this weapon have the Multiple Wounds (D3) special rule.
+  • Plaguereaper: Magic Weapon. Attacks made with these weapons have the Always Strikes First special rule.
+SPECIAL RULES: Daemonic (see Verminlords)
+   • Master of Ruin: Skreech Verminking re-rolls failed casting attempts when attempting to cast Curse of the
+         Horned Rat.
+     •   Ruinous Arsenal: At the start of each round of Close Combat, you must declare which weapon Skreech
+         Verminking is going to use for that turn.
+
+NOTES:
+  • Skreech Verminking may never be the Army General.
+
+
+
+
+50
+
+=== PAGE 51 ===
+            SPECIAL CHARACTERS
+VIZZIK SKOUR
+Prophet of the Horned Rat
+Profile                                            M     WS      BS     S      T     W       I     A     Ld     Points
+Vizzik Skour                                       8      8       4     6      6     6      10     5      8      620
+
+TROOP TYPE: Monster (Special Character, Skaven)
+
+BASE SIZE: 100x100 or 100x150
+
+MAGIC: Vizzik Skour is a Level 4 Wizard who uses the following Lores of Magic:
+  • Plague
+  • Ruin
+He may use a combination of spells from both Lores. In addition, he knows the Curse of the Horned Rat spell.
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Daemonic (see Verminlords)
+   • The Death Frenzy: All friendly units within 12" of Vizzik Skour gain the Frenzy special rule. In addition, all
+        enemy units within 12" of Vizzik Skour suffer -1 Leadership.
+    •   Fissures in Reality: All enemy units in base contact in Vizzik Skour at the start of the close combat phase
+        suffer D6 Hits that Wound on a 4+ with no saves allowed.
+    •   Gaze of the Gnaw: All enemy units in base contact in Vizzik Skour's front arc suffer -1 To Hit.
+    •   Prophet of the Horned Rat: Vizzik Skour may re-roll one failed casting attempt each Magic phase.
+
+NOTES:
+  • Vizzik Skour may never be the Army General.
+
+
+
+
+                                                                                                                      51
+
+=== PAGE 52 ===
+             SPECIAL CHARACTERS
+DEATHMASTER SNIKCH
+Chief Assassin of Clan Eshin
+Profile                                               M      WS     BS      S      T     W      I     A     Ld     Points
+Deathmaster Snikch                                    6       8      6      4      4     3     10     5      8      280
+
+TROOP TYPE: Infantry (Special Character, Skaven, Clan Eshin)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS: Weeping Blades, Warpstone Stars
+     •    Bands of Power: Enchanted Item. Bound Spell (Level 1, cast on 6+). The Bands of Power contain an
+          augment spell that can be cast on Snikch himself. If cast, Snikch will double his Strength until the start of his
+          next Magic phase.
+     •    The Cloak of Shadows: Talisman. Enemy units cannot charge or target Snikch with missile attacks or spells if
+          they are more than 12" away from him. Within 12", he can only be charged or targeted by first rolling a 4+. If
+          the test is failed, the unit may choose a new target as normal. This item has no effect as long as Snikch is
+          Hidden.
+
+SPECIAL RULES: Dodge (5+), Hidden, Poisoned Attacks, Scouts, Scurry Away, Sensei (see Master Assassin)
+
+
+
+VESKIT
+High Executioner of Clan Eshin
+Profile                                               M      WS     BS      S      T     W      I     A     Ld     Points
+Veskit                                                6       6      5      4      4     2      8     4      8      165
+
+TROOP TYPE: Infantry (Special Character, Skaven, Clan Eshin)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Light armour
+  • Eshin Fighting Claws: Two hand weapons. These claws give Veskit the Armour Piercing (1) and Magical
+          Attacks special rules. In addition, they have the following missile profile:
+
+             Range:       Strength:       Special Rules:
+              8/12"           5           Armour Piercing (1), Magical Attacks, Multiple Shots (2), Quick Shot,
+                                          Unstable Ammunition
+
+SPECIAL RULES: Dodge (5+), Hidden, Poisoned Attacks, Scouts, Scurry Away, Sniper
+   • No Pain: Successful To Wound rolls against Veskit must be re-rolled.
+
+
+
+
+52
+
+=== PAGE 53 ===
+            SPECIAL CHARACTERS
+THROT THE UNCLEAN
+Master Mutator of Clan Moulder
+Profile                                            M     WS     BS      S     T      W      I     A     Ld    Points
+Throt the Unclean                                  5      6      3      4     4      3      6     4      7     175
+
+TROOP TYPE: Infantry (Special Character, Skaven, Clan Moulder)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+    •   Creature-killer: Magic Weapon. Things-catcher. The Creature-killer gives Throt the Heroic Killing Blow
+        special rule.
+    •   Whip of Domination: Magic Weapon. Whip. This whip gives Throt +1 Attack. Any enemy unit that takes an
+        unsaved wound from the Whip of Domination suffers a -2 penalty to its Leadership for the remainder of the
+        player turn.
+
+SPECIAL RULES: Fear, Leader of the Pack (see Master Mutators), Regeneration (4+), Scurry Away, Strength in
+Numbers
+   • Extra Arm: Throt may use both his Magic Weapons in each round of Close Combat.
+   • Master Controller: Throt has the Inspiring Presence (6) special rule for all Clan Moulder units.
+   • Ravening Hunger: At the start of each of his turns, Throt must pass a Toughness test or start to eat one
+      friendly model in base contact of your choosing. This model suffers 1 Wound with no saves allowed. If this is
+      not possible, Throt will suffer 1 Wound with no saves allowed.
+
+
+
+
+SKWEEL GNAWTOOTH
+Packmaster of Hell Pit
+Profile                                            M     WS     BS      S     T      W      I     A     Ld    Points
+Skweel Gnawtooth                                   6      5      3      4     4      2      6     2      6     85
+
+TROOP TYPE: Infantry (Special Character, Skaven, Clan Moulder)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Light armour
+
+MAGIC ITEMS:
+  • Warp-lash: Magic Weapon. Whip. Warp-lash gives Skweel the Armour Piercing (1) and Multiple Wounds (2)
+        special rules.
+
+SPECIAL RULES: Mixed Unit, Scurry Away!, Strength in Numbers, Rat Hound Bodyguard, Verminous
+Valour
+    • Exceptional Pack: If you include Skweel Gnawtooth in your army, you must also include a unit of Giant Rats
+       that he must join. After deploying Skweel into his unit, roll a D6 and consult the chart below to determine the
+       Giant Rats' special attributes. Skweel will never leave his special pack and may never join another unit.
+
+          D6     Result
+          1-2    Poisoned Attacks: The Giant Rats have the Poisoned Attacks special rule.
+          3-4    Additional Attacks. The Giant Rats have +1 Attack.
+          5-6    Regenerate: The Giant Rats have the Regeneration (4+) special rule.
+
+                                                                                                                    53
+
+=== PAGE 54 ===
+                SPECIAL CHARACTERS
+GHORITCH
+Castellan of Hell Pit
+Profile                                                  M     WS      BS     S      T      W      I      A     Ld    Points
+Ghoritch                                                 6      6       0     5      5      4      5      5      7     180
+
+TROOP TYPE: Monstrous Infantry (Special Character, Skaven, Clan Moulder)
+
+BASE SIZE: 40x40 or 50x50
+
+SPECIAL RULES: Armour Piercing (3), Leader of the Pack (see Master Mutators), Scurry Away, Strength in
+Numbers
+   • Brain Transplant: Ghoritch has the Frenzy special rule. If he ever loses his Frenzy, he will become subject to
+      Stupidity for the rest of the game.
+
+
+
+
+NURGLITCH
+Arch-Plaguelord of Clan Pestilens
+Profile                                                  M     WS      BS     S      T      W      I      A     Ld    Points
+Nurglitch                                                5      6       3     4      5      3      5      3      7     410
+Bilios                                                   5      3       3     3      -      -      3      2      6
+Pox (Great Pox Rat)                                      6      3       0     4      4      1      5      2      2
+
+TROOP TYPE: Cavalry (Special Character, Skaven, Clan Pestilens)
+
+MOUNT: Pox (Rodent)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Plague Censer (Bilios only)
+
+MAGIC: Nurglitch is a Level 3 Wizard uses the Lore of Plague. In addition, he always knows the Plague spell from
+that lore.
+
+MAGIC ITEMS:
+     •       Blade of Nurglitch: Magic Weapon. This weapon gives Nurglitch the Poisoned Attacks special rule.
+     •       Bubonic Sceptre: Arcane Item. Staff. Bound Spell (Level 2, cast on 8+). The Bubonic Sceptre contains a
+             direct damage spell with a range of 18". Roll a D6 for every model in the unit. For every roll of a 6, that unit
+             suffers a wound with the Ignores Armour Saves special rule.
+
+SPECIAL RULES: Frenzy, Hatred, Scurry Away, Skittering (see Great Pox Rat), Strength in Numbers, Terror
+   • The Passion of the Putrid: No friendly Clan Pestilens units will lose their Frenzy whilst Nurglitch is still
+             alive.
+     •       Scion of Corruption: Nurglitch has a Magical Ward (5+). Neither Nurglitch nor any unit he joins will ever
+             suffer wounds from spells cast from the Lore of Plague or Lore of Nurgle. Furthermore, they automatically
+             pass the test for the effects of Plague Censers.
+     •       The Grim Ague: Any non-Clan Pestilens unit within 6" of Nurglitch suffer -1 to their Weapon Skill.
+             Furthermore, any such model in base contact with Nurglitch at the end of any round of close combat he is
+             involved in automatically takes a Strength 4 hit with the Ignores Armour Saves special rule.
+
+
+54
+
+=== PAGE 55 ===
+              SPECIAL CHARACTERS
+LORD SKROLK
+Right-Claw of the Arch-Plaguelord
+Profile                                            M     WS      BS     S      T     W       I     A     Ld     Points
+Lord Skrolk                                        5      6       4     4      5     3       6     4      7      320
+
+TROOP TYPE: Infantry (Special Character, Skaven, Clan Pestilens)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC: Lord Skrolk is a Level 2 Wizard who uses the Lore of Plague.
+
+MAGIC ITEMS:
+  • Rod of Corruption: Magic Weapon. Plague Censer. Models hit by the rod must pass a single Toughness test
+        (regardless of the number of hits) or instantly be removed as a casualty with no saves allowed. If the victim
+        passes the Toughness test, roll To Wound as normal.
+    •   The Liber Bubonicus: Arcane Item. Relic. Bound Spell (Level 3, cast on 9+). The Liber Bubonicus contains a
+        direct damage spell with a range of 24". When cast, roll a D6 to see the effect:
+
+         D6      Result
+          1      Squeaking, Squealing Nonsense: No effect.
+         2-4     A Withering Pox: Each model in the unit suffers a Strength 1 hit with the Ignores Armour saves
+                 special rule.
+         5-6     Death Plague: Each model in the unit suffers a Strength 2 hit with the Ignores Armour saves special
+                 rule.
+
+SPECIAL RULES: Frenzy, Scurry Away, Strength in Numbers, Terror
+    •   Aura of Pestilence: Any units in base contact with Lord Skrolk that are not part of Clan Pestilens suffer -1 To
+        Hit.
+
+
+
+
+MORBUS SANGUIS
+Profile                                            M     WS      BS     S      T     W       I     A     Ld     Points
+Morbus Sanguis                                     5      4       3     4      5     2       5     2      6      90
+
+TROOP TYPE: Infantry (Special Character, Skaven, Clan Pestilens)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+    •   Censer Mace: Magic Weapon. Great weapon. At the start of each round of close combat, all enemy models in
+        base contact with Morbus Sanguis must pass a Toughness test or suffer a single wound with the Ignores
+        Armour Saves and Magical Attacks special rules. All Clan Pestilens models gain a +1 bonus for these tests.
+
+SPECIAL RULES: Fear, Frenzy, Scurry Away, Strength in Numbers
+    •   Warp Fleas: All enemy models in base contact with Morbus suffer a -1 To Hit penalty in close combat.
+    •   The Yellow Death: If Morbus is included in your army, you may upgrade one unit of Rat Swarms with the
+        Plague Rats upgrade to Yellow Death Rats for +10 points per model. Yellow Death Rats have +1 Weapon Skill
+        and Strength.
+
+
+
+
+                                                                                                                     55
+
+=== PAGE 56 ===
+             SPECIAL CHARACTERS
+IKIT CLAW
+Chief Warlock of Clan Skryre
+Profile                                              M      WS     BS      S      T     W       I      A     Ld     Points
+Ikit Claw                                            5       5      3      4      4     3       3      2      7      335
+
+TROOP TYPE: Infantry (Special Character, Skaven, Clan Skryre)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC: Ikit Claw is a Level 4 Wizard who uses the Lore of Ruin.
+
+EQUIPMENT: Warp-Blades, Supercharged Warp-Power Accumulator, Upgraded Warp-Energy Condenser (see
+Warlock Engineers)
+
+MAGIC ITEMS:
+     •   Storm Daemon: Magic Weapon. Polearm. Attacks with this weapon have the Lightning Attacks special rule.
+         In addition, the Storm Daemon contains a Bound Spell (Level 4, cast on 12+). This is a magic missile with a
+         range of 24" that causes an artillery dice worth of Strength 5 hits with the Lightning Attacks special rule. In the
+         case of a misfire, no shots are fired, but instead, roll a D6 and consult the Storm Daemon Misfire Chart.
+
+            STORM DAEMON MISFIRE CHART
+            D6  Result
+            1-2 ZZZzark: Ikit Claw and every model in base contact with him suffer a Strength 5 hit.
+            3-5 Disruption: Ikit may not cast spells for the rest of this Skaven Magic phase while he sorts his power
+                cables out.
+            6   Full Power: Ikit may immediately add D3 power dice to the pool for the current Magic phase.
+     •   Iron Frame: Magic Armour. Medium armour. The suit gives Ikit +1 Strength (included in his profile) and a
+         Magical Ward (5+). Once per game, Ikit can fire the warpfire projector housed in the device. This is Strength 5
+         Breath Weapon attack with the Flaming Attacks, Magical Attacks and Multiple Wounds (D3) special rules.
+
+SPECIAL RULES: Scurry Away, Strength in Numbers, Verminous Valour
+
+
+
+
+56
+
+=== PAGE 57 ===
+           SPECIAL CHARACTERS
+KLAWMUNKAST
+Profile                                            M     WS     BS      S     T      W      I     A      Ld    Points
+Klawmunkast                                        5      3      4      3     3      2      4     1       6     150
+
+TROOP TYPE: Infantry (Special Character, Skaven, Clan Skryre)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, light armour
+
+MAGIC: Klawmunkast is a Level 2 Wizard who uses the Lore of Ruin.
+
+MAGIC ITEMS:
+    •   Eye of Skraw: Arcane Item. Bound Spell. The Eye of Skraw contains the Warp Lightning spell from the Lore
+        of Ruin. Roll a D6 every time it is used. On a 1, the Eye of Skraw runs out of power and cannot be used for the
+        rest of the battle. In addition, the Eye gives Klawmunkast a Magical Ward (6+).
+
+SPECIAL RULES: Scurry Away, Strength in Numbers, Verminous Valour
+    •   Rodent Genius: Any rolls on any Misfire table for all Clan Skryre units within 12" may be re-rolled.
+    •   Warpstone Mutants: If Klawmunkast is included in your army, you may upgrade one unit of Skavenslaves to
+        Warpstone Mutants for +3 points per model. Warpstone Mutants have +1 Strength and Attacks.
+
+
+
+
+                                                                                                                    57
+
+=== PAGE 58 ===
+                           CREDITS
+                             Written & Edited by:
+                                   Mathias Eliasson
+
+                 Based on Warhammer Fantasy by Games-Workshop
+
+     Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+58

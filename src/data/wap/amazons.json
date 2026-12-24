@@ -1,0 +1,3442 @@
+{
+  "army": "amazons",
+  "title": "amazons",
+  "source": "sources/text/amazons.txt",
+  "armyRules": [
+    {
+      "name": "SACRIFICIAL HUNT",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "All models with this special rule may re-roll the distance they pursue a broken enemy from combat."
+    },
+    {
+      "name": "GUERRILLA WARFARE",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "The following applies to models with this special rule:\nSerpent's Strike Models with this rule gain the Devastating Charge special rule. In any turn in which they successfully charge an enemy unit in the flank or rear, they may re-roll 1's To Hit and To Wound.\nPredator's Feint In the first round of close combat in which a unit with this special rule does not win the combat or the enemy passes their Break test, it may choose to disengage from combat instead of taking a Break test or making a combat reform. Units affected by Frenzy cannot attempt to disengage from combat.\nIf the unit chooses to disengage, it makes a Flee move as if it had broken from combat. However, this does not cause Panic for breaking within 6\" of friendly units. The enemy unit may only choose to pursue if they won the combat.\nIn addition, whenever a unit with this rule chooses Flee as a charge reaction or to disengage from combat, it gains the Swiftstride special rule.\nHunter's Step Unless it charged, marched or fled during the Movement phase of its turn, a unit with the Fast Cavalry or Skirmishers special rules armed with missile weapons may move up to its Movement value\ndirectly backwards after resolving its missile attacks in\nits Shooting phase. This counts as Moving & Shooting."
+    },
+    {
+      "name": "KOKA",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Models with this upgrade gain the Frenzy special rule, and they do not lose Frenzy by losing a round of combat."
+    },
+    {
+      "name": "CLAW OF THE OLD ONES",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Claws of the Old Ones have the following profile:\nRange:      Strength:      Special Rules: Combat         +1          Armour Piercing (2), Magical Attacks"
+    },
+    {
+      "name": "PAIRED CLAWS OF THE OLD ONES",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Paired Claws of the Old Ones have the following profile:\nRange:      Strength:      Special Rules: Combat         +1          Armour Piercing (2), Magical Attacks, Requires Two Hands, Parry (6+)\nA model with paired Claws of the Old Ones gains +1 Attack."
+    },
+    {
+      "name": "SUN GAUNTLET",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Sun Gauntlets have the following profile:\nRange:      Strength:      Special Rules: 12\"            4          Armour Piercing (2), Magical Attacks, March & Shoot, Quick Shot"
+    },
+    {
+      "name": "SUNSTAFF",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "Sunstaffs have the following profile:\nRange:      Strength:      Special Rules: 24\"            4          Armour Piercing (2), Magical Attacks"
+    },
+    {
+      "name": "AMULET OF THE MOON",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "All missile and close combat attacks targeting a model with an Amulet of the Moon suffer -1 to Hit."
+    },
+    {
+      "name": "ENCHANTED CHARMS",
+      "section": "ARMY SPECIAL RULES",
+      "page": 3,
+      "text": "A model with Enchanted Charms has the Magical Ward\n(6+) and Magic Resistance (1) special rules."
+    }
+  ],
+  "spells": [],
+  "magicItems": [
+    {
+      "name": "STAR SWORD",
+      "points": 60,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The Star Sword gives the wielder the Always Strikes\nFirst, Ignores Armour Saves, and Parry (6+) special rules."
+    },
+    {
+      "name": "ARC CLAWS",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Two hand weapons. Attacks made with the Arc Claws have the Lightning Attacks special rule, and the wielder may reroll any failed To Wound rolls in close combat."
+    },
+    {
+      "name": "HAND OF RIGG",
+      "points": 40,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "All attacks made with the Hand of Rigg are resolved at Strength 8 and have the Always Strikes Last special rule."
+    },
+    {
+      "name": "BRIGHT STAFF",
+      "points": 30,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Sunstaff. The Bright Staff has the following profile:\nRange:    Strength:      Special Rules: 30\"          4          Armour Piercing (2), Magical Attacks, Multiple Shots (D6)"
+    },
+    {
+      "name": "JAGUAR MACE",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "The wielder gains the Armour Piercing (1) special rule,\nand enemies attacking the wielder in close combat suffer -1 To Hit."
+    },
+    {
+      "name": "SKYPIERCER",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Shortbow. All shots from Skypiercer are resolved at Strength 5 with the Flaming Attacks special rule. Each shot penetrates ranks like a bolt thrower, but does not\nsuffer any Strength penalties for each rank."
+    },
+    {
+      "name": "METEOR SPEAR",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Light lance/spear. Attacks made with the Meteor Spear have the Flaming Attacks special rule. When charging,\nall attacks made with it have +1 Strength with the\nArmour Piercing (1) and Multiple Wounds (D3) special\nrules."
+    },
+    {
+      "name": "ROAR OF CHOTEC",
+      "points": 25,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Sun Gauntlet. Shots from the Roar of Chotec have\nStrength 6. When firing the Roar of Chotec, you may choose to overcharge it, making the shot have Strength\n7 and the Multiple Wounds (2) special rule. If you do\nso, on a To Hit roll of a natural 1 the wielder suffers\none automatic hit from the weapon, using the normal\nprofile.\nand powerful magical artefacts used by the Amazons. e Warhammer rulebook."
+    },
+    {
+      "name": "MOONBLADE",
+      "points": 20,
+      "type": "MAGIC WEAPONS",
+      "page": 4,
+      "text": "Additional hand weapon. This weapon gives the wielder the Parry (6+) special rule. In addition, for every successful Parry save they make, the model that\nstruck the blow suffers a Strength 4 Hit."
+    },
+    {
+      "name": "SHIELD OF FEATHER IRON",
+      "points": 40,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Shield. All enemy units in base contact with the bearer are subject to the Always Strikes Last special rule."
+    },
+    {
+      "name": "CRYSTALLINE ARMOUR",
+      "points": 30,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Light armour. For every spell successfully cast upon the bearer or the unit they are with, the Amazon player gains an additional Power Dice or Dispel dice to their current pool."
+    },
+    {
+      "name": "ARMOUR OF THE SWAMP DRAKE",
+      "points": 10,
+      "type": "MAGIC ARMOUR",
+      "page": 4,
+      "text": "Light armour. The wearer gains the Aquatic and Natural Armour (6+) special rule."
+    },
+    {
+      "name": "MAGIC FEATHERS OF NATALINA",
+      "points": 45,
+      "type": "TALISMANS",
+      "page": 4,
+      "text": "Enemies must re-roll successful rolls To Hit in close combat and with missile weapons against the wearer. In\naddition, they gain a Magical Ward (6+)."
+    },
+    {
+      "name": "ASPECT OF AXLBERYN",
+      "points": 40,
+      "type": "TALISMANS",
+      "page": 4,
+      "text": "Model on foot only. The wearer gains Ethereal special rule, but cannot join any units."
+    },
+    {
+      "name": "SHIELD AMULET",
+      "points": 40,
+      "type": "TALISMANS",
+      "page": 4,
+      "text": "For every Wound the wearer suffers, roll a D6. If this\nnumber is equal to or higher than the Strength of the Attack, the Wound is nullified."
+    },
+    {
+      "name": "SIGN OF POTEC",
+      "points": 30,
+      "type": "TALISMANS",
+      "page": 4,
+      "text": "The wearer has Magic Resistance (1) special rule.\nAdditionally, models with the Daemonic, Undead and\nVampiric special rules must reroll successful To Hit\nrolls made against the wearer in close combat."
+    },
+    {
+      "name": "MIRAGE OF AMAXONIA",
+      "points": 20,
+      "type": "TALISMANS",
+      "page": 4,
+      "text": "The wearer gains the Dodge (5+) special rule."
+    },
+    {
+      "name": "ITZL'S BEAST-WARD",
+      "points": 15,
+      "type": "TALISMANS",
+      "page": 4,
+      "text": "Any unit containing Warbeasts, Monstrous Beasts,\nMonstrous Creatures, Monsters, Cavalry, Monstrous\nCavalry and Chariots that wants to declare a charge at\nthe character bearing this amulet or their unit must first pass a Leadership test. If failed, the unit may choose a different target for their charge or to not make a charge."
+    },
+    {
+      "name": "BRIGHT WAND OF XOLOC",
+      "points": 35,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Staff. Bound Spell (Level 3, cast on 10+). The Bright\nWand of Xoloc contains a magic missile with a range of 24\" that is resolved like a hit from a bolt thrower with the Flaming Attacks special rule."
+    },
+    {
+      "name": "LOCKET OF RIGG",
+      "points": 35,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. Bound Spell. This item contains a random spell\nfrom the Lore of Light (Level 1-2). At the start of the game, roll a D6 to determine which spell the result corresponds to – you may replace the rolled spell with Shem's Burning Gaze if you wish."
+    },
+    {
+      "name": "THE COBRA STAFF",
+      "points": 30,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Staff. Bound Spell (Level 2, cast on 7+). The Cobra Staff contains a magic missile with a range of 18\" that causes 2D6 hits. These hits always Wound on a 4+ with the Armour Piercing (2) special rule."
+    },
+    {
+      "name": "TIARA OF SERENA",
+      "points": 20,
+      "type": "ARCANE ITEMS",
+      "page": 5,
+      "text": "Relic. The bearer may attempt to cast the same spell\ntwice in each Magic phase if the first attempt was either unsuccessful or dispelled."
+    },
+    {
+      "name": "ELIXIR OF LIFE",
+      "points": 50,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "The bearer of the Elixir of Life gains the Regeneration (6+) special rule, and automatically heals one Wound suffered earlier in the game at the start of each turn."
+    },
+    {
+      "name": "FIERY WINGS",
+      "points": 30,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "Model on foot only. The wearer has the Fly (10) and Impact Hits (1) special rules."
+    },
+    {
+      "name": "PLAQUE OF THE OLD ONES",
+      "points": 25,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "The bearer becomes a Level 1 Wizard who can use any of the eight Winds of Magic from the Warhammer\nRulebook. However, they do not get any bonus to casting or dispelling and cannot channel dice."
+    },
+    {
+      "name": "BLUE STUMP BREW",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "One use only. This item may be used at the start of any\nphase. Roll a D6; this is the number of points the character may increase their characteristics by. They may freely divide them between several different characteristics if you wish. The effects of the brew last until the start of the your next turn."
+    },
+    {
+      "name": "EYE OF TZCALLI",
+      "points": 20,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "The bearer gains the Sniper special rule."
+    },
+    {
+      "name": "EMERALD OF THE MOON",
+      "points": 15,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "The bearer gains the Armour Piercing (1) and Poisoned Attacks special rules."
+    },
+    {
+      "name": "AUGUR SKULL",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "Enemy units deploying with the Scout special rule cannot be set up closer than 18\" away from the bearer of this item."
+    },
+    {
+      "name": "DEATH WHISTLE",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "Any enemy unit that is charged by the bearer of this item must take a Terror test."
+    },
+    {
+      "name": "STATUE OF SOTEK",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "All Skink units in base contact with the bearer are subject to the Always Strikes Last and Hatred special rules."
+    },
+    {
+      "name": "WARRIOR'S SUN RING",
+      "points": 10,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "The bearer can reroll one failed To Wound roll in each of their combat phases."
+    },
+    {
+      "name": "HUANCHI'S JAGUAR HEADDRESS",
+      "points": 5,
+      "type": "ENCHANTED ITEMS",
+      "page": 5,
+      "text": "Infantry or Cavalry only. The wearer gains the Ambushers special rule."
+    },
+    {
+      "name": "BANNER OF THE FIRST QUEEN",
+      "points": 55,
+      "type": "MAGIC STANDARDS",
+      "page": 5,
+      "text": "The range of the bearer’s Hold Your Ground special rule is increased by 6\". Additionally, the bearer of this standard and any unit accompanying them has the Strider special rule and are Stubborn in the first round of close combat."
+    },
+    {
+      "name": "JAGUAR STANDARD",
+      "points": 50,
+      "type": "MAGIC STANDARDS",
+      "page": 5,
+      "text": "The unit carrying the Jaguar Standard gain the Cold-blooded and Mighty Blow (1) special rules."
+    },
+    {
+      "name": "EAGLE BANNER",
+      "points": 40,
+      "type": "MAGIC STANDARDS",
+      "page": 5,
+      "text": "The unit carrying this standard gains the Swiftstride special rule and may reroll any 1's for their Charge distance roll."
+    },
+    {
+      "name": "PIRANHA TOTEM",
+      "points": 30,
+      "type": "MAGIC STANDARDS",
+      "page": 5,
+      "text": "The unit carrying this standard gains the Killing Blow special rule."
+    },
+    {
+      "name": "PENNANT OF SERENA",
+      "points": 25,
+      "type": "MAGIC STANDARDS",
+      "page": 5,
+      "text": "The unit carrying this standard automatically passes Leadership tests to disengage from combat when using Guerrilla Warfare, and may choose to move normally in the Remaining Moves phase after rallying, even if they are not Skirmishers or Fast Cavalry."
+    },
+    {
+      "name": "TAPESTRY OF INHAMEX",
+      "points": 15,
+      "type": "MAGIC STANDARDS",
+      "page": 5,
+      "text": "If a friendly unit within 6\" is destroyed or involuntarily flees, the unit carrying this standard may re-roll 1's when rolling To Hit and To Wound in the next close combat phase."
+    }
+  ],
+  "frontPreamble": [
+    "p3: This section of the book describes all the different units",
+    "p3: used in an Amazon army, along with any rules",
+    "p3: necessary to use them in your games of Warhammer.",
+    "p3: Where a model has a special rule that is explained in",
+    "p3: the Warhammer rulebook, only the name of that rule is",
+    "p3: given. If a model has a special rule that is unique to it,",
+    "p3: that rule is detailed alongside its description. However,",
+    "p3: there are a number of commonly recurring ‘army",
+    "p3: special rules’ that apply to several Amazon units, and",
+    "p3: these are detailed here.",
+    "p4: This section contains the rules for some of the most iconic",
+    "p4: These may be used in addition to the magic items found in th"
+  ],
+  "frontUnparsed": [],
+  "units": [
+    {
+      "id": "matriarchs",
+      "name": "Matriarchs",
+      "category": "CHARACTERS",
+      "page": 6,
+      "profiles": [
+        {
+          "name": "Matriarch",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 4,
+          "Ld": 9,
+          "points": 90
+        },
+        {
+          "name": "Mistress",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 50
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Spear",
+              "points": 3,
+              "perModel": false
+            },
+            {
+              "text": "Additional hand weapon",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Light lance",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Polearm",
+              "points": 10,
+              "perModel": false
+            },
+            {
+              "text": "Great weapon",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Claw of the Old Ones",
+              "points": 25,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Shortbow",
+              "points": 4,
+              "perModel": false
+            },
+            {
+              "text": "Javelins",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Sun Gauntlet",
+              "points": 5,
+              "perModel": false
+            },
+            {
+              "text": "Sunstaff",
+              "points": 5,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take light armour",
+          "points": 3,
+          "perModel": false
+        },
+        {
+          "text": "May take a shield",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May take an Amulet of the Moon",
+          "points": 25,
+          "perModel": false
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 15,
+          "perModel": false
+        },
+        {
+          "text": "May take Koka",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Jaguar",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Culchan",
+              "points": 20,
+              "perModel": false
+            },
+            {
+              "text": "Cold One",
+              "points": 25,
+              "perModel": false
+            },
+            {
+              "text": "Terradon",
+              "points": 35,
+              "perModel": false
+            },
+            {
+              "text": "Stegadon (Matriarch only, replacing one of the crew)",
+              "points": 215,
+              "perModel": false
+            },
+            {
+              "text": "Great Wyrm (Matriarch only)",
+              "points": 260,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "One Mistress may carry the Battle Standard",
+          "points": 25,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Mistress may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Matriarch may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic Items they might have."
+      ],
+      "unparsed": [],
+      "raw": "MATRIARCHS\nProfile                                         M     WS     BS     S     T     W      I     A     Ld     Points\nMatriarch                                       4      6      5     4     4     3      6     4      9      90\nMistress                                        4      5      5     4     4     2      5     3      8      50\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt\n\nOPTIONS:\n  • May choose one of the following:\n        - Spear                                                                                          +3 points\n        - Additional hand weapon                                                                         +5 points\n        - Light lance                                                                                    +5 points\n        - Polearm                                                                                       +10 points\n        - Great weapon                                                                                  +15 points\n        - Claw of the Old Ones                                                                          +25 points\n    •   May choose one of the following:\n        - Shortbow                                                                                       +4 points\n        - Javelins                                                                                       +5 points\n        - Sun Gauntlet                                                                                   +5 points\n        - Sunstaff                                                                                       +5 points\n    •   May take light armour                                                                            +3 points\n    •   May take a shield                                                                                +5 points\n    •   May take an Amulet of the Moon                                                                  +25 points\n    •   May take Enchanted Charms                                                                       +15 points\n    •   May take Koka                                                                                   +10 points\n    •   May be mounted on one of the following:\n        - Jaguar                                                                                      +15 points\n        - Culchan                                                                                     +20 points\n        - Cold One                                                                                    +25 points\n        - Terradon                                                                                    +35 points\n        - Stegadon (Matriarch only, replacing one of the crew)                                       +215 points\n        - Great Wyrm (Matriarch only)                                                                +260 points\n    •   One Mistress may carry the Battle Standard                                                    +25 points\n    •   A Mistress may take Magic Items up to a total of                                               50 points\n    •   A Matriarch may take Magic Items up to a total of                                             100 points\n\nNOTES:\n  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic\n        Items they might have."
+    },
+    {
+      "id": "serpent-priestesses",
+      "name": "Serpent Priestesses",
+      "category": "CHARACTERS",
+      "page": 7,
+      "profiles": [
+        {
+          "name": "Serpent High Priestess",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 160
+        },
+        {
+          "name": "Serpent Priestess",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 2,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 65
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take an additional Wizard Level",
+          "points": 35,
+          "perModel": false
+        },
+        {
+          "text": "May take a Claw of the Old Ones",
+          "points": 10,
+          "perModel": false
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Sun Gauntlet",
+              "points": 4,
+              "perModel": false
+            },
+            {
+              "text": "Sunstaff",
+              "points": 4,
+              "perModel": false
+            }
+          ]
+        },
+        {
+          "text": "May take an Amulet of the Moon",
+          "points": 25,
+          "perModel": false
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 15,
+          "perModel": false
+        },
+        {
+          "text": "May take Koka",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May be mounted on one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Jaguar",
+              "points": 15,
+              "perModel": false
+            },
+            {
+              "text": "Culchan",
+              "points": 20,
+              "perModel": false
+            },
+            {
+              "text": "Cold One",
+              "points": 25,
+              "perModel": false
+            },
+            {
+              "text": "Terradon",
+              "points": 35,
+              "perModel": false
+            },
+            {
+              "text": "Stegadon (High Priestess only, replacing one of the crew)",
+              "points": 215,
+              "perModel": false
+            },
+            {
+              "text": "Great Wyrm (High Priestess only)",
+              "points": 260,
+              "perModel": false
+            }
+          ]
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "A Serpent Priestess may take Magic Items up to a total of",
+            "points": 50,
+            "nested": false,
+            "parentText": null
+          },
+          {
+            "text": "A Serpent High Priestess may take Magic Items up to a total of",
+            "points": 100,
+            "nested": false,
+            "parentText": null
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "A Serpent Priestess is a Level 1 Wizard. A Serpent High Priestess is a Level 3 Wizard. They use one of the following Lores of Magic: Beasts, Death, Heavens, Fire, Life, Light, Metal, Shadow",
+      "notes": [],
+      "unparsed": [],
+      "raw": "SERPENT PRIESTESSES\nProfile                                           M     WS     BS        S   T    W       I     A     Ld     Points\nSerpent High Priestess                            4      4      3        3   3    3       4     2      8      160\nSerpent Priestess                                 4      3      3        3   3    2       3     1      7       65\n\nTROOP TYPE: Infantry (Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon\n\nMAGIC: A Serpent Priestess is a Level 1 Wizard. A Serpent High Priestess is a Level 3 Wizard. They use one of the\nfollowing Lores of Magic:\n     • Beasts\n     • Death\n     • Heavens\n     • Fire\n     • Life\n     • Light\n     • Metal\n     • Shadow\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt\n\nOPTIONS:\n  • May take an additional Wizard Level                                                                    +35 points\n  • May take a Claw of the Old Ones                                                                        +10 points\n  • May choose one of the following:\n        - Sun Gauntlet                                                                                      +4 points\n        - Sunstaff                                                                                          +4 points\n    •   May take an Amulet of the Moon                                                                     +25 points\n    •   May take Enchanted Charms                                                                          +15 points\n    •   May take Koka                                                                                       +5 points\n    •   May be mounted on one of the following:\n        - Jaguar                                                                                         +15 points\n        - Culchan                                                                                        +20 points\n        - Cold One                                                                                       +25 points\n        - Terradon                                                                                       +35 points\n        - Stegadon (High Priestess only, replacing one of the crew)                                     +215 points\n        - Great Wyrm (High Priestess only)                                                              +260 points\n    •   A Serpent Priestess may take Magic Items up to a total of                                         50 points\n    •   A Serpent High Priestess may take Magic Items up to a total of                                   100 points"
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "category": "CHARACTER MOUNTS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Jaguar",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Feline"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Mighty Blow (1)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "JAGUAR\nProfile                                     M    WS     BS    S       T   W   I   A   Ld   Points\nJaguar                                      9     3      0    3       3   1   4   1    5     -\n\nTROOP TYPE: War Beast (Feline)\n\nBASE SIZE: 25x50\n\nSPECIAL RULES: Forest Strider, Mighty Blow (1)"
+    },
+    {
+      "id": "culchan",
+      "name": "Culchan",
+      "category": "CHARACTER MOUNTS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Culchan",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Phorusrhacid"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Armour Piercing (1)"
+        },
+        {
+          "name": "Forest Strider"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CULCHAN\nProfile                                     M    WS     BS    S       T   W   I   A   Ld   Points\nCulchan                                     8     3      0    4       3   1   4   1    5     -\n\nTROOP TYPE: War Beast (Phorusrhacid)\n\nBASE SIZE: 25x50\n\nSPECIAL RULES: Armour Piercing (1), Forest Strider"
+    },
+    {
+      "id": "cold-one",
+      "name": "Cold One",
+      "category": "CHARACTER MOUNTS",
+      "page": 8,
+      "profiles": [
+        {
+          "name": "Cold One",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 2,
+          "A": 2,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Saurian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "25x50 or 30x60",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fear"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Stupidity"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "COLD ONE\nProfile                                     M    WS     BS    S       T   W   I   A   Ld   Points\nCold One                                    7     3      0    4       4   1   2   2    3     -\n\nTROOP TYPE: War Beast (Saurian)\n\nBASE SIZE: 25x50 or 30x60\n\nSPECIAL RULES: Fear, Forest Strider, Natural Armour (6+), Stupidity"
+    },
+    {
+      "id": "terradon",
+      "name": "Terradon",
+      "category": "CHARACTER MOUNTS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Terradon",
+          "M": 2,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 3,
+          "W": 2,
+          "I": 2,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Beast",
+      "troopTags": [
+        "Saurian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fear"
+        },
+        {
+          "name": "Fly (9)"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Drop Rocks",
+          "text": "Once per game, during the Remaining Moves sub-phase, models with this special rule may drop rocks unless they are fleeing or have declared a charge that turn. All models in a unit must drop rocks at the same time. To drop rocks, select one unengaged enemy unit that the Terradons moved over in that turn. That target immediately suffers D3 Strength 4 hits for each Terradon in the unit, distributed as for shooting attacks against the rear."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "TERRADON\nProfile                                                M     WS      BS     S      T      W      I      A     Ld    Points\nTerradon                                               2      3       0     4      3      2      2      1      3      -\n\nTROOP TYPE: War Beast (Saurian)\n\nBASE SIZE: 40x40\n\nSPECIAL RULES: Fear, Fly (9), Forest Strider\n   • Drop Rocks: Once per game, during the Remaining Moves sub-phase, models with this special rule may drop\n           rocks unless they are fleeing or have declared a charge that turn. All models in a unit must drop rocks at the\n           same time. To drop rocks, select one unengaged enemy unit that the Terradons moved over in that turn. That\n           target immediately suffers D3 Strength 4 hits for each Terradon in the unit, distributed as for shooting attacks\n           against the rear."
+    },
+    {
+      "id": "great-wyrm",
+      "name": "Great Wyrm",
+      "category": "CHARACTER MOUNTS",
+      "page": 9,
+      "profiles": [
+        {
+          "name": "Great Wyrm",
+          "M": 6,
+          "WS": 4,
+          "BS": 0,
+          "S": 6,
+          "T": 6,
+          "W": 6,
+          "I": 3,
+          "A": 5,
+          "Ld": 6,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Ophidian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 100x150",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Fly (7)"
+        },
+        {
+          "name": "Natural Armour (4+)"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GREAT WYRM\nProfile                                                M     WS      BS     S      T      W      I      A     Ld    Points\nGreat Wyrm                                             6      4       0     6      6      6      3      5      6      -\n\nTROOP TYPE: Monster (Ophidian)\n\nBASE SIZE: 50x100 or 100x150\n\nSPECIAL RULES: Fly (7), Natural Armour (4+)"
+    },
+    {
+      "id": "warriors",
+      "name": "Warriors",
+      "category": "CORE UNITS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Warrior",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 4
+        }
+      ],
+      "unitSize": {
+        "min": 15,
+        "max": 45
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Replace shields with additional hand weapons                                          free",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Spears",
+              "points": 0.5,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May upgrade one Warrior to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Warrior to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Warrior to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Warrior to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "WARRIORS\nProfile                                           M   WS   BS   S    T   W   I   A      Ld     Points\nWarrior                                           4    3    3   3    3   1   3   1       7       4\n\nUNIT SIZE: 15-45\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt\n\nOPTIONS:\n  • May choose one of the following:\n          - Replace shields with additional hand weapons                                          free\n          - Spears                                                                   +0.5 point/model\n     •    May upgrade one Warrior to a Leader                                                +5 points\n     •    May upgrade one Warrior to a Musician                                              +5 points\n     •    May upgrade one Warrior to a Standard Bearer                                     +10 points\n          - May take a Magic Standard worth up to                                            25 points"
+    },
+    {
+      "id": "archers",
+      "name": "Archers",
+      "category": "CORE UNITS",
+      "page": 10,
+      "profiles": [
+        {
+          "name": "Archer",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 5
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        }
+      ],
+      "options": [
+        {
+          "text": "May upgrade one Archer to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Archer to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Archer to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Archer to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ARCHERS\nProfile                                           M   WS   BS   S    T   W   I   A      Ld     Points\nArcher                                            4    3    3   3    3   1   3   1       7       5\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt\n\nOPTIONS:\n  • May upgrade one Archer to a Leader                                                        +5 points\n  • May upgrade one Archer to a Musician                                                      +5 points\n  • May upgrade one Archer to a Standard Bearer                                              +10 points\n          -   May take a Magic Standard worth up to                                           25 points"
+    },
+    {
+      "id": "skirmishers",
+      "name": "Skirmishers",
+      "category": "CORE UNITS",
+      "page": 11,
+      "profiles": [
+        {
+          "name": "Skirmisher",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 6
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "javelins"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Replace javelins with slings                                                               free",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Replace javelins with blowpipes                                                            free",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Upgrade javelins to have Poisoned Attacks",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take shields (unless armed with blowpipes)",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Skirmisher to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Skirmisher to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SKIRMISHERS\nProfile                                          M       WS   BS   S   T   W      I   A    Ld    Points\nSkirmisher                                       4        3    3   3   3   1      3   1     7      6\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, javelins\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt, Skirmishers\n\nOPTIONS:\n  • May choose one of the following:\n        - Replace javelins with slings                                                               free\n        - Replace javelins with blowpipes                                                            free\n        - Upgrade javelins to have Poisoned Attacks                                       +2 points/model\n    •   May take shields (unless armed with blowpipes)                                    +1 point/model\n    •   May upgrade one Skirmisher to a Leader                                                  +5 points\n    •   May upgrade one Skirmisher to a Musician                                                +5 points"
+    },
+    {
+      "id": "huntresses",
+      "name": "Huntresses",
+      "category": "CORE UNITS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Huntress",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 13
+        },
+        {
+          "name": "Jaguar",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Jaguar (Feline)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Light lance"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Mighty Blow (1) (Jaguar only)"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace light lances with one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Shortbows                                                                                  free",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Javelins",
+              "points": 1,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take shields (unless armed with shortbows)",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Huntress to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Huntress to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Huntress to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 25,
+            "nested": true,
+            "parentText": "May upgrade one Huntress to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "HUNTRESSES\nProfile                                             M       WS   BS   S      T   W   I   A     Ld     Points\nHuntress                                            4        3    3   3      3   1   3   1      7      13\nJaguar                                              9        3    0   3      3   1   4   1      5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Jaguar (Feline)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Light lance\n\nSPECIAL RULES: Fast Cavalry, Forest Strider, Guerrilla Warfare, Mighty Blow (1) (Jaguar only), Sacrificial\nHunt\n\nOPTIONS:\n  • May replace light lances with one of the following:\n           - Shortbows                                                                                  free\n           - Javelins                                                                        +1 point/model\n     •     May take shields (unless armed with shortbows)                                    +1 point/model\n     •     May upgrade one Huntress to a Leader                                                    +5 points\n     •     May upgrade one Huntress to a Musician                                                  +5 points\n     •     May upgrade one Huntress to a Standard Bearer                                         +10 points\n           - May take a Magic Standard worth up to                                                 25 points"
+    },
+    {
+      "id": "jaguar-hunting-pack",
+      "name": "Jaguar Hunting Pack",
+      "category": "CORE UNITS",
+      "page": 12,
+      "profiles": [
+        {
+          "name": "Jaguar",
+          "M": 9,
+          "WS": 3,
+          "BS": 0,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 5,
+          "points": 7
+        },
+        {
+          "name": "Beastmistress",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": 10
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "War Beast",
+      "troopTags": [
+        "Feline"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": "Beastmistress (Human)",
+      "baseSize": "25x25 or 25x50 (Jaguar), 20x20 or 25x25 (Beastmistress)",
+      "equipment": [
+        "Two hand weapons (Beastmistress only)"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare (Beastmistress only)"
+        },
+        {
+          "name": "Mighty Blow (1)"
+        },
+        {
+          "name": "Mixed Unit"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "One Beastmistress must be included for every five Jaguars in the unit."
+      ],
+      "unparsed": [],
+      "raw": "JAGUAR HUNTING PACK\nProfile                                             M       WS   BS   S      T   W   I   A     Ld     Points\nJaguar                                              9        3    0   3      3   1   4   1      5       7\nBeastmistress                                       4        3    3   3      3   1   3   1      7      10\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: War Beast (Feline)\n\nHANDLER: Beastmistress (Human)\n\nBASE SIZE: 25x25 or 25x50 (Jaguar), 20x20 or 25x25 (Beastmistress)\n\nEQUIPMENT: Two hand weapons (Beastmistress only)\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare (Beastmistress only), Mighty Blow (1), Mixed Unit,\nSkirmishers\n\nNOTES:\n  • One Beastmistress must be included for every five Jaguars in the unit."
+    },
+    {
+      "id": "snake-swarms",
+      "name": "Snake Swarms",
+      "category": "CORE UNITS",
+      "page": 13,
+      "profiles": [
+        {
+          "name": "Snake Swarm",
+          "M": 5,
+          "WS": 3,
+          "BS": 0,
+          "S": 2,
+          "T": 2,
+          "W": 6,
+          "I": 1,
+          "A": 6,
+          "Ld": 3,
+          "points": 30
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Swarm",
+      "troopTags": [
+        "Ophidian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Aquatic"
+        },
+        {
+          "name": "Cold-Blooded"
+        },
+        {
+          "name": "Poisoned Attacks"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SNAKE SWARMS\nProfile                                   M    WS    BS   S   T   W   I   A   Ld   Points\nSnake Swarm                               5     3     0   2   2   6   1   6    3    30\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Swarm (Ophidian)\n\nBASE SIZE: 40x40\n\nSPECIAL RULES: Aquatic, Cold-Blooded, Poisoned Attacks"
+    },
+    {
+      "id": "piranha-warriors",
+      "name": "Piranha Warriors",
+      "category": "SPECIAL UNITS",
+      "page": 14,
+      "profiles": [
+        {
+          "name": "Piranha Warrior",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 8
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "javelins"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Upgrade javelins to have Poisoned Attacks",
+              "points": 2,
+              "perModel": true
+            },
+            {
+              "text": "Replace javelins with Sun Gauntlets",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take shields",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May take Amulets of the Moon",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Piranha Warrior to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Piranha Warrior to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Piranha Warrior to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Piranha Warrior to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "PIRANHA WARRIORS\nProfile                                          M     WS       BS   S   T   W    I   A      Ld    Points\nPiranha Warrior                                  4      3        4   3   3   1    4   1       8      8\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, javelins\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt, Skirmishers\n\nOPTIONS:\n  • May choose one of the following:\n         - Upgrade javelins to have Poisoned Attacks                                       +2 points/model\n         - Replace javelins with Sun Gauntlets                                             +2 points/model\n     •   May take shields                                                                   +1 point/model\n     •   May take Enchanted Charms                                                        +1.5 points/model\n     •   May take Amulets of the Moon                                                      +2 points/model\n     •   May upgrade one Piranha Warrior to a Leader                                              +5 points\n     •   May upgrade one Piranha Warrior to a Musician                                            +5 points\n     •   May upgrade one Piranha Warrior to a Standard Bearer                                    +10 points\n         - May take a Magic Standard worth up to                                                  50 points"
+    },
+    {
+      "id": "eagle-warriors",
+      "name": "Eagle Warriors",
+      "category": "SPECIAL UNITS",
+      "page": 15,
+      "profiles": [
+        {
+          "name": "Eagle Warrior",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 8
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Spear",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Vanguard"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace spears with Sunstaffs",
+          "points": 4,
+          "perModel": true
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May take Amulets of the Moon",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take Koka",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Eagle Warrior to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Eagle Warrior to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Eagle Warrior to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Eagle Warrior to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "EAGLE WARRIORS\nProfile                                         M   WS   BS    S    T     W     I     A      Ld    Points\nEagle Warrior                                   4    4    4    3    3     1     4     1       8      8\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Spear, shield\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Immunity (Psychology), Sacrificial Hunt, Vanguard\n\nOPTIONS:\n  • May replace spears with Sunstaffs                                                      +4 points/model\n  • May take Enchanted Charms                                                             +1.5 points/model\n  • May take Amulets of the Moon                                                           +2 points/model\n  • May take Koka                                                                           +1 point/model\n  • May upgrade one Eagle Warrior to a Leader                                                     +5 points\n  • May upgrade one Eagle Warrior to a Musician                                                   +5 points\n  • May upgrade one Eagle Warrior to a Standard Bearer                                           +10 points\n        -   May take a Magic Standard worth up to                                                 50 points"
+    },
+    {
+      "id": "jaguar-warriors",
+      "name": "Jaguar Warriors",
+      "category": "SPECIAL UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Jaguar Warrior",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 7
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Ambushers"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Mighty Blow (1)"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Claws of the Old Ones",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Replace shields with paired Claws of the Old Ones",
+              "points": 3,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May take Amulets of the Moon",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take Koka",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Jaguar Warrior to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Jaguar Warrior to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Jaguar Warrior to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Jaguar Warrior to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "JAGUAR WARRIORS\nProfile                                         M     WS       BS   S   T   W      I    A      Ld    Points\nJaguar Warrior                                  4      4        3   3   3   1      4    1       8      7\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Ambushers, Forest Strider, Guerrilla Warfare, Mighty Blow (1), Sacrificial Hunt\n\nOPTIONS:\n  • May choose one of the following:\n         - Claws of the Old Ones                                                             +3 points/model\n         - Replace shields with paired Claws of the Old Ones                                 +3 points/model\n     •   May take Enchanted Charms                                                          +1.5 points/model\n     •   May take Amulets of the Moon                                                        +2 points/model\n     •   May take Koka                                                                        +1 point/model\n     •   May upgrade one Jaguar Warrior to a Leader                                                 +5 points\n     •   May upgrade one Jaguar Warrior to a Musician                                               +5 points\n     •   May upgrade one Jaguar Warrior to a Standard Bearer                                       +10 points\n         - May take a Magic Standard worth up to                                                    50 points"
+    },
+    {
+      "id": "python-warriors",
+      "name": "Python Warriors",
+      "category": "SPECIAL UNITS",
+      "page": 16,
+      "profiles": [
+        {
+          "name": "Python Warrior",
+          "M": 4,
+          "WS": 3,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 12
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon",
+        "shortbow"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Poisoned Attacks"
+        },
+        {
+          "name": "Rapid Fire"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Skirmishers"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take additional hand weapons",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May take Amulets of the Moon",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Python Warrior to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Python Warrior to a Musician",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "PYTHON WARRIORS\nProfile                                         M     WS       BS   S   T   W      I    A      Ld    Points\nPython Warrior                                  4      3        4   3   3   1      4    1       8     12\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon, shortbow\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Poisoned Attacks, Rapid Fire, Sacrificial Hunt, Scouts,\nSkirmishers\n\nOPTIONS:\n  • May take additional hand weapons                                                          +1 point/model\n  • May take Enchanted Charms                                                               +1.5 points/model\n  • May take Amulets of the Moon                                                             +2 points/model\n  • May upgrade one Python Warrior to a Leader                                                      +5 points\n  • May upgrade one Python Warrior to a Musician                                                    +5 points"
+    },
+    {
+      "id": "culchan-riders",
+      "name": "Culchan Riders",
+      "category": "SPECIAL UNITS",
+      "page": 17,
+      "profiles": [
+        {
+          "name": "Culchan Rider",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 17
+        },
+        {
+          "name": "Culchan",
+          "M": 8,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 5,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Culchan (Phorusrhacid)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Light lance",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Armour Piercing (1) (Culchan only)"
+        },
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Replace light lances & shields with shortbows                                                 free",
+              "points": null,
+              "perModel": false
+            },
+            {
+              "text": "Replace light lances with javelins",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May take Amulets of the Moon",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Culchan Rider to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Culchan Rider to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Culchan Rider to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Culchan Rider to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "CULCHAN RIDERS\nProfile                                         M    WS      BS   S   T    W      I    A      Ld    Points\nCulchan Rider                                   4     4       4   3   3    1      4    1       8     17\nCulchan                                         8     3       0   4   3    1      4    1       5\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Culchan (Phorusrhacid)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Light lance, shield\n\nSPECIAL RULES: Armour Piercing (1) (Culchan only), Fast Cavalry, Forest Strider, Guerrilla Warfare,\nSacrificial Hunt\n\nOPTIONS:\n  • May choose one of the following:\n        - Replace light lances & shields with shortbows                                                 free\n        - Replace light lances with javelins                                                +2 points/model\n    •   May take Enchanted Charms                                                          +1.5 points/model\n    •   May take Amulets of the Moon                                                        +2 points/model\n    •   May upgrade one Culchan Rider to a Leader                                                  +5 points\n    •   May upgrade one Culchan Rider to a Musician                                                +5 points\n    •   May upgrade one Culchan Rider to a Standard Bearer                                        +10 points\n        - May take a Magic Standard worth up to                                                    50 points"
+    },
+    {
+      "id": "cold-one-riders",
+      "name": "Cold One Riders",
+      "category": "SPECIAL UNITS",
+      "page": 18,
+      "profiles": [
+        {
+          "name": "Noblewoman",
+          "M": 4,
+          "WS": 4,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 20
+        },
+        {
+          "name": "Cold One",
+          "M": 7,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 4,
+          "W": 1,
+          "I": 2,
+          "A": 2,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 5,
+        "max": 15
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Cold One (Saurian)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Hand weapon",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Fear"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Natural Armour (6+)"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Stupidity"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take light lances",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May take Amulets of the Moon",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take Koka",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Noblewoman to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Noblewoman to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Noblewoman to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Noblewoman to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "COLD ONE RIDERS\nProfile                                          M   WS   BS    S     T     W     I     A      Ld    Points\nNoblewoman                                       4    4    3    3     3     1     4     1       8     20\nCold One                                         7    3    0    4     4     1     2     2       3\n\nUNIT SIZE: 5-15\n\nTROOP TYPE: Cavalry (Human)\n\nBASE SIZE: 25x50\n\nMOUNT: Cold One (Saurian)\n\nEQUIPMENT: Hand weapon, shield\n\nSPECIAL RULES: Fear, Forest Strider, Guerrilla Warfare, Natural Armour (6+), Sacrificial Hunt, Stupidity\n\nOPTIONS:\n  • May take light lances                                                                     +1 point/model\n  • May take light armour                                                                   +1.5 points/model\n  • May take Enchanted Charms                                                               +1.5 points/model\n  • May take Amulets of the Moon                                                             +2 points/model\n  • May take Koka                                                                             +1 point/model\n  • May upgrade one Noblewoman to a Leader                                                          +5 points\n  • May upgrade one Noblewoman to a Musician                                                        +5 points\n  • May upgrade one Noblewoman to a Standard Bearer                                                +10 points\n       -     May take a Magic Standard worth up to                                                  50 points"
+    },
+    {
+      "id": "terradon-riders",
+      "name": "Terradon Riders",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Terradon Rider",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 7,
+          "points": 27
+        },
+        {
+          "name": "Terradon",
+          "M": 2,
+          "WS": 3,
+          "BS": 0,
+          "S": 4,
+          "T": 3,
+          "W": 2,
+          "I": 2,
+          "A": 1,
+          "Ld": 3,
+          "points": null
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Terradon (Saurian)",
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [
+        "Hand weapons"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Fear"
+        },
+        {
+          "name": "Fly (9)"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Drop Rocks",
+          "text": "Once per game, during the Remaining Moves sub-phase, models with this special rule may drop rocks unless they are fleeing or have declared a charge that turn. All models in a unit must drop rocks at the same time. To drop rocks, select one unengaged enemy unit that the Terradons moved over in that turn. That target immediately suffers D3 Strength 4 hits for each Terradon in the unit, distributed as for shooting attacks against the rear."
+        }
+      ],
+      "options": [
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Light lances",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Shortbows",
+              "points": 1,
+              "perModel": true
+            },
+            {
+              "text": "Javelins",
+              "points": 2,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take shields",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Terradon Rider to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "TERRADON RIDERS\nProfile                                               M     WS      BS     S      T      W      I      A     Ld    Points\nTerradon Rider                                        4      3       3     3      3      1      4      1      7     27\nTerradon                                              2      3       0     4      3      2      2      1      3\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Cavalry (Human)\n\nMOUNT: Terradon (Saurian)\n\nBASE SIZE: 40x40\n\nEQUIPMENT: Hand weapons\n\nSPECIAL RULES: Fast Cavalry, Fear, Fly (9), Forest Strider, Guerrilla Warfare, Sacrificial Hunt\n   • Drop Rocks: Once per game, during the Remaining Moves sub-phase, models with this special rule may drop\n          rocks unless they are fleeing or have declared a charge that turn. All models in a unit must drop rocks at the\n          same time. To drop rocks, select one unengaged enemy unit that the Terradons moved over in that turn. That\n          target immediately suffers D3 Strength 4 hits for each Terradon in the unit, distributed as for shooting attacks\n          against the rear.\n\nOPTIONS:\n  • May choose one of the following:\n          - Light lances                                                                                   +1 point/model\n          - Shortbows                                                                                      +1 point/model\n          - Javelins                                                                                       +2 points/model\n    •     May take shields                                                                                 +2 points/model\n    •     May upgrade one Terradon Rider to a Leader                                                             +5 points"
+    },
+    {
+      "id": "gorols",
+      "name": "Gorols",
+      "category": "SPECIAL UNITS",
+      "page": 19,
+      "profiles": [
+        {
+          "name": "Gorol",
+          "M": 6,
+          "WS": 4,
+          "BS": 0,
+          "S": 5,
+          "T": 4,
+          "W": 3,
+          "I": 4,
+          "A": 3,
+          "Ld": 6,
+          "points": 30
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Hominid"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take great weapons",
+          "points": 6,
+          "perModel": true
+        },
+        {
+          "text": "May take light armour",
+          "points": 3,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Gorol to a Leader",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "GOROLS\nProfile                                               M     WS      BS     S      T      W      I      A     Ld    Points\nGorol                                                 6      4       0     5      4      3      4      3      6     30\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Hominid)\n\nBASE SIZE: 40x40\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Forest Strider\n\nOPTIONS:\n  • May take great weapons                                                                                 +6 points/model\n  • May take light armour                                                                                  +3 points/model\n  • May upgrade one Gorol to a Leader                                                                            +5 points"
+    },
+    {
+      "id": "serpent-guard",
+      "name": "Serpent Guard",
+      "category": "RARE UNITS",
+      "page": 20,
+      "profiles": [
+        {
+          "name": "Serpent Guard",
+          "M": 4,
+          "WS": 5,
+          "BS": 4,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 1,
+          "Ld": 8,
+          "points": 12
+        }
+      ],
+      "unitSize": {
+        "min": 10,
+        "max": 30
+      },
+      "troopType": "Infantry",
+      "troopTags": [
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Polearm",
+        "light armour",
+        "shield"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Stubborn"
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace polearms with Claws of the Old Ones",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May choose one of the following:",
+          "points": null,
+          "perModel": false,
+          "group": "choose-one",
+          "choices": [
+            {
+              "text": "Sun Gauntlets",
+              "points": 3,
+              "perModel": true
+            },
+            {
+              "text": "Sunstaffs",
+              "points": 5,
+              "perModel": true
+            }
+          ]
+        },
+        {
+          "text": "May take Enchanted Charms",
+          "points": 1.5,
+          "perModel": true
+        },
+        {
+          "text": "May take Amulets of the Moon",
+          "points": 2,
+          "perModel": true
+        },
+        {
+          "text": "May take Koka",
+          "points": 1,
+          "perModel": true
+        },
+        {
+          "text": "May upgrade one Serpent Guard to a Leader",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Serpent Guard to a Musician",
+          "points": 5,
+          "perModel": false
+        },
+        {
+          "text": "May upgrade one Serpent Guard to a Standard Bearer",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [
+          {
+            "text": "May take a Magic Standard worth up to",
+            "points": 50,
+            "nested": true,
+            "parentText": "May upgrade one Serpent Guard to a Standard Bearer"
+          }
+        ],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "SERPENT GUARD\nProfile                                          M    WS      BS   S   T   W   I   A      Ld    Points\nSerpent Guard                                    4     5       4   4   3   1   4   1       8     12\n\nUNIT SIZE: 10-30\n\nTROOP TYPE: Infantry (Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Polearm, light armour, shield\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt, Stubborn\n\nOPTIONS:\n  • May replace polearms with Claws of the Old Ones                                     +2 points/model\n  • May choose one of the following:\n         - Sun Gauntlets                                                                +3 points/model\n         - Sunstaffs                                                                    +5 points/model\n     •   May take Enchanted Charms                                                     +1.5 points/model\n     •   May take Amulets of the Moon                                                   +2 points/model\n     •   May take Koka                                                                   +1 point/model\n     •   May upgrade one Serpent Guard to a Leader                                             +5 points\n     •   May upgrade one Serpent Guard to a Musician                                           +5 points\n     •   May upgrade one Serpent Guard to a Standard Bearer                                   +10 points\n         - May take a Magic Standard worth up to                                               50 points"
+    },
+    {
+      "id": "bolt-thrower",
+      "name": "Bolt Thrower",
+      "category": "RARE UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "Bolt Thrower",
+          "M": null,
+          "WS": null,
+          "BS": null,
+          "S": null,
+          "T": 7,
+          "W": null,
+          "I": null,
+          "A": null,
+          "Ld": null,
+          "points": 35
+        },
+        {
+          "name": "Crew",
+          "M": 4,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": 1,
+          "I": 3,
+          "A": 1,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "War Machine",
+      "troopTags": [],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x50 (Bolt Thrower), 20x20 or 25x25 (Crew)",
+      "equipment": [
+        "Hand weapon",
+        "bolt thrower"
+      ],
+      "specialRules": [],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You may take 1-2 Bolt Throwers as a single Rare choice."
+      ],
+      "unparsed": [],
+      "raw": "BOLT THROWER\nProfile                                       M     WS    BS   S   T    W     I     A    Ld     Points\nBolt Thrower                                  -      -     -   -   7    -     -     -     -      35\nCrew                                          4      3     3   3   3    1     3     1     7\n\nTROOP TYPE: War Machine\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x50 (Bolt Thrower), 20x20 or 25x25 (Crew)\n\nEQUIPMENT: Hand weapon, bolt thrower\n\nNOTES:\n  • You may take 1-2 Bolt Throwers as a single Rare choice."
+    },
+    {
+      "id": "ancient-sentinels",
+      "name": "Ancient Sentinels",
+      "category": "RARE UNITS",
+      "page": 21,
+      "profiles": [
+        {
+          "name": "Ancient Sentinel",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 5,
+          "T": 5,
+          "W": 3,
+          "I": 1,
+          "A": 3,
+          "Ld": 10,
+          "points": 50
+        }
+      ],
+      "unitSize": {
+        "min": 3,
+        "max": 9
+      },
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Animated Construct"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Animated Construct"
+        },
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Magic Resistance (2)"
+        },
+        {
+          "name": "Natural Armour (4+)"
+        }
+      ],
+      "options": [
+        {
+          "text": "May take great weapons",
+          "points": 6,
+          "perModel": true
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "ANCIENT SENTINELS\nProfile                                       M     WS    BS   S   T    W     I     A    Ld     Points\nAncient Sentinel                              6      3     0   5   5    3     1     3    10      50\n\nUNIT SIZE: 3-9\n\nTROOP TYPE: Monstrous Infantry (Animated Construct)\n\nBASE SIZE: 40x40\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Animated Construct, Magical Attacks, Magic Resistance (2), Natural Armour (4+)\n\nOPTIONS:\n  • May take great weapons                                                              +6 points/model"
+    },
+    {
+      "id": "stegadon",
+      "name": "Stegadon",
+      "category": "RARE UNITS",
+      "page": 22,
+      "profiles": [
+        {
+          "name": "Stegadon",
+          "M": 6,
+          "WS": 3,
+          "BS": 0,
+          "S": 5,
+          "T": 6,
+          "W": 5,
+          "I": 2,
+          "A": 5,
+          "Ld": 6,
+          "points": 215
+        },
+        {
+          "name": "Crew",
+          "M": null,
+          "WS": 3,
+          "BS": 3,
+          "S": 3,
+          "T": 3,
+          "W": null,
+          "I": 3,
+          "A": 1,
+          "Ld": 8,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Saurian"
+      ],
+      "armourSave": null,
+      "crew": "3 Crew (Human)",
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100 or 60x100",
+      "equipment": [
+        "Giant Bow (Stegadon only)",
+        "javelins (Crew only) • Giant Bow: Instead of firing another missile weapon in the Shooting phase",
+        "one of the Crew may fire the giant bow. This is a bolt thrower with the following profile:\nRange:          Strength:    Special Rules: 28/42\"              5        Cumbersome",
+        "Multiple Wounds (D3)"
+      ],
+      "specialRules": [
+        {
+          "name": "Cold-Blooded"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Natural Armour (4+)"
+        },
+        {
+          "name": "Stubborn"
+        },
+        {
+          "name": "Thunderous Charge",
+          "text": "The Stegadon gains the Devastating Charge and Mighty Blow (1) special rule in any turn it charges."
+        }
+      ],
+      "options": [
+        {
+          "text": "May replace javelins with shortbows                                                                              free",
+          "points": null,
+          "perModel": false
+        },
+        {
+          "text": "May replace giant bow with a Gyroscope of Eternal Radiance",
+          "points": 20,
+          "perModel": false
+        },
+        {
+          "text": "May take Sharpened Horns",
+          "points": 10,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [
+        {
+          "name": "Gyroscope of Eternal Radiance",
+          "text": "Arcane Item. Relic. Bound spell (Level 3, cast on 9+). This is a conveyance spell with a range of 12\". The target unit immediately makes a move with the Fly (10) special rule as if it were the Remaining Moves sub-phase."
+        },
+        {
+          "name": "Sharpened Horns",
+          "text": "The Stegadon gains the Multiple Wounds (D3) special rule in any turn it charges."
+        }
+      ],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "STEGADON\nProfile                                              M     WS      BS     S     T      W      I      A     Ld     Points\nStegadon                                             6      3       0     5     6      5      2      5      6      215\nCrew                                                 -      3       3     3     3      -      3      1      8\n\nTROOP TYPE: Monster (Saurian)\n\nCREW: 3 Crew (Human)\n\nBASE SIZE: 50x100 or 60x100\n\nEQUIPMENT: Giant Bow (Stegadon only), javelins (Crew only)\n  • Giant Bow: Instead of firing another missile weapon in the Shooting phase, one of the Crew may fire the giant\n         bow. This is a bolt thrower with the following profile:\n\n            Range:          Strength:    Special Rules:\n            28/42\"              5        Cumbersome, Multiple Wounds (D3)\n\nSPECIAL RULES: Cold-Blooded, Sacrificial Hunt, Immunity (Psychology), Natural Armour (4+), Stubborn\n   • Thunderous Charge: The Stegadon gains the Devastating Charge and Mighty Blow (1) special rule in any\n         turn it charges.\n\nUPGRADES:\n  • Gyroscope of Eternal Radiance: Arcane Item. Relic. Bound spell (Level 3, cast on 9+). This is a conveyance\n         spell with a range of 12\". The target unit immediately makes a move with the Fly (10) special rule as if it were\n         the Remaining Moves sub-phase.\n     •   Sharpened Horns: The Stegadon gains the Multiple Wounds (D3) special rule in any turn it charges.\n\nOPTIONS:\n  • May replace javelins with shortbows                                                                              free\n  • May replace giant bow with a Gyroscope of Eternal Radiance                                                  +20 points\n  • May take Sharpened Horns                                                                                    +10 points"
+    },
+    {
+      "id": "amaxon-swamp-python",
+      "name": "Amaxon Swamp Python",
+      "category": "RARE UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Amaxon Swamp Python",
+          "M": 8,
+          "WS": 4,
+          "BS": 0,
+          "S": 6,
+          "T": 6,
+          "W": 6,
+          "I": 4,
+          "A": 5,
+          "Ld": 7,
+          "points": 210
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monster",
+      "troopTags": [
+        "Ophidian"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "50x100, 60x100 or 100x100",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Aquatic"
+        },
+        {
+          "name": "Cold-Blooded"
+        },
+        {
+          "name": "Natural Armour (4+)"
+        },
+        {
+          "name": "Constrict",
+          "text": "This is a special attack that can be used instead of Stomp (even against units that are normally immune to Stomp). Choose one model in base contact. The model must pass a Toughness test or suffer D6 Wounds which Ignores Armour saves."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "raw": "AMAXON SWAMP PYTHON\nProfile                                             M     WS      BS      S      T     W       I     A      Ld    Points\nAmaxon Swamp Python                                 8      4       0      6      6     6       4     5       7     210\n\nTROOP TYPE: Monster (Ophidian)\n\nBASE SIZE: 50x100, 60x100 or 100x100\n\nSPECIAL RULES: Aquatic, Cold-Blooded, Natural Armour (4+)\n   • Constrict: This is a special attack that can be used instead of Stomp (even against units that are normally\n        immune to Stomp). Choose one model in base contact. The model must pass a Toughness test or suffer D6\n        Wounds which Ignores Armour saves."
+    },
+    {
+      "id": "avatar-of-rigg",
+      "name": "Avatar of Rigg",
+      "category": "RARE UNITS",
+      "page": 23,
+      "profiles": [
+        {
+          "name": "Avatar of Rigg",
+          "M": 6,
+          "WS": 6,
+          "BS": 5,
+          "S": 5,
+          "T": 5,
+          "W": 4,
+          "I": 6,
+          "A": 5,
+          "Ld": 10,
+          "points": 260
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Monstrous Infantry",
+      "troopTags": [
+        "Deity"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "40x40 or 50x50",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Magical Attacks"
+        },
+        {
+          "name": "Magical Ward (4+)"
+        },
+        {
+          "name": "Terror"
+        },
+        {
+          "name": "Unstable"
+        },
+        {
+          "name": "Blessings of Rigg",
+          "text": "At the start of the Amazon turn, the Avatar of Rigg may choose one of the following Blessings to bestow. Each blessing affects all friendly Human units within 12\", and lasts until the start of the next Amazon turn.\n- Blood: The units gain the Hatred special rule.\n- Violent Death: The units gain the Killing blow special rule.\n- Warfare: The units may re-roll all failed charge distances."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": []
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [
+        "You may only have one Avatar of Rigg included in your army."
+      ],
+      "unparsed": [],
+      "raw": "AVATAR OF RIGG\nProfile                                             M     WS      BS      S      T     W       I     A      Ld    Points\nAvatar of Rigg                                      6      6       5      5      5     4       6     5      10     260\n\nTROOP TYPE: Monstrous Infantry (Deity)\n\nBASE SIZE: 40x40 or 50x50\n\nEQUIPMENT: Hand weapon\n\nSPECIAL RULES: Magical Attacks, Magical Ward (4+), Terror, Unstable\n   • Blessings of Rigg: At the start of the Amazon turn, the Avatar of Rigg may choose one of the following\n        Blessings to bestow. Each blessing affects all friendly Human units within 12\", and lasts until the start of the\n        next Amazon turn.\n        - Blood: The units gain the Hatred special rule.\n        - Violent Death: The units gain the Killing blow special rule.\n        - Warfare: The units may re-roll all failed charge distances.\n\nNOTES:\n  • You may only have one Avatar of Rigg included in your army."
+    },
+    {
+      "id": "thalestris",
+      "name": "Thalestris",
+      "category": "SPECIAL CHARACTERS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Thalestris",
+          "M": 4,
+          "WS": 7,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 3,
+          "I": 6,
+          "A": 5,
+          "Ld": 10,
+          "points": 300
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Queen of the Amazons",
+          "text": "Thalestris, and all friendly Amazon units within 12\" her gain the Immunity (Psychology) special rule. However, if she is removed as a casualty, all Amazon break tests are taken at -1 for the rest of the game."
+        }
+      ],
+      "options": [
+        {
+          "text": "May take a shortbow",
+          "points": 4,
+          "perModel": false
+        },
+        {
+          "text": "May take a shield",
+          "points": 5,
+          "perModel": false
+        }
+      ],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Sword of Rigg",
+            "text": "Magic Weapon. All attacks with this sword have the Ignore Armour Saves and Multiple Wounds (D3) special rules. If the opponent carries a magic weapon, roll a D6 for each hit caused by the sword. On a 4+, the enemy’s magic weapon is destroyed."
+          },
+          {
+            "name": "Crown of the Amazon Queen",
+            "text": "Talisman. The crown gives the wearer a Magical Ward (4+)."
+          },
+          {
+            "name": "Pendant of Delmair",
+            "text": "Enchanted Item. If the wearer loses a round of combat, but remains in combat, they may choose to transform into a were-jaguar for the duration of the next turn. While in were-jaguar form the wearer's Strength and Toughness are increased by 1 and they gain the Fear, Hatred and Frenzy special rules. However, they cannot use any weapon or shield while in this form."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "Queen of the Amazons",
+      "raw": "THALESTRIS\nQueen of the Amazons\nProfile                                               M     WS      BS      S    T      W      I      A     Ld    Points\nThalestris                                            4      7       5      4    4      3      6      5     10     300\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Sword of Rigg: Magic Weapon. All attacks with this sword have the Ignore Armour Saves and Multiple\n          Wounds (D3) special rules. If the opponent carries a magic weapon, roll a D6 for each hit caused by the sword.\n          On a 4+, the enemy’s magic weapon is destroyed.\n     •    Crown of the Amazon Queen: Talisman. The crown gives the wearer a Magical Ward (4+).\n     •    Pendant of Delmair: Enchanted Item. If the wearer loses a round of combat, but remains in combat, they may\n          choose to transform into a were-jaguar for the duration of the next turn. While in were-jaguar form the wearer's\n          Strength and Toughness are increased by 1 and they gain the Fear, Hatred and Frenzy special rules. However,\n          they cannot use any weapon or shield while in this form.\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt\n   • Queen of the Amazons: Thalestris, and all friendly Amazon units within 12\" her gain the Immunity\n          (Psychology) special rule. However, if she is removed as a casualty, all Amazon break tests are taken at -1 for\n          the rest of the game.\n\nOPTIONS:\n  • May take a shortbow                                                                                          +4 points\n  • May take a shield                                                                                            +5 points"
+    },
+    {
+      "id": "azura",
+      "name": "Azura",
+      "category": "SPECIAL CHARACTERS",
+      "page": 24,
+      "profiles": [
+        {
+          "name": "Azura",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 9,
+          "points": 185
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Immunity (Psychology)"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Mesmerising Dance",
+          "text": "All models in base contact with Azura must take a Psychology test at the start of each close combat phase. If they fail they cannot attack this round."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Azure Fire",
+            "text": "Magic Weapon. Claw of the Old Ones. Enemies attacking the wielder in close combat suffer -1 To Hit. In the shooting phase, Azure Fire follows the rules for Sunstaffs with Strength 5 and Multiple Shots (D3) special rules."
+          },
+          {
+            "name": "The Talisman of Rendar",
+            "text": "Talisman. The Talisman of Rendar gives the wearer a Magical Ward (5+) and the Immunity (Flaming Attacks) special rule."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Ice Maiden",
+      "raw": "AZURA\nThe Ice Maiden\nProfile                                               M     WS      BS      S    T      W      I      A     Ld    Points\nAzura                                                 4      6       5      4    4      2      6      3      9     185\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC ITEMS:\n  • Azure Fire: Magic Weapon. Claw of the Old Ones. Enemies attacking the wielder in close combat suffer -1 To\n          Hit. In the shooting phase, Azure Fire follows the rules for Sunstaffs with Strength 5 and Multiple Shots (D3)\n          special rules.\n     •    The Talisman of Rendar: Talisman. The Talisman of Rendar gives the wearer a Magical Ward (5+) and the\n          Immunity (Flaming Attacks) special rule.\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Immunity (Psychology), Sacrificial Hunt\n   • Mesmerising Dance: All models in base contact with Azura must take a Psychology test at the start of each\n          close combat phase. If they fail they cannot attack this round."
+    },
+    {
+      "id": "melandra-hawkeye",
+      "name": "Melandra Hawkeye",
+      "category": "SPECIAL CHARACTERS",
+      "page": 25,
+      "profiles": [
+        {
+          "name": "Melandra Hawkeye",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 125
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Shortbow",
+        "Amulet of the Moon"
+      ],
+      "specialRules": [
+        {
+          "name": "Dodge (5+)"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Scouts"
+        },
+        {
+          "name": "Evasion",
+          "text": "At the end of each combat Melandra is in, before Break tests are taken, she may choose to move out of combat. Place her anywhere within 1\" of the enemy unit she was fighting. She may move as normal in her next turn."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Blade of the Hawk",
+            "text": "Magic Weapon. This blade gives the wielder +1 Attack and +1 to Hit."
+          },
+          {
+            "name": "Pendant of the Old Ones",
+            "text": "Enchanted Item. Unless the model has charged or is fleeing, they may teleport anywhere on the battlefield (facing any direction) in the Remaining Moves sub-phase instead of moving, but they may not be placed within 1\" of enemy models."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Adventuress",
+      "raw": "MELANDRA HAWKEYE\nThe Adventuress\nProfile                                            M    WS     BS     S      T     W      I     A     Ld    Points\nMelandra Hawkeye                                   4     5      5     4      4     2      6     3      8     125\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Shortbow, Amulet of the Moon\n\nMAGIC ITEMS:\n  • Blade of the Hawk: Magic Weapon. This blade gives the wielder +1 Attack and +1 to Hit.\n  • Pendant of the Old Ones: Enchanted Item. Unless the model has charged or is fleeing, they may teleport\n        anywhere on the battlefield (facing any direction) in the Remaining Moves sub-phase instead of moving, but\n        they may not be placed within 1\" of enemy models.\n\nSPECIAL RULES: Dodge (5+), Forest Strider, Guerrilla Warfare, Sacrificial Hunt, Scouts\n   • Evasion: At the end of each combat Melandra is in, before Break tests are taken, she may choose to move out\n        of combat. Place her anywhere within 1\" of the enemy unit she was fighting. She may move as normal in her\n        next turn."
+    },
+    {
+      "id": "penthesilea",
+      "name": "Penthesilea",
+      "category": "SPECIAL CHARACTERS",
+      "page": 25,
+      "profiles": [
+        {
+          "name": "Penthesilea",
+          "M": 4,
+          "WS": 6,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 6,
+          "A": 3,
+          "Ld": 8,
+          "points": 150
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Frenzy"
+        },
+        {
+          "name": "Hatred"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Mark of the Serpent",
+          "text": "Penthesilea has the Always Strike First rule. Enemy models attacking her must re-roll successful rolls To Hit in close combat."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Throatcutter",
+            "text": "Magic Weapon. Additional hand weapon. This dagger gives the wielder the Poisoned Attacks and Killing Blow special rules."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Mark of the Serpent",
+      "raw": "PENTHESILEA\nThe Mark of the Serpent\nProfile                                            M    WS     BS     S      T     W      I     A     Ld    Points\nPenthesilea                                        4     6      5     4      4     2      6     3      8     150\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nEQUIPMENT: Hand weapon.\n\nMAGIC ITEMS:\n  • Throatcutter: Magic Weapon. Additional hand weapon. This dagger gives the wielder the Poisoned Attacks\n        and Killing Blow special rules.\n\nSPECIAL RULES: Forest Strider, Frenzy, Hatred, Guerrilla Warfare, Sacrificial Hunt\n   • Mark of the Serpent: Penthesilea has the Always Strike First rule. Enemy models attacking her must re-roll\n        successful rolls To Hit in close combat."
+    },
+    {
+      "id": "lysippe",
+      "name": "Lysippe",
+      "category": "SPECIAL CHARACTERS",
+      "page": 26,
+      "profiles": [
+        {
+          "name": "Lysippe",
+          "M": 4,
+          "WS": 5,
+          "BS": 5,
+          "S": 4,
+          "T": 4,
+          "W": 2,
+          "I": 5,
+          "A": 3,
+          "Ld": 8,
+          "points": 130
+        },
+        {
+          "name": "Blackfang (Jaguar)",
+          "M": 8,
+          "WS": 4,
+          "BS": 0,
+          "S": 4,
+          "T": 3,
+          "W": 1,
+          "I": 4,
+          "A": 2,
+          "Ld": 7,
+          "points": null
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Cavalry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": "Blackfang (Feline)",
+      "handler": null,
+      "baseSize": "25x50",
+      "equipment": [
+        "Hand weapon",
+        "light armour"
+      ],
+      "specialRules": [
+        {
+          "name": "Fast Cavalry"
+        },
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Hatred (Lizardmen)"
+        },
+        {
+          "name": "Mighty Blow (1) (Blackfang only)"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        },
+        {
+          "name": "Lysippe's War Cry",
+          "text": "Whenever Lysippe charges, she causes Fear. In addition, any unit charged suffers -1 to their Weapon Skill and Ballistic Skill when being charged by her. This has no effect on models with Immunity (Fear)."
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Lizard Bane",
+            "text": "Magic Weapon. Light lance. All attacks with this weapon always Hit on a 2+. Against Lizardmen, it always Wounds on at least a 3+."
+          },
+          {
+            "name": "Lysippe's Horned Helmet",
+            "text": "Magic Armour. This helmet gives Lysippe a 6+ armour save. In addition, she becomes subject to Frenzy."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": null,
+      "notes": [],
+      "unparsed": [],
+      "title": "The Mounted Avenger",
+      "raw": "LYSIPPE\nThe Mounted Avenger\nProfile                                           M     WS      BS     S     T     W       I     A     Ld    Points\nLysippe                                           4      5       5     4     4     2       5     3      8     130\nBlackfang (Jaguar)                                8      4       0     4     3     1       4     2      7\n\nTROOP TYPE: Cavalry (Special Character, Human)\n\nMOUNT: Blackfang (Feline)\n\nBASE SIZE: 25x50\n\nEQUIPMENT: Hand weapon, light armour\n\nMAGIC ITEMS:\n  • Lizard Bane: Magic Weapon. Light lance. All attacks with this weapon always Hit on a 2+. Against\n         Lizardmen, it always Wounds on at least a 3+.\n     •   Lysippe's Horned Helmet: Magic Armour. This helmet gives Lysippe a 6+ armour save. In addition, she\n         becomes subject to Frenzy.\n\nSPECIAL RULES: Fast Cavalry, Forest Strider, Guerrilla Warfare, Hatred (Lizardmen), Mighty Blow (1)\n(Blackfang only), Sacrificial Hunt\n    • Lysippe's War Cry: Whenever Lysippe charges, she causes Fear. In addition, any unit charged suffers -1 to\n        their Weapon Skill and Ballistic Skill when being charged by her. This has no effect on models with Immunity\n        (Fear)."
+    },
+    {
+      "id": "lwaxana",
+      "name": "Lwaxana",
+      "category": "SPECIAL CHARACTERS",
+      "page": 27,
+      "profiles": [
+        {
+          "name": "Lwaxana",
+          "M": 4,
+          "WS": 4,
+          "BS": 4,
+          "S": 3,
+          "T": 3,
+          "W": 3,
+          "I": 4,
+          "A": 2,
+          "Ld": 8,
+          "points": 305
+        }
+      ],
+      "unitSize": null,
+      "troopType": "Infantry",
+      "troopTags": [
+        "Special Character",
+        "Human"
+      ],
+      "armourSave": null,
+      "crew": null,
+      "drawnBy": null,
+      "mount": null,
+      "handler": null,
+      "baseSize": "20x20 or 25x25",
+      "equipment": [
+        "Hand weapon"
+      ],
+      "specialRules": [
+        {
+          "name": "Forest Strider"
+        },
+        {
+          "name": "Guerrilla Warfare"
+        },
+        {
+          "name": "Sacrificial Hunt"
+        }
+      ],
+      "options": [],
+      "magicItems": {
+        "allowances": [],
+        "fixed": [
+          {
+            "name": "Blue Nightshade Dagger",
+            "text": "Magic Weapon. All close combat attacks with this dagger have the Poisoned Attacks special rule. In addition, these attacks automatically Wound on a To Hit roll of 5+."
+          },
+          {
+            "name": "Staff of Retribution",
+            "text": "Arcane Item. Staff. Bound Spell (Level 2, cast on 7+). The Staff of Retribution contains a magic missile with a range of 24\" that causes D6 Strength 5 hits. Roll a D6 each time the Staff has been used. On a roll of a 1, the staff can no longer be used for the rest of the battle."
+          },
+          {
+            "name": "Voodoo Dolls",
+            "text": "Enchanted Item. Instead of attacking normally, the bearer may nominate a single enemy model in base contact and make a To Hit roll. If successful, that model is marked. At the start of each of the bearer’s Magic phases, the marked model must take a Strength test. If failed, it suffers D3 Wounds with no saves of any kind allowed."
+          },
+          {
+            "name": "Amulet of the Great Toad",
+            "text": "Talisman. Roll a D6 any time a spell is cast at the wearer of this Amulet or any unit they are with, before making any normal dispel attempt. On a 4+, the spell is automatically dispelled."
+          }
+        ]
+      },
+      "upgrades": [],
+      "gifts": [],
+      "magic": "Lwaxana is a Level 4 Wizard who uses one of the following Lores of Magic: Death, Shadow",
+      "notes": [],
+      "unparsed": [],
+      "title": "Curse Witch of Blue Stumps",
+      "raw": "LWAXANA\nCurse Witch of Blue Stumps\nProfile                                             M     WS     BS      S      T     W       I     A     Ld     Points\nLwaxana                                             4      4      4      3      3     3       4     2      8      305\n\nTROOP TYPE: Infantry (Special Character, Human)\n\nBASE SIZE: 20x20 or 25x25\n\nMAGIC: Lwaxana is a Level 4 Wizard who uses one of the following Lores of Magic:\n  • Death\n  • Shadow\nEQUIPMENT: Hand weapon\n\nMAGIC ITEMS:\n  • Blue Nightshade Dagger: Magic Weapon. All close combat attacks with this dagger have the Poisoned\n        Attacks special rule. In addition, these attacks automatically Wound on a To Hit roll of 5+.\n    •   Staff of Retribution: Arcane Item. Staff. Bound Spell (Level 2, cast on 7+). The Staff of Retribution contains\n        a magic missile with a range of 24\" that causes D6 Strength 5 hits. Roll a D6 each time the Staff has been\n        used. On a roll of a 1, the staff can no longer be used for the rest of the battle.\n    •   Voodoo Dolls: Enchanted Item. Instead of attacking normally, the bearer may nominate a single enemy model\n        in base contact and make a To Hit roll. If successful, that model is marked. At the start of each of the bearer’s\n        Magic phases, the marked model must take a Strength test. If failed, it suffers D3 Wounds with no saves of any\n        kind allowed.\n    •   Amulet of the Great Toad: Talisman. Roll a D6 any time a spell is cast at the wearer of this Amulet or any\n        unit they are with, before making any normal dispel attempt. On a 4+, the spell is automatically dispelled.\n\nSPECIAL RULES: Forest Strider, Guerrilla Warfare, Sacrificial Hunt"
+    }
+  ]
+}

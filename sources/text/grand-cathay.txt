@@ -1,0 +1,2204 @@
+SOURCE: Warhammer - Grand Cathay 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+  GRAND
+ CATHAY
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                        Celestial Dragon Monks .................................... 27
+THE LORE OF YIN .......................................................... 4                 Crane Gunners ................................................... 27
+                                                                                             Grenadiers ......................................................... 28
+THE LORE OF YANG..................................................... 5                      Flamethrower..................................................... 28
+MAGIC ITEMS....................................................................6             War Chariot ....................................................... 29
+       Magic Weapons ....................................................6                   Sky Lantern ....................................................... 30
+       Magic Armour ......................................................6                  Mercenary Ogres ............................................... 31
+       Talismans .............................................................7              Temple Dogs...................................................... 31
+       Arcane Items ........................................................7                Terracotta Warriors ............................................ 32
+       Enchanted Items ...................................................8                  Onyx Crowmen ................................................. 32
+       Magic Standards ...................................................9                  Stormhurler Crossbow ....................................... 33
+CHARACTERS ................................................................. 10              Dragon Cannon.................................................. 33
+                                                                                             Fire Rain Rocket ................................................ 34
+       Celestial Commanders .......................................10                RARE UNITS ......................................................................35
+       Dragon-Blooded Shugengan .............................. 11
+       Dragon Descendant ............................................12                      Longma Riders .................................................. 35
+       Alchemists ..........................................................13               Grand Cannon.................................................... 36
+       Astromancers .....................................................13                  Zhangu War Drum ............................................. 37
+       Gate Masters ......................................................14                 Wu Xing War Compass ..................................... 38
+       Magistrates .........................................................15               Sky-junk ............................................................ 39
+       Blademaster ........................................................16                Celestial Lion .................................................... 40
+CHARACTER MOUNTS ..............................................17                            Great Moon Bird ............................................... 40
+                                                                                             Terracotta Sentinel ............................................. 41
+       Warhorse ............................................................17               Guardian Lion.................................................... 41
+       Jade Longma ......................................................17          SPECIAL CHARACTERS ........................................... 42
+       Great Spirit Longma...........................................17
+CORE UNITS..................................................................... 18           Miao Ying .......................................................... 42
+                                                                                             Zhao Ming ......................................................... 43
+       Peasant Militia....................................................18                 Yuan Bo ............................................................. 44
+       Peasant Bowmen ................................................18                     Lui Yun .............................................................. 45
+       Peasant Horsemen ..............................................19                     Hua Gongzhu ..................................................... 45
+       Jade Warriors ......................................................20                Taoyan the Merciless ......................................... 46
+       Jade Bowmen .....................................................21                   Guan Fei ............................................................ 46
+       Jade Horsemen ...................................................22                   Tian Shi ............................................................. 47
+       Iron Hail Gunners...............................................23                    Zhuge Yi ............................................................ 48
+       Hill Tribesmen....................................................24                  Cheng Long ....................................................... 49
+       Monkey Warriors................................................24                     Saytang the Watcher .......................................... 49
+SPECIAL UNITS .............................................................. 25              The Monkey King ............................................. 50
+       Celestial Dragon Guard ......................................25               CREDITS .............................................................................. 51
+       Celestial Dragon Lancers ...................................26
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+This section of the book describes all the different units   CELESTIAL BLADE
+used in a Grand Cathayan army, along with any rules           Range:       Strength:     Special Rules:
+necessary to use them in your games of Warhammer.             Combat        As user      Parry (6+)
+Where a model has a special rule that is explained in
+the Warhammer rulebook, only the name of that rule is
+                                                             A Celestial Blade gives the wielder +1 To Wound.
+given. If a model has a special rule that is unique to it,
+that rule is detailed alongside its description. However,
+                                                             CRANE GUN
+there are a number of commonly recurring ‘army
+special rules’ that apply to several Grand Cathayan           Range:       Strength:     Special Rules:
+units, and these are detailed here.                           18/36"           6         Move or Fire*,
+                                                                                         Ponderous,
+CELESTIAL FORGED ARMOUR
+Models with this special rule gain a Magical Ward            *Does not apply if mounted on a Chariot.
+(6+).
+                                                             DRAGON FIRE PISTOLS
+HARMONY                                                       Range:       Strength:     Special Rules:
+Most of Grand Cathay's units are divided into two              8/12"           5         Armour Piercing (1),
+categories, Yin and/or Yang as described in the army                                     Flaming Attacks,
+list. Unless specified, models armed with missile                                        Quick Shot
+weapons count as Yin, and models armed with only
+close combat weapons count as Yang.                          DRAGON FIRE BOMBS
+                                                              Range:       Strength:     Special Rules:
+A Yin unit counts as being in Harmony if it is within 3"
+of non-fleeing Yang units with a combined Unit                 6/9"            5         Armour Piercing (1),
+Strength of 5 or more. A Yang unit counts as being in                                    Flaming Attacks (non-
+Harmony if it is within 3" of non-fleeing Yin units with                                 physical),
+a combined Unit Strength of 5 or more.                                                   March & Shoot,
+                                                                                         Quick Shot
+Yin units in Harmony may re-roll 1's To Hit with
+missile weapons. Yang units in Harmony may re-roll           Each Hit from a dragon fire bomb is multiplied into D3
+1's To Wound in close combat.                                Hits.
+
+MASTERY OF THE ELEMENTAL WINDS                               REPEATER CROSSBOW
+Models with this special rule gain a +1 casting bonus if      Range:       Strength:     Special Rules:
+there is one or more other friendly non-fleeing models        12/18"           2         Multiple Shots (3),
+with this special rule within 12".                                                       Rapid Fire
+
+WILL OF THE DRAGONS                                          THREE-EYED GUN
+A unit with this special rule may re-roll failed Panic        Range:       Strength:     Special Rules:
+tests caused by friendly units breaking from combat or         9/18"           5         Multiple Shots (3),
+getting destroyed within 6" of them, or when it is fled                                  Ponderous,
+through by a friendly unit.                                                              Rapid Fire
+
+
+
+
+                                                                                                                 3
+
+=== PAGE 4 ===
+                        THE LORE OF YIN
+POWER OF YIN                                                 BLOSSOM WIND
+Lore Attribute                                               Level 3                                     Cast on 10+
+Whenever a spell from the Lore of Yin is successfully        Blossom Wind is a direct damage spell with a range of
+cast, all enemy units within 6" of the caster suffer -1 to   24" that causes 2D6 Strength 3 Hits with the Armour
+their armour saves until the start of the caster's next      Piercing (1) special rule. In addition, the target unit
+magic phase.                                                 suffer -1 to its Weapon Skill and Ballistics skill until
+                                                             the start of the caster's next Magic phase.
+STORM OF SHADOWS
+Level 1                                        Cast on 6+    TALONS OF NIGHT
+Storm of Shadows is a hex spell with a range of 24".         Level 3                                     Cast on 12+
+The target unit suffer -1 to their Movement and have         Remains in play. Talons of Night is a magical vortex
+their Line of Sight limited to 12" until the start of the    that uses the small round template. Any model touched
+caster's next Magic phase.                                   by the template suffers a Strength 4 Hit with the
+                                                             Armour Piercing (1) special rule.
+CLOAK OF JET
+Level 1                                        Cast on 6+    ANCESTRAL WARRIORS
+Cloak of Jet is an augment spell with a range of 18".        Level 4                                     Cast on 13+
+Until the start of the caster's next Magic phase, no         Ancestral Warriors is a direct damage spell with a
+enemy spells can target the unit.                            range of 18". The target unit suffers 5D6 Attacks with
+                                                             Weapon Skill 4 and Strength 4, resolved as close
+MISSILE MIRROR                                               combat attacks.
+Level 2                                         Cast on 7+
+Missile Mirror is a hex spell with a range of 24". Until
+the start of the caster's next Magic phase, roll a D6 for
+every shot the target unit fires in the Shooting phase.
+On a 4+, that shot is instead resolved against the target
+unit, ignoring To Hit penalties for long range or stand
+& shoot. Attacks that use templates are not affected.
+
+
+
+
+4
+
+=== PAGE 5 ===
+                  THE LORE OF YANG
+STRENGTH OF YANG                                            WALL OF WIND & FIRE
+Lore Attribute                                              Level 3                                       Cast on 10+
+Whenever a spell from the Lore of Yang is successfully      Wall of Wind & Fire is a direct damage spell with a
+cast, all friendly units within 6" of the caster gain the   range of 24" that causes 2D6 Strength 3 Hits with the
+Armour Piercing (1) special rule until the start of the     Flaming Attacks special rule. In addition, the target unit
+caster's next magic phase.                                  suffer -1 to Leadership until the start of the caster's next
+                                                            Magic phase.
+JADE SHIELD
+Level 1                                      Cast on 6+     MIGHT OF HEAVEN & EARTH
+Jade Shield is an augment spell with a range of 12".        Level 3                                       Cast on 11+
+The target unit gains a Magical Ward (6+) until the         Might of Heaven & Earth is an augment spell with a
+start of the caster's next Magic phase.                     range of 18". The target unit gains +1 Weapon Skill, +1
+                                                            Strength, Flaming Attacks and Magical Attacks special
+STONE GROUND STANCE                                         rules until the start of the caster's next Magic phase.
+Level 1                                      Cast on 6+
+Stone Ground Stance is an augment spell with a range        CONSTELLATION OF THE DRAGON
+of 24". Until the start of the caster's next Magic phase,   Level 4                   Cast on 13+
+the target unit gains the Stubborn special rule (if they    Constellation of the Dragon is a direct damage area
+are already Stubborn, they instead become                   spell with a range of 24" that uses the small round
+Unbreakable) and enemies charging them counts as            template. All models underneath the template suffer a
+making a disordered charge.                                 Strength 5 Hit with the Multiple Wounds (D3) special
+                                                            rule.
+DRAGON'S BREATH
+Level 2                                       Cast on 7+
+Dragon's Breath is a direct damage spell. The caster
+makes a Breath Weapon Attack. This may be cast in
+close combat, following the normal rules for Breath
+Weapons. All models Hit suffer a Strength 5 Hit with
+the Flaming Attacks special rule.
+
+
+
+
+                                                                                                                      5
+
+=== PAGE 6 ===
+                                MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the Cathayans.
+These may be used in addition to the magic items found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                     SWORD OF NAN-GAU                                 20 points
+                                                             The wielder of this weapon gains the Armour Piercing
+JADE BLADE OF THE GREAT FLEET                   35 points    (3) and Hatred (Chaos) special rules.
+The wielder of this weapon gains +1 Strength and the         VERMILLION BLADE                                 20 points
+Regeneration (5+) special rule.
+                                                             The wielder of this weapon gains +1 To Hit and the
+NUKU CHO'S CROSSBOW                             35 points    Flaming Attacks special rule.
+Repeater crossbow. This weapon has the following             SUN & MOON BLADES                                15 points
+profile:
+                                                             Two hand weapons. These weapons have the Armour
+                                                             Piercing (1) and Immunity (Killing Blow) special rules.
+ Range:        Strength:      Special Rules:
+ 18/24"            3          Multiple Shots (6),            WRATH OF XEN YANG                                10 points
+                              Rapid Fire                     Light lance/spear. The wielder of this weapon gains the
+                                                             Flaming Attacks special rule.
+SILVER MOON BOW                                 30 points
+Longbow. This weapon has the following profile:
+                                                                          MAGIC ARMOUR
+ Range:        Strength:      Special Rules:
+                                                             JADE ARMOUR OF BEICHAI                          55 points
+ 24/36"            4          Armour Piercing (3),
+                                                             Heavy armour. The wearer of this armour gains a
+                              Multiple Shots (3)             Magical Ward (5+) and the Magic Resistance (2)
+                                                             special rule.
+SPIRIT LONGMA SPEAR                             30 points
+Light lance/spear. The wielder of this weapon gains the      QUICKSILVER ARMOUR                               35 points
+Ignores Armour saves special rule.                           Medium armour. The wearer of this armour gains the
+                                                             Always Strikes First special rule.
+VORPAL SHARD                                    30 points
+The wielder of this weapon always Wounds on a 2+.            SCALES OF THE CELESTIAL COURT 35 points
+                                                             Medium armour. The wearer of this armour gains the
+THE BRAZEN BLADE                                25 points    Natural Armour (5+) and Strider special rules.
+This weapon has the Multiple Wounds (2) special rule.
+In addition, Magical Ward and Regeneration saves             ARMOUR OF THE WARBIRD                            30 points
+cannot be taken against Wounds caused by it.                 Infantry only. Medium armour. The wearer of this
+                                                             armour gains the Fly (10) and Independent special
+DAWN GLAIVE                                     25 points    rules.
+Polearm. All enemy attacks against the wielder of this
+weapon suffer -1 To Hit in close combat.                     ASCENDANT CELESTIAL ARMOUR 25 points
+                                                             Heavy armour. The wearer of this armour is immune to
+THE SWORD OF REASON                             25 points    penalties to any of their characteristics and
+Great weapon. This weapon has the Killing Blow               automatically passes all characteristics tests.
+special rules, which takes effect on a 5+ rather than a 6.
+                                                             LAMINATE SHIELD                                  10 points
+ASCENDANT CELESTIAL BLADE                       20 points    Shield. Every time the bearer of this shield makes a
+Celestial Blade. The wielder of this weapon gains +1         successful Parry save, they may immediately make an
+Strength.                                                    additional Attack back against the model that struck the
+                                                             blow.
+BLADE OF XEN WU                                 20 points
+The wielder of this weapon gains +1 Strength and +1          MANTLE OF HEAVEN                                 10 points
+Attack. However, any unit joined by them cannot use          The wearer of this armour gains a 5+ armour save
+their Leadership.                                            against non-magical missile attacks.
+
+SERPENT FANG                                    20 points    SHIELD OF NAN-GAU                                10 points
+The wielder of this weapon gains the Armour Piercing         Shield. The bearer gains +2 armour save against all
+(2) and Poisoned Attacks special rules.                      attacks to their front in the first round of close combat.
+
+
+6
+
+=== PAGE 7 ===
+                 TALISMANS                                                 ARCANE ITEMS
+GUARDIAN FENG SHI BO                             40 points   CLOAK OF PO MEI                                   40 points
+All close combat and missile attacks targeting the           Relic. The bearer of this item gains a +1 casting and
+bearer of this item must re-roll successful To Hit rolls.    dispelling bonus.
+
+ROBES OF SHANG YANG                              40 points   CLOCKWORK COMPASS                                 35 points
+Bound Spell. This item contains the Wall of Wind &           Charm. One use only. This item can be used at the start
+Fire spell from the Lore of Yang. In addition, the bearer    of any of your Magic phases. Once used, all Remains
+gains a Magical Ward (6+) against missile attacks.           in Play spells within 24" of the bearer that are currently
+                                                             in play are automatically dispelled, and the effects of
+CRYSTAL OF KUNLAN                                30 points   all other spells within 24" of the bearer immediately
+The bearer of this item gains a Magical Ward (5+). In        come to an end.
+addition, for each successful Ward save they make in
+close combat, the enemy that struck the blow                 JADE AMULET                                       35 points
+immediately suffers a Strength 3 Hit with the Flaming        Relic. The bearer of this item may re-roll failed
+Attacks special rule.                                        channelling attempts.
+
+JET AMULET                                       25 points   SCROLLS OF ASTROMANCY                             35 points
+The bearer of this item and any unit they join gain the      Relic. Astromancer only. The bearer can re-roll all of
+Magic Resistance (2) special rule. In addition, you may      the dice rolled to cast or dispel a spell once per Magic
+re-roll any failed dispel attempts against spells directly   phase. This can effectively cancel a miscast result, and
+targeting them or their unit.                                cause Ultimate Power or a miscast.
+
+SIGIL OF SMOKE & POWDER                          25 points   STAFF OF WU XING                                  25 points
+All missile attacks targeting the bearer of this item or     Staff. The bearer of this staff can choose to re-roll all
+any unit they are with suffer -1 To Hit.                     the Winds of Magic dice each Magic phase.
+
+JADE BLOOD PENDANT                               20 points   SCROLLS OF WEI-JIN                                20 points
+Whenever the bearer kills one or more enemy models           Relic. The bearer of this item gains the Loremaster
+in close combat, roll a D6 at the end of the Close           special rule. However, they may only attempt to cast a
+Combat phase. On the roll of a 5+, the bearer recovers       number of spells equal to their Wizard Level in each of
+a single Wound lost earlier in the battle.                   their Magic phases.
+
+JAR OF ALL SOULS                                 20 points   MAW SHARD                                         15 points
+One use only. If the bearer of this item is killed,          Charm. One use only. The Maw Shard may be used in
+immediately roll a D6. On a 2+, they come back to life       any of your Magic phases. Once used, any double
+with 1 Wound remaining.                                      (except double 1's) rolled when the bearer casts spells
+                                                             counts towards Ultimate Power this turn.
+CELESTIAL SILK ROBE*                             15 points
+The wearer of this item gains the Magical Ward (6+)          SEAL OF XING PO*                                    5 points
+and Magic Resistance (1) special rules.                      Dragon-Blooded Shugengan or Dragon Descendant
+                                                             only. Relic. The bearer of this item may choose spells
+CROWN OF JADE*                                   10 points   from both the Lore of Yin and Yang in addition to the
+The bearer of this item gains a 4+ invulnerable save         spells from their other lore.
+against all enemy spells.
+
+
+
+
+                                                                                                                         7
+
+=== PAGE 8 ===
+         ENCHANTED ITEMS                                    FAN OF THE MAGISTER                            20 points
+                                                            Lord Magistrate or Magistrate only. The bearer of this
+ALCHEMIST'S MASK                                35 points   item allows friendly units to re-roll failed Leadership
+                                                            tests when attempting to use the Tactician special rule.
+Bound spell. This item contains the Transmutation of
+                                                            In addition, enemy units within 12" must re-roll
+Lead spell from the Lore of Metal.
+                                                            successful tests to march, counter-charge, redirect
+                                                            charges, restrain from pursuit and reform.
+ICON OF THE SPIRIT DRAGON                       35 points
+Bound spell. This item contains the Ancestral Warriors      FIRES OF NAN-GAU*                              15 points
+spell from the Lore of Yin.
+                                                            One use only. The bearer of this item gains a Breath
+                                                            Weapon with Strength 4 and the Flaming Attacks
+KITE OF THE UTTERMOST AIRS                      35 points
+                                                            special rule.
+The bearer can use this item in the Shooting phase.
+Choose one enemy unit with the Fly special rule within      GOLDEN LION*                                   15 points
+12" that is not in close combat; they suffer D6 Strength
+                                                            The bearer of this item and any unit they are with may
+4 automatic Hits.
+                                                            re-roll failed Psychology tests.
+CLEANSING WATER                                 30 points   VERMILLION QUILLS*                              15 points
+The bearer of this item and unit they join gains the
+                                                            One use only. This item can be used at the start of close
+Mighty Blow (1) special rule in turns that they charge.
+                                                            combat. The bearer of this item can re-roll all failed To
+                                                            Hit and To Wound rolls this turn.
+CRACKLEBLAZE                                    30 points
+One use only. This item can be used in the Shooting         ALCHEMIST'S ELIXIR OF IRON SKIN* 10 points
+phase. Place the small 3" template with the hole
+                                                            One use only. This item can be used at the start of any
+anywhere within 6". It scatters D3". Any model under
+                                                            phase. The character gains the Natural Armour (3+)
+the template suffer a Strength 4 hits with the Flaming
+                                                            special rule until the end of the turn.
+Attacks and Ignores Armour saves special rule.
+                                                            ALCHEMIST'S ELIXIR OF
+SPIRIT LANTERN                                  30 points
+                                                            PUISSANCE*                                     10 points
+The bearer of this item gains the Terror special rule. In
+                                                            One use only. This item can be used at the start of any
+addition, they may re-roll To Wound rolls of 1 against
+                                                            phase. The character gains +1 Strength and Attacks
+Daemons, Undead and Vampires.
+                                                            until the end of the turn.
+CATALYTIC KILN                                  25 points
+                                                            CLOAK OF THE MOON WIND                         10 points
+All enemy models in base contact with the bearer of
+                                                            Model on foot only. The bearer of this item gains the
+this item suffer a Strength 3 Hit with the Flaming
+                                                            Scouts special rule.
+Attacks special rule at the start of each close combat
+phase. Models with Immunity (Flaming Attacks) suffer
+                                                            ALCHEMIST'S ELIXIR OF VENOM*                     5 points
+a Strength 2 Hit.
+                                                            One use only. This item can be used at the start of any
+ASTROMANCER'S SPYGLASS                          20 points   phase. The character gains the Poisoned Attacks special
+                                                            rule until the end of the turn.
+The bearer of this item gives you +1 to choose which
+side of the table to deploy on, choosing the first turn
+and rolling for Ambushers to arrive. In addition, all
+enemy units within 30" must reveal all Hidden models
+and magic items they might have at the start of the
+game.
+
+
+
+
+8
+
+=== PAGE 9 ===
+         MAGIC STANDARDS                                    SERENE CLOUD PRAYER FLAG                        25 points
+                                                            The unit carrying this banner gains the Cold-blooded
+FLAG OF GRAND CATHAY                            55 points   special rule.
+The bearer gains the Hold Your Ground (6) special           STANDARD OF HEAVENLY FURY                       25 points
+rule. In addition, friendly units within 18" count as
+                                                            One use only. This item can be used at the start of any
+being in Harmony if within 6" of eligible Yin/Yang
+                                                            enemy Movement phase. Until the start of your next
+units rather than 3".
+                                                            turn, no enemy unit within 24" of this banner can use
+THE GREAT CELESTIAL BANNER                     50 points    the Fly special rule.
+The unit carrying this banner gains the Magical Ward        BANNER OF THE DRAGON'S
+(5+) special rule.
+                                                            WRATH                                           20 points
+JADE BANNER                                     30 points   The unit carrying this banner gains the Flaming Attacks
+                                                            and Impact Hits (1) special rules.
+The unit carrying this banner gains +2 combat
+resolution bonus.
+                                                            STANDARD OF SHANG-YANG                          20 points
+STANDARD OF WEI JIN                             30 points   The unit carrying this banner may re-roll 1's when
+                                                            taking armour saves.
+The unit carrying this banner gains +1 to their
+Leadership, and enemy units in base contact suffer -1
+                                                            DRAGON'S EYE BANNER                             15 points
+to their Leadership.
+                                                            Whenever the unit carrying this standard is the target of
+BANNER OF FENG SHI                              25 points   an enemy spell, roll a D6 before making the casting
+                                                            attempt. On a 3+, the enemy Wizard must choose
+The unit carrying this banner gains the Immunity
+                                                            another target. If no other target is available, the spell
+(Psychology) and Magical Attacks special rules.
+                                                            cannot be cast.
+BANNER OF THE EMPRESS' EYE                     25 points
+                                                            BASTION STANDARD                                15 points
+The unit carrying this banner gains +1 to Hit with
+                                                            The unit carrying this banner only suffer half (rounding
+missile weapons.
+                                                            up) their normal Leadership penalty when taking Break
+BANNER OF THE MOON EMPRESS                      25 points   tests and may re-roll failed Break tests.
+Infantry only. The unit carrying this banner gains the      STANDARD OF NAN-GAU                             10 points
+Scouts special rule.
+                                                            The unit carrying this banner gains 6" to the effective
+REVERED BANNER OF THE                                       range of their missile weapons.
+ANCESTORS                                       25 points
+                                                            BANNER OF XEN WUN                               10 points
+The unit carrying this banner gains +1 Weapon Skill.
+                                                            Enemy units cannot choose to Stand & Shoot or use
+                                                            Fire & Flee against the unit carrying this banner.
+
+
+
+
+                                                                                                                      9
+
+=== PAGE 10 ===
+                              CHARACTERS
+CELESTIAL COMMANDERS
+Profile                                            M     WS      BS   S   T     W      I     A     Ld     Points
+Celestial General                                  4      6       5   4   4     3      6     4      9      105
+Celestial Captain                                  4      5       5   4   4     2      5     3      8       60
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Celestial Forged Armour, Will of the Dragons, Yin/Yang
+
+OPTIONS:
+  • May choose one of the following:
+         - Spear                                                                                             free
+         - Additional hand weapon                                                                        +5 points
+         - Celestial blade                                                                               +5 points
+         - Light lance                                                                                   +5 points
+         - Polearm                                                                                      +10 points
+         - Great weapon                                                                                 +15 points
+     •   May choose one of the following:
+         - Shortbow                                                                                      +4 points
+         - Repeater crossbow                                                                             +5 points
+         - Longbow                                                                                       +6 points
+         - Crossbow                                                                                      +7 points
+         - Handgun                                                                                       +7 points
+         - Dragon fire pistol                                                                            +6 points
+     •   May choose one of the following:
+         - Light armour                                                                                  +3 points
+         - Medium armour                                                                                 +9 points
+         - Heavy armour                                                                                 +18 points
+     •   May be mounted on one of the following:
+         - Warhorse                                                                                   +14 points
+         - Jade Longma                                                                                +40 points
+         - Great Spirit Longma                                                                        +60 points
+         - War Chariot (replacing one of the crew)                                                    +70 points
+         - Great Moon Bird (General/Yin only)                                                        +140 points
+         - Celestial Lion (General/Yang only)                                                        +145 points
+     •   One Celestial Captain may carry the Battle Standard                                          +25 points
+     •   A Celestial Captain may take Magic Items up to a total of                                     50 points
+     •   A Celestial General may take Magic Items up to a total of                                    100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+         Items they might have.
+
+
+
+
+10
+
+=== PAGE 11 ===
+                              CHARACTERS
+DRAGON-BLOODED SHUGENGAN
+Profile                                            M      WS    BS     S      T     W      I     A     Ld     Points
+Dragon-Blooded Shugengan                           4       5     5     4      4     3      5     3      9      240
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Dragon-Blooded Shugengan is a Level 3 Wizard. They must be chosen to be aligned with either Yin or
+Yang.
+
+A Yin Wizard uses one of the following Lores of Magic:
+    • Beasts
+    • Death
+    • Metal
+    • Shadow
+A Yang Wizard uses one of the following Lores of Magic:
+    • Fire
+    • Heavens
+    • Light
+    • Life
+In addition to their chosen lore, a Dragon-Blooded Shugengan may also replace any number of spells from that lore
+with spells from either Yin or Yang depending on their alignment.
+
+SPECIAL RULES: Celestial Forged Armour, Mastery of the Elemental Winds, Will of the Dragons, Yin/Yang
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                     +35 points
+  • May choose one of the following:
+        - Spear                                                                                                  free
+        - Additional hand weapon                                                                             +5 points
+        - Celestial blade                                                                                    +5 points
+        - Light lance                                                                                        +5 points
+        - Polearm                                                                                           +10 points
+        - Great weapon                                                                                      +15 points
+    •   May take a dragon fire pistol                                                                        +6 points
+    •   May choose one of the following:
+        - Light armour                                                                                       +3 points
+        - Medium armour                                                                                      +9 points
+    •   May be mounted on one of the following:
+        - Warhorse                                                                                         +18 points
+        - Jade Longma                                                                                      +48 points
+        - Great Spirit Longma                                                                              +60 points
+        - Great Moon Bird (Yin only)                                                                      +140 points
+        - Celestial Lion (Yang only)                                                                      +145 points
+    •   May take Magic Items up to a total of                                                              100 points
+
+
+
+                                                                                                                    11
+
+=== PAGE 12 ===
+                                CHARACTERS
+DRAGON DESCENDANT
+Profile                                               M     WS      BS      S      T     W       I      A     Ld     Points
+Human Form                                            4      7       4      5      5     3       7      5     10      340
+Dragon Form                                           6      7       0      6      6     6       3      5     10
+
+TROOP TYPE: Infantry (Character, Human/Dragon)
+
+BASE SIZE: 20x20 or 25x25 (Dragon Descendant), 50x100, 60x100 or 100x150 (Dragon Form)
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Dragon Descendant is a Level 3 Wizard. They must be chosen to be aligned with either Yin or Yang.
+
+A Yin Wizard uses one of the following Lores of Magic:
+    • Beasts
+    • Death
+    • Metal
+    • Shadow
+A Yang Wizard uses one of the following Lores of Magic:
+    • Fire
+    • Heavens
+    • Light
+    • Life
+In addition to their chosen lore, a Dragon Descendant may also replace any number of spells from that lore with spells
+from either Yin or Yang depending on their alignment.
+
+SPECIAL RULES: Celestial Forged Armour, Mastery of the Elemental Winds, Will of the Dragons, Yin/Yang
+   • Transformation of the Dragon: A model with this special rule may transform into their Dragon Form at the
+         start of any of your turns, as long as it has physical space to do so. If they are in a unit, they must immediately
+         leave it and be placed within 1" of that unit, facing the same direction. If they are engaged in combat, they
+         must remain in base contact with the enemy unit if possible.
+
+         When transforming, they become a Monster (Draconid) with the Dragon Form profile above and gain the
+         Breath Weapon (Strength 4, Flaming Attacks), Fly (7) and Natural Armour (3+) special rules. However, they
+         cannot use any weapons or armour and counts as Level 1 Wizards. They may choose to transform back into
+         their Human form at the start of any of your turns. Any Wounds suffered in Dragon Form are carried over into
+         their Human form and vice versa (to a minimum of 1 Wounds) and are not restored upon transforming.
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                            +35 points
+  • May choose one of the following:
+         - Spear                                                                                                         free
+         - Additional hand weapon                                                                                   +5 points
+         - Celestial blade                                                                                          +5 points
+         - Polearm                                                                                                 +10 points
+         - Great weapon                                                                                            +15 points
+     •   May take light armour                                                                                      +3 points
+     •   May take Magic Items up to a total of                                                                     100 points
+
+
+
+12
+
+=== PAGE 13 ===
+                             CHARACTERS
+ALCHEMISTS
+Profile                                         M     WS     BS     S     T     W      I     A     Ld     Points
+Grand Alchemist                                 4      4      3     3     3     3      4     2      8      160
+Alchemist                                       4      3      3     3     3     2      3     1      7       65
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: An Alchemist is a Level 1 Wizard. A Grand Alchemist is a Level 3 Wizard. They use the Lore of Metal.
+
+SPECIAL RULES: Mastery of the Elemental Winds, Will of the Dragons, Yin
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                 +35 points
+  • May take light armour                                                                                +3 points
+  • May be mounted on a Warhorse                                                                        +15 points
+  • An Alchemist may take Magic Items up to a total of                                                   50 points
+  • A Grand Alchemist may take Magic Items up to a total of                                             100 points
+
+
+
+
+ASTROMANCERS
+Profile                                         M     WS     BS     S     T     W      I     A     Ld     Points
+Supreme Astromancer                             4      4      3     3     3     3      4     2      8      160
+Astromancer                                     4      3      3     3     3     2      3     1      7       65
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: An Astromancer is a Level 1 Wizard. A Supreme Astromancer is a Level 3 Wizard. They use the Lore of
+Heavens.
+
+SPECIAL RULES: Mastery of the Elemental Winds, Will of the Dragons, Yang
+
+OPTIONS:
+  • May take an additional Wizard Level                                                                 +35 points
+  • May take light armour                                                                                +3 points
+  • May be mounted on one of the following:
+        - Warhorse                                                                                    +15 points
+        - Wu Xing War Compass (Supreme Astromancer only, replacing the Apprentice Astromancer)       +120 points
+    •   An Astromancer may take Magic Items up to a total of                                           50 points
+    •   A Supreme Astromancer may take Magic Items up to a total of                                   100 points
+
+
+
+                                                                                                               13
+
+=== PAGE 14 ===
+                               CHARACTERS
+GATE MASTERS
+Profile                                             M     WS     BS      S     T     W       I     A     Ld     Points
+Gate Master                                         4      5      5      4     4     3       5     3      9      70
+Gate Keeper                                         4      4      4      4     4     2       4     2      8      45
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Will of the Dragons, Yin/Yang
+   • Bastion's Defenders: If a unit that is joined by a Gate Master/Gate Keeper gets charged in the flank or rear,
+         they cannot be Disrupted, enemy units do not gain flank or rear bonuses against them, they do not lose Parry
+         and can make supporting attacks in all directions.
+     •   Harmony of Stone & Steel: A Gate Master/Gate Keeper and any unit they join gain the Disciplined special
+         rule.
+
+OPTIONS:
+  • May choose one of the following:
+         - Spear                                                                                                   free
+         - Light lance                                                                                         +5 points
+         - Polearm                                                                                            +10 points
+     •   May choose one of the following:
+         - Shortbow                                                                                            +4 points
+         - Longbow                                                                                             +6 points
+         - Repeater crossbow                                                                                   +6 points
+         - Crossbow                                                                                            +7 points
+     •   May choose one of the following:
+         - Light armour                                                                                        +3 points
+         - Medium armour                                                                                       +9 points
+     •   May take a shield                                                                                     +5 points
+     •   May be mounted on a Warhorse                                                                         +15 points
+     •   One Gate Keeper may carry the Battle Standard                                                        +25 points
+     •   A Gate Keeper may take Magic Items up to a total of                                                   50 points
+     •   A Gate Master may take Magic Items up to a total of                                                  100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+         Items they might have.
+
+
+
+
+14
+
+=== PAGE 15 ===
+                              CHARACTERS
+MAGISTRATES
+Profile                                            M     WS       BS    S     T      W      I     A      Ld     Points
+Lord Magistrate                                    4      4        4    4     4      3      4     2       9      85
+Magistrate                                         4      3        3    3     3      2      3     1       8      50
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Inspiring Presence (6), Will of the Dragons, Yin/Yang
+   • Tactician: Unless the Magistrate is fleeing, one friendly Human unit with the Yin and/or Yang special rule
+        within 12" may be given one of the following bonuses at the start of each of your turns by passing a
+        Leadership test. Each bonus lasts until the start of your next turn. A unit can only benefit from one of these
+        bonuses at a time.
+        - Inspired Assault: The unit gains the Devastating Charge special rule.
+        - Inspired Defence: Enemy units charging this unit to the front counts as making a disordered charge.
+        - Inspired Marksmanship: The unit ignores all negative shooting modifiers not caused by spells or magic
+            items.
+
+OPTIONS:
+  • May take dragon fire bombs                                                                                +10 points
+  • May take light armour                                                                                      +3 points
+  • May be mounted on one of the following
+        - Warhorse                                                                                            +15 points
+        - Sky Lantern (replacing one of the crew)                                                             +85 points
+    •   A Magistrate may take Magic Items up to a total of                                                     50 points
+    •   A Lord Magistrate may take Magic Items up to a total of                                               100 points
+
+
+
+
+                                                                                                                     15
+
+=== PAGE 16 ===
+                               CHARACTERS
+BLADEMASTER
+Profile                                             M     WS      BS   S    T     W      I     A     Ld     Points
+Blademaster                                         4      6       5   4    4     2      6     3      8      120
+
+TROOP TYPE: Infantry (Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Dodge (5+), Killing Blow, Will of the Dragons, Yang
+   • Duellist: A Blademaster must always attempt to issue and accept challenges. While fighting in a challenge,
+         they may re-roll all failed rolls To Hit and To Wound.
+
+OPTIONS:
+  • May choose one of the following:
+         - Additional hand weapon                                                                          +5 points
+         - Celestial blade                                                                                 +5 points
+         - Spear                                                                                           +5 points
+         - Polearm                                                                                        +10 points
+         - Great weapon                                                                                   +15 points
+     •   May take light armour                                                                             +3 points
+     •   May take Magic Items up to a total of                                                             50 points
+
+NOTES:
+  • A Blademaster may never be the Army General.
+
+
+
+
+16
+
+=== PAGE 17 ===
+            CHARACTER MOUNTS
+WARHORSE
+Profile                                          M     WS    BS      S     T     W      I     A      Ld    Points
+Warhorse                                         8      3     0      3     3     1      3     1       5      -
+
+TROOP TYPE: War Beast (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+OPTIONS:
+  • May take barding                                                                                      +5 points
+
+
+
+
+JADE LONGMA
+Profile                                          M     WS    BS      S     T     W      I     A      Ld    Points
+Jade Longma                                      8      4     0      4     4     2      4     2       7      -
+
+TROOP TYPE: War Beast (Chimeric)
+
+BASE SIZE: 25x50, 30x60, 40x40, 40x60
+
+SPECIAL RULES: Fear, Fly (9), Natural Armour (6+)
+   • Impale: Mounts with this special rule gain the Mighty Blow (1) special rule when they charge.
+
+
+
+GREAT SPIRIT LONGMA
+Profile                                          M     WS    BS      S     T     W      I     A      Ld    Points
+Great Spirit Longma                              8      5     0      4     4     3      5     3       7      -
+
+TROOP TYPE: Monstrous Beast (Chimeric)
+
+BASE SIZE: 50x75 or 60x100
+
+SPECIAL RULES: Fear, Fly (9), Impale, Natural Armour (5+)
+   • Impale: Mounts with this special rule gain the Mighty Blow (1) special rule when they charge.
+
+
+
+
+                                                                                                                17
+
+=== PAGE 18 ===
+                                CORE UNITS
+PEASANT MILITIA
+Profile                                          M     WS      BS   S   T   W   I   A      Ld    Points
+Peasant Militiaman                               4      2       3   3   3   1   3   1       6     2.5
+
+UNIT SIZE: 20-60
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Expendable, Will of the Dragons, Yang
+
+OPTIONS:
+  • May choose one of the following:
+         - Spears                                                                                    free
+         - Pikes                                                                        +1.5 points/model
+         - Polearms                                                                     +1.5 points/model
+     •   May take light armour                                                          +0.5 point/model
+     •   May take shields (unless armed with pikes)                                     +0.5 point/model
+     •   May upgrade one Peasant Militiaman to a Leader                                         +5 points
+     •   May upgrade one Peasant Militiaman to a Musician                                       +5 points
+     •   May upgrade one Peasant Militiaman to a Standard Bearer                               +10 points
+
+
+
+
+PEASANT BOWMEN
+Profile                                          M     WS      BS   S   T   W   I   A      Ld    Points
+Peasant Bowmen                                   4      2       3   3   3   1   3   1       6      4
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shortbow
+
+SPECIAL RULES: Expendable, Will of the Dragons, Yin
+
+OPTIONS:
+  • May replace shortbows with one of the following:
+         - Repeater crossbows                                                            +1 point/model
+         - Longbows                                                                      +2 points/model
+         - Crossbows                                                                     +3 points/model
+     •   May take light armour                                                          +0.5 point/model
+     •   May upgrade one Peasant Bowmen to a Leader                                             +5 points
+     •   May upgrade one Peasant Bowmen to a Musician                                           +5 points
+     •   May upgrade one Peasant Bowmen to a Standard Bearer                                  +10 points
+
+18
+
+=== PAGE 19 ===
+                              CORE UNITS
+PEASANT HORSEMEN
+Profile                                         M    WS     BS       S   T   W   I   A      Ld    Points
+Peasant Horseman                                4     2      3       3   3   1   3   1       6      9
+Warhorse                                        8     3      0       3   3   1   3   1       5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Expendable, Fast Cavalry, Will of the Dragons, Yin/Yang
+
+OPTIONS:
+  • May choose one of the following:
+       - Light lances                                                                     +1 point/model
+       - Shortbows                                                                        +1 point/model
+       - Crossbows                                                                        +2 points/model
+       - Javelins                                                                         +2 points/model
+   •   May take shields (unless armed with shortbows or crossbows)                       +0.5 point/model
+   •   May take light armour                                                              +1 point/model
+   •   May upgrade one Peasant Horseman to a Leader                                              +5 points
+   •   May upgrade one Peasant Horseman to a Musician                                            +5 points
+   •   May upgrade one Peasant Horseman to a Standard Bearer                                   +10 points
+
+
+
+
+                                                                                                       19
+
+=== PAGE 20 ===
+                                CORE UNITS
+JADE WARRIORS
+Profile                                          M     WS    BS   S   T   W   I   A      Ld    Points
+Jade Warrior                                     4      3     3   3   3   1   3   1       7      4
+
+UNIT SIZE: 15-45
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, light armour
+
+SPECIAL RULES: Will of the Dragons, Yang
+
+OPTIONS:
+  • May choose one of the following:
+         - Spears                                                                                  free
+         - Pikes                                                                      +1.5 points/model
+         - Polearms                                                                   +1.5 points/model
+     •   May take medium armour                                                         +1 point/model
+     •   May take shields (unless armed with pikes)                                   +0.5 point/model
+     •   May upgrade one Jade Warrior to a Leader                                             +5 points
+     •   May upgrade one Jade Warrior to a Musician                                           +5 points
+     •   May upgrade one Jade Warrior to a Standard Bearer                                   +10 points
+         - May take a Magic Standard worth up to                                              25 points
+
+
+
+
+20
+
+=== PAGE 21 ===
+                             CORE UNITS
+JADE BOWMEN
+Profile                                      M     WS     BS   S   T   W   I   A    Ld    Points
+Jade Bowman                                  4      3      3   3   3   1   3   1     7      6
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shortbow, light armour
+
+SPECIAL RULES: Will of the Dragons, Yin
+
+OPTIONS:
+  • May replace shortbows with one of the following:
+       - Repeater crossbows                                                        +1 point/model
+       - Longbows                                                                  +2 points/model
+       - Crossbows                                                                 +3 points/model
+   •   May take medium armour                                                      +1 point/model
+   •   May upgrade one Jade Bowman to a Leader                                           +5 points
+   •   May upgrade one Jade Bowman to a Musician                                         +5 points
+   •   May upgrade one Jade Bowman to a Standard Bearer                                 +10 points
+       - May take a Magic Standard worth up to                                           25 points
+
+
+
+
+                                                                                               21
+
+=== PAGE 22 ===
+                               CORE UNITS
+JADE HORSEMEN
+Profile                                         M     WS      BS   S   T   W   I   A    Ld    Points
+Jade Horseman                                   4      3       3   3   3   1   3   1     7     11
+Warhorse                                        8      3       0   3   3   1   3   1     5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50
+
+EQUIPMENT: Hand weapon, light armour
+
+SPECIAL RULES: Fast Cavalry, Will of the Dragons, Yin/Yang
+
+OPTIONS:
+  • May choose one of the following:
+         - Shortbows                                                                   +1 point/model
+         - Crossbows                                                                   +2 points/model
+         - Light lances & shields                                                      +2 points/model
+         - Flails                                                                      +2 points/model
+         - Polearms                                                                    +2 points/model
+         - Three-eyed guns                                                             +5 points/model
+     •   May take medium armour                                                        +1 point/model
+     •   May take barding                                                              +1 point/model
+     •   May upgrade one Jade Horseman to a Leader                                           +5 points
+     •   May upgrade one Jade Horseman to a Musician                                         +5 points
+     •   May upgrade one Jade Horseman to a Standard Bearer                                 +10 points
+         - May take a Magic Standard worth up to                                             25 points
+
+
+
+
+22
+
+=== PAGE 23 ===
+                               CORE UNITS
+IRON HAIL GUNNERS
+Profile                                         M     WS        BS   S   T   W   I   A    Ld    Points
+Iron Hail Gunner                                4      3         3   3   3   1   3   1     7      9
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, blunderbuss, light armour
+
+SPECIAL RULES: Will of the Dragons, Yin
+
+OPTIONS:
+  • May replace blunderbusses with one of the following:
+        - Handguns                                                                                  free
+        - Three-eyed guns                                                                +3 points/model
+    •   May take medium armour                                                           +1 point/model
+    •   May upgrade one Iron Hail Gunner to a Leader                                           +5 points
+    •   May upgrade one Iron Hail Gunner to a Musician                                         +5 points
+    •   May upgrade one Iron Hail Gunner to a Standard Bearer                                 +10 points
+        - May take a Magic Standard worth up to                                                25 points
+
+
+
+
+                                                                                                     23
+
+=== PAGE 24 ===
+                                CORE UNITS
+HILL TRIBESMEN
+Profile                                          M     WS     BS     S       T   W   I   A    Ld    Points
+Hill Tribesman                                   4      3      3     3       3   1   3   1     6     2.5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Expendable, Independent
+
+OPTIONS:
+  • May choose one of the following:
+         - Additional hand weapons                                                           +1 point/model
+         - Spears                                                                            +1 point/model
+         - Javelins                                                                          +2 points/model
+         - Shortbows                                                                         +2 points/model
+     •   May take shields (unless they have two hand weapons or shortbows)                   +1 point/model
+     •   May be upgraded to Ambushers                                                        +1 point/model
+     •   May be upgraded to Skirmishers                                                      +1 point/model
+     •   May upgrade one Hill Tribesman to a Leader                                                +5 points
+     •   May upgrade one Hill Tribesman to a Musician                                              +5 points
+     •   May upgrade one Hill Tribesman to a Standard Bearer                                      +10 points
+
+
+
+
+MONKEY WARRIORS
+Profile                                          M     WS     BS     S       T   W   I   A    Ld    Points
+Monkey Warrior                                   5      3      3     3       3   1   4   1     6      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Beastman)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Dodge (6+), Expendable, Forest Strider, Independent, Obstacle Strider, Skirmishers
+
+OPTIONS:
+  • May choose one of the following:
+         - Additional hand weapons                                                           +1 point/model
+         - Blowpipes                                                                         +3 points/model
+     •   May upgrade one Monkey Warrior to a Leader                                                +5 points
+
+
+
+24
+
+=== PAGE 25 ===
+                           SPECIAL UNITS
+CELESTIAL DRAGON GUARD
+Profile                                         M     WS     BS       S   T   W   I   A      Ld    Points
+Celestial Dragon Guard                          4      4      4       3   3   1   4   1       8     10
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Polearm, medium armour
+  • Dragon Crossbow: Dragon crossbows have the following profile:
+           Range:        Strength:   Special Rules:
+           16/24"            3       Multiple Shots (2), Rapid Fire
+
+SPECIAL RULES: Stubborn, Will of the Dragons, Yin/Yang
+
+OPTIONS:
+  • May replace polearms with one of the following:
+        - Great weapons                                                                     +1 point/model
+        - Dragon crossbows                                                                 +4 points/model
+    •   May take shields (if armed with polearms)                                           +1 point/model
+    •   May take heavy armour                                                             +1.5 points/model
+    •   May upgrade one Celestial Dragon Guard to a Leader                                        +5 points
+    •   May upgrade one Celestial Dragon Guard to a Musician                                      +5 points
+    •   May upgrade one Celestial Dragon Guard to a Standard Bearer                              +10 points
+        - May take a Magic Standard worth up to                                                   50 points
+
+
+
+
+                                                                                                        25
+
+=== PAGE 26 ===
+                           SPECIAL UNITS
+CELESTIAL DRAGON LANCERS
+Profile                                            M     WS       BS    S   T    W      I     A     Ld    Points
+Celestial Dragon Lancer                            4      4        4    3   3    1      4     1      8     18
+Warhorse                                           8      3        0    3   3    1      3     1      5
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Warhorse (Equine)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Light lance, medium armour, shield, barding
+  • Fire Lance: A Fire Lance may be used in the first round of combat as an additional Strength 4 Attack with the
+         Armour Piercing (1) and Flaming Attacks special rules.
+
+SPECIAL RULES: Stubborn, Will of the Dragons, Yang
+
+OPTIONS:
+  • May replace light lances & shields with one of the following:
+         - Polearms                                                                                          free
+         - Flails                                                                                            free
+     •   May take fire lances (if armed with light lances)                                        +2 points/model
+     •   May take heavy armour                                                                    +2 points/model
+     •   May upgrade one Celestial Dragon Lancer to a Leader                                            +5 points
+     •   May upgrade one Celestial Dragon Lancer to a Musician                                          +5 points
+     •   May upgrade one Celestial Dragon Lancer to a Standard Bearer                                  +10 points
+         - May take a Magic Standard worth up to                                                        50 points
+
+
+
+
+26
+
+=== PAGE 27 ===
+                          SPECIAL UNITS
+CELESTIAL DRAGON MONKS
+Profile                                           M     WS     BS      S     T     W      I      A      Ld    Points
+Celestial Dragon Monk                             5      5      5      4     4     1      5      2       8     15
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Dodge (6+), Immunity (Psychology), Skirmishers, Strider, Yang
+   • Martial Arts Fighting Styles: At the start of each round of combat in which a unit of Dragon Monk fights,
+        they must choose one of the following Fighting Styles to perform. They may not use the same Fighting Style in
+        two consecutive turns of the same combat engagement.
+        - Black Tiger: The Dragon Monks gain +1 Attack.
+        - White Crane: The Dragon Monks gain the Always Strikes First special rule.
+        - Fanged Snake: The Dragon Monks gain the Killing Blow special rule.
+        - Great Dragon: The Dragon Monks gain +1 Strength.
+        - Praying Mantis: The Dragon Monks gain the Dodge (5+) special rule.
+
+OPTIONS:
+  • May take one of the following:
+        - Additional hand weapons                                                                    +1.5 points/model
+        - Polearms                                                                                    +2 points/model
+    •   May upgrade one Celestial Dragon Monk to a Leader                                                    +5 points
+
+
+
+
+CRANE GUNNERS
+Profile                                           M     WS     BS      S     T     W      I      A      Ld    Points
+Crane Gunner                                      4      3      4      3     3     2      3      2       7     15
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x40 or 25x50
+
+EQUIPMENT: Hand weapon, crane gun, light armour, tower shield
+  • Tower Shield: Tower Shields add +3 to the model's armour save against missile attacks to its front.
+SPECIAL RULES: Will of the Dragons, Yin
+
+OPTIONS:
+  • May upgrade to medium armour                                                                      +2 points/model
+
+NOTES:
+  • Crane Gunners have a Unit Strength of 2.
+
+                                                                                                                   27
+
+=== PAGE 28 ===
+                         SPECIAL UNITS
+GRENADIERS
+Profile                                        M    WS     BS     S      T      W     I   A    Ld    Points
+Grenadier                                      4     3      3     3      3      1     3   1     7      9
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, grenades, light armour
+  • Sky Rockets: Sky rockets have the following profile:
+            Range:    Strength:     Special Rules:
+            12/24"        3         Flaming Attacks, Multiple Shots (D6), Ponderous
+
+SPECIAL RULES: Skirmishers, Will of the Dragons, Yin
+
+OPTIONS:
+  • May replace grenades with sky rockets                                                     +2 points/model
+  • May take medium armour                                                                    +1 point/model
+  • May upgrade one Grenadier to a Leader                                                           +5 points
+
+
+
+
+FLAMETHROWER
+Profile                                        M    WS     BS     S      T      W     I   A    Ld    Points
+Flamethrower                                   4     3      3     3      3      1     3   2     7     20
+
+TROOP TYPE: Infantry (Human)
+
+BASE SIZE: 20x40 or 25x50
+
+EQUIPMENT: Hand weapon, flamethrower, medium armour
+  • Flamethrower: Flamethrowers are fire throwers with the following profile:
+            Range:    Strength:     Special Rules:
+             n/a          3         Cumbersome, Flaming Attacks
+
+SPECIAL RULES: Weapon Team, Will of the Dragons, Yin
+
+NOTES:
+  • You may take 1-2 Flamethrowers as a single Special choice.
+
+
+
+
+28
+
+=== PAGE 29 ===
+                        SPECIAL UNITS
+WAR CHARIOT
+Profile                                      M    WS   BS   S   T   W   I   A    Ld    Points
+War Chariot                                  7     -    -   5   4   4   -   -     -     70
+Crew                                         -     3    3   3   -   -   3   1     7
+Warhorse                                     -     3    0   3   -   -   3   1     5
+
+UNIT SIZE: 1-3
+
+TROOP TYPE: Chariot (Armour Save 6+)
+
+CREW: 2 Crew (Human)
+
+DRAWN BY: 2 Warhorses (Animal)
+
+BASE SIZE: 50x100 or 100x100
+
+EQUIPMENT: Light lance, shortbow, light armour
+
+SPECIAL RULES: Will of the Dragons, Yin/Yang
+
+OPTIONS:
+  • May replace light lances with polearms                                      +5 points/model
+  • May replace shortbows with crossbows                                        +5 points/model
+  • May take medium armour                                                      +8 points/model
+  • May take scythes                                                            +5 points/model
+  • May take up to two additional Crew                                          +6 points/Crew
+  • May take two additional Warhorses                                                 +6 points
+  • May upgrade one War Chariot to a standard bearer                                 +10 points
+
+
+
+
+                                                                                            29
+
+=== PAGE 30 ===
+                           SPECIAL UNITS
+SKY LANTERN
+Profile                                            M     WS      BS     S      T     W       I     A     Ld     Points
+Sky Lantern                                        -      -       -     5      5     5       -     -      -      90
+Crew                                               4      3       4     3      3     1       3     1      7
+
+TROOP TYPE: Chariot (Armour Save 5+)
+
+CREW: 5 Crew (Human)
+
+BASE SIZE: 100x100
+
+EQUIPMENT: Hand weapon, crane gun, light armour
+
+SPECIAL RULES: Fly (6), Will of the Dragons, Yin
+   • Heavenly Beacon: Friendly units within 12" of this model gain +1 Leadership when making Rally tests.
+UPGRADES:
+  • Sky Bombs: During the Remaining Moves sub-phase, models with this upgrade may drop a bomb unless they
+        are fleeing or have declared a charge that turn. To make a bombing run, select one unengaged enemy unit that
+        the Sky-junk moved over in that turn and place the large round template anywhere over the target unit; it
+        scatters D3". If a natural 1 is rolled, use the Bomb Misfire chart below. Sky bombs have the following profile:
+
+           Range:       Strength:      Special Rules:
+            n/a            4(6)        Multiple Wounds (D3)
+
+        Note that Multiple Wounds (D3) only applies to the model under the central hole.
+
+         BOMB MISFIRE TABLE
+          D6    Result
+           1    Premature Detonation: The Sky Lantern suffers a Strength 6 hit with the Multiple Wounds (D3)
+                special rule.
+         2-3    Jammed Release. Centre the 3" template over the Sky Lantern before scattering it and resolving
+                damage as normal.
+         4-6    Dud. Only the model under the template's central hole is hit, suffering a single Strength 4 hit.
+
+OPTIONS:
+  • May replace crane guns with blunderbusses & grenades                                                           free
+  • May take sky bombs                                                                                        +15 points
+
+NOTES:
+  • A Sky Lantern has a Line of Sight value of 10.
+
+
+
+
+30
+
+=== PAGE 31 ===
+                             SPECIAL UNITS
+MERCENARY OGRES
+Profile                                               M     WS      BS      S      T     W       I     A      Ld    Points
+Ogre                                                  6      3       3      4      4     3       2     3       7     25
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Ogre)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapons, gut-plate
+
+SPECIAL RULES: Independent, Natural Armour (6+)
+   • Gut-plate: A model with a gut-plate gains a 6+ armour save against attacks to the front.
+   • Ogre Charge: Each model with this special rule that successfully charges an enemy has the Impact Hits (1)
+          special rule. Models with this special rule that are part of a unit with ranks add their current Rank Bonus to the
+          Strength of the Impact Hits they inflict. In addition, they count as having one more rank than their actual
+          number for the purpose of determining Steadfast in any turn that they charge.
+
+OPTIONS:
+  • May choose one of the following:
+          - Bucklers                                                                                        +3 points/model
+          - Additional hand weapons                                                                         +3 points/model
+          - Great weapons                                                                                   +9 points/model
+    •     May take light armour                                                                             +3 points/model
+    •     May upgrade one Ogre to a Leader                                                                        +5 points
+    •     May upgrade one Ogre to a Musician                                                                      +5 points
+    •     May upgrade one Ogre to a Standard Bearer                                                              +10 points
+          - May take a Magic Standard worth up to                                                                 25 points
+
+
+
+
+TEMPLE DOGS
+Profile                                               M     WS      BS      S      T     W       I     A      Ld    Points
+Temple Dog                                            7      4       0      4      5     2       3     2       7     25
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: War Beast (Animated Construct)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Animated Construct, Fear, Impact Hits (1), Unstable
+
+
+
+
+                                                                                                                         31
+
+=== PAGE 32 ===
+                           SPECIAL UNITS
+TERRACOTTA WARRIORS
+Profile                                            M     WS     BS     S     T      W      I     A      Ld    Points
+Terracotta Warrior                                 4      2      2     3     3      1      2     1       3     3.5
+
+UNIT SIZE: 20-60
+
+TROOP TYPE: Infantry (Animated Construct)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Animated Construct, Unstable
+
+OPTIONS:
+  • May choose one of the following:
+         - Spears                                                                                                 free
+         - Shortbows                                                                                 +0.5 point/model
+         - Polearms                                                                                  +1.5 points/model
+         - Crossbows                                                                                 +2.5 points/model
+     •   May take shields (unless armed with shortbows or crossbows)                                 +0.5 point/model
+     •   May upgrade one Terracotta Warrior to a Leader                                                      +5 points
+     •   May upgrade one Terracotta Warrior to a Musician                                                    +5 points
+     •   May upgrade one Terracotta Warrior to a Standard Bearer                                            +10 points
+
+
+
+
+ONYX CROWMEN
+Profile                                            M     WS     BS     S     T      W      I     A      Ld    Points
+Onyx Crowman                                       4      4      0     3     3      1      4     2       7     16
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Elemental)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Expendable, Fear, Fly (10), Magical Attacks, Scouts, Yin, Unstable
+   • Eyes of the Empress: At the start of each of your turns, a unit of Onyx Crowmen with Line of Sight of any
+         enemy unit within 12" may choose to force the opponent to reveal all magic items and Hidden units they might
+         have.
+
+OPTIONS:
+  • May upgrade one Onyx Crowman to a Leader                                                                 +5 points
+
+
+
+
+32
+
+=== PAGE 33 ===
+                        SPECIAL UNITS
+STORMHURLER CROSSBOW
+Profile                                      M    WS      BS     S   T   W   I   A   Ld   Points
+Stormhurler Crossbow                         -     -       -     -   7   -   -   -    -    40
+Crew                                         4     3       3     3   3   1   3   1    7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x75 (Stormhurler Crossbow), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, repeater bolt thrower
+
+SPECIAL RULES: Will of the Dragons, Yin
+
+OPTIONS:
+  • May choose one of the following:
+       -   Light armour                                                               +1.5 points
+       -   Medium armour                                                              +4.5 points
+
+
+
+
+DRAGON CANNON
+Profile                                      M    WS      BS     S   T   W   I   A   Ld   Points
+Dragon Cannon                                -     -       -     -   7   -   -   -    -    85
+Crew                                         4     3       3     3   3   1   3   1    7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x75 (Dragon Cannon), 20x20 or 25x25 (Crew)
+
+EQUIPMENT: Hand weapon, cannon
+
+SPECIAL RULES: Will of the Dragons, Yin
+
+OPTIONS:
+  • May choose one of the following:
+       -   Light armour                                                               +1.5 points
+       -   Medium armour                                                              +4.5 points
+
+
+
+
+                                                                                              33
+
+=== PAGE 34 ===
+                           SPECIAL UNITS
+FIRE RAIN ROCKET
+Profile                                             M     WS      BS      S      T     W       I     A      Ld     Points
+Fire Rain Rocket                                    -      -       -      -      7     -       -     -       -      85
+Crew                                                4      3       3      3      3     1       3     1       7
+Ogre Loader                                         6      3       3      4      4     3       2     3       7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x75 or 60x100 (Fire Rain Rocket), 20x20 or 25x25 (Crew), 40x40 (Ogre Loader)
+
+EQUIPMENT: Hand weapon, rocket launcher, bastion rocket
+  • Bastion Rocket: Instead of firing normally, a Fire Rain Rocket may fire a bastion rocket. Bastion rockets are
+        rocket launchers that do not fire indirectly by default, and use the small template with the following profile:
+
+            Range:      Strength:       Special Rules:
+            12-48"         4(8)         Flaming Attacks, Multiple Wounds (D3)
+
+SPECIAL RULES: Will of the Dragons, Yin
+
+UPGRADES:
+  • Ogre Loader: An Ogre Loader has the Fear and Natural Armour (6+) special rule. In addition, it increases the
+        Unit Strength of the war machine by 3 rather than 1 and gives it Line of Sight (2).
+
+OPTIONS:
+  • May have an Ogre Loader                                                                                      +20 points
+  • May choose one of the following:
+        -    Light armour                                                                                      +1.5 points
+        -    Medium armour                                                                                     +4.5 points
+
+
+
+
+34
+
+=== PAGE 35 ===
+                                 RARE UNITS
+LONGMA RIDERS
+Profile                                          M    WS     BS      S     T     W      I     A       Ld    Points
+Longma Rider                                     4     5      4      4     3     1      5     2        8     48
+Longma                                           8     3      0      4     4     2      4     2        6
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Cavalry (Human)
+
+MOUNT: Longma (Chimeric)
+
+BASE SIZE: 25x50, 30x60, 40x40, 40x60
+
+EQUIPMENT: Light lance, medium armour, shield
+
+SPECIAL RULES: Celestial Forged Armour, Fear, Fly (9), Natural Armour (6+), Stubborn, Will of the
+Dragons, Yang
+   • Impale: Mounts with this special rule gain the Mighty Blow (1) special rule when they charge.
+OPTIONS:
+  • May replace light lances & shields with polearms                                                            free
+  • May take heavy armour                                                                            +4 points/model
+  • May take barding                                                                                 +2 points/model
+  • May upgrade one Longma Rider to a Leader                                                               +5 points
+  • May upgrade one Longma Rider to a Musician                                                             +5 points
+  • May upgrade one Longma Rider to a Standard Bearer                                                     +10 points
+        -   May take a Magic Standard worth up to                                                          50 points
+
+
+
+
+                                                                                                                 35
+
+=== PAGE 36 ===
+                                  RARE UNITS
+GRAND CANNON
+Profile                                            M      WS     BS      S     T      W       I   A    Ld     Points
+Grand Cannon                                       -       -      -      -     7      -       -   -     -      125
+Crew                                               4       3      3      3     3      1       3   1     7
+Ogre Loader                                        6       3      3      4     4      3       2   3     7
+
+TROOP TYPE: War Machine
+
+CREW: 3 Crew (Human)
+
+BASE SIZE: 50x75 or 60x100 (Grand Cannon), 20x20 or 25x25 (Crew), 40x40 (Ogre Loader)
+
+EQUIPMENT: Hand weapon, grand cannon
+  • Grand Cannon: A grand cannon is a cannon with the following profile:
+            Range:      Strength:       Special Rules:
+            12-72"         10           Flaming Attacks, Multiple Wounds (D6)
+
+        Place the small round template with the centre where the cannon ball lands before the bounce. All models
+        touched by the template that are not struck by the cannon ball suffer a Strength 3 Hit.
+
+SPECIAL RULES: Will of the Dragons, Yin
+
+UPGRADES:
+  • Ogre Loader: An Ogre Loader has the Fear and Natural Armour (6+) special rule. In addition, it increases the
+        Unit Strength of the war machine by 3 rather than 1 and gives it Line of Sight (2).
+
+OPTIONS:
+  • May have an Ogre Loader                                                                                 +20 points
+  • May choose one of the following:
+        -    Light armour                                                                              +1 point/Crew
+        -    Medium armour                                                                            +2 points/Crew
+
+
+
+
+36
+
+=== PAGE 37 ===
+                                  RARE UNITS
+ZHANGU WAR DRUM
+Profile                                            M     WS      BS     S      T     W      I      A     Ld     Points
+Zhangu War Drum                                    7      -       -     4      5     4      -      -      -      120
+Crew                                               -      3       3     3      -     -      3      1      7
+Warhorse                                           -      3       0     3      -     -      3      1      5
+
+TROOP TYPE: Chariot (Armour Save 6+, Human)
+
+CREW: 2 Crew (Human)
+
+DRAWN BY: 2 Warhorses (Equine)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Hand weapon, light armour
+
+SPECIAL RULES: Will of the Dragons, Yang
+   • Icon of the Great Cities: All friendly units within 12" of one or more Zhangu War Drums gain +1 to their
+        Leadership.
+    •   War Drum: At the start of each of your shooting phases, the Zhangu War Drum may choose one of the
+        following:
+        - Disdain of the Dragon Emperor: All friendly units within 12" of one or more Zhangu War Drums gain
+             the Fight in Extra Ranks (1) and Immunity (Psychology) special rules until the start of your next Shooting
+             phase.
+        - Bastion of the Great Cities: All friendly units within 12" of one or more Zhangu War Drums gain +1 to
+             their armour saves until the start of your next Shooting phase.
+
+OPTIONS:
+  • May take medium armour                                                                                    +10 points
+
+
+
+
+                                                                                                                     37
+
+=== PAGE 38 ===
+                                 RARE UNITS
+WU XING WAR COMPASS
+Profile                                           M     WS     BS     S      T     W      I     A     Ld     Points
+Wu Xing War Compass                               7      -      -     4      5     5      -     -      -      125
+Apprentice Astromancer                            -      3      3     3      -     -      3     1      7
+Warhorse                                          -      3      0     3      -     -      3     1      -
+
+TROOP TYPE: Chariot (Armour save 6+)
+
+CREW: 1 Apprentice Astromancer (Human)
+
+DRAWN BY: 4 Warhorses (Equine)
+
+BASE SIZE: 100x100
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Will of the Dragons, Yang
+   • Nexus of Elemental Winds: Arcane Item. Relic. A Wu Xing War Compass can cast the following Bound
+        Spells (Level 4, cast on 15+):
+        - Celestial Comet: Celestial Comet is a direct damage area spell with a range of 24" that uses the small
+            round template. Any models under the template suffer a Strength 5 Hit. The model under the hole suffers
+            Multiple Wounds (D6).
+        - Celestial Lightning: Celestial Lightning is a direct damage spell with a range of 24". It causes 2D6
+            Strength 5 hits that have the Lightning Attacks special rule.
+
+
+
+
+38
+
+=== PAGE 39 ===
+                               RARE UNITS
+SKY-JUNK
+Profile                                        M     WS     BS      S     T     W     I   A   Ld      Points
+Sky-junk                                       -      -      -      5     5     7     -   -    -       150
+Crew                                           4      3      4      3     3     1     3   1    7
+
+TROOP TYPE: Chariot (Armour Save 4+, Human)
+
+CREW: 5 Crew (Human)
+
+BASE SIZE: 100x150
+
+EQUIPMENT: Hand weapon, crane guns, rocket salvo, light armour
+  • Rocket Salvo: Rocket salvo uses the following profile:
+           Range:     Strength:     Special Rules:
+           12/24"         5         Flaming Attacks, Multiple Shots (5), Rapid Fire
+
+SPECIAL RULES: Fly (6), Heavenly Beacon (see Sky Lantern), Sky Bombs (see Sky Lantern), Will of the
+Dragons, Yin
+
+OPTIONS:
+  • May replace crane guns with blunderbusses & grenades                                                 free
+
+NOTES:
+  • A Sky-junk has a Line of Sight value of 10.
+
+
+
+
+                                                                                                          39
+
+=== PAGE 40 ===
+                                    RARE UNITS
+CELESTIAL LION
+Profile                                               M     WS      BS      S      T     W       I      A     Ld     Points
+Celestial Lion                                        6      5       0      5      5     4       5      4      7      145
+
+TROOP TYPE: Monstrous Creature (Feline-avian)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Fly (8), Mighty Blow (1), Natural Armour (6+), Yang
+
+
+
+GREAT MOON BIRD
+Profile                                               M     WS      BS      S      T     W       I      A     Ld     Points
+Great Moon Bird                                       2      4       0      5      5     4       5      4      7      140
+
+TROOP TYPE: Monstrous Creature (Avian)
+
+BASE SIZE: 50x50 or 50x75
+
+SPECIAL RULES: Fly (9), Yin
+   • Moon Flare: If a Great Moon Bird moves over an enemy unit in the Remaining Moves sub-phase, that unit
+         suffers D6 Strength 3 hits (resolved as attacks against the rear). In addition, it suffers -2 to its Movement until
+         the start of your next turn.
+
+
+
+
+40
+
+=== PAGE 41 ===
+                                  RARE UNITS
+TERRACOTTA SENTINEL
+Profile                                            M     WS     BS     S      T     W      I     A     Ld     Points
+Terracotta Sentinel                                6      4      0     6      7     6      1     5     10      235
+
+TROOP TYPE: Monster (Animated Construct)
+
+BASE SIZE: 50x75, 60x100, 80x100 or 100x150
+
+EQUIPMENT: Polearm, heavy armour
+
+SPECIAL RULES: Animated Construct, Regeneration (6+), Unstable, Yang
+
+UPGRADES:
+  • Granite Sentinel: The Sentinel gains the Immunity (Multiple Wounds) and Natural Armour (6+) special rules.
+  • Jade Sentinel: The Sentinel gains the Earthblood spell from the Lore of Life as a Bound Spell.
+  • Obsidian Sentinel: The Sentinel gains the Magic Resistance (2) special rule. In addition, enemy Wizards
+         within 12" suffer a -1 casting penalty.
+    •    Warpstone Sentinel: The Sentinel gains the Magical Attacks special rule, and models in base contact with one
+         or more Warpstone Sentinels suffer -1 to their Toughness (to a minimum of 1).
+
+OPTIONS:
+  • May be upgraded to one of the following:
+         -   Jade Sentinel                                                                                  +10 points
+         -   Obsidian Sentinel                                                                              +20 points
+         -   Warpstone Sentinel                                                                             +20 points
+         -   Granite Sentinel                                                                               +25 points
+
+
+
+
+GUARDIAN LION
+Profile                                            M     WS     BS     S      T     W      I     A     Ld     Points
+Guardian Lion                                      7      4      0     6      7     6      1     5     10      240
+
+TROOP TYPE: Monster (Animated Construct)
+
+BASE SIZE: 50x100 or 60x100
+
+SPECIAL RULES: Animated Construct, Impact Hits (D6), Unstable
+   • Jade Lion: Jade Lions have the Yang special rule and generate one Power Dice to your power pool each
+         Magic Phase. In addition, they know the Dragon's Breath spell from the Lore of Yang as a Bound Spell.
+    •    Jet Lion: Jet Lions have the Yin special rule and generate one Dispel Dice to your power pool each Magic
+         Phase. In addition, they know the Missile Mirror spell from the Lore of Yin as a Bound Spell.
+
+NOTES:
+  • Each Guardian Lion must either be a Jade Lion or Jet Lion.
+
+
+
+
+                                                                                                                    41
+
+=== PAGE 42 ===
+            SPECIAL CHARACTERS
+MIAO YING
+The Storm Dragon, Master of the Storm Winds, Supreme Matriarch of Nan-Gau
+Profile                                            M      WS     BS     S      T     W       I     A     Ld   Points
+Human Form                                         4       7      4     5      5     3       7     5     10    525
+Dragon Form                                        6       7      0     6      6     6       3     5     10
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 40x40 or 50x50 (Miao Ying), 50x100, 60x100 or 100x150 (Dragon Form)
+
+EQUIPMENT: Hand weapon, light armour
+
+MAGIC: Miao Ying is a Level 4 Wizard who uses spells from the Lore of Life. In addition, she may also replace any
+number of spells from those lores with spells from the Lore of Yin. In addition, she knows the following spells:
+   • Wrath of the Storm: Level 2, cast on 7+. Wrath of the Storm is an augment spell with a range of 24". The
+        target unit gains the Immunity (Psychology) and Magical Attacks special rules until the start of your next
+        Magic phase.
+   • The Storm Dragon's Fury: Level 3, cast on 10+. The Storm Dragon's Fury is a magic missile with a range of
+        24" that causes 2D3 Strength 5 Hits with the Lightning Attacks special rule.
+
+MAGIC ITEMS:
+  • Storm Wind Coronal: Magic Armour. The Storm Wind Coronal gives the wearer a 6+ armour save, +1 Power
+         dice each Magic phase and a Magical Ward (5+).
+     •   Vambraces of Yin: Talisman. All enemy attacks against the bearer suffer -1 to their Strength.
+
+SPECIAL RULES: Celestial Forged Armour, Hatred (Daemons of Chaos, Warriors of Chaos), Mastery of the
+Elemental Winds, Stubborn, Transformation of the Dragon (see Dragon Descendant), Will of the Dragons, Yin
+    • Disdain of the Dragons: All enemy units in base contact with Miao Ying suffer -1 to their Weapon Skill.
+    • Eye of the Storm: While in Dragon Form, Miao Ying gains the Lightning Attacks special rule.
+    • Supreme Matriarch of Nan-Gau: Miao Ying must always be the Army General.
+
+
+
+
+42
+
+=== PAGE 43 ===
+            SPECIAL CHARACTERS
+ZHAO MING
+The Iron Dragon, Lord of Shang-Yang
+Profile                                             M     WS      BS     S      T     W      I      A     Ld    Points
+Human Form                                          4      7       4     5      5     3      7      5     10     480
+Dragon Form                                         6      7       0     6      6     6      3      5     10
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25 (Zhao Ming), 50x100, 60x100 or 100x150 (Dragon Form)
+
+EQUIPMENT: Hand weapon, light armour
+
+MAGIC: Zhao Ming is a Level 4 Wizard who uses spells from Lore of Metal. In addition, he may also replace any
+number of spells from those lores with spells from the Lore of Yang. In addition, he knows the following spell:
+   • Master of Alchemy: Level 1, cast on 6+. Master of Alchemy is an augment spell with a range of 24". The
+        target unit gains the Armour Piercing (1) and Magical Attacks special rules until the start of your next Magic
+        phase.
+
+MAGIC ITEMS:
+  • Horns of Shang-Yang: Magic Armour. The Horns of Shang-Yang give the wearer a 6+ armour save and the
+         Magic Resistance (2) special rule.
+    •    The Burning Vambraces: Talisman. The Burning Vambraces gives the wearer +1 Toughness.
+
+SPECIAL RULES: Celestial Forged Armour, Mastery of the Elemental Winds, Transformation of the Dragon
+(see Dragon Descendant), Will of the Dragons, Yang
+     • Hardened Scale: While in Dragon Form, Zhao Ming may re-roll failed armour saves.
+     • Lord of Shang-Yang: Zhao Ming must always be the Army General.
+     • Warding Iron: Zhao Ming and any unit joined by him gains a Magical Ward (6+).
+
+
+
+
+                                                                                                                         43
+
+=== PAGE 44 ===
+            SPECIAL CHARACTERS
+YUAN BO
+The Jade Dragon, Master of the Meteor Winds, Lord of the Jade Court
+Profile                                            M      WS     BS     S      T     W       I     A     Ld    Points
+Human Form                                         4       7      4     5      5     3       7     5     10     455
+Dragon Form                                        6       7      0     6      6     6       3     5     10
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25 (Yuan Bo), 50x100, 60x100 or 100x150 (Dragon Form)
+
+MAGIC: Yuan Bo is a Level 4 Wizard who uses spells from the Lore of Heavens and the Lore of Light. In addition, he
+may also replace any number of spells from those lores with spells from the Lore of Yin and/or Yang.
+
+MAGIC ITEMS:
+  • The Dragon's Fang: Magic Weapon. The Dragon's Fang gives the wielder +1 Strength and the Armour
+         Piercing (2) special rule.
+     •   Armour of the Dragon's Gaze: Magic Armour. Light armour. The Armour of the Dragon's Gaze gives the
+         wearer a Magical Ward (6+). In addition, all friendly units within 6" gain the Immunity (Psychology) special
+         rule.
+
+SPECIAL RULES: Celestial Forged Armour, Mastery of the Elemental Winds, Transformation of the Dragon
+(see Dragon Descendant), Will of the Dragons, Yin/ Yang
+     • The Emperor's Executioner: While fighting in a challenge, Yuan Bo gains the Heroic Killing Blow special
+        rule.
+     • Lord of the Jade Court: Yuan Bo must always be the Army General.
+
+
+
+
+44
+
+=== PAGE 45 ===
+             SPECIAL CHARACTERS
+LUI YUN
+Lord of War
+Profile                                               M     WS      BS      S     T      W      I      A     Ld     Points
+Liu Yun                                               4      7       5      4     4      3      6      4      9      190
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+MAGIC ITEMS:
+  • Fierce Dragon: Magic Weapon. Light lance/spear. Fierce Dragon adds +1 Strength to the wielder's Attacks.
+          Instead of attacking normally, they may make a special attack; if this attack hits, resolve it in the same manner
+          as a hit from a Bolt Thrower.
+    •     Dragon Scale Armour: Magic Armour. Heavy armour. The Dragon Scale Armour gives the wearer +1
+          Toughness, and any successful To Wound rolls against them must be re-rolled.
+
+SPECIAL RULES: Celestial Forged Armour, Will of the Dragons, Yang
+   • Grand General: All friendly units with the Yin or Yang special rules within 12" of Liu Yun have the
+          Disciplined special rule.
+
+OPTIONS:
+  • May be mounted on a Warhorse                                                                                  +15 points
+
+
+
+
+HUA GONGZHU
+General of the Army of the Lady
+Profile                                               M     WS      BS      S     T      W      I      A     Ld     Points
+Hua Gongzhu                                           4      6       5      4     4      3      6      4      9      175
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Medium armour
+
+MAGIC ITEMS:
+  • Blade of the Two Moons: Magic Weapon. Celestial blade. This weapon gives Hua Gongzhu the Parry (6+)
+          special rule. For each successful Parry she makes, she may make a single attack back against the model that
+          struck the blow.
+    •     Amulet of the Emperor's Favour: Enchanted Item. This Amulet causes the bearer and any unit they join to
+          count their Unit Strength as double its actual value for all purposes.
+
+SPECIAL RULES: Celestial Forged Armour, Will of the Dragons, Yang
+   • Beloved General: All friendly models with the Yin or Yang special rule within 12" of Hua Gongzhu may re-
+          roll failed Panic tests and Rally tests.
+
+OPTIONS:
+  • May be mounted on a Warhorse                                                                                  +15 points
+
+
+                                                                                                                         45
+
+=== PAGE 46 ===
+            SPECIAL CHARACTERS
+TAOYAN THE MERCILESS
+Lord of Shang-Yang
+Profile                                              M      WS     BS      S      T      W      I      A     Ld     Points
+Taoyan the Merciless                                 4       6      5      4      4      3      6      4      9      180
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Medium armour
+
+MAGIC ITEMS:
+  • Tyrant's Talon: Magic Weapon. Polearm. This weapon gives the wielder the Armour Piercing (1) and
+         Multiple Wounds (D6) special rule.
+
+SPECIAL RULES: Celestial Forged Armour, Fear, Will of the Dragons, Yang
+   • Fuelled by Vengeance: Each time Taoyan the Merciless suffers an unsaved Wound, she gains the Hatred
+         special rule for the remainder of the game.
+     •   Ultimate Verdict: Whenever Taoyan the Merciless is fighting in a challenge, she gains the Killing Blow
+         special rule.
+
+
+
+
+GUAN FEI
+Captain of the Celestial Dragon Guard
+Profile                                              M      WS     BS      S      T      W      I      A     Ld     Points
+Guan Fei                                             4       6      5      4      4      2      5      3      8      130
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Medium armour
+
+MAGIC ITEMS:
+  • Green Dragon Glaive: Magic Weapon. Polearm. Each successful Hit in close combat is multiplied into D3
+         Hits, and all attacks have the Armour Piercing (1) special rule. In addition, he gains the Parry (5+) special rule.
+
+SPECIAL RULES: Celestial Forged Armour, Stubborn, Will of the Dragons, Yang
+   • Captain of the Celestial Dragon Guard: Guan Fei must be accompanied by a unit of Celestial Dragon Guard
+         or Celestial Dragon Lancers, and he may not leave this unit. He and his unit have the Cold-blooded special
+         rule.
+
+OPTIONS:
+  • May be mounted on a Warhorse                                                                                  +15 points
+
+
+
+
+46
+
+=== PAGE 47 ===
+               SPECIAL CHARACTERS
+TIAN SHI
+Master of the Heavens, Sage of the Stars
+Profile                                                M     WS      BS     S      T      W      I      A     Ld    Points
+Tian Shi                                               4      4       3     3      3      3      4      2      8     335
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: Tian Shi is a Level 4 Wizard who uses spells from the Lore of Heavens.
+
+MAGIC ITEMS:
+  • Staff of Overwhelming Thunder: Arcane Item. Staff. The bearer of the Staff of Overwhelming Thunder may
+           re-roll the number of Hits caused by Urannon's Thunderbolt and Chain Lightning.
+    •      Celestial Robe: Arcane Item. Relic. The Celestial Robe generates D3 Power Dice in the Magic Phase. Once
+           per battle, the bearer may elect to cast a single spell automatically without any Power dice at its lowest power
+           level. After this ability is used however, the Robe has no further effect and will not generate any additional
+           Power dice for the remainder of the battle.
+
+SPECIAL RULES: Loremaster (Lore of Heavens), Mastery of the Elemental Winds, Will of the Dragons, Yang
+   • Master of the Heavens: Tian Shi may re-roll one Power dice on each casting attempt.
+OPTIONS:
+  • May take light armour                                                                                          +3 points
+  • May be mounted on one of the following:
+           -   Warhorse                                                                                          +15 points
+           -   Wu Xing War Compass (replacing the Apprentice Astromancer)                                       +120 points
+
+
+
+
+                                                                                                                          47
+
+=== PAGE 48 ===
+             SPECIAL CHARACTERS
+ZHUGE YI
+Master of Tactics
+Profile                                             M     WS      BS     S      T     W       I     A     Ld     Points
+Zhuge Yi                                            4      4       4     4      4     3       4     2      9      210
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • Lotus Needle: Magic Weapon. This weapon has the following profile:
+            Range:        Strength:       Special Rules:
+             16/24"            3          Multiple Shots (3), Poisoned Attacks, Rapid Fire
+     •   Phoenix Feather Fan: Talisman. At the beginning of the Close Combat phase, select one enemy model in
+         base contact with Zhuge Yi. This model loses 1 Attack and is subject to the Always Strikes Last special rule for
+         the duration of the turn.
+     •   Guqin of Everlasting Repose: Enchanted Item. The Guqin may be played at the start of any of your turns.
+         When it is played, one unengaged enemy unit within 12" must pass a Psychology test or be unable to
+         voluntarily move, cast spells or shoot until the start of your next turn.
+
+SPECIAL RULES: Inspiring Presence (6), Tactician (see Lord Magistrate), Will of the Dragons, Yin
+   • Grand Strategist: Zhuge Yi's Tactician special rule has a range of 18". In addition, he may use all three
+         bonuses in each of your turns.
+
+OPTIONS:
+  • May be mounted on one of the following
+         -   Warhorse                                                                                          +15 points
+         -   Sky Lantern (replacing one of the crew)                                                           +85 points
+
+
+
+
+48
+
+=== PAGE 49 ===
+             SPECIAL CHARACTERS
+CHENG LONG
+Grand Master of the Celestial Dragon Monks
+Profile                                          M     WS     BS     S     T     W      I     A     Ld    Points
+Cheng Long                                       5      7      7     4     4     2      6     4      9     190
+
+TROOP TYPE: Infantry (Special Character, Human)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Dodge (5+), Immunity (Psychology), Strider, Yang
+   • Supreme Martial Arts Fighting Styles: At the start of each round of close combat in which Cheng Long
+        fights, he must choose one of the following Fighting Styles to perform. He may not use the same Fighting
+        Style in two consecutive turns of the same combat engagement.
+        - Black Tiger: Cheng Long gains +D3 Attacks.
+        - White Crane: Cheng Long gains the Always Strikes First special rule and +1 To Hit in close combat.
+        - Fanged Snake: Cheng Long gains the Heroic Killing Blow special rule.
+        - Great Dragon: Cheng Long gains +2 Strength.
+        - Praying Mantis: Cheng Long gains the Dodge (3+) special rule.
+    •   Fiery Breath: Cheng Long has a Strength 3 Breath Weapon with the Flaming Attacks special rule.
+    •   Grandmaster: A unit of Celestial Dragon Monks joined by Cheng Long becomes Stubborn as long as he
+        remains with it. However, he must always accept challenges when possible, and may not be the Army General.
+
+
+
+
+SAYTANG THE WATCHER
+Sentinel of the Heavens
+Profile                                          M     WS     BS     S     T     W      I     A     Ld    Points
+Saytang the Watcher                              6      4      4     6     6     6      1     5     10     295
+
+TROOP TYPE: Monster (Special Character, Animated Construct)
+
+BASE SIZE: 50x75, 60x100, 80x100 or 100x150
+
+EQUIPMENT: Hand weapon, heavy armour
+
+MAGIC ITEMS:
+  • Wind Bow: Magic Weapon. Bolt thrower. This weapon has the following profile:
+           Range:      Strength:      Special Rules:
+           32/48"          6          Cumbersome, Ignores Armour Saves, Multiple Wounds (D3)
+
+SPECIAL RULES: Animated Construct, Loner, Fly (7), Regeneration (6+), Unstable, Yin
+   • Master of the Stone Legions: Saytang and any friendly Animated Constructs within 12" gain a Magical Ward
+        (6+) and suffer 1 Wound less from Unstable than normal.
+
+
+
+
+                                                                                                               49
+
+=== PAGE 50 ===
+          SPECIAL CHARACTERS
+THE MONKEY KING
+The Great Trickster
+Profile                                           M     WS      BS     S      T        W   I     A     Ld     Points
+The Monkey King                                   5      6       5     4      4        2   6     3      8      155
+
+TROOP TYPE: Infantry (Special Character, Beastman)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Light armour
+
+MAGIC ITEMS:
+  • Ideal Golden-bound Cudgel: Magic Weapon. The Ideal Golden-Bound Cudgel gives the Monkey King +2
+       Strength. In addition, models attacking him in close combat suffer -1 To Hit.
+
+SPECIAL RULES: Dodge (6+), Independent, Martial Arts Fighting Styles (see Celestial Dragon Monks), Strider
+   • Trickster: The Monkey King may never be the Army General, and he may only join units of Monkey
+       Warriors. In addition, enemies within charge distance of him counts as being subject to the Berserk Rage part
+       of the Frenzy special rule, unless they have the Immunity (Psychology) special rule (not including Frenzied
+       models).
+
+
+
+
+50
+
+=== PAGE 51 ===
+                      CREDITS
+                        Written & Edited by:
+                              Mathias Eliasson
+
+            Based on Warhammer Fantasy by Games-Workshop
+
+                        Additional Material:
+                                Stefan Wolf
+
+Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+                                                                                 51

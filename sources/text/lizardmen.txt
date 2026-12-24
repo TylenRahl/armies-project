@@ -1,0 +1,1956 @@
+SOURCE: Warhammer - Lizardmen 3.1.pdf
+
+=== PAGE 1 ===
+WARHAMMER ARMIES:
+LIZARDMEN
+
+
+
+
+     By Mathias Eliasson
+           v.3.1
+  UNOFFICIAL ARMY LIST
+                           1
+
+=== PAGE 2 ===
+                                                     CONTENTS
+ARMY SPECIAL RULES ................................................ 3                        Jungle Swarms ................................................... 22
+THE LORE OF GEOMANCY ..................................... 4                                 Terrawings ......................................................... 22
+BLESSED SPAWNINGS ................................................. 5                SPECIAL UNITS ..............................................................23
+DISCIPLINES OF THE OLD ONES .........................6                                       Temple Guard .................................................... 23
+                                                                                             Cold One Riders ................................................ 24
+MAGIC ITEMS.................................................................... 7            Kroxigors ........................................................... 24
+       Magic Weapons ....................................................7                   Chameleon Skinks ............................................. 25
+       Magic Armour ......................................................7                  Horned One Riders ............................................ 25
+       Talismans .............................................................8              Terradon Riders ................................................. 26
+       Arcane Items ........................................................8                Ripperdactyl Riders ........................................... 27
+       Enchanted Items ...................................................9                  Salamander ........................................................ 28
+       Magic Standards .................................................10                   Razordon ........................................................... 28
+CHARACTERS .................................................................. 11     RARE UNITS ..................................................................... 29
+       Slann Mage-Priest .............................................. 11                   Aggradon Riders................................................ 29
+       Saurus Leaders ...................................................12                  Ancient Salamander........................................... 29
+       Skink Chiefs .......................................................13                Bastiladon .......................................................... 30
+       Skink Priests .......................................................14               Stegadon ............................................................ 31
+       Kroxigor Ancient................................................15                    Arcanadon ......................................................... 32
+       Chameleon Stalker .............................................15                     Troglodon .......................................................... 32
+CHARACTER MOUNTS ............................................. 16                            Coatl .................................................................. 33
+                                                                                             Dread Saurian .................................................... 33
+       Temple Guard Palanquin ....................................16
+       Raptadon ............................................................16       SPECIAL CHARACTERS ........................................... 34
+       Cold One ............................................................16               Lord Mazdamundi ............................................. 34
+       Horned One ........................................................16                 Lord Kroak ........................................................ 35
+       Terradon .............................................................17              Kroq-Gar ........................................................... 36
+       Ripperdactyl .......................................................17                Chakax ............................................................... 37
+       Aggradon............................................................17                Gor-Rok ............................................................. 38
+       Carnosaur ...........................................................18               Tehenhauin ........................................................ 39
+CORE UNITS..................................................................... 19           Tiktaq'to ............................................................. 40
+                                                                                             Tetto'eko ............................................................ 41
+       Saurus Warriors ..................................................19
+                                                                                             Oxyotl ................................................................ 42
+       Skink Cohort ......................................................19
+                                                                                             Nakai the Wanderer ........................................... 42
+       Skink Skirmishers ..............................................20
+       Raptadon Riders .................................................21           CREDITS ............................................................................. 43
+
+
+
+
+2
+
+=== PAGE 3 ===
+              ARMY SPECIAL RULES
+This section of the book describes all the different units   FIREFLY FROG VENOM
+used in a Lizardmen army, along with any rules               Models with this upgrade gain the Poisoned Attacks
+necessary to use them in your games of Warhammer.            special rule for their missile attacks.
+Where a model has a special rule that is explained in
+the Warhammer rulebook, only the name of that rule is        PREDATORY FIGHTER
+given. If a model has a special rule that is unique to it,   Whenever a model with this special rule rolls a 6 To
+that rule is detailed alongside its description. However,    Hit in close combat, it immediately makes another
+there are a number of commonly recurring ‘army               Attack; roll To Hit and To Wound as normal. Attacks
+special rules’ that apply to several Lizardmen units, and    generated by the Predatory Fighter special rule do not
+these are detailed here.                                     generate further Attacks. This applies to all fighting
+                                                             models in the unit, including models making
+BLOOD FRENZY                                                 supporting attacks.
+Once a model or unit with this special rule has inflicted
+one or more unsaved Wounds, it immediately becomes           In addition, a unit that contains one or more models
+subject to Frenzy until the end of the next turn.            with this special rule that attempts to restrain pursuit
+                                                             suffer a Leadership modifier equal to the result they
+CHAMELEON                                                    won the combat against that unit by, just like a
+Models shooting at a unit with this special rule suffer a    Frenzied unit.
+-1 penalty To Hit.
+
+
+
+
+                                                                                                                        3
+
+=== PAGE 4 ===
+     THE LORE OF GEOMANCY
+EARTH TREMORS                                                   CAVERNOUS CREVASSE
+Lore Attribute                                                  Level 2                                        Cast on 10+
+Every time a spell from the Lore of Geomancy is                 Cavernous Crevasse is a direct damage area spell that
+successfully cast on an enemy unit or a unit suffers one        uses the line template. Place it 12" in length, with its
+or more unsaved Wounds from it, that unit suffers -1 to         starting point anywhere within 18" from the caster. Each
+its Movement value until the start of the caster's next         model in the way must roll a D6 per Wound on their
+Magic phase. This has no effect on models with the Fly          profile – for each roll of a 4+ they suffer a Wound which
+or Strider special rules.                                       Ignores Armour Saves and Regeneration.
+
+EARTH LINE                                                      SEISMIC UPHEAVAL
+Signature Spell                                  Cast on 8+     Level 3                                        Cast on 10+
+Earth Line is a direct damage area spell that uses the          Seismic Upheaval is a hex with a range of 24". All
+line template. Place it from one of the battlefield corners     models in the unit must take a Dangerous Terrain test and
+directly to the caster. Each model in the way must pass a       suffer a -1 To Hit penalty in close combat and with
+Toughness test or suffer a Wound with the Ignores               missile weapons until the start of the caster's next Magic
+Armour Saves special rule.                                      phase.
+
+EMPOWERED OBSINITE                                              TELEPATHIC SUMMONS
+Level 1                                          Cast on 8+     Level 3                                        Cast on 10+
+Empowered Obsinite is an augment spell with a range of          Telepathic Summons is a conveyance spell that targets a
+18". The target unit gains the Armour Piercing (2) special      friendly unit within 24". The target is immediately picked
+rule until the start of the caster's next Magic phase.          up and may be moved to any position on the battlefield
+                                                                within 12" of the caster, just like a summoning spell.
+TECTONIC SHIFT
+Level 1                                          Cast on 8+     ASSAULT OF STONE
+Tectonic Shift is a special type of spell. Choose one piece     Level 3                                        Cast on 12+
+of terrain within 24". You may move the target up to            Assault of Stone is a direct damage area spell with a
+2D3" in any direction while still retaining its original        range of 24" that uses the small round template. All
+facing, stopping within 1" of any other terrain. Unless it      models under the template suffer a Strength 5 hit.
+is in combat, any unit in that terrain piece is moved with
+it, stopping within 1" of other units. In addition, the unit    GRAVITIC REDIRECTION
+is subject to Earth Tremors.                                    Level 4                                        Cast on 12+
+                                                                Gravitic Redirection is a direct damage spell with a
+EARTHEN RAMPARTS                                                range of 12". Roll a D6 for each model in the target unit;
+Level 1                                          Cast on 9+     for each result of 4+, they suffer a Wound which Ignores
+Remains in play. Earthen Ramparts is an augment spell           Armour Saves.
+with a range of 18". While the spell is in effect, the target
+counts as being behind a wall (a defended obstacle that         RUINATION OF CITIES
+gives hard cover and a -1 To Hit modifier to charging           Level 4                                        Cast on 13+
+models in base contact with them) on all sides. The spell       Ruination of Cities is a direct damage spell with a range
+is immediately dispelled if the unit moves for any reason.      of 18". The target unit suffers 2D6 Strength 5 hits. A unit
+                                                                that suffers any wounds from this spell will have all its
+ENTOMB                                                          movement halved (rounding up) in its next Movement
+Level 2                                          Cast on 9+     phase. Units inside a building take 3D6 Strength 5 hits.
+Remains in play. Entomb is a hex with a range of 24" that
+can be cast on an unengaged unit. While the spell is in         THE GREAT LEVELLER
+effect, the target cannot move, use missile attacks or be       Level 4                                        Cast on 15+
+damaged in any way (except by the Lore of Geomancy)             The Great Leveller is a direct damage aura spell with a
+and is treated as impassable terrain for all purposes.          range of 12". All units (friend and foe, except the caster)
+                                                                within range (even if they are engaged in close combat)
+UPROOT THE MOUNTAINS                                            suffer 3D6 Strength 5 Hits.
+Level 2                                          Cast on 9+
+Uproot the Mountains is a summoning spell with a range
+of 18" that summons a hill with one level, no more than
+6" in diameter. Alternatively, the caster can target an
+existing hill within 18" and remove it from play. Any unit
+on or under the hill when the spell is cast are subject to
+Earth Tremors.
+4
+
+=== PAGE 5 ===
+               BLESSED SPAWNINGS
+Characters and units that can take Blessed Spawnings are detailed in the army list. The cost below only applies
+to characters. Lords may take up to 3 Blessed Spawnings. Heroes, Core and Special units may take up to 2
+Blessed Spawnings. Core units that take more than one Blessed Spawning count as Special units, and Special
+units counts as Rare units.
+
+BLESSED MARK OF THE OLD ONES 10 points                      BLESSED SPAWNING OF ITZL                        5 points
+One per army, Characters only (not including Special        Mounted models only. Models with this Blessed
+Characters). The character may re-roll a total of 3 dice    Spawning re-roll Stupidity and Berserk Rage tests.
+to either To Hit, To Wound, armour saves or
+invulnerable saves during the game.                         BLESSED SPAWNING OF QUETZL                      5 points
+                                                            Models with this Blessed Spawning can never have
+BLESSED SPAWNING OF CHOTEC                      10 points   their armour save reduced to less than 6+.
+Models with this Blessed Spawning re-roll failed
+Charge and Pursuit distances.                               BLESSED SPAWNING OF HUANCHI                     5 points
+                                                            Models on foot only. Models with this Blessed
+BLESSED SPAWNING OF TEPOK                       10 points   Spawning have the Ambushers and Forest Strider
+Models with this Blessed Spawning have the Magic            special rules.
+Resistance (2) special rule.
+                                                            BLESSED SPAWNING OF TLAZCOTL 5 points
+BLESSED SPAWNING OF SOTEK                       10 points   Models with this Blessed Spawning may re-roll failed
+Models with this Blessed Spawning have the                  Psychology tests.
+Devastating Charge special rule.
+                                                            BLESSED SPAWNING OF TZUNKI                      5 points
+                                                            Models on foot only. Models with this Blessed
+                                                            Spawning have the Aquatic special rule and +2
+                                                            Initiative.
+
+
+
+
+                                                                                                                   5
+
+=== PAGE 6 ===
+DISCIPLINES OF THE OLD ONES
+A Slann Mage-Priest can purchase Disciplines of the Old Ones as detailed in the Lizardmen Army List. Each
+Discipline of the Old Ones can only be taken once in each army (excluding Special Characters).
+
+THE FOCUSED RUMINATION                          30 points   TRANSCENDENT HEALING                           20 points
+Once per Magic phase, the Slann may add an                  If this model is alive at the end of any friendly Magic
+additional 'free' Power dice to the casting attempt         phase, roll a number of D6 equal to the difference
+before rolling the dice. This can cause a Miscast or        between the Slann Mage-Priest's starting number of
+Ultimate Power as normal, and can cause the Mage-           Wounds and its current number of Wounds. For each
+Priest to roll more dice than normally allowed.             roll of a 6, the Slann Mage-Priest immediately recovers
+                                                            a single Wound lost earlier in the battle.
+FOCUS OF MYSTERY                                30 points
+The Slann Mage-Priest has the Loremaster special rule.      DEEP CONTEMPLATIONS                             15 points
+This discipline cannot be combined with the Wandering       Whenever the Slann Mage-Priest successfully casts a
+Deliberations or Deep Contemplations disciplines.           spell, they can immediately choose one of the
+                                                            Signature Spells from one of the eight Winds of Magic
+HARMONIC ALIGNMENT                              30 points   in the Warhammer rulebook which they can cast for the
+The Slann Mage-Priest gains a +1 bonus to channel           remainder of the Magic phase. That newly chosen spell
+power and dispel dice.                                      will always use that spell lore's lore attribute. This
+                                                            discipline cannot be combined with the Focus of
+BECALMING COGITATION                            25 points   Mystery or Wandering Deliberations discipline.
+The Slann Mage-Priest re-rolls its first failed dispel
+attempt in each Magic phase.                                RESERVOIR OF ELDRITCH ENERGY 10 points
+                                                            At the end of the opponent's Magic phase, the Slann
+SOUL OF STONE                                   25 points   Mage-Priest can store a single unused dispel dice
+When rolling on the Miscast table, the Slann Mage-          remaining in your pool. At the beginning of your next
+Priest can choose to subtract 1 from the result (to a       Magic phase, roll a D6; on a 2+ you can add that dice
+minimum of 2) or add 1 to the result (to a maximum of       to your power pool. On the roll of a 1, that bonus dice
+12), instead of accepting the original result.              is lost. If the Slann is slain before their next Magic
+                                                            phase, the bonus dice is lost.
+WANDERING DELIBERATIONS                         25 points
+The Slann Mage-Priest may choose their spells from a        UNFATHOMABLE PRESENCE                          10 points
+combination of any of the eight Winds of Magic in the       Roll a D3 at the start of each enemy Magic phase; the
+Warhammer rulebook. However, they may only choose           Slann Mage-Priest has the Magic Resistance (*) special
+one Signature Spell. This discipline cannot be              rule until the end of that phase, where the result of 1
+combined with the Focus of Mystery or Deep                  gives Magic Resistance (1), a result of 2 gives Magic
+Contemplations disciplines.                                 Resistance (2) and a result of 3 gives Magic Resistance
+                                                            (3).
+THE HARROWING SCRUTINY                          20 points
+The Slann Mage-Priest has the Terror special rule.          VAST INTELLECT                                 10 points
+                                                            The Slann Mage-Priest can choose one additional spell.
+HIGHER STATE OF
+CONSCIOUSNESS                                   20 points
+The Slann Mage-Priest has the Ethereal special rule,
+but cannot join units.
+
+
+
+
+6
+
+=== PAGE 7 ===
+                               MAGIC ITEMS
+This section contains the rules for some of the most iconic and powerful magical artefacts used by the
+Lizardmen. These may be used in addition to the magic items found in the Warhammer rulebook.
+
+           MAGIC WEAPONS                                     STAFF OF THE LOST SUN                             15 points
+                                                             Skink Priest or Skink High Priest only. This weapon
+SCIMITAR OF THE                                              uses the following profile:
+SUN RESPLENDENT                                45 points
+                                                              Range:        Strength:        Special Rules:
+This weapon gives the wielder +2 Attacks and the
+                                                               18"              5            Multiple Shots (3)
+Hatred special rule.
+                                                             STAFF OF SOTEK                                    10 points
+BLADE OF REALITIES                             40 points
+                                                             Skink Priest or Skink High Priest only. This weapon
+No armour or Magical Ward saves can be taken against
+                                                             has the following profile:
+Wounds caused by this weapon.
+                                                              Range:        Strength:        Special Rules:
+BLADE OF REVERED TZUNKI                        35 points
+                                                               12"              6            Multiple Wounds (D3),
+This weapon gives the wielder +1 Strength and the
+                                                                                             Poisoned Attacks
+Ignores Armour Saves special rule.
+
+STEGADON WAR-SPEAR                             35 points                  MAGIC ARMOUR
+Skink High Chief on Stegadon only. Light lance. This
+weapon gives the bearer's mount the Impact Hits              SACRED STEGADON HELM OF ITZA 40 points
+(2D6+1) special rule.                                        This armour gives the wearer a 6+ armour save. In
+                                                             addition, they gain +1 Toughness and the Impact Hits
+THE LASH OF ITZAOTYL                           30 points     (D3) special rule.
+This weapon gives the wielder the Always Strikes First
+special rule. In addition, any Monster successfully Hit      HIDE OF THE COLD ONES                             40 points
+by this weapon one or more times in a single round           Oldblood or Scar-veteran on foot only. The wearer of
+must pass a Leadership test. If failed, it cannot Attack     this armour gains +1 Toughness as well as the Fear,
+this close combat phase.                                     Natural Armour (5+) and Stupidity special rules.
+
+SWORD OF THE HORNET                            25 points     SHIELD OF CHAQUA                                  30 points
+This weapon allows the wielder to re-roll 1's To Hit,        Shield. All missile attacks targeting the bearer of this
+and enemies must re-roll 6's To Hit against them.            shield or any unit they are with suffer -1 To Wound.
+
+THE PIRANHA BLADE                              20 points     CORONAL SHIELD                                    25 points
+The wielder has the Multiple Wounds (D3) and Armour          Shield. All close combat attacks directed against the
+Piercing special rules (1).                                  bearer of this shield must re-roll successful rolls To Hit.
+
+DAGGER OF SOTEK                                15 points     THE MAIMING SHIELD                                20 points
+Skink Only. This weapon gives the wielder the Killing        Shield. This armour gives the bearer +1 Attack and the
+Blow special rule. In addition, all Skaven treat the         Magical Attacks special rule.
+model as having the Fear special rule.
+                                                             SHIELD OF THE MIRRORED POOL                       20 points
+BURNING BLADE OF CHOTEC                        15 points     Shield. Any magic missile that strikes the bearer of this
+This weapon gives the wielder the Armour Piercing (2)        armour or any unit they are with is reflected on the roll
+and Flaming Attacks special rules.                           of 2+ on a D6. If the spell is reflected, the results of the
+                                                             magic missile are resolved against the caster of the
+SACRIFICIAL HEART                                            spell and any unit they are with.
+CLOTH OF CHOTEC                                15 points
+Sling. All shots from this weapon have +1 Strength.
+
+
+
+
+                                                                                                                        7
+
+=== PAGE 8 ===
+                 TALISMANS                                  ROD OF THE STORM                                 35 points
+                                                            Staff. Bound Spell. This item contains the Urannon's
+AURA OF QUETZL                                  25 points   Thunderbolt spell from the Lore of Heavens.
+This talisman gives the wearer the Magical Ward (4+)        THE TETRAGON OF TECTONIC
+special rule against attacks with Strength 5 or more.
+                                                            DISPLACEMENT                                     35 points
+DIVINE PLAQUE OF PROTECTION                     25 points   Relic. Bound Spell. The Tetragon of Tectonic
+                                                            Displacement contains the Tectonic Shift spell from the
+Slann Mage-Priest only. This talisman gives the wearer
+                                                            Lore of Geomancy.
+and any unit they are with the Magical Ward (5+)
+special rule against missile attacks.
+                                                            CUBE OF DARKNESS                                 30 points
+ZOETIC DIAL                                     25 points   Charm. One use only. When an enemy spell has been
+                                                            cast, a Wizard with this item can use it instead of
+After deployment is complete, write down a number of
+                                                            attempting to dispel the spell using dispel dice. If he
+your choice. At the start of your turn that corresponds
+                                                            does so, roll a D6; on the roll of a 2+ the spell is
+with that number, the bearer gains the Magical Ward
+                                                            automatically dispelled – otherwise the spell is
+(2+) special rule for the remainder of the turn, and
+                                                            resolved as normal. In either case, roll a separate D6
+immediately regains any Wounds lost previously
+                                                            for every Remains in Play spell currently in effect; on a
+during the game.
+                                                            2+ that spell automatically ends.
+GLYPH NECKLACE                                  20 points
+                                                            PLAQUE OF XOLOC                                  30 points
+All close combat attacks directed against the bearer of
+                                                            Charm. Once use only. This item may be used before
+this talisman suffer -1 To Hit.
+                                                            attempting to cast any spell with a casting value of 10
+AMULET OF ITZL                                  20 points   maximum. Once used, the spell is cast automatically
+                                                            without using any Power dice. It may be dispelled as
+One use only. This talisman automatically ignores the
+                                                            normal on its minimum casting value.
+first unsaved Wound suffered.
+                                                            DIADEM OF POWER                                  20 points
+INCANDESCENT RECTRICES                          10 points
+                                                            Relic. This item allows you to save up to two unused
+One use only. If this model would be removed as a
+                                                            Power dice at the end of your Magic phase and add
+casualty, immediately roll a D6. On a 3+, the model
+                                                            them to your side's Dispel dice pool in the next enemy
+remains with 1 Wound, and any additional Wounds
+                                                            Magic phase.
+suffered are ignored.
+                                                            PLAQUE OF TEPEE                                  15 points
+              ARCANE ITEMS                                  Relic. Every time an enemy spell targets the wearer or
+                                                            their unit, roll a D6. On a 5+, the spell is dispelled and
+CRYSTALLINE SKULL                               60 points   has no effect. If the roll is failed, you may attempt to
+Relic. Each time the bearer of this item successfully       dispel the spell as normal.
+casts a spell, add +1 Power Dice to the pool (to a
+maximum of 3 per Magic Phase). In addition, once per        PLAQUE OF TEPOK                                  10 points
+battle the bearer may choose to destroy this item at the    Slann Mage-Priest only. Relic. The model bearing this
+end of any of your Magic phases. If they do so, pick        item can choose an additional spell from another Lore
+one enemy unit within 12". Roll a number of dice equal      of Magic than the one they have chosen.
+to the number of Power dice in the pool. For each roll
+of a 3+, that unit suffer a Wound that Ignores Armour       COATL FAMILIAR*                                   5 points
+Saves.                                                      Charm. One use only. This item can be used at the start
+                                                            of any of your Magic phases. When used, the bearer
+CUPPED HANDS OF THE OLD ONES 45 points                      may attempt to cast any one spell from any Lore of
+Slann Mage-Priest only. Charm. One use only. If the         Magic normally available to them.
+bearer of this item miscasts, roll a D6. On a roll of 1
+the bearer suffers the results of the miscast as normal.
+On 2+ the miscast is ignored. In addition, any enemy
+Wizards within line of sight of the Slann Mage-Priest
+will count as having rolled a 7 on the Miscast table.
+
+PLAQUE OF DOMINION                              35 points
+Relic. Bound spell (Level 2, cast on 8+). This item
+contains a hex aura spell with a range of 18". All
+enemy Wizards within range have the Stupidity special
+rule until the start of the caster's next Magic phase.
+
+
+
+8
+
+=== PAGE 9 ===
+         ENCHANTED ITEMS                                   THE INCANTATION OF
+                                                           XETLIPOCUTZL                                    25 points
+BLOOD STATUETTE OF SPITE                       35 points   One use only. The bearer can use this item at the start
+                                                           of any of your Magic phases. All enemy units within
+Bound Spell (Level 2, cast on 7+). This item contains a
+                                                           12" must immediately take a Panic test using an
+direct damage spell with a range of 12" that targets
+                                                           additional D6, discarding the lowest result.
+one enemy model, even in a unit. The target model
+must pass a Toughness test or suffer a Wound which
+                                                           THRONE OF THE LOST GODS                         20 points
+Ignores Armour Saves. If the model takes a Wound
+from this spell, it must immediately take another          Slann Mage-Priest with Mage-Priest Palanquin only.
+Toughness test, losing another Wound if it fails again.    The model gains +1 Wound and the Fly (8) special rule.
+This continues until either the model passes a
+                                                           CHARM OF THE JAGUAR WARRIOR 15 points
+Toughness test or is slain.
+                                                           Saurus on foot only. This item gives the bearer
+PRISM OF AMYNTOK                               35 points   Movement 8 and the Scouts special rule.
+Slann only. Bound spell (Level 2, cast on 8+). This
+                                                           CURSE-CHARM OF TEPOK                              15 points
+item contains a direct damage area spell that uses the
+line template. Place it 12" in length from the caster's    One use only. When an enemy Wizard rolls on the
+base, entirely within their front arc. Each model in the   Miscast table, the bearer of this item may force them to
+way suffers a Strength 6 Hit with the Flaming Attacks      re-roll the result.
+special rule. This has a +1 bonus To Wound against
+Daemons, Undead and Vampires.
+                                                           BANE HEAD*                                      10 points
+                                                           The bearer of this item gains the Multiple Wounds (2)
+THE CLOAK OF FEATHERS                          30 points   special rule against one enemy model, nominated at the
+Skink character on foot only. This item gives the          start of the battle.
+wearer the Fly (10) and Magic Resistance (1) special
+rules.
+                                                           CARNOSAUR PENDANT*                              10 points
+                                                           Saurus Oldblood or Scar-Veteran only. The bearer of
+THE EGG OF QUANGO                              30 points   this item gains the Blood Frenzy special rule.
+One use only. This item can be used at the start of any
+Close Combat phase. Nominate one enemy unit in base
+                                                           PLAQUE OF FATE*                                 10 points
+contact with the bearer or his unit, roll a D6 and         The bearer of this item may re-roll one roll To Hit, To
+consult the table below to find out what happens. Any      Wound, armour or invulnerable save per turn.
+Wounds inflicted count towards combat results.
+                                                           RELOCATION ORB                                  10 points
+  D6    Result                                             Slann only. One use only. If the bearer of this item has
+   1    The enemy unit immediately suffers D6              suffered any unsaved Wounds at the end of any phase,
+        Strength 3 hits.                                   they may be moved anywhere within 12" just like a
+ 2-3    The enemy unit immediately suffers D6              summoning spell, even if they are in combat.
+        Strength 4 hits.
+ 4-6    The enemy unit immediately suffers 2D6             SOTEK'S GAZE                                    10 points
+        Strength 5 hits.                                   Skink only. This item gives the wearer the Fear special
+                                                           rule
+GLEAMING PENDANT OF CHOTEC 30 points
+One use only. This item may be used at the start of any    WAR DRUM OF XAHUTEC                               10 points
+close combat phase. For the remainder of the phase, all    All friendly units within 12" of the bearer of this item
+enemy units in base contact with the wearer or the unit    do not need to pass a Leadership test in order to march,
+it is with gain the Always Strikes Last special rule.      regardless of the proximity of enemy units. In addition,
+                                                           they gain +1 Leadership when attempting to Rally.
+STAR TABLET                                    30 points
+Infantry only. Before deployment, the bearer of this       DRAGONFLY OF QUICKSILVER                          5 points
+item and one unit they must join gains the Scouts          If both players have models with the Scouts special
+special rule.                                              rule, the Lizardmen player adds +1 to their dice roll
+                                                           when rolling to see who deploys their Scouts first.
+THE HORN OF KYGOR                              25 points
+One use only. The bearer of this item can sound it at
+the start of any of his Movement phases. If they do so,
+all friendly mounts, War Beasts, Monstrous Beasts and
+Monsters within 12" of the bearer have the Frenzy
+special rule until the start of their next Movement
+phase.
+
+
+
+                                                                                                                      9
+
+=== PAGE 10 ===
+         MAGIC STANDARDS                                   SKAVENPELT BANNER                               30 points
+                                                           The unit carrying this standard gains the Frenzy and
+TOTEM OF PROPHECY                              40 points   Hatred (Skaven) special rules. However, all Skaven
+                                                           gain the Hatred special rule against the unit carrying
+All enemy units with Line of Sight to this standard
+                                                           the banner.
+suffer a -1 penalty to their Leadership. This standard
+has no effect on models with Immunity (Psychology).        THE JAGUAR STANDARD                             25 points
+HUANCHI'S BLESSED TOTEM                       35 points    The unit carrying this standard adds D3" to their charge
+                                                           or pursue distance.
+Bound Spell, (Level 3, cast on 9+). This standard
+contains a conveyance spell that targets the unit          SIGN OF SOTEK                                   20 points
+carrying it. The unit may immediately make a move
+                                                           Skinks only. The unit carrying this standard may re-roll
+directly forward using the Random Movement (2D6)
+                                                           failed rolls To Wound on any turn it charges.
+special rule.
+
+SUN STANDARD OF CHOTEC                        35 points
+All missile attacks targeted at the unit carrying this
+standard from within 12" suffer -2 To Hit, or -1 To Hit
+if fired from over 12" away.
+
+
+
+
+10
+
+=== PAGE 11 ===
+                              CHARACTERS
+SLANN MAGE-PRIEST
+Profile                                             M     WS     BS      S        T   W      I     A      Ld     Points
+Slann Mage-Priest                                   4      1      3      3        4   5      1     0       9      360
+Skink Attendant                                     -      2      3      3        -   -      4     1       -
+
+TROOP TYPE: Monstrous Infantry (Character, Lizardman, Slann)
+
+BASE SIZE: 50x50, 60x60 or 75x75
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Slann Mage-Priest is a Level 4 Wizard who uses one of the following Lores of Magic:
+  • Beasts
+  • Death
+  • Heavens
+  • Fire
+  • Geomancy
+  • Light
+  • Life
+  • Metal
+  • Shadow
+SPECIAL RULES: Cold-Blooded, Magical Ward (4+)
+   • Arcane Might: The model gains a +1 casting and dispelling bonus.
+   • Mage-Priest Palanquin: The Palanquin gives the Slann Mage-Priest the Inspiring Presence (6) and Strider
+        special rules. Additionally, while they have the troop type Monstrous Infantry, they are never considered to be
+        ‘models on foot' for the purposes of spells, magic items and special rules.
+    •   Telepathic Confabulation: At the start of each friendly Magic phase, before dice are rolled to determine the
+        strength of the Winds of Magic, you may pick two friendly Wizards with this special rule anywhere on the
+        battlefield and they may exchange a single spell with each other. In subsequent turns, a different pairing of
+        Wizards with this special rule may be chosen.
+
+UPGRADES:
+  • Skink Attendant: A Skink Attendant is placed on the same base as the Slann. They increase the Unit Strength
+        of the model by 1, and follow the rules for Split Profile from Cavalry.
+
+OPTIONS:
+  • May choose one of the following:
+        - Skink Attendant                                                                                       +3 points
+        - Replace Mage-Priest Palanquin with a Temple Guard Palanquin                                          +25 points
+    •   One Slann Mage-Priest may carry the Battle Standard                                                    +25 points
+    •   May take Magic Items and/or Disciplines of the Old Ones up to a total of                               100 points
+
+NOTES:
+  • Battle Standard: The Battle Standard Bearer can have a magic banner with no points limit. A Slann carrying
+        the Battle Standard may still be the Army General.
+
+
+
+
+                                                                                                                      11
+
+=== PAGE 12 ===
+                              CHARACTERS
+SAURUS LEADERS
+Profile                                           M     WS     BS     S     T      W     I   A     Ld     Points
+Oldblood                                          4      6      0     5     5      3     3   5      8      140
+Scar-Veteran                                      4      5      0     5     5      2     3   4      8       90
+
+TROOP TYPE: Infantry (Character, Lizardman, Saurus)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Cold-blooded, Predatory Fighter, Natural Armour (5+)
+
+OPTIONS:
+  • May choose one of the following:
+         - Spear                                                                                             free
+         - Additional hand weapon                                                                        +5 points
+         - Light lance                                                                                   +5 points
+         - Polearm                                                                                      +10 points
+         - Great weapon                                                                                 +10 points
+     •   May take a shield                                                                               +5 points
+     •   May take light armour                                                                           +9 points
+     •   May be mounted on one of the following:
+         - Cold One                                                                                   +25 points
+         - Horned One                                                                                 +30 points
+         - Aggradon                                                                                   +65 points
+         - Carnosaur (Oldblood only)                                                                 +175 points
+     •   One Scar-Veteran may carry the Battle Standard                                               +25 points
+     •   A Scar-Veteran may take Blessed Spawnings and/or Magic Items up to a total of                 50 points
+     •   An Oldblood may take Blessed Spawnings and/or Magic Items up to a total of                   100 points
+
+NOTES:
+  • The Battle Standard Bearer can have a Magic Standard with no points limit in addition to any other Magic
+         Items they might have.
+
+
+
+
+12
+
+=== PAGE 13 ===
+                             CHARACTERS
+SKINK CHIEFS
+Profile                                          M     WS     BS     S     T     W      I   A   Ld    Points
+High Chief                                       6      5      6     4     3     3      7   4    7     70
+Chief                                            6      4      5     4     3     2      6   3    6     35
+
+TROOP TYPE: Infantry (Character, Lizardman, Skink)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+SPECIAL RULES: Aquatic, Cold-blooded, Natural Armour (6+)
+
+OPTIONS:
+  • May choose one of the following:
+        - Spear                                                                                          free
+        - Additional hand weapon                                                                     +5 points
+        - Light lance                                                                                +5 points
+    •   May choose one of the following:
+        - Blowpipe                                                                                   +5 points
+        - Shortbow                                                                                   +5 points
+        - Sling                                                                                      +5 points
+        - Javelins                                                                                   +6 points
+    •   May take a shield                                                                            +5 points
+    •   May take light armour                                                                        +6 points
+    •   May take Firefly Frog Venom (unless armed with sling)                                        +5 points
+    •   May be mounted on one of the following:
+        - Raptadon                                                                                +25 points
+        - Horned One                                                                              +30 points
+        - Terradon                                                                                +35 points
+        - Ripperdactyl                                                                            +40 points
+        - Stegadon (High Chief only, replacing one of the crew)                                  +190 points
+    •   A Chief may take Blessed Spawnings and/or Magic Items up to a total of                     50 points
+    •   A High Chief may take Blessed Spawnings and/or Magic Items up to a total of               100 points
+
+NOTES:
+  • A Skink High Chief mounted on a Stegadon loses their Natural Armour special rule.
+
+
+
+
+                                                                                                           13
+
+=== PAGE 14 ===
+                                CHARACTERS
+SKINK PRIESTS
+Profile                                               M     WS      BS      S      T      W      I      A     Ld     Points
+High Priest                                           6      3       3      3      2      3      5      2      6      165
+Priest                                                6      2       3      3      2      2      4      1      5       60
+
+TROOP TYPE: Infantry (Character, Lizardman, Skink)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC: A Priest is a Level 1 Wizard. A High Priest is a Level 3 Wizard. They use one of the following Lores of
+Magic:
+     •   Beasts
+     •   Heavens
+     •   Fire
+     •   Life
+     •   Light
+
+SPECIAL RULES: Aquatic, Cold-blooded, Natural Armour (6+)
+   • Arcane Vassal: A Slann Mage-Priest can choose to cast any magical missile or direct damage spell through a
+         model with this special rule within 24". If they do so, measure the spell's range from the Arcane Vassal and use
+         that model's forward arc and line of sight for the purposes of casting the spell. If using an Arcane Vassal, a
+         Slann Mage-Priest can cast magic missiles, even if their own unit is engaged in close combat (provided that the
+         Arcane Vassal's is not). If a spell cast through an Arcane Vassal is miscast, the result of the miscast is applied to
+         the Slann Mage-Priest, but the Arcane Vassal suffers a Strength 3 hit.
+
+OPTIONS:
+  • A Skink Priest may be upgraded to Level 2 Wizard                                                               +35 points
+  • May be mounted on one of the following:
+         - Terradon                                                                                               +35 points
+         - Troglodon (High Priest only, replacing the Skink Oracle)                                              +150 points
+         - Stegadon with an Engine of the Gods (High Priest only, replacing one of the crew)                     +240 points
+         - Coatl (High Priest only)                                                                              +270 points
+     •   A Priest may take Blessed Spawnings and/or Magic Items up to a total of                                   50 points
+     •   A High Priest may take Blessed Spawnings and/or Magic Items up to a total of                             100 points
+
+NOTES:
+  • A Skink High Priest mounted on a Stegadon loses their Natural Armour special rule.
+
+
+
+
+14
+
+=== PAGE 15 ===
+                               CHARACTERS
+KROXIGOR ANCIENT
+Profile                                            M     WS     BS     S   T   W   I   A   Ld     Points
+Ancient                                            6      5      0     6   5   4   2   5    8      170
+
+TROOP TYPE: Monstrous Infantry (Character, Lizardman, Kroxigor)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Great weapon
+
+SPECIAL RULES: Aquatic, Cold-blooded, Predatory Fighter, Natural Armour (3+)
+
+OPTIONS:
+  • May replace great weapons with war gauntlets                                                      free
+  • May take light armour                                                                       +16 points
+  • May take Blessed Spawnings and/or Magic Items up to a total of                               50 points
+
+NOTES:
+  • A Kroxigor Ancient may never be the Army General.
+
+
+
+CHAMELEON STALKER
+Profile                                            M     WS     BS     S   T   W   I   A   Ld     Points
+Stalker                                            6      4      6     4   3   2   6   2    6      45
+
+TROOP TYPE: Infantry (Character, Lizardman, Skink)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, blowpipe
+
+SPECIAL RULES: Aquatic, Chameleon, Cold-blooded, Forest Strider, Natural Armour (6+), Scouts, Sniper
+
+OPTIONS:
+  • May replace blowpipe with one of the following:
+          - Sling                                                                                +3 points
+          - Javelins                                                                             +3 points
+    •     May take a shield                                                                      +5 points
+    •     May take Firefly Frog Venom (unless armed with sling)                                  +5 points
+    •     May take Blessed Spawnings and/or Magic Items up to a total of                         50 points
+
+NOTES:
+  • A Chameleon Stalker may never be the Army General.
+
+
+
+
+                                                                                                       15
+
+=== PAGE 16 ===
+             CHARACTER MOUNTS
+TEMPLE GUARD PALANQUIN
+Profile                                       M    WS    BS        S   T   W    I    A     Ld   Points
+Temple Guard                                  4     4     0        4   -   -    2    8      8     -
+
+TROOP TYPE: Monstrous Infantry (Lizardman, Saurus)
+
+BASE SIZE: 50x75 or 60x90
+
+SPECIAL RULES: Cold-blooded, Inspiring Presence (6), Natural Armour (5+), Predatory Fighter, Stubborn
+
+NOTES:
+  • A Temple Guard Palanquin adds +4 Unit Strength to the model.
+
+
+
+RAPTADON
+Profile                                       M    WS    BS        S   T   W    I    A     Ld   Points
+Raptadon                                      8     3     0        3   3   1    3    1      3     -
+
+TROOP TYPE: War Beast (Saurian)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Cold-Blooded
+
+
+
+COLD ONE
+Profile                                       M    WS    BS        S   T   W    I    A     Ld   Points
+Cold One                                      7     3     0        4   4   1    2    2      3     -
+
+TROOP TYPE: War Beast (Saurian)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Cold-Blooded, Fear, Natural Armour (6+), Stupidity
+
+
+
+HORNED ONE
+Profile                                       M    WS    BS        S   T   W    I    A     Ld   Points
+Horned One                                    8     3     0        4   4   1    3    2      3     -
+
+TROOP TYPE: War Beast (Saurian)
+
+BASE SIZE: 25x50 or 30x60
+
+SPECIAL RULES: Cold-Blooded, Fear, Natural Armour (6+)
+
+16
+
+=== PAGE 17 ===
+               CHARACTER MOUNTS
+TERRADON
+Profile                                        M   WS     BS    S     T     W     I     A     Ld   Points
+Terradon                                       2    3      0    4     3     2     2     1      3     -
+
+TROOP TYPE: War Beast (Saurian)
+
+BASE SIZE: 40x40
+
+SPECIAL RULES: Fear, Fly (9), Forest Strider
+
+
+
+RIPPERDACTYL
+Profile                                        M   WS     BS    S     T     W     I     A     Ld   Points
+Ripperdactyl                                   2    3      0    4     3     2     3     2      3     -
+
+TROOP TYPE: War Beast (Saurian)
+
+BASE SIZE: 40x40
+
+SPECIAL RULES: Armour Piercing (1), Fear, Fly (9), Frenzy, Killing Blow, Toad Rage (see Ripperdactyl
+Riders)
+
+
+
+
+AGGRADON
+Profile                                        M   WS     BS    S     T     W     I     A     Ld   Points
+Aggradon                                       7    4      0    5     4     3     2     3      3     -
+
+TROOP TYPE: Monstrous Beast (Saurian)
+
+BASE SIZE: 50x75
+
+SPECIAL RULES: Blood Frenzy, Cold-Blooded, Natural Armour (5+)
+
+
+
+
+                                                                                                       17
+
+=== PAGE 18 ===
+             CHARACTER MOUNTS
+CARNOSAUR
+Profile                                          M     WS     BS      S     T     W      I     A     Ld     Points
+Carnosaur                                        7      4      0      6     5     5      2     4      5       -
+
+TROOP TYPE: Monster (Saurian)
+
+BASE SIZE: 50x75 or 50x100
+
+SPECIAL RULES: Blood Frenzy, Cold-Blooded, Multiple Wounds (D3), Natural Armour (4+)
+
+UPGRADES:
+  • Bloodroar: Enemy units must roll an additional D6, discarding the lowest result, for Leadership tests to
+         resolve Terror effects caused by this beast.
+     •   Loping Stride: A model with this upgrade has +1 Movement.
+
+OPTIONS:
+  • May choose any of the following:
+         -   Loping Stride                                                                                 +5 points
+         -   Bloodroar                                                                                    +15 points
+
+
+
+
+18
+
+=== PAGE 19 ===
+                                 CORE UNITS
+SAURUS WARRIORS
+Profile                                            M    WS         BS   S   T   W   I   A    Ld    Points
+Saurus Warrior                                     4     3          0   4   4   1   1   2     8     13
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Lizardman, Saurus)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Cold-blooded, Predatory Fighter, Natural Armour (5+)
+
+OPTIONS:
+  • May take spears                                                                                    free
+  • May take a Blessed Spawning                                                             +1 point/model
+  • May upgrade one Saurus Warrior to a Leader                                                    +5 points
+  • May upgrade one Saurus Warrior to a Musician                                                  +5 points
+  • May upgrade one Saurus Warrior to a Standard Bearer                                         +10 points
+          -   May take a Magic Standard worth up to                                               50 points
+
+
+
+
+SKINK COHORT
+Profile                                            M    WS         BS   S   T   W   I   A    Ld    Points
+Skink                                              6     2          3   3   2   1   4   1     5      3
+
+UNIT SIZE: 20-60
+
+TROOP TYPE: Infantry (Lizardman, Skink)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Aquatic, Cold-blooded, Natural Armour (6+)
+
+OPTIONS:
+  • May choose one of the following:
+          -   Spears                                                                                   free
+          -   Replace shields with shortbows                                                +1 point/model
+          -   Javelins                                                                      +2 points/model
+    •     May take Firefly Frog Venom (unless armed with slings)                            +2 points/model
+    •     May take a Blessed Spawning                                                       +1 point/model
+    •     May upgrade one Skink to a Leader                                                       +5 points
+    •     May upgrade one Skink to a Musician                                                     +5 points
+    •     May upgrade one Skink to a Standard Bearer                                             +10 points
+          - May take a Magic Standard worth up to                                                 25 points
+
+
+                                                                                                        19
+
+=== PAGE 20 ===
+                                   CORE UNITS
+SKINK SKIRMISHERS
+Profile                                              M     WS     BS      S     T     W       I     A     Ld    Points
+Skink                                                6      2      3      3     2     1       4     1      5      5
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Lizardman, Skink)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, blowpipe
+
+SPECIAL RULES: Aquatic, Cold-blooded, Natural Armour (6+), Skirmishers
+   • Skirmish Screen: Friendly units of Kroxigors can move through unengaged friendly units of Skink
+          Skirmishers as if they were Open Terrain (note that they must end their Movement at least 1" apart as normal).
+
+OPTIONS:
+  • May replace blowpipes with one of the following:
+          -   Slings & shields                                                                          +1 point/model
+          -   Javelins & shields                                                                        +1 points/model
+     •    May take Firefly Frog Venom (unless armed with slings)                                        +2 points/model
+     •    May take a Blessed Spawning                                                                   +1 point/model
+     •    May upgrade one Skink to a Leader                                                                   +5 points
+     •    May upgrade one Skink to a Musician                                                                 +5 points
+
+
+
+
+20
+
+=== PAGE 21 ===
+                              CORE UNITS
+RAPTADON RIDERS
+Profile                                        M   WS     BS   S   T      W   I   A    Ld    Points
+Skink                                          6    2      3   3   2      1   4   1     5     12
+Raptadon                                       8    3      0   3   3      1   3   1     3
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Lizardman, Skink)
+
+MOUNT: Raptadon (Saurian)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, light lance, shield
+
+SPECIAL RULES: Aquatic, Cold-blooded, Fast Cavalry, Natural Armour (6+)
+
+OPTIONS:
+  • May replace light lances with javelins                                            +1 point/model
+  • May take Firefly Frog Venom                                                       +2 points/model
+  • May take a Blessed Spawning                                                       +1 point/model
+  • May upgrade one Raptadon Rider to a Leader                                              +5 points
+  • May upgrade one Raptadon Rider to a Musician                                            +5 points
+  • May upgrade one Raptadon Rider to a Standard Bearer                                    +10 points
+       -   May take a Magic Standard worth up to                                            25 points
+
+
+
+
+                                                                                                  21
+
+=== PAGE 22 ===
+                            CORE UNITS
+JUNGLE SWARMS
+Profile                                    M    WS      BS   S   T   W   I   A   Ld   Points
+Jungle Swarm                               5     3       0   2   2   6   1   6    3    30
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Swarm (Reptile)
+
+BASE SIZE: 40x40
+
+SPECIAL RULES: Aquatic, Cold-blooded, Poisoned Attacks
+
+
+
+TERRAWINGS
+Profile                                    M    WS      BS   S   T   W   I   A   Ld   Points
+Terrawing                                  2     3       0   3   3   1   3   1    3    10
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: War Beast (Saurian)
+
+BASE SIZE: 25x25 or 30x30
+
+SPECIAL RULES: Cold-blooded, Fly (10), Forest Strider
+
+
+
+
+22
+
+=== PAGE 23 ===
+                            SPECIAL UNITS
+TEMPLE GUARD
+Profile                                               M     WS      BS      S      T      W       I      A     Ld     Points
+Temple Guard                                          4      4       0      4      4      1       2      2      8      17
+
+UNIT SIZE: 10-30
+
+TROOP TYPE: Infantry (Lizardman, Saurus)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Polearm, shield
+
+SPECIAL RULES: Cold-blooded, Predatory Fighter, Natural Armour (5+), Stubborn
+   • Guardians: When a Slann joins a unit whose front rank contains five or more models with the Guardians
+        special rule, it must be placed in the second rank, rather than the first. If the unit's front rank is ever reduced to
+        four or fewer models with the Guardians special rule, the Slann must immediately move to the front rank
+        (displacing rank and file models if necessary).
+
+        A Slann who is in base contact with a model with the Guardians special rule is considered to be the same Troop
+        Type as them for the purpose of resolving missile attacks. When casting a direct damage or magical vortex
+        spell that originates from the Slann's base, draw this spell from the base of the model in front of the Slann
+        instead.
+    •   Sacred Duty: Whilst they are part of a combined unit that has been joined by a Slann, all Temple Guard
+        models in the combined unit have the Immunity (Psychology) special rules.
+
+OPTIONS:
+  • May take light armour                                                                                     +1 point/model
+  • May take a Blessed Spawning                                                                               +1 point/model
+  • May upgrade one Temple Guard to a Leader                                                                        +5 points
+  • May upgrade one Temple Guard to a Musician                                                                      +5 points
+  • May upgrade one Temple Guard to a Standard Bearer                                                             +10 points
+        -   May take a Magic Standard worth up to                                                                   50 points
+
+
+
+
+                                                                                                                            23
+
+=== PAGE 24 ===
+                          SPECIAL UNITS
+COLD ONE RIDERS
+Profile                                          M   WS   BS   S    T    W     I       A    Ld    Points
+Saurus                                           4    4    0   4    4    1     2       2     8     24
+Cold One                                         7    3    0   4    4    1     2       2     3
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Lizardman, Saurus)
+
+MOUNT: Cold One (Saurian)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Cold-blooded, Fear, Predatory Fighter, Natural Armour (4+), Stupidity
+
+OPTIONS:
+  • May take light lances                                                                  +2 points/model
+  • May take a Blessed Spawning                                                            +2 points/model
+  • May upgrade one Cold One Rider to a Leader                                                   +5 points
+  • May upgrade one Cold One Rider to a Musician                                                 +5 points
+  • May upgrade one Cold One Rider to a Standard Bearer                                         +10 points
+         -   May take a Magic Standard worth up to                                               50 points
+
+
+
+
+KROXIGORS
+Profile                                          M   WS   BS   S    T    W     I       A    Ld    Points
+Kroxigor                                         6    3    0   5    4    3     1       3     7     41
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Monstrous Infantry (Lizardman, Kroxigor)
+
+BASE SIZE: 40x40 or 50x50
+
+SPECIAL RULES: Aquatic, Cold-blooded, Natural Armour (4+), Predatory Fighter
+
+OPTIONS:
+  • Must choose one of the following:
+         - Two hand weapons                                                                +3 points/model
+         - Great weapons                                                                   +6 points/model
+     •   May take a Blessed Spawning                                                       +3 points/model
+     •   May upgrade one Kroxigor to a Leader                                                    +5 points
+
+
+
+
+24
+
+=== PAGE 25 ===
+                           SPECIAL UNITS
+CHAMELEON SKINKS
+Profile                                           M   WS     BS   S   T   W    I     A    Ld    Points
+Chameleon Skink                                   6    2      4   3   2   1    4     1     5      8
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Infantry (Lizardman, Skink)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon, blowpipe
+
+SPECIAL RULES: Aquatic, Chameleon, Cold-blooded, Forest Strider, Natural Armour (6+), Scouts,
+Skirmishers
+
+OPTIONS:
+  • May replace blowpipes with slings & shields                                          +1 point/model
+  • May take Firefly Frog Venom (unless armed with slings)                               +2 points/model
+  • May take a Blessed Spawning                                                          +1 point/model
+  • May upgrade one Chameleon Skink to a Leader                                                +5 points
+  • May upgrade one Chameleon Skink to a Musician                                              +5 points
+
+
+
+
+HORNED ONE RIDERS
+Profile                                           M   WS     BS   S   T   W    I     A    Ld    Points
+Great Crested Skink                               6    3      3   3   2   1    4     1     6     21
+Horned One                                        8    3      0   4   4   1    3     2     3
+
+UNIT SIZE: 5-15
+
+TROOP TYPE: Cavalry (Lizardman, Skink)
+
+MOUNT: Horned One (Saurian)
+
+BASE SIZE: 25x50 or 30x60
+
+EQUIPMENT: Light lance, shield
+
+SPECIAL RULES: Cold-blooded, Fast Cavalry, Fear, Natural Armour (5+)
+
+OPTIONS:
+  • May take a Blessed Spawning                                                          +2 points/model
+  • May upgrade one Great Crested Skink to a Leader                                            +5 points
+  • May upgrade one Great Crested Skink to a Musician                                          +5 points
+  • May upgrade one Great Crested Skink to a Standard Bearer                                  +10 points
+        -     May take a Magic Standard worth up to                                            25 points
+
+
+
+
+                                                                                                     25
+
+=== PAGE 26 ===
+                              SPECIAL UNITS
+TERRADON RIDERS
+Profile                                               M      WS     BS      S      T     W      I      A     Ld     Points
+Skink                                                 6       2      3      3      2     1      4      1      5      22
+Terradon                                              2       3      0      4      3     2      2      1      3
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Cavalry (Lizardman, Skink)
+
+MOUNT: Terradon (Saurian)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Hand weapon, light lance
+  • Fireleech Bolas: Fireleech bolas have the following profile:
+              Range:       Strength:       Special Rules:
+               6/9"            4           Flaming Attacks, Quick Shot
+
+SPECIAL RULES: Cold-blooded, Fast Cavalry, Fear, Fly (9), Forest Strider, Natural Armour (6+)
+   • Drop Rocks: Once per game, during the Remaining Moves sub-phase, models with this special rule may drop
+           rocks unless they are fleeing or have declared a charge that turn. All models in a unit must drop rocks at the
+           same time. To drop rocks, select one unengaged enemy unit that the Terradons moved over in that turn. That
+           target immediately suffers D3 Strength 4 hits for each Terradon in the unit, distributed as Hits from shooting
+           against the rear.
+
+OPTIONS:
+  • May replace light lances with one of the following:
+           - Shortbows                                                                                                free
+           - Javelins                                                                                      +1 point/model
+           - Fireleech bolas                                                                               +3 points/model
+     •     May take shields                                                                                +2 points/model
+     •     May take Firefly Frog Venom (unless armed with Fireleech bolas)                                 +2 points/model
+     •     May take an additional Skink                                                                    +5 points/model
+     •     May take a Blessed Spawning                                                                     +2 points/model
+     •     May upgrade one Terradon Rider to a Leader                                                            +5 points
+
+NOTES:
+  • Terradon Riders with 2 Skinks have a Unit Strength of 3.
+
+
+
+
+26
+
+=== PAGE 27 ===
+                           SPECIAL UNITS
+RIPPERDACTYL RIDERS
+Profile                                            M     WS     BS      S     T     W       I     A     Ld    Points
+Skink Brave                                        6      3      3      3     2     1       4     1      6     30
+Ripperdactyl                                       2      3      0      4     3     2       3     2      3
+
+UNIT SIZE: 3-9
+
+TROOP TYPE: Cavalry (Lizardman, Skink)
+
+MOUNT: Ripperdactyl (Saurian)
+
+BASE SIZE: 40x40
+
+EQUIPMENT: Light lance, shield
+
+SPECIAL RULES: Armour Piercing (1) (Ripperdactyl only), Cold-blooded, Fast Cavalry, Fear, Fly (9), Frenzy
+(Ripperdactyl only), Killing Blow (Ripperdactyl only), Natural Armour (6+)
+    • Toad Rage: Before the game starts, but after Scouts have been deployed, a Lustrian blot toad marker can be
+        placed for each unit of Ripperdactyl Riders in your army. A single blot toad marker can be placed on any
+        enemy unit on the tabletop, this marker remains throughout the battle. When fighting in close combat against a
+        unit with a blot toad marker, Ripperdactyls gain another level of Frenzy and the Hatred special rule.
+
+OPTIONS:
+  • May take a Blessed Spawning                                                                       +2 points/model
+  • May upgrade one Ripperdactyl Rider to a Leader                                                          +5 points
+
+
+
+
+                                                                                                                   27
+
+=== PAGE 28 ===
+                             SPECIAL UNITS
+SALAMANDER
+Profile                                               M      WS     BS      S      T      W       I      A     Ld     Points
+Salamander                                            6       3      3      4      4      2       4      2      4      70
+Skink                                                 6       2      3      3      2      1       4      1      5
+
+TROOP TYPE: War Beast (Saurian)
+
+HANDLER: 3 Skinks (Lizardman, Skink)
+
+BASE SIZE: 40x40 or 50x50 (Salamander), 20x20 or 25x25 (Skink)
+
+EQUIPMENT: Spear (Skinks only)
+
+SPECIAL RULES: Aquatic, Cold-blooded, Fear, Mixed Unit, Natural Armour (5+) (Salamander only), Natural
+Armour (6+) (Skink Handler only), Skirmishers.
+   • Spout Flames: Spout Flames shoots like a fire thrower with the following profile:
+             Range:      Strength:        Special Rules:
+              n/a            4            Cumbersome, Flaming Attacks
+
+         If the artillery dice result is a misfire, no shots are fired and D3 Skink handlers are removed as casualties. If all
+         Skink handlers are removed for any reason, the Salamander is subject to Frenzy for the remainder of the game.
+
+
+
+
+RAZORDON
+Profile                                               M      WS     BS      S      T      W       I      A     Ld     Points
+Razordon                                              6       3      3      4      4      2       4      2      4      50
+Skink                                                 6       2      3      3      2      1       4      1      5
+
+TROOP TYPE: War Beast (Saurian)
+
+HANDLER: 3 Skinks (Lizardman, Skink)
+
+BASE SIZE: 40x40 or 50x50 (Razordon), 20x20 or 25x25 (Skink)
+
+EQUIPMENT: Spear (Skinks only)
+
+SPECIAL RULES: Aquatic, Cold-blooded, Fear, Mixed Unit, Natural Armour (5+) (Razordon only), Natural
+Armour (6+) (Skink Handler only), Skirmishers.
+   • Instinctive Defence: If charged, a Razordon must Stand and Shoot if it is able to do so. However, when
+      calculating the number of shots fired, the Razordon can re-roll the artillery dice. In addition, it gains the Quick
+      Shot special rule and does not suffer To Hit penalties for Stand and Shoot.
+   • Shoot Barbs: Shoot Barbs shoots like an organ gun with the following profile:
+             Range:      Strength:        Special Rules:
+              9/18"          4            Armour Piercing (1), Multiple Shots (Artillery Dice + 2D6), Rapid Fire
+
+         If the artillery dice result is a misfire, no shots are fired and D3 Skink Handlers are removed as casualties. If all
+         Skink handlers are removed for any reason, the Razordon is subject to Stupidity for the remainder of the game.
+
+
+
+28
+
+=== PAGE 29 ===
+                                   RARE UNITS
+AGGRADON RIDERS
+Profile                                              M     WS      BS      S      T      W      I      A      Ld    Points
+Saurus                                               4      4       0      4      4      1      2      2       8     60
+Aggradon                                             7      4       0      5      4      3      2      3       3
+
+UNIT SIZE: 3-6
+
+TROOP TYPE: Monstrous Cavalry (Lizardman, Saurus)
+
+MOUNT: Aggradon (Saurian)
+
+BASE SIZE: 50x75
+
+EQUIPMENT: Hand weapon, shield
+
+SPECIAL RULES: Blood Frenzy (Aggradon only), Cold-blooded, Predatory Fighter, Natural Armour (3+)
+
+OPTIONS:
+  • May take light lances                                                                                  +2 points/model
+  • May take a Blessed Spawning                                                                            +3 points/model
+  • May upgrade one Aggradon Rider to a Leader                                                                   +5 points
+  • May upgrade one Aggradon Rider to a Musician                                                                 +5 points
+  • May upgrade one Aggradon Rider to a Standard Bearer                                                         +10 points
+        -    May take a Magic Standard worth up to                                                               50 points
+
+
+
+
+ANCIENT SALAMANDER
+Profile                                              M     WS      BS      S      T      W      I      A      Ld    Points
+Ancient Salamander                                   6      3       3      5      4      3      4      3       4     110
+Skink                                                6      2       3      3      2      1      4      1       5
+
+TROOP TYPE: Monstrous Beast (Saurian)
+
+HANDLER: 3 Skinks (Lizardman, Skink)
+
+BASE SIZE: 50x75 (Ancient Salamander), 20x20 or 25x25 (Skink)
+
+EQUIPMENT: Spear (Skinks only)
+
+SPECIAL RULES: Aquatic, Armour Piercing (1) (Salamander only), Cold-blooded, Mixed Unit, Natural
+Armour (5+) (Salamander only), Natural Armour (6+) (Skink Handler only), Skirmishers.
+   • Stream of Fire: Stream of Fire is a fire thrower with the following profile:
+            Range:      Strength:        Special Rules:
+              6"            5            Cumbersome, Flaming Attacks
+
+        If the artillery dice result is a misfire, no shots are fired and D3 Skink Handlers are removed as casualties. If all
+        Skink handlers are removed for any reason, the Ancient Salamander is subject to Frenzy for the remainder of
+        the game.
+                                                                                                                          29
+
+=== PAGE 30 ===
+                                     RARE UNITS
+BASTILADON
+Profile                                                M      WS     BS      S      T     W       I      A     Ld     Points
+Bastiladon                                             4       3      0      5      6     5       1      3      6      175
+Skink                                                  -       2      3      3      2     -       4      1      5
+
+TROOP TYPE: Monster (Saurian)
+
+CREW: 3 Skinks (Lizardman, Skink)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Ark of Sotek (Bastiladon only), javelins (Skinks only)
+  • Ark of Sotek: At the end of each friendly turn, nominate a Jungle Swarm unit within 6" of each Bastiladon
+         with an Ark of Sotek and roll a D6. On a 4+, add one base to the Jungle Swarm unit. This can take the Jungle
+         Swarm unit beyond its starting size. If the base cannot be placed (because there is not enough room, or you
+         don't have sufficient models), it is lost. In addition, the Ark of Sotek has a special shooting attack, with the
+         profile and rules below:
+
+              Range:       Strength:       Special Rules:
+               D6"             2           Poisoned Attacks
+
+         The Ark of Sotek can be activated in any friendly Shooting phase, even if the Bastiladon has marched, charged
+         or is engaged in close combat. When activated, all enemy units within D6" immediately take 2D6 Strength 2
+         Hits with the Poisoned Attacks special rule.
+     •   Revivification Crystal: All friendly units with the Cold-blooded special rule within 6" of one or more
+         Bastiladons with a Revivification Crystal gain the Regeneration (6+) special rule.
+     •   Solar Engine: Arcane Item. All friendly units with the Cold-blooded special rule that are within 6" of one or
+         more Bastiladons with a Solar Engine gain +1 Initiative. In addition, it contains a Bound Spell (Level 1, cast
+         on 6+). Beam of Chotec is a magic missile with a range of 24". If successfully cast, roll a D6 and consult the
+         table below to determine the Strength and number of hits (as well as any other effects) caused by this spell. All
+         hits caused by Beam of Chotec are Flaming Attacks.
+
+             D6    Number of Hits:
+              1    D3 Strength 3 hits.
+             2-3   D6 Strength 4 hits.
+             4-5   2D6 Strength 5 hits.
+              6    2D6 Strength 6 hits. In addition, the target suffers a -1 penalty to their Weapon Skill and Ballistic
+                   Skill (to a minimum of 1) until the start of the Bastiladon's next Magic phase.
+
+SPECIAL RULES: Cold-blooded, Natural Armour (2+), Stubborn
+   • Impervious Defence: For the purposes of calculating combat result bonuses, a Bastiladon counts as having no
+         flanks or rear.
+     •   Thunderous Bludgeon: Before rolling To Hit, nominate one of the Bastiladon's Attacks as the Thunderous
+         Bludgeon (a different coloured dice works best). This Attack is resolved at Strength 10 and receives a +1 To
+         Hit bonus against models in the creature's rear arc.
+
+OPTIONS:
+  • May take Firefly Frog Venom                                                                                      +6 points
+  • May take an additional Skink                                                                                     +3 points
+  • May replace the Ark of Sotek with one of the following:
+         -     Revivification Crystal                                                                               +10 points
+         -     Solar Engine                                                                                         +40 points
+
+30
+
+=== PAGE 31 ===
+                                  RARE UNITS
+STEGADON
+Profile                                             M     WS      BS        S   T   W     I     A     Ld      Points
+Stegadon                                            6      3       0        5   6   5     2     4      6       200
+Skink Crew                                          -      2       3        3   2   -     4     1      5
+
+TROOP TYPE: Monster (Saurian)
+
+CREW: 5 Skinks (Lizardman, Skink)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Giant bow, javelins (Skinks only)
+  • Giant Bow: Instead of firing another missile weapon in the Shooting phase, one of the Skink Crew may fire
+        the giant bow. This is a bolt thrower with the following profile:
+
+          Range:        Strength:      Special Rules:
+           28/42"           5          Cumbersome, Multiple Wounds (D3)
+    •   Giant Blowpipe: Instead of firing another missile weapon in the Shooting phase, up to two of the Skink Crew
+        may each fire a giant blowpipe. This is an artillery weapon with the following profile:
+
+          Range:       Strength:      Special Rules:
+           9/18"           2          Cumbersome, Multiple Shots (2D6), Poisoned Attacks, Rapid Fire
+    •   Engine of the Gods: An Engine of the Gods confers the following special rules:
+        - Arcane Configuration: If you have one or more Engines of the Gods on the battlefield at the start of your
+           Magic phase, select one of the eight Lores of Battle Magic from the Warhammer rulebook. Until the start
+           of your next Magic phase, the casting values for all spells from the selected lore are reduced by 1 (to a
+           minimum of 3).
+        - Burning Alignment: Bound spell (Level 2, cast on 8+). Burning Alignment is a direct damage aura spell
+           with a range of 12". Each target suffers D6 Strength 4 hits with the Flaming Attacks special rule.
+        - Portent of Warding: The model and all friendly units within 6" have a Magical Ward (6+).
+
+SPECIAL RULES: Cold-blooded, Immunity (Psychology), Natural Armour (4+), Stubborn
+   • Thunderous Charge: The Stegadon gains the Mighty Blow (1) special rule in any turn it charges.
+UPGRADES:
+  • Ancient: The Stegadon gains +1 Strength and the Natural Armour (6+) special rule. However, it suffers -1
+        Initiative and -1 Attacks.
+    •   Sharpened Horns: The Stegadon's gains the Multiple Wounds (D3) special rule in any turn it charges.
+    •   Unstoppable Stampede: The Stegadon gains the Devastating Charge special rule.
+
+OPTIONS:
+  • May take Firefly Frog Venom                                                                            +20 points
+  • May replace giant bow with one of the following:
+        - Giant blowpipes                                                                                       free
+        - Engine of the Gods                                                                               +50 points
+    •   May choose any of the following:
+        - Unstoppable Stampede                                                                             +10 points
+        - Sharpened Horns                                                                                  +20 points
+        - Ancient                                                                                          +30 points
+
+
+
+                                                                                                                  31
+
+=== PAGE 32 ===
+                                  RARE UNITS
+ARCANADON
+Profile                                            M     WS     BS      S     T      W      I     A     Ld    Points
+Arcanadon                                          6      2      0      5     6      6      1     3      6     210
+Skink                                              -      2      3      3     2      -      4     1      5
+
+TROOP TYPE: Monster (Saurian)
+
+CREW: 3 Skinks (Lizardman, Skink)
+
+BASE SIZE: 50x100 or 60x100
+
+EQUIPMENT: Power of the Ancients (Arcanadon only), javelins (Skinks only)
+  • Power of the Ancients: Arcane Item. Bound Spell. This item contains the Fiery Blast spell from the Lore of
+        Fire.
+
+SPECIAL RULES: Cold-blooded, Immunity (Psychology), Impact Hits (D6+1), Jungle Poisons, Natural
+Armour (4+), Stubborn
+
+OPTIONS:
+  • May take Firefly Frog Venom                                                                              +6 points
+
+
+
+
+TROGLODON
+Profile                                            M     WS     BS      S     T      W      I     A     Ld    Points
+Troglodon                                          7      3      4      5     5      5      2     3      5     155
+Oracle                                             -      2      3      3     2      -      4     1      5
+
+TROOP TYPE: Monster (Saurian)
+
+CREW: 1 Oracle (Lizardman, Skink)
+
+BASE SIZE: 50x100
+
+EQUIPMENT: Divining Rod (Oracle only)
+  • Divining Rod: Arcane Item. Staff. The model channels Power and Dispel dice as if they were a Level 1
+        Wizard.
+
+SPECIAL RULES: Aquatic, Arcane Vassal (see Skink Priests), Cold-blooded, Poisoned Attacks (Troglodon only),
+Predatory Fighter (Troglodon only), Natural Armour (4+)
+    • Primeval Roar: Once per battle, at the start of any friendly Close Combat phase, a Troglodon can unleash its
+        Primeval Roar. This affects all friendly units within 12". All models with the Predatory Fighter special rule
+        gain an additional Attack on any successful To Hit roll of a 5+ instead of a 6 until the end of the phase.
+    • Spit Venom: A Troglodon can spit its venom as a shooting attack with the following profile:
+            Range:      Strength:       Special Rules:
+             9/18"          5           Multiple Wounds (D3), Quick Shot
+
+
+
+
+32
+
+=== PAGE 33 ===
+                                    RARE UNITS
+COATL
+Profile                                               M     WS      BS     S      T      W      I      A     Ld     Points
+Coatl                                                 5      4       0     5      5      5      2      4      8      270
+
+TROOP TYPE: Monster (Ophidian)
+
+BASE SIZE: 50x100 or 100x100
+
+MAGIC: A Coatl is a Level 2 Wizard that uses spells from the Lore of Heavens. In addition, they know the following
+spell:
+     •    Guardian of the Sacred Places: Level 1, cast on 5+. Guardian of the Sacred Places is a special type of spell
+          that targets a single forest within 12" of the caster. The target immediately moves up to 2D3" in a direction of
+          your choice. A forest cannot move to within 1" of other terrain features.
+
+SPECIAL RULES: Cold-blooded, Fly (8), Magic Resistance (3), Natural Armour (4+)
+   • Magical Storm: All missile fire directed at a Coatl suffers a -1 penalty to hit.
+
+
+
+DREAD SAURIAN
+Profile                                               M     WS      BS     S      T      W      I      A     Ld     Points
+Dread Saurian                                         7      4       0     8      7      10     1      6      6      365
+Skink Crew                                            -      2       3     3      2       -     4      1      5
+
+TROOP TYPE: Monster (Saurian)
+
+BASE SIZE: 100x150
+
+SPECIAL RULES: Cold-blooded, Immunity (Psychology), Multiple Wounds (D3), Natural Armour (3+)
+
+UPGRADES:
+  • Howdah: The Dread Saurian is ridden by 6 Skinks (Lizardmen) who are equipped with blowpipes and have
+          the Natural Armour (6+) special rule. This increases the model's Unit Strength by 6.
+     •    The Blazing Configuration of Chotec: The Dread Saurian gains the Flaming Attacks special rule and causes
+          2D6 Strength 4 Flaming Impact Hits.
+     •    The Golden Shroud of Tlazcotl: All attacks targeting the Dread Saurian suffer a -1 To Hit modifier.
+     •    Quetzl's Flawless Heartstone: The Dread Saurian gains the Stubborn special rule and reduces its Movement
+          rate to 5, but increases its Toughness to 8.
+     •    The Shadow Rebus of Huanchi: The Dread Saurian gains the Ambushers deployment special rule.
+     •    Tepok's Crystalline Eye: The Dread Saurian gains the Magical Ward (5+) special rule.
+
+OPTIONS:
+  • May take a Howdah                                                                                             +50 points
+  • May choose one of the following:
+          -   The Shadow Rebus of Huanchi                                                                         +25 points
+          -   Quetzl's Flawless Heartstone                                                                        +35 points
+          -   The Blazing Configuration of Chotec                                                                 +35 points
+          -   The Golden Shroud of Tlazcotl                                                                       +35 points
+          -   Tepok's Crystalline Eye                                                                             +45 points
+
+
+
+                                                                                                                         33
+
+=== PAGE 34 ===
+            SPECIAL CHARACTERS
+LORD MAZDAMUNDI
+Lord of the Solar-City, He That Rides the Horned Beast
+Profile                                             M     WS     BS      S     T     W       I     A     Ld     Points
+Lord Mazdamundi                                     -      2      3      3     4     5       2     1      9      730
+Zlaaq (Stegadon)                                    6      3      0      6     6     5       1     3      6
+
+TROOP TYPE: Monster (Special Character, Lizardman, Slann)
+
+MOUNT: Zlaaq (Saurian)
+
+BASE SIZE: 50x100 or 60x100
+
+MAGIC: Lord Mazdamundi is a Level 4 Wizard who uses one of the following Lores of Magic:
+  • Beasts
+  • Death
+  • Heavens
+  • Fire
+  • Geomancy
+  • Light
+  • Life
+  • Metal
+  • Shadow
+DISCIPLINES OF THE OLD ONES: Becalming Cogitation, Focus of Mystery, Harmonic Convergence,
+Soul of Stone, Transcendent Healing
+
+MAGIC ITEMS:
+  • Cobra Mace of Mazdamundi: Magic Weapon. Attacks made with the Cobra Mace have the Always Strikes
+         First and Poisoned Attacks special rules. At the start of every Close Combat phase, all enemy models in base
+         contact with Lord Mazdamundi must reveal their magic items. If the wielder scores one or more hits against a
+         model that has any magic items, roll a D6; on a 6, all of that model's magic items are immediately destroyed
+         and cannot be used further in this game.
+     •   The Itxi Grubs: Arcane Item. Charm. One use only. This item can be used at the start of your Magic phase.
+         Once used, the bearer gains +D3 Power dice that phase.
+     •   Sunburst Standard of Hexoatl: Magic Standard. The Sunburst Standard of Hexoatl is a Battle Standard – if
+         your army includes Lord Mazdamundi, he must be your army's Battle Standard Bearer. This does not prevent
+         Lord Mazdamundi from also being your Army General. In addition, once per game, at the beginning of any
+         enemy Shooting phase, Lord Mazdamundi can release the power of the Sunburst Standard. If he does so,
+         enemy models that target Mazdamundi, or any other friendly unit within 12", with a shooting attack, suffer a -1
+         To Hit penalty. This effect lasts until the end of the turn.
+
+SPECIAL RULES: Arcane Might (see Slann-Mage Priests), Cold-blooded, Impact Hits (D6+1) (Zlaaq only),
+Immunity (Psychology), Natural Armour (3+), Stubborn, Telepathic Confabulation (see Slann-Mage Priests),
+Shield of the Old Ones (see Slann-Mage Priests)
+    • Mage-Lord of Hexoatl: Lord Mazdamundi can use one more power dice than normal when casting spells.
+
+
+
+
+34
+
+=== PAGE 35 ===
+            SPECIAL CHARACTERS
+LORD KROAK
+Venerable Relic-Priest, Deliverer of Itza
+Profile                                              M      WS     BS      S      T     W       I      A     Ld    Points
+Lord Kroak                                           4       0      0      3      5     6       0      0      9     510
+Skink Attendant                                      -       2      3      3      -     -       4      1      -
+
+TROOP TYPE: Monstrous Infantry (Special Character, Lizardman, Slann)
+
+BASE SIZE: 50x50, 60x60 or 75x75
+
+MAGIC: Lord Kroak is a Level 4 Wizard; however, he knows only one spell – The Deliverance of Itza. If this spell is
+lost, forgotten, swapped or stolen by any means, Lord Kroak will immediately remember it again and, if applicable, the
+Wizard that swapped or stole it will immediately forget it.
+
+THE DELIVERANCE OF ITZA
+Level 4                                                                                                        Cast on 12+
+The Deliverance of Itza is a direct damage spell that targets all enemy units within 12" of the caster's front arc. Each
+target suffers 2D6 Strength 4 hits. If a target has the Daemonic, Undead or Vampiric special rules, it suffers 3D6 hits
+instead. Lord Kroak can choose to extend the range of this spell to 18"; if he does so, the casting value is increased to
+18+. Alternatively, Lord Kroak can choose to extend the range of this spell to 24", in which case the casting value is
+increased to 24+.
+
+MAGIC ITEMS:
+  • Ceremonial Mace of Malachite: Magic Weapon. Magical Weapons count only as mundane weapons of their
+         type when targeting Lord Kroak in close combat.
+    •    Golden Death Mask: Talisman. All shooting or close combat attacks against Lord Kroak or any unit he joins
+         suffer a -1 To Hit penalty.
+    •    Amulet of Itza: Arcane Item. Relic. The Amulet gives Lord Kroak Magic Resistance (3). In addition, the
+         Amulet of Itza adds one dice to the Lizardmen player's Dispel dice pool each turn.
+    •    Glyph of Potec: Enchanted Item. Against enemy models with the Daemonic, Undead or Vampiric special
+         rules, all hits from the Standard of the Sacred Serpent are resolved at Strength 5.
+    •    Standard of the Sacred Serpent: Magic Standard. All enemy units in base contact with Lord Kroak or his
+         unit suffer D6 Strength 3 hits at the start of your Shooting phase. This is the army's Battle Standard.
+
+SPECIAL RULES: Arcane Might (see Slann-Mage Priests), Cold-blooded, Flammable, Mage-Priest Palanquin,
+Magical Ward (3+), Unbreakable
+   • Eternity Guardians: Lord Kroak may join a unit of Temple Guard, despite being Unbreakable. If he does so,
+        all models in the unit gain the Unbreakable special rule.
+   • First Generation Spawning: Lord Kroak can cast The Deliverance of Itza as many times per turn as he has
+        sufficient power dice. If Lord Kroak miscasts, roll a D6; on a 2+ he does not roll on the Miscast table but
+        instead suffers a Strength 6 hit. On a roll of 1, Lord Kroak rolls on the Miscast table as normal. In either case,
+        if the spell was cast through an Arcane Vassal, the Arcane Vassal also suffers a Strength 6 hit.
+   • The Spirit of Lord Kroak: Lord Kroak's Wizard level can never be reduced from Level 4.
+OPTIONS:
+  • May have a Skink Attendant (see Slann-Mage Priest)                                                            +3 points
+
+
+
+
+                                                                                                                            35
+
+=== PAGE 36 ===
+            SPECIAL CHARACTERS
+KROQ-GAR
+Ancient Scar-Leader, Last Defender of Xhotl
+Profile                                           M     WS     BS     S     T     W      I      A     Ld    Points
+Kroq-Gar                                          4      6      0     5     5     3      3      5      8     465
+Grymloq (Carnosaur)                               7      4      0     6     5     5      2      5      5
+
+TROOP TYPE: Monster (Special Character, Lizardman, Saurus)
+
+MOUNT: Grymloq (Saurian)
+
+BASE SIZE: 50x50 or 50x100
+
+EQUIPMENT: Light armour
+
+MAGIC ITEMS:
+  • Revered Spear of Tlanxla: Magic Weapon. Light lance. Each unsaved Wound caused by the Revered Spear of
+         Tlanxla counts as 2 unsaved Wounds when calculating combat results.
+     •   Hand of the Gods: Enchanted Item. Bound spell. Hand of Gods contains the spell Shem's Burning Gaze from
+         the Lore of Light.
+
+SPECIAL RULES: Blood Frenzy (Grymloq only), Cold-blooded, Multiple Wounds (D3) (Grymloq only),
+Predatory Fighter, Natural Armour (2+)
+    • Army of Kroq-Gar: Kroq-Gar must always be the Army General. An army led by Kroq-Gar may include a
+        single unit of Saurus Cold One Riders as a Core choice.
+    • Sacred Spawning of Xhotl: Kroq-Gar has a Magical Ward (5+). If Kroq-Gar is wounded in close combat and
+        does not pass his Magical Ward save, then whoever struck the blow immediately suffers an automatic Strength
+        5 hit.
+    • Attuned to the Beast: Grymloq does not suffer from Berserk Rage.
+
+
+
+
+36
+
+=== PAGE 37 ===
+             SPECIAL CHARACTERS
+CHAKAX
+The Eternity Warden, Prime Guardian of Xlanhuapec
+Profile                                            M     WS     BS     S      T     W      I     A     Ld    Points
+Chakax                                             4      5      0     5      5     2      3     4      8     210
+
+TROOP TYPE: Infantry (Special Character, Lizardman, Saurus)
+
+BASE SIZE: 25x25 or 30x30
+
+EQUIPMENT: Light armour
+
+MAGIC ITEMS:
+  • The Star-stone Mace: Magic Weapon. Great weapon. At the start of every Close Combat phase, all enemy
+          models in base contact with Chakax must reveal their magic items, and Magical weapons and armour count as
+          mundane versions of the same type.
+    •     The Helm of the Prime Guardian: Magic Armour. This armour gives the wearer a 6+ armour save. Enemy
+          units with the Scouts special rule may not use their special deployment to set up within 20" of Chakax. In
+          addition, if an enemy unit within 20" of Chakax contains 'hidden' models (such as Assassins, Night Goblin
+          Fanatics etc.), their presence must be announced as soon as they come within 20" of Chakax.
+    •     The Key to the Eternity Chamber: Enchanted Item. When fighting in a challenge, Chakax has a Magical
+          Ward (5+) and his opponent gains the Always Strikes Last special rule.
+
+SPECIAL RULES: Cold-blooded, Guardians (see Temple Guard), Predatory Fighter, Natural Armour (5+),
+Stubborn
+    • Eternity Warden: Chakax must always issue a challenge, and can never refuse one. When fighting in a
+       challenge, Chakax re-rolls all failed rolls To Hit.
+    • Ultimate Bodyguard: Whilst Chakax is part of a unit that contains both a Slann and Temple Guard, all models
+       in the unit gain the Unbreakable special rule.
+
+
+
+
+                                                                                                                  37
+
+=== PAGE 38 ===
+             SPECIAL CHARACTERS
+GOR-ROK
+The Great White Lizard, The Scarred One
+Profile                                           M     WS     BS     S     T     W      I     A     Ld    Points
+Gor-Rok                                           4      5      0     5     5     2      3     4      8     220
+
+TROOP TYPE: Infantry (Special Character, Lizardman, Saurus)
+
+BASE SIZE: 25x25 or 30x30
+
+MAGIC ITEMS:
+  • The Mace of Ulumak: Magic Weapon. The Mace allows Gor-Rok to re-roll all failed To Hit rolls. In addition,
+          when striking with the Mace of Ulumak, Gor-Rok gains an additional Attack from his Predatory Fighter
+          special rule on any successful To Hit roll of a 5+, rather than a 6.
+     •    The Shield of Aeons: Magic Armour. Shield. This shield gives Gor-Rok an additional 6+ armour save. In
+          addition, any enemy model that makes a successful charge against Gor-Rok and ends the Movement phase in
+          base contact with him must immediately take a Dangerous Terrain test with a -1 penalty.
+
+SPECIAL RULES: Blessed Mark of the Old Ones (see Blessed Spawnings), Cold-blooded, Immunity
+(Psychology), Predatory Fighter, Natural Armour (5+), Stubborn
+    • Resilient: Any successful rolls To Wound roll against Gor-Rok must be re-rolled. In addition, Gor-Rok has the
+        Immunity (Killing Blow) special rule.
+
+
+
+
+38
+
+=== PAGE 39 ===
+             SPECIAL CHARACTERS
+TEHENHAUIN
+Prophet of Sotek, Harbinger of the Serpent God
+Profile                                            M     WS      BS     S      T     W       I     A     Ld     Points
+Tehenhauin                                         6      6       5     4      3     3       6     3      8      310
+
+TROOP TYPE: Infantry (Special Character, Lizardman, Skink)
+
+BASE SIZE: 40x40 or 50x50
+
+EQUIPMENT: Light armour
+
+MAGIC: Tehenhauin is a Level 3 Wizard who uses spells from the Lore of Beasts.
+
+MAGIC ITEMS:
+  • Blade of the Serpent's Tongue: Magic Weapon. The Blade of the Serpent's Tongue grants Tehenhauin the
+        Mighty Blow (1) special rule on any turn he charges. In addition, all attacks made by the Blade of the Serpent's
+        Tongue have the Poisoned Attacks special rule.
+    •   Plaque of Sotek: Talisman. The Plaque of Sotek grants Tehenhauin and any Jungle Swarms in his unit the
+        Regeneration (6+) special rule.
+
+SPECIAL RULES: Aquatic, Arcane Vassal, Cold-blooded, Hatred (Skaven), Immunity (Poisoned Attacks),
+Magical Ward (5+), Natural Armour (6+)
+   • Master of Snakes: Unless mounted, Tehenhauin can join Jungle Swarm units, even though characters are not
+        normally permitted to join Swarms. Whilst Tehenhauin leads a Jungle Swarm, he gains the Unbreakable
+        special rule and the unit's Unstable special rule is ignored.
+   • Prophet of Sotek: If your army includes Tehenhauin, you may upgrade any units of Skink Cohorts, Skink
+        Skirmishers, Raptadon Riders, Horned One Riders, Terradon Riders or Ripperdactyl Riders in your army to be
+        Red Crested Skinks. Red Crested Skinks have +1 Weapon Skill, as well as the Devastating Charge, Hatred
+        (Skaven) and Immunity (Poisoned Attacks) special rules for +2 points per model. They may not take any
+        Sacred Spawning. In addition, Skink Cohorts with this upgrade may replace their shields with great weapons
+        for +2 points per model.
+   • Tide of Serpents: In close combat Tehenhauin can make an extra D6 Attacks at Initiative 1. These extra
+        Attacks are always resolved at Weapon Skill 2 and Strength 2 and have the Poisoned Attacks special rule.
+
+OPTIONS:
+  • May be mounted on a Stegadon with an Engine of the Gods (replacing one of the crew)                     +265 points
+
+NOTES:
+  • If Tehenhauin is mounted on a Stegadon, he does not add his default Natural Armour save to the model's
+        overall save.
+
+
+
+
+                                                                                                                     39
+
+=== PAGE 40 ===
+               SPECIAL CHARACTERS
+TIKTAQ'TO
+Master of Skies, the Eye in the Heavens
+Profile                                                M     WS     BS      S     T      W      I     A      Ld    Points
+Tiktaq'to                                              6      4      5      4      3     2      6      3      7     145
+Zwup (Terradon)                                        2      3      0      4      3     2      2      1      3
+
+TROOP TYPE: Cavalry (Special Character, Lizardman, Skink)
+
+MOUNT: Zwup (Saurian)
+
+BASE SIZE: 40x40
+
+MAGIC ITEMS:
+  • The Blade of Ancient Skies: Magic Weapon. The Blade of Ancient Skies has the Ignores Armour Saves
+            special rule. In addition, when fighting against a model with the Fly special rule, attacks made with the Blade
+            of Ancient Skies receive a +1 bonus To Hit.
+     •      Mask of Heavens: Enchanted Item. All Terradons in Tiktaq'to's unit use his Weapon Skill instead of their own.
+            In addition, enemy units suffer an additional -1 To Hit penalty when shooting Tiktaq'to and his unit.
+
+SPECIAL RULES: Ambushers, Cold-blooded, Drop Rocks (see Terradons), Fear, Fly (9), Forest Strider,
+Natural Armour (6+)
+   • Master of Skies: If your army contains Tiktaq'to, one unit of Terradon Riders may deploy using the
+        Ambushers special rule.
+
+
+
+
+40
+
+=== PAGE 41 ===
+            SPECIAL CHARACTERS
+TETTO'EKO
+Astromancer of the Constellations, the Beholder
+Profile                                              M      WS      BS      S     T      W       I      A     Ld     Points
+Tetto'eko                                            6       2       3      2     2      3       4      1      6      225
+
+TROOP TYPE: Infantry (Special Character, Lizardman, Skink)
+
+BASE SIZE: 40x40 or 50x50
+
+MAGIC: Tetto'eko is a Level 3 Wizard who uses the Lore of Heavens.
+
+MAGIC ITEMS:
+  • The Eye of the Old Ones: Enchanted Item. Before starting deployment, roll a D3. The result is the number
+        friendly units of your choice that gain the Vanguard special rule.
+    •   The Stellar Staff: Arcane Item. Staff. Tetto'eko knows the Comet of Casandora spell from the Lore of
+        Heavens in addition to his other spells. If he successfully casts it, you may re-roll the dice at the start of each
+        Magic phase to see if the comet arrives.
+
+SPECIAL RULES: Arcane Vassal, Cold-blooded, Loremaster (Lore of Heavens), Magical Ward (5+), Natural
+Armour (6+)
+   • Herald of Cosmic Events: Roll a D6 at the start of each friendly Magic phase. On a roll of 2-6, Tetto'Eko's
+      calculations are correct and the cosmic event occurs; all friendly Wizards within 12" must re-roll power dice
+      rolls of a 1 this phase. However, on a roll of 1, the Chaos Moon has corrupted Tetto'eko's calculations and all
+      friendly Wizards within 12" casting a spell must re-roll any of the power dice that roll a 6 this phase.
+   • The Palanquin of Constellations: The Palanquin of Constellations gives Tetto'eko the Strider special rule.
+      Additionally, while they have the troop type Infantry, he is never considered to be a ‘model on foot' for the
+      purposes of spells, magic items and special rules. If Tetto'eko joins a unit Skink Cohorts whose front rank
+      contains five or more models, he must be placed in the second rank, displacing other models if necessary. If the
+      unit's front rank is ever reduced to four or fewer models, Tetto'eko must immediately move into the front rank
+      (displacing models if necessary).
+
+NOTES:
+  • Tetto'eko has a Line of Sight value of 2.
+
+
+
+
+                                                                                                                          41
+
+=== PAGE 42 ===
+             SPECIAL CHARACTERS
+OXYOTL
+Survivor of Pahuax, the Returned, He That Hunts Unseen
+Profile                                             M     WS      BS     S      T     W       I    A     Ld     Points
+Oxyotl                                              6      4       6     4      3     2       6    3      7      100
+
+TROOP TYPE: Infantry (Special Character, Lizardman, Skink)
+
+BASE SIZE: 20x20 or 25x25
+
+EQUIPMENT: Hand weapon
+
+MAGIC ITEMS:
+  • The Golden Blowpipe of P'Toohee: Magic Weapon. This weapon has the following profile:
+             Range:      Strength:       Special Rules:
+              9/18"          2           March & Shoot, Multiple Shots (3), Multiple Wounds (D3), Poisoned Attacks,
+                                         Quick Shot
+
+SPECIAL RULES: Aquatic, Chameleon, Cold-blooded, Firefly Frog Venom, Forest Strider, Hatred (Daemons
+of Chaos), Natural Armour (6+), Scouts, Sniper
+    • Master Predator: If Oxyotl remained stationary in his preceding Movement phase, enemies cannot draw Line
+        of Sight to him unless they are within 6", and all shots made from the Golden Blowpipe of P'Toohee may re-
+        roll failed To Wound rolls. If an enemy unit would move through Oxyotl, simply move Oxyotl aside by the
+        smallest amount possible to make room for the enemy unit.
+
+OPTIONS:
+  • May take Magic Items up to a total of                                                                     25 points
+
+
+
+
+NAKAI THE WANDERER
+Sacred Kroxigor of the First Spawning
+Profile                                             M     WS      BS     S      T     W       I    A     Ld     Points
+Nakai                                               6      5       0     6      5     4       3    5      8      310
+
+TROOP TYPE: Monstrous Infantry (Special Character, Lizardman, Kroxigor)
+
+BASE SIZE: 40x40 or 50x50
+
+MAGIC ITEMS:
+  • The Sacred Blade of Quetzl: Magic Weapon. Great weapon. The Sacred Blade of Quetzl grants Nakai +1 To
+          Hit in close combat, and enemy close combat attacks against him suffer -1 To Hit.
+
+SPECIAL RULES: Aquatic, Blessed Mark of the Old Ones (see Sacred Spawnings), Cold-blooded, Independent,
+Natural Armour (3+), Regeneration (4+), Predatory Fighter
+   • Jungle Spirit: Nakai always appears using the Ambushers special rule, with the following exception; he will
+        always appear from a forest, marshland or river terrain feature rather than the table edge if able to. Any unit
+        that kills Nakai in close combat may not overrun. If Nakai flees from combat, then the victorious unit may not
+        pursue.
+
+
+
+42
+
+=== PAGE 43 ===
+                      CREDITS
+                        Written & Edited by:
+                              Mathias Eliasson
+
+            Based on Warhammer Fantasy by Games-Workshop
+
+Special thanks to all the people that have contributed with feedback and ideas
+
+
+
+
+                                                                                 43
