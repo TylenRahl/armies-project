@@ -532,3 +532,6 @@ html.ow-film #card-tab { display: none; }
 #battle-menu p { margin: 0 0 6px; color: var(--ink-dim); }
 #battle-menu button { padding: 9px 12px; font-size: 15px; }
 #battle-overlay { z-index: 10; }
+
+/* the maker's mark under the menu buttons */
+.made-by { margin-top: 18px; font-size: 13px; opacity: .65; letter-spacing: .5px; }

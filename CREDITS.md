@@ -1,5 +1,6 @@
 # Credits
 
+- **Game and code:** TylenRahl, https://github.com/TylenRahl/armies-project. If you copy or build on it, keep this credit.
 - **Rules and army books:** written by Mathias Eliasson: the Warhammer Armies Project, Unofficial 9th Edition (rulebook v2.2, army books 3.1),
   https://9th.whfb.app. The game follows their books page by page; every rule in the code names its page.
 - **Unit pictures:** drawn by the code in `tools/art/` (MIT, see LICENSE).
