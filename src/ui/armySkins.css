@@ -1,0 +1,271 @@
+/* THE ARMY STYLES of Options > Table (shared/skins.js puts `sk-<id>` and `army` on <html>): Void Wars' eleven army skins
+   (its builder-skins.css, and public/lab/army-theme-previews.html of the game maker) on this game's battle screen.
+   Loaded BEFORE skins.css, so the player's Colour, Panel edges and Type choices there win over an army's own. */
+
+/* ---- the palettes and shapes, copied from those files ---- */
+html.sk-concord {
+  --bv-cut: 12px; --bv-bw: 1px;
+  --bv-plate: linear-gradient(165deg, #283240, #1b222c 55%, #151a22); --bv-plate-solid: #151a22;
+  --bv-edge: #34404f; --bv-edge-solid: #45566b; --bv-text: #eef3f8; --bv-steel: #a2b6c8;
+  --bv-accent: #4a90e2; --bv-accent2: color-mix(in srgb, #4a90e2 60%, #000); --bv-accent-ink: #ffffff; --bv-hi: color-mix(in srgb, #4a90e2 75%, #fff);
+  --sk-light: color-mix(in srgb, #4a90e2 70%, #fff); --sk-glow: rgba(74, 144, 226, .3);
+  --bv-pass: #59d36a; --bv-fail: #ff6a58; --bv-pip-bg: #eef3f8; --bv-pip-ink: #151a22;
+  --bv-font-display: 'Rajdhani', sans-serif; --bv-font-label: 'Rajdhani', sans-serif; --bv-font-body: 'Rajdhani', sans-serif;
+  --sk-page: linear-gradient(#222b36, #10141a);
+  --sk-panel-clip: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+  --sk-outline: drop-shadow(1px 0 0 #45566b) drop-shadow(-1px 0 0 #45566b) drop-shadow(0 1px 0 #45566b) drop-shadow(0 -1px 0 #45566b);
+  --sk-deco: linear-gradient(var(--sk-light), var(--sk-light)) 18px 0 / 54px 2px no-repeat, linear-gradient(var(--sk-glow), transparent) 14px 0 / 62px 7px no-repeat,
+    linear-gradient(var(--sk-light), var(--sk-light)) calc(100% - 18px) 100% / 54px 2px no-repeat, linear-gradient(transparent, var(--sk-glow)) calc(100% - 14px) 100% / 62px 7px no-repeat;
+  --sk-tip: 14px; --sk-step-clip: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%);
+  --sk-on-bg: linear-gradient(90deg, var(--bv-accent2), var(--bv-accent));
+  --sk-btn-bg: linear-gradient(160deg, var(--bv-accent), var(--bv-accent2)); --sk-btn-ink: #fff;
+  --sk-btn-clip: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+  --sk-pip-clip: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); --sk-pip-ring: inset 4px 0 0 var(--bv-accent);
+  --die-bg: #f2efe6; --die-pip: #1a1a1e;
+}
+html.sk-dominion {
+  --bv-cut: 12px; --bv-bw: 1px;
+  --bv-plate: linear-gradient(165deg, #2a1414, #170a0a 55%, #0e0606); --bv-plate-solid: #140909;
+  --bv-edge: #6a4c1c; --bv-edge-solid: #9c7a35;
+  --bv-text: #ead9c0; --bv-steel: #b8a07c; --bv-accent: #8f1018; --bv-accent2: #4e060b; --bv-accent-ink: #f2d48a; --bv-hi: #d4a948;
+  --bv-pass: #d4a948; --bv-fail: #e0705a; --bv-pip-bg: #ead9c0; --bv-pip-ink: #140909;
+  --bv-font-display: 'Rajdhani', sans-serif; --bv-font-label: 'Rajdhani', sans-serif; --bv-font-body: 'Rajdhani', sans-serif;
+  --sk-page: linear-gradient(#241010, #0b0505);
+  --sk-panel-clip: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+  --sk-outline: drop-shadow(1px 0 0 #9c7a35) drop-shadow(-1px 0 0 #9c7a35) drop-shadow(0 1px 0 #9c7a35) drop-shadow(0 -1px 0 #9c7a35);
+  --sk-deco: linear-gradient(#f0d48a, #f0d48a) 18px 0 / 54px 2px no-repeat, linear-gradient(rgba(212, 169, 72, .32), transparent) 14px 0 / 62px 7px no-repeat,
+    linear-gradient(#f0d48a, #f0d48a) calc(100% - 18px) 100% / 54px 2px no-repeat, linear-gradient(transparent, rgba(212, 169, 72, .32)) calc(100% - 14px) 100% / 62px 7px no-repeat;
+  --sk-tip: 14px; --sk-step-clip: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%);
+  --sk-on-bg: linear-gradient(90deg, #4e060b, #8f1018);
+  --sk-btn-bg: linear-gradient(160deg, #a8202a, #4e060b); --sk-btn-ink: #f2d48a;
+  --sk-btn-clip: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
+  --sk-pip-clip: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); --sk-pip-ring: inset 4px 0 0 #d4a948;
+  --die-bg: #e3d4b4; --die-pip: #3a0a0e;
+}
+html.sk-freemen {
+  --bv-cut: 10px; --bv-bw: 2px;
+  --bv-plate: linear-gradient(170deg, #434a35, #2f3426 60%, #262a1f); --bv-plate-solid: #2f3426;
+  --bv-edge: #8c8457; --bv-edge-solid: #8c8457; --bv-text: #ece6cc; --bv-steel: #b8b28e;
+  --bv-accent: #c8b560; --bv-accent2: #6b6236; --bv-accent-ink: #15170f; --bv-hi: #d8c870;
+  --bv-pass: #7dff9a; --bv-fail: #ff6a4d; --bv-pip-bg: #2f3426; --bv-pip-ink: #ece6cc;
+  --bv-font-display: 'Stardos Stencil', sans-serif; --bv-font-label: 'Oswald', sans-serif; --bv-font-body: 'Oswald', sans-serif;
+  --sk-page: linear-gradient(#2f3426, #15170f); --sk-pt: 34px; --sk-label-ls: 2px;
+  --sk-panel-clip: polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px);
+  --sk-outline: drop-shadow(1.5px 0 0 #8c8457) drop-shadow(-1.5px 0 0 #8c8457) drop-shadow(0 1.5px 0 #8c8457) drop-shadow(0 -1.5px 0 #8c8457);
+  --sk-deco: radial-gradient(circle, #d8d0a8 0 2px, #2a2d20 2.6px, transparent 3.2px) 9px 9px / 8px 8px no-repeat, radial-gradient(circle, #d8d0a8 0 2px, #2a2d20 2.6px, transparent 3.2px) calc(100% - 9px) 9px / 8px 8px no-repeat, radial-gradient(circle, #d8d0a8 0 2px, #2a2d20 2.6px, transparent 3.2px) 9px calc(100% - 9px) / 8px 8px no-repeat, radial-gradient(circle, #d8d0a8 0 2px, #2a2d20 2.6px, transparent 3.2px) calc(100% - 9px) calc(100% - 9px) / 8px 8px no-repeat, repeating-linear-gradient(45deg, #ffffff06 0 1px, transparent 1px 4px);
+  --sk-tip: 10px; --sk-step-clip: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%); --sk-step-bl: 4px solid #6b6236;
+  --sk-on-bg: #c8b560; --sk-on-bl: 4px solid #15170f; --sk-step-bg: #262a1f;
+  --sk-btn-bg: linear-gradient(170deg, #4a5139, #2f3426) padding-box, repeating-linear-gradient(-45deg, #e8c547 0 8px, #15170f 8px 16px) border-box; --sk-btn-ink: #ece6cc; --sk-btn-border: 3px solid transparent;
+  --sk-btn-clip: none; --sk-pip-clip: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px); --sk-pip-ring: inset 0 0 0 2px #8c8457;
+  --sk-icon-r: 0; --sk-sel-r: 0;
+  --die-bg: #e6dfc2; --die-pip: #1f2318;
+}
+html.sk-rukkas {
+  --bv-cut: 16px; --bv-bw: 3px;
+  --bv-plate: linear-gradient(170deg, #4d463b, #332e27 55%, #29251f); --bv-plate-solid: #332e27;
+  --bv-edge: #14130f; --bv-edge-solid: #14130f; --bv-text: #efe8d6; --bv-steel: #c4b48c;
+  --bv-accent: #6fa832; --bv-accent2: #3d6b1c; --bv-accent-ink: #0e1208; --bv-hi: #a6df4f;
+  --bv-pass: #a6df4f; --bv-fail: #ee7a5a; --bv-pip-bg: #6fa832; --bv-pip-ink: #0e1208;
+  --bv-font-display: 'Rubik Dirt', sans-serif; --bv-font-label: 'Oswald', sans-serif; --bv-font-body: 'Oswald', sans-serif;
+  --sk-page: linear-gradient(#3a342b, #1c1915); --sk-pt: 34px; --sk-label-ls: 1.5px;
+  --sk-panel-clip: polygon(7px 5px, 31% 0, 64% 6px, calc(100% - 20px) 0, 100% 15px, calc(100% - 5px) 52%, 100% calc(100% - 9px), 71% 100%, 24px calc(100% - 4px), 0 calc(100% - 22px), 4px 41%, 0 12px);
+  --sk-outline: drop-shadow(2px 0 0 #14130f) drop-shadow(-2px 0 0 #14130f) drop-shadow(0 2px 0 #14130f) drop-shadow(0 -2px 0 #14130f);
+  --sk-deco: radial-gradient(circle, #c9bea4 0 2.5px, #3a342a 3.2px, transparent 4px) 12px 12px / 10px 10px no-repeat, radial-gradient(circle, #c9bea4 0 2.5px, #3a342a 3.2px, transparent 4px) calc(100% - 14px) 18px / 10px 10px no-repeat, radial-gradient(circle, #c9bea4 0 2.5px, #3a342a 3.2px, transparent 4px) 20px calc(100% - 14px) / 10px 10px no-repeat, radial-gradient(circle, #c9bea4 0 2.5px, #3a342a 3.2px, transparent 4px) calc(100% - 12px) calc(100% - 16px) / 10px 10px no-repeat, radial-gradient(70px 30px at 14% 82%, #8a431c88, transparent), radial-gradient(90px 34px at 86% 18%, #7a3b1c77, transparent), repeating-linear-gradient(100deg, #ffffff07 0 1px, transparent 1px 9px);
+  --sk-tip: 14px; --sk-step-clip: polygon(0 2px, calc(100% - 14px) 0, 100% 45%, calc(100% - 10px) 100%, 0 calc(100% - 3px)); --sk-step-bl: 5px solid #14130f; --sk-step-bg: #2b2620;
+  --sk-on-bg: linear-gradient(90deg, #3d6b1c, #6fa832); --sk-tilt: 1;
+  --sk-btn-bg: linear-gradient(160deg, #84bf45, #4f8a24) padding-box, conic-gradient(#14130f 25%, #e8e2d0 0 50%, #14130f 0 75%, #e8e2d0 0) 0 0 / 12px 12px border-box; --sk-btn-ink: #0e1208; --sk-btn-border: 3px solid transparent; --sk-btn-clip: none;
+  --sk-pip-clip: polygon(4px 3px, 100% 0, calc(100% - 6px) 100%, 0 calc(100% - 2px)); --sk-icon-r: 50%; --sk-sel-r: 3px 6px 3px 6px;
+  --die-bg: #e6dcc0; --die-pip: #2a1a0e;
+}
+html.sk-phages {
+  --bv-cut: 38px; --bv-bw: 3px;
+  --bv-plate: radial-gradient(130% 100% at 30% 0%, #46203f, #26102a 55%, #170818); --bv-plate-solid: #26102a;
+  --bv-edge: linear-gradient(135deg, #e3d1a6, #8a7350 50%, #cdb88a); --bv-edge-solid: #c9b48a;
+  --bv-text: #f0e6d6; --bv-steel: #cdb0c2; --bv-accent: #c2408f; --bv-accent2: #6b1e57; --bv-accent-ink: #fff0f8; --bv-hi: #ef7cc2;
+  --bv-pass: #c6e05a; --bv-fail: #ff8f8a; --bv-pip-bg: #e9dcc0; --bv-pip-ink: #3b1838;
+  --bv-font-display: 'Grenze', serif; --bv-font-label: 'Barlow Semi Condensed', sans-serif; --bv-font-body: 'Barlow Semi Condensed', sans-serif;
+  --sk-page: radial-gradient(120% 100% at 30% 0%, #3a1a3a, #120614); --sk-pt: 38px; --sk-label-ls: 2px;
+  --sk-radius: 38px 10px 44px 12px / 30px 10px 34px 12px; --sk-panel-border: 3px;
+  --sk-deco: repeating-radial-gradient(ellipse 160% 90% at 0% 100%, transparent 0 16px, #ffffff0b 17px 18px, transparent 19px 26px), radial-gradient(60% 50% at 100% 0%, #c2408f33, transparent 70%);
+  --sk-step-radius: 0 26px 26px 0 / 0 20px 20px 0; --sk-step-ring: inset 0 0 0 2px #8a7350; --sk-on-ring: inset 0 0 0 2px #e3d1a6; --sk-tip: 12px;
+  --sk-on-bg: radial-gradient(120% 120% at 100% 50%, #ef7cc2, #c2408f 40%, #6b1e57); --sk-step-bg: #26102a;
+  --sk-btn-bg: radial-gradient(130% 120% at 30% 0%, #ef7cc2, #c2408f 40%, #5a1749); --sk-btn-ink: #fff0f8; --sk-btn-radius: 22px 6px 22px 6px; --sk-btn-ring: inset 0 0 0 2px #e3d1a6; --sk-btn-clip: none;
+  --sk-pip-radius: 16px 4px 16px 4px; --sk-pip-ring: 0 0 0 2px #6b1e57; --sk-pip-clip: none; --sk-icon-r: 50%; --sk-sel-r: 10px 3px 10px 3px;
+  --die-bg: #e9dcc0; --die-pip: #3b1838;
+}
+html.sk-isos {
+  --bv-cut: 22px; --bv-bw: 1px;
+  --bv-plate: linear-gradient(170deg, #f1ede4, #ddd7c9); --bv-plate-solid: #e6e1d5;
+  --bv-edge: #a3abb0; --bv-edge-solid: #a3abb0; --bv-text: #212b33; --bv-steel: #55606a;
+  --bv-accent: #2b3640; --bv-accent2: #1b232a; --bv-accent-ink: #f2efe8; --bv-hi: #12766e;
+  --bv-pass: #12766e; --bv-fail: #b04a3c; --bv-pip-bg: #26303a; --bv-pip-ink: #f2efe8;
+  --bv-font-display: 'Exo 2', sans-serif; --bv-font-label: 'Saira Semi Condensed', sans-serif; --bv-font-body: 'Saira Semi Condensed', sans-serif;
+  --sk-page: linear-gradient(#3a4650, #1b232a); --sk-page-ink: #d3d9dd; --sk-pt: 32px; --sk-label-ls: 2px; --sk-ts: none; --sk-light: 1;
+  --sk-radius: 22px 3px 22px 3px; --sk-panel-border: 1px; --sk-panel-shadow: 0 10px 26px #0009;
+  --sk-deco: linear-gradient(90deg, #c4b183 0 5px, transparent 5px), linear-gradient(transparent 0 calc(100% - 5px), #2b364014 calc(100% - 5px));
+  --sk-step-radius: 0 16px 16px 0; --sk-tip: 12px; --sk-step-bg: #e6e1d5; --sk-on-bg: linear-gradient(90deg, #1b232a, #2b3640); --sk-on-ring: inset 4px 0 0 #1e9e94;
+  --sk-btn-bg: linear-gradient(170deg, #34414c, #1b232a); --sk-btn-ink: #f2efe8; --sk-btn-radius: 14px 2px 14px 2px; --sk-btn-ring: inset 0 -3px 0 #1e9e94; --sk-btn-clip: none;
+  --sk-pip-radius: 3px 12px 3px 12px; --sk-pip-ring: inset 0 -3px 0 #1e9e94; --sk-pip-clip: none; --sk-icon-r: 50%; --sk-sel-r: 2px 8px 2px 8px;
+  --die-bg: #ffffff; --die-pip: #26303a;
+}
+html.sk-athanatoi {
+  --bv-cut: 46px; --bv-bw: 3px;
+  --bv-plate: radial-gradient(140% 110% at 20% 0%, #1d2d38, #111b22 55%, #0b1216); --bv-plate-solid: #111b22;
+  --bv-edge: linear-gradient(135deg, #f3ebd6, #b9a982 50%, #efe6d0); --bv-edge-solid: #e3d7b8;
+  --bv-text: #f4efe2; --bv-steel: #bdc7bb; --bv-accent: #2fae7f; --bv-accent2: #146b4b; --bv-accent-ink: #f4efe2; --bv-hi: #9ff0cf;
+  --bv-pass: #9ff0cf; --bv-fail: #f09a88; --bv-pip-bg: #efe6d0; --bv-pip-ink: #146b4b;
+  --bv-font-display: 'Philosopher', sans-serif; --bv-font-label: 'Philosopher', sans-serif; --bv-font-body: 'Marcellus', serif;
+  --sk-page: radial-gradient(120% 100% at 20% 0%, #1d2d38, #0b1216); --sk-pt: 36px; --sk-label-ls: 2px; --sk-body-up: 1;
+  --sk-radius: 46px 4px 46px 4px / 34px 4px 34px 4px; --sk-panel-border: 3px;
+  --sk-deco: radial-gradient(ellipse 150% 70% at 0% 0%, transparent 62%, #efe6d01c 62.4%, transparent 63.4%), radial-gradient(ellipse 150% 70% at 100% 100%, transparent 62%, #efe6d01c 62.4%, transparent 63.4%);
+  --sk-step-radius: 0 30px 0 30px; --sk-step-ring: inset 0 0 0 2px #b9a982; --sk-on-ring: inset 0 0 0 2px #f3ebd6; --sk-tip: 14px; --sk-step-bg: #111b22; --sk-on-bg: linear-gradient(90deg, #0c4a33, #1f8a62);
+  --sk-btn-bg: radial-gradient(120% 140% at 20% 0%, #2a9a72, #1f7a58 45%, #0c4a33); --sk-btn-ink: #f4efe2; --sk-btn-radius: 22px 3px 22px 3px; --sk-btn-ring: inset 0 0 0 2px #e3d7b8; --sk-btn-clip: none;
+  --sk-pip-radius: 14px 2px 14px 2px; --sk-pip-ring: 0 0 0 2px #2fae7f; --sk-pip-clip: none; --sk-icon-r: 50%; --sk-sel-r: 8px 1px 8px 1px;
+  --die-bg: #efe6d0; --die-pip: #146b4b;
+}
+html.sk-dark {
+  --bv-cut: 28px; --bv-bw: 2px;
+  --bv-plate: linear-gradient(155deg, #1a1322, #0a070d 60%, #150e1b); --bv-plate-solid: #0f0b14;
+  --bv-edge: linear-gradient(135deg, #a35bd1, #3a1650 50%, #8c4bb8); --bv-edge-solid: #8c4bb8;
+  --bv-text: #ebe6f2; --bv-steel: #b3a8c4; --bv-accent: #8e3fc0; --bv-accent2: #3f1856; --bv-accent-ink: #ffffff; --bv-hi: #c98af0;
+  --bv-pass: #c9c6d8; --bv-fail: #ff6aa0; --bv-pip-bg: #8e3fc0; --bv-pip-ink: #ffffff;
+  --bv-font-display: 'Grenze Gotisch', serif; --bv-font-label: 'Barlow Condensed', sans-serif; --bv-font-body: 'Barlow Condensed', sans-serif;
+  --sk-page: radial-gradient(110% 100% at 100% 0%, #1a1322, #050307); --sk-pt: 40px; --sk-label-ls: 2px;
+  --sk-panel-clip: polygon(0 28px, 28px 0, 38% 0, 40% 9px, 42% 0, 100% 0, 100% 44%, calc(100% - 9px) 47%, 100% 50%, 100% calc(100% - 28px), calc(100% - 28px) 100%, 62% 100%, 60% calc(100% - 9px), 58% 100%, 0 100%, 0 56%, 9px 53%, 0 50%);
+  --sk-outline: drop-shadow(1.5px 0 0 #8c4bb8) drop-shadow(-1.5px 0 0 #8c4bb8) drop-shadow(0 1.5px 0 #8c4bb8) drop-shadow(0 -1.5px 0 #8c4bb8);
+  --sk-deco: linear-gradient(115deg, transparent 44%, #c9c6d80c 47%, transparent 53%), linear-gradient(115deg, transparent 60%, #8e3fc00d 62%, transparent 66%), radial-gradient(70% 60% at 100% 0%, #8e3fc022, transparent 70%);
+  --sk-tip: 22px; --sk-step-clip: polygon(0 0, calc(100% - 22px) 0, 100% 50%, calc(100% - 22px) 100%, 0 100%); --sk-step-top: 1px solid #6a2d8a; --sk-step-bg: #0f0b14;
+  --sk-on-bg: linear-gradient(90deg, #3f1856, #8e3fc0 70%, #c98af0);
+  --sk-btn-bg: linear-gradient(115deg, #3f1856, #8e3fc0 55%, #3f1856); --sk-btn-ink: #fff; --sk-btn-clip: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%); --sk-btn-pad: 22px;
+  --sk-pip-clip: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%); --sk-icon-r: 0; --sk-sel-r: 3px 10px 3px 10px;
+  --die-bg: #1c1824; --die-pip: #ebe6f2;
+}
+html.sk-katharos {
+  --bv-cut: 14px; --bv-bw: 2px;
+  --bv-plate: linear-gradient(#1b211e, #0e1210 70%, #0b0e0d); --bv-plate-solid: #0e1210;
+  --bv-edge: #33403a; --bv-edge-solid: #4a5c52; --bv-text: #d6efe2; --bv-steel: #8fb0a0;
+  --bv-accent: #39f08a; --bv-accent2: #0f6a3c; --bv-accent-ink: #e8fff2; --bv-hi: #39f08a;
+  --bv-pass: #39f08a; --bv-fail: #ff7a62; --bv-pip-bg: #0b0f0d; --bv-pip-ink: #39f08a;
+  --bv-font-display: 'Michroma', sans-serif; --bv-font-label: 'Share Tech Mono', monospace; --bv-font-body: 'Share Tech Mono', monospace;
+  --sk-page: linear-gradient(#151a17, #050706); --sk-pt: 22px; --sk-label-ls: 2px; --sk-glow: 1;
+  --sk-panel-clip: polygon(0 14px, 7px 14px, 7px 7px, 14px 7px, 14px 0, calc(100% - 14px) 0, calc(100% - 14px) 7px, calc(100% - 7px) 7px, calc(100% - 7px) 14px, 100% 14px, 100% calc(100% - 14px), calc(100% - 7px) calc(100% - 14px), calc(100% - 7px) calc(100% - 7px), calc(100% - 14px) calc(100% - 7px), calc(100% - 14px) 100%, 14px 100%, 14px calc(100% - 7px), 7px calc(100% - 7px), 7px calc(100% - 14px), 0 calc(100% - 14px));
+  --sk-outline: drop-shadow(1.5px 0 0 #4a5c52) drop-shadow(-1.5px 0 0 #4a5c52) drop-shadow(0 1.5px 0 #4a5c52) drop-shadow(0 -1.5px 0 #4a5c52);
+  --sk-deco: linear-gradient(90deg, transparent 6%, #39f08a 30%, #39f08a 70%, transparent 94%) 0 9px / 100% 1px no-repeat, linear-gradient(90deg, transparent 10%, #39f08a33 30%, #39f08a33 70%, transparent 90%) 0 6px / 100% 7px no-repeat, repeating-linear-gradient(90deg, #ffffff05 0 1px, transparent 1px 6px);
+  --sk-tip: 14px; --sk-step-clip: polygon(0 0, calc(100% - 14px) 0, calc(100% - 14px) 7px, calc(100% - 7px) 7px, calc(100% - 7px) 14px, 100% 14px, 100% calc(100% - 14px), calc(100% - 7px) calc(100% - 14px), calc(100% - 7px) calc(100% - 7px), calc(100% - 14px) calc(100% - 7px), calc(100% - 14px) 100%, 0 100%);
+  --sk-step-bl: 3px solid #33403a; --sk-step-bg: #0e1210; --sk-on-bg: linear-gradient(90deg, #0b3d24, #0f6a3c); --sk-on-bl: 3px solid #39f08a;
+  --sk-btn-bg: linear-gradient(#123222, #08140e); --sk-btn-ink: #39f08a; --sk-btn-ring: inset 0 0 0 2px #39f08a;
+  --sk-btn-clip: polygon(0 6px, 6px 6px, 6px 0, calc(100% - 6px) 0, calc(100% - 6px) 6px, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 6px calc(100% - 6px), 0 calc(100% - 6px));
+  --sk-pip-clip: var(--sk-btn-clip); --sk-pip-ring: inset 0 0 0 2px #39f08a; --sk-icon-r: 0; --sk-sel-r: 0;
+  --die-bg: #0b0f0d; --die-pip: #39f08a;
+}
+html.sk-gilt {
+  --bv-cut: 18px; --bv-bw: 2px;
+  --bv-plate: radial-gradient(120% 90% at 50% 0%, #26141a, #120a0c 60%, #0b0607); --bv-plate-solid: #120a0c;
+  --bv-edge: linear-gradient(135deg, #f0dc98, #8a6f2e 50%, #e6cf86); --bv-edge-solid: #b89a4e;
+  --bv-text: #f3e6c0; --bv-steel: #c9b585; --bv-accent: #8a1a24; --bv-accent2: #4a0b12; --bv-accent-ink: #f6e2a6; --bv-hi: #e6cf86;
+  --bv-pass: #e6cf86; --bv-fail: #e8705a; --bv-pip-bg: #efe3c2; --bv-pip-ink: #4a0b12;
+  --bv-font-display: 'Cinzel', serif; --bv-font-label: 'Cinzel', serif; --bv-font-body: 'Cormorant Garamond', serif;
+  --sk-page: radial-gradient(120% 90% at 50% 0%, #26141a, #0a0507); --sk-pt: 30px; --sk-label-ls: 2px; --sk-body-up: 1;
+  --sk-mask: radial-gradient(circle at 0 0, #0000 18px, #000 18.5px) 0 0 / 51% 51% no-repeat, radial-gradient(circle at 100% 0, #0000 18px, #000 18.5px) 100% 0 / 51% 51% no-repeat, radial-gradient(circle at 0 100%, #0000 18px, #000 18.5px) 0 100% / 51% 51% no-repeat, radial-gradient(circle at 100% 100%, #0000 18px, #000 18.5px) 100% 100% / 51% 51% no-repeat;
+  --sk-outline: drop-shadow(1.5px 0 0 #b89a4e) drop-shadow(-1.5px 0 0 #b89a4e) drop-shadow(0 1.5px 0 #b89a4e) drop-shadow(0 -1.5px 0 #b89a4e);
+  --sk-hairline: 1px solid #b89a4e88;
+  --sk-tip: 6px; --sk-step-bl: 2px solid #b89a4e; --sk-step-bg: #120a0c; --sk-on-bg: linear-gradient(90deg, #4a0b12, #8a1a24);
+  --sk-btn-bg: radial-gradient(120% 140% at 50% 0%, #a8222e, #6e1019 55%, #3e070d); --sk-btn-ink: #f6e2a6; --sk-btn-radius: 2px; --sk-btn-ring: inset 0 0 0 1px #e6cf86; --sk-btn-clip: none;
+  --sk-pip-radius: 2px; --sk-pip-ring: 0 0 0 2px #b89a4e; --sk-pip-clip: none; --sk-icon-r: 50%; --sk-sel-r: 2px;
+  --die-bg: #efe3c2; --die-pip: #4a0b12;
+}
+html.sk-parchment {
+  --bv-cut: 9px; --bv-bw: 2px;
+  --bv-plate: radial-gradient(ellipse at 50% 40%, #f3e9cc, #e2d2a8 70%, #cdb784); --bv-plate-solid: #e9dcb8;
+  --bv-edge: #231a10; --bv-edge-solid: #231a10; --bv-text: #231a10; --bv-steel: #5b4a30;
+  --bv-accent: #8c1c13; --bv-accent2: #5e0f0b; --bv-accent-ink: #f7ecd0; --bv-hi: #8c1c13;
+  --bv-pass: #1d5a2a; --bv-fail: #8c1c13; --bv-pip-bg: #231a10; --bv-pip-ink: #f3e9cc;
+  --bv-font-display: 'UnifrakturCook', serif; --bv-font-label: 'IM Fell English SC', serif; --bv-font-body: 'IM Fell English', serif;
+  --sk-page: radial-gradient(120% 100% at 50% 40%, #d2c08a, #a8946a 60%, #6f5e3c); --sk-page-ink: #231a10; --sk-short: #8c1c13; --sk-pt: 42px; --sk-label-ls: .5px; --sk-ts: none; --sk-light: 1; --sk-body-up: 1;
+  --sk-panel-clip: polygon(9px 0, calc(100% - 9px) 0, calc(100% - 9px) 9px, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 9px calc(100% - 9px), 0 calc(100% - 9px), 0 9px, 9px 9px);
+  --sk-outline: drop-shadow(1.5px 0 0 #231a10) drop-shadow(-1.5px 0 0 #231a10) drop-shadow(0 1.5px 0 #231a10) drop-shadow(0 -1.5px 0 #231a10);
+  --sk-hairline: 1px solid #231a1099;
+  --sk-tip: 6px; --sk-step-bl: 3px solid #231a10; --sk-step-bg: #e9dcb8; --sk-on-bg: linear-gradient(90deg, #5e0f0b, #8c1c13);
+  --sk-btn-bg: linear-gradient(160deg, #d6dce1, #9aa4ad 50%, #6d7781); --sk-btn-ink: #1a1e22; --sk-btn-ring: inset 0 0 0 1px #1a1e2299; --sk-btn-clip: none;
+  --sk-pip-ring: 3px 3px 0 #8c1c13; --sk-pip-clip: none; --sk-icon-r: 0; --sk-sel-r: 0;
+  --die-bg: #fbf5e2; --die-pip: #231a10;
+}
+
+/* ================= THE SHARED RULES ====================================== */
+html.army {
+  --c: var(--bv-hi); --c2: var(--bv-hi);
+  --bg: var(--bv-plate-solid); --panel: var(--bv-plate-solid); --panel-2: color-mix(in srgb, var(--bv-plate-solid) 88%, var(--bv-text));
+  --bg2: var(--bv-plate-solid); --bg3: var(--panel-2); --line: color-mix(in srgb, var(--bv-edge-solid) 60%, transparent); --border2: var(--bv-edge-solid);
+  --ink: var(--bv-text); --ink-dim: var(--bv-steel); --ok: var(--bv-pass); --bad: var(--bv-fail);
+  --display: var(--bv-font-display), 'Arial Narrow', sans-serif; --label: var(--bv-font-label), 'Arial Narrow', sans-serif;
+}
+html.army body { font-family: var(--bv-font-body), Georgia, serif; }
+/* the two pale styles: darker side colours, and no white writing */
+html.army:is(.sk-isos, .sk-parchment) { --side-blue: #24508f; --side-red: #9e2c20; }
+html.army:is(.sk-isos, .sk-parchment) #battle { --light: var(--bv-accent2); }
+
+html.army #battle { --plate: var(--bv-plate); --steel: var(--bv-steel); --cut: var(--bv-cut); background: var(--sk-page); color: var(--ink); }
+
+/* a plate: the army's metal (or flesh, or paper), its edge and its shape */
+html.army #battle :is(.plate, #deploy-tray, .ro-card):not(#side, #phase-state) {
+  background: var(--bv-plate) padding-box, var(--bv-edge-solid) border-box; border: var(--sk-panel-border, 0px) solid transparent;
+  border-radius: var(--sk-radius, 0px); clip-path: var(--sk-panel-clip, none); -webkit-mask: var(--sk-mask, none); mask: var(--sk-mask, none);
+  box-shadow: inset 0 0 0 var(--bv-bw) var(--bv-edge-solid); outline: var(--sk-hairline, none); outline-offset: -8px;
+}
+/* (#side always keeps a clip, so the folded panel's waiting question behaves as in every other style) */
+html.army #battle #side { background: var(--bv-plate); border-radius: var(--sk-radius, 0px); clip-path: var(--sk-panel-clip, inset(0));
+  box-shadow: inset 0 0 0 var(--bv-bw) var(--bv-edge-solid); }
+html:is(.sk-phages, .sk-athanatoi, .sk-isos) #battle :is(#side, #unit-card, #deploy-tray) { padding-left: 26px; padding-right: 26px; }
+html.army #battle .plate::after { inset: 0; background: var(--sk-deco, none); border-radius: inherit; }
+html.army #battle .plate { scrollbar-color: var(--bv-edge-solid) var(--bv-plate-solid); }
+
+/* the turn card: the side's colour along its top */
+html.army #battle #phase-state { background: linear-gradient(var(--lit), var(--lit)) 0 0 / 60px 3px no-repeat, var(--bv-plate);
+  border-radius: 0 var(--sk-tip) var(--sk-tip) 0; clip-path: none; box-shadow: inset 0 0 0 var(--bv-bw) var(--bv-edge-solid); }
+html.army #battle #phase-state.side-blue { background: linear-gradient(var(--side-blue), var(--side-blue)) 0 0 / 60px 3px no-repeat, var(--bv-plate); }
+html.army #battle #phase-state.side-red { background: linear-gradient(var(--side-red), var(--side-red)) 0 0 / 60px 3px no-repeat, var(--bv-plate); }
+html.army #battle #turn-banner { border-radius: var(--sk-sel-r, 0px); clip-path: none; -webkit-mask: none; mask: none; }
+html.army #battle #turn-banner::after { display: none; } /* (rivets and light bars would sit on its writing) */
+
+/* the roll log drawer is its ::before */
+html.army #battle #log-wrap { background: none; box-shadow: none; clip-path: none; border: 0; -webkit-mask: none; mask: none; outline: 0; }
+html.army #battle #log-wrap::before { background: var(--bv-plate); border-radius: var(--sk-sel-r, 0px); clip-path: none; box-shadow: inset 0 0 0 var(--bv-bw) var(--bv-edge-solid); }
+html.army #battle #log-wrap::after { clip-path: none; border-radius: inherit; }
+
+/* the phase steps */
+html.army #battle #stepper li { background: var(--sk-step-bg, var(--bv-plate-solid)); color: var(--bv-steel);
+  clip-path: var(--sk-step-clip, none); border-radius: var(--sk-step-radius, 0px);
+  border-top: var(--sk-step-top, 0 solid transparent); border-left: var(--sk-step-bl, 0 solid transparent); box-shadow: var(--sk-step-ring, none); }
+html.army #battle #stepper li[data-state="current"] { background: linear-gradient(90deg, var(--lit-2), var(--lit)); }
+html.army.acc-own #battle #stepper li[data-state="current"] { background: var(--sk-on-bg, var(--bv-accent)); color: var(--bv-accent-ink); text-shadow: none;
+  border-left: var(--sk-on-bl, var(--sk-step-bl, 0 solid transparent)); box-shadow: var(--sk-on-ring, var(--sk-step-ring, none)); }
+html.sk-rukkas #battle #stepper li:nth-child(odd) { transform: rotate(-.9deg); }
+html.sk-rukkas #battle #stepper li:nth-child(even) { transform: rotate(.7deg); }
+
+/* the buttons: the corner's, the side panel's, the tray's, the cards' and the folding tabs */
+html.army #battle :is(#corner button, #side button, #deploy-tray .dt-card, #deploy-tray .dt-bar, #deploy-tray .dt-bar button, #deploy-tray .dt-reserve, .ro-choice button, #phase-buttons button.undo, #log-toggle, #side-tab, #card-tab) {
+  background: var(--panel-2); color: var(--ink); border-color: var(--line); }
+html.army #battle #corner button { clip-path: none; border-radius: var(--sk-sel-r, 0px); box-shadow: inset 0 0 0 var(--bv-bw) var(--bv-edge-solid); }
+html.army #battle :is(#corner button, #side button, #deploy-tray .dt-card, .ro-choice button):hover:not(:disabled) { border-color: var(--gold); filter: brightness(1.2); }
+html.army #battle :is(#log-scroll, #phase-name, #dice-strip .note b, #magic-pool .mp-n, .ro-verdict, #unit-card h3) { color: var(--ink); }
+
+/* the End button */
+html.army.acc-own #battle #phase-buttons button:not(.undo) { background: var(--sk-btn-bg); color: var(--sk-btn-ink); border: var(--sk-btn-border, 0);
+  border-radius: var(--sk-btn-radius, 0px); box-shadow: var(--sk-btn-ring, none); clip-path: var(--sk-btn-clip, none); text-shadow: none; }
+html.army.acc-own #battle #phase-buttons button:not(.undo):hover:not(:disabled) { background: var(--sk-btn-bg); filter: brightness(1.18); }
+
+/* dice in the strip at the bottom */
+html.army #battle #dice-strip .die { background: var(--die-bg); }
+html.army #battle #dice-strip .die i.pip { background: var(--die-pip); }
+html.army #battle #dice-strip .die.word { color: var(--die-pip); }
+
+/* ---- what some armies have beyond shape and colour ---- */
+/* Freemen: the roll log is a green radio screen */
+html.sk-freemen #battle #log-wrap::before { background: repeating-linear-gradient(0deg, #00000066 0 1px, transparent 1px 3px), radial-gradient(120% 80% at 50% 40%, #0e1a10, #070d08); }
+html.sk-freemen #battle #log-scroll { --ink: #7dff9a; --gold: #c8b560; color: #7dff9a; font-family: 'Share Tech Mono', monospace; text-shadow: 0 0 6px #7dff9a55; }
+/* Katharos: green glow; its two wide faces drawn smaller */
+html.sk-katharos #battle :is(#phase-name, #log-scroll, #stepper li) { text-shadow: 0 0 8px #39f08a55; }
+html.sk-katharos #battle :is(#phase-name, #unit-card h3) { font-size: 15px; letter-spacing: 0; }
+html.sk-katharos #battle :is(#phase-buttons button, #corner button) { font-size: 13px; letter-spacing: 1px; }
+/* Dark Athanatoi and Parchment: blackletter reads better mixed case */
+html:is(.sk-dark, .sk-parchment) #battle :is(#phase-name, #phase-buttons button, #unit-card h3) { text-transform: none; letter-spacing: .5px; }

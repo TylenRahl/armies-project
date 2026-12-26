@@ -1,0 +1,23 @@
+{
+  "name": "wap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Armies Project: the 9th Edition rules written by Mathias Eliasson, played in the browser. Two players at one keyboard.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:nettest": "VITE_NETTEST=1 vite build --outDir dist-nettest --emptyOutDir",
+    "preview": "vite preview",
+    "test": "node --test \"src/**/*.test.js\""
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "pixi.js": "^8.6.0"
+  },
+  "engines": {
+    "node": ">=21"
+  }
+}
