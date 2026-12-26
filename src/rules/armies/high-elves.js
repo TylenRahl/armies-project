@@ -63,7 +63,7 @@ registerArmy('high-elves', {
     // p.16 Armour of Mathlann: the Weaver and any unit they are with gain Magical Ward (6+) until the start of your next turn
     if (prayerOn(g, u, 'Armour of Mathlann')) out.push({ value: 6, source: 'Armour of Mathlann, Magical Ward (6+) (WAP High Elves p.16)' })
     // p.4 Shield of Saphery (lore attribute): cumulative Magical Ward (6+), one step better per successful High Magic cast (set in spellEffects.js onCastAttribute)
-    const sap = (g.effects || []).filter(e => e.kind === 'sapheryWard' && (e.unitId === u.id || (u.joined || []).some(j => j.id === e.unitId))).length
+    const sap = (g?.effects || []).filter(e => e.kind === 'sapheryWard' && (e.unitId === u.id || (u.joined || []).some(j => j.id === e.unitId))).length
     if (sap) out.push({ value: Math.max(2, 7 - sap), source: `Shield of Saphery, Magical Ward (${Math.max(2, 7 - sap)}+) (WAP High Elves p.4)` })
     if (honour(u, 'anointed-of-asuryan')) out.push({ value: 4, source: 'Anointed of Asuryan (WAP High Elves p.5)' })
     return out
